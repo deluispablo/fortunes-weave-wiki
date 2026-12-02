@@ -1,6 +1,6 @@
 window.WIKI={
  "meta": {
-  "built": "2026-11-28",
+  "built": "2026-12-02",
   "profiles_json": true,
   "route_codes": {
    "0": "todas",
@@ -448559,6 +448559,22 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "search_at": [
+     {
+      "item": {
+       "id": "IID_幻のギンジ",
+       "es": "Ginji inusual"
+      },
+      "spot": "アイギーナ山",
+      "spot_es": "Monte Aegina"
+     }
+    ],
+    "deliver_items": [
+     {
+      "id": "IID_幻のギンジ",
+      "es": "Ginji inusual"
+     }
+    ],
     "reward_es": "reclutamiento"
    },
    {
@@ -448601,6 +448617,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_贈り物の箱",
+      "es": "Paquete de regalos"
+     }
+    ],
     "reward_es": "reclutamiento"
    },
    {
@@ -448680,6 +448702,22 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "search_at": [
+     {
+      "item": {
+       "id": "IID_詩人の碑の写し",
+       "es": "Poema transcrito"
+      },
+      "spot": "秘奥の祭壇",
+      "spot_es": "Altar secreto"
+     }
+    ],
+    "deliver_items": [
+     {
+      "id": "IID_詩人の碑の写し",
+      "es": "Poema transcrito"
+     }
+    ],
     "reward_es": "reclutamiento"
    },
    {
@@ -448722,6 +448760,22 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "search_at": [
+     {
+      "item": {
+       "id": "IID_緋灼の雫",
+       "es": "Rocío candente"
+      },
+      "spot": "暁平原",
+      "spot_es": "Planicie del Amanecer"
+     }
+    ],
+    "deliver_items": [
+     {
+      "id": "IID_緋灼の雫",
+      "es": "Rocío candente"
+     }
+    ],
     "reward_es": "reclutamiento"
    },
    {
@@ -448763,6 +448817,22 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "search_at": [
+     {
+      "item": {
+       "id": "IID_デザートローズ",
+       "es": "Rosa áurea"
+      },
+      "spot": "クリュテイオス平原",
+      "spot_es": "Llanura de Klytius"
+     }
+    ],
+    "deliver_items": [
+     {
+      "id": "IID_デザートローズ",
+      "es": "Rosa áurea"
+     }
+    ],
     "reward_es": "reclutamiento"
    },
    {
@@ -448804,6 +448874,22 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "search_at": [
+     {
+      "item": {
+       "id": "IID_碧き心臓",
+       "es": "Corazón cerúleo"
+      },
+      "spot": "碧晶洞穴",
+      "spot_es": "Cavernas Esmeralda"
+     }
+    ],
+    "deliver_items": [
+     {
+      "id": "IID_碧き心臓",
+      "es": "Corazón cerúleo"
+     }
+    ],
     "reward_es": "reclutamiento"
    },
    {
@@ -449075,6 +449161,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_少女の髪留め",
+      "es": "Horquilla del pelo"
+     }
+    ],
     "reward_es": "550 G, 100 Prestigio"
    },
    {
@@ -449262,6 +449354,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_木彫りのジュラ像",
+      "es": "Talla de Jurah"
+     }
+    ],
     "reward_es": "2000 G, 100 Prestigio"
    },
    {
@@ -449336,6 +449434,25 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "aliases": [
+     "Bayas de café",
+     "Zang",
+     "Meliágrida"
+    ],
+    "deliver_items": [
+     {
+      "id": "IID_テフノミ",
+      "es": "Bayas de café"
+     },
+     {
+      "id": "IID_ザンゲ",
+      "es": "Zang"
+     },
+     {
+      "id": "IID_ポンゴ",
+      "es": "Meliágrida"
+     }
+    ],
     "reward_es": "2500 G, 200 Prestigio"
    },
    {
@@ -449410,6 +449527,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_リナリア",
+      "es": "Linaria"
+     }
+    ],
     "reward_es": "2500 G, 130 Prestigio"
    },
    {
@@ -449449,6 +449572,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_サンドバアルの尾",
+      "es": "Colas de diablo"
+     }
+    ],
     "reward_es": "2500 G, 100 Prestigio"
    },
    {
@@ -449525,6 +449654,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_グラディゴビー",
+      "es": "Gobio de Lir"
+     }
+    ],
     "reward_es": "3000 G, 180 Prestigio"
    },
    {
@@ -449601,6 +449736,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_カイサブクエ馬具",
+      "es": "Eje personalizado"
+     }
+    ],
     "reward_es": "5000 G, 130 Prestigio"
    },
    {
@@ -449675,6 +449816,25 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "aliases": [
+     "Melara",
+     "Shaktoh",
+     "Usama"
+    ],
+    "deliver_items": [
+     {
+      "id": "IID_メララ",
+      "es": "Melara"
+     },
+     {
+      "id": "IID_シャクトウ",
+      "es": "Shaktoh"
+     },
+     {
+      "id": "IID_ウサモス",
+      "es": "Usama"
+     }
+    ],
     "reward_es": "2500 G, 200 Prestigio"
    },
    {
@@ -449823,6 +449983,25 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "aliases": [
+     "Cocominj",
+     "Manja oda",
+     "Jin ba jiao"
+    ],
+    "deliver_items": [
+     {
+      "id": "IID_ココミンジ",
+      "es": "Cocominj"
+     },
+     {
+      "id": "IID_オドモンジュ",
+      "es": "Manja oda"
+     },
+     {
+      "id": "IID_キンバショウ",
+      "es": "Jin ba jiao"
+     }
+    ],
     "reward_es": "2500 G, 200 Prestigio"
    },
    {
@@ -450012,6 +450191,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_アンゼリカ",
+      "es": "Angélica"
+     }
+    ],
     "reward_es": "8000 G + clase Caladrio (Prestigio 7)"
    },
    {
@@ -450177,6 +450362,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_錬成石",
+      "es": "Piedra de refinado"
+     }
+    ],
     "reward_es": "600 G, 30 Prestigio"
    },
    {
@@ -450404,6 +450595,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_ヤーマンギク",
+      "es": "Yaamantemo"
+     }
+    ],
     "reward_es": "800 G, 50 Prestigio, Piedra de cadenas"
    },
    {
@@ -450450,6 +450647,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_エンリエット",
+      "es": "Enrietto"
+     }
+    ],
     "reward_es": "2000 G, 50 Prestigio, Té de Fódlan"
    },
    {
@@ -450492,6 +450695,22 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "search_at": [
+     {
+      "item": {
+       "id": "IID_メグレズの砂",
+       "es": "Tierra de Megrez"
+      },
+      "spot": "メグレズの集落跡",
+      "spot_es": "Ruinas de Megrez"
+     }
+    ],
+    "deliver_items": [
+     {
+      "id": "IID_メグレズの砂",
+      "es": "Tierra de Megrez"
+     }
+    ],
     "reward_es": "2000 G, 50 Prestigio"
    },
    {
@@ -450538,6 +450757,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_ジョッパ",
+      "es": "Jyoppa"
+     }
+    ],
     "reward_es": "2000 G, 50 Prestigio, Bulbos encurtidos"
    },
    {
@@ -450628,6 +450853,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_キルソード",
+      "es": "Espada asesina"
+     }
+    ],
     "reward_es": "4000 G, 30 Prestigio, Hacha de hierro"
    },
    {
@@ -450804,6 +451035,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_呪術師の古具",
+      "es": "Arcón de brujo"
+     }
+    ],
     "reward_es": "1500 G, 80 Prestigio, Manual magia blanca"
    },
    {
@@ -450892,6 +451129,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_ラーラン",
+      "es": "Rahlan"
+     }
+    ],
     "reward_es": "6000 G, 50 Prestigio, Seda negra oriental"
    },
    {
@@ -451172,6 +451415,22 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "search_at": [
+     {
+      "item": {
+       "id": "IID_アイギーナ水晶",
+       "es": "Cristal de Aegina"
+      },
+      "spot": "輝石の洞",
+      "spot_es": "Caverna del Piroxeno"
+     }
+    ],
+    "deliver_items": [
+     {
+      "id": "IID_アイギーナ水晶",
+      "es": "Cristal de Aegina"
+     }
+    ],
     "reward_es": "3000 G, 80 Prestigio, Rocío protector"
    },
    {
@@ -451218,6 +451477,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_ジール硬貨",
+      "es": "Moneda de Djilu"
+     }
+    ],
     "reward_es": "2000 G, 80 Prestigio, Caja armas de lujo"
    },
    {
@@ -451304,6 +451569,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_虫真珠",
+      "es": "Entomosfera"
+     }
+    ],
     "reward_es": "5000 G, 30 Prestigio"
    },
    {
@@ -451449,6 +451720,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_大粒の虫真珠",
+      "es": "Entomosfera grande"
+     }
+    ],
     "reward_es": "8000 G, 30 Prestigio, Unifruto, Unifruto, Meliágrida, Meliágrida"
    },
    {
@@ -451549,6 +451826,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_ウラノタイト",
+      "es": "Ouranolito"
+     }
+    ],
     "reward_es": "0 G, 80 Prestigio, Arco tempestad"
    },
    {
@@ -451596,6 +451879,40 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "aliases": [
+     "Garo",
+     "Garo suave",
+     "Garo concentrado",
+     "Garo de Alecto",
+     "Garo de Niiza",
+     "Garo rancio"
+    ],
+    "deliver_items": [
+     {
+      "id": "IID_ガルム",
+      "es": "Garo"
+     },
+     {
+      "id": "IID_淡麗なガルム",
+      "es": "Garo suave"
+     },
+     {
+      "id": "IID_濃厚なガルム",
+      "es": "Garo concentrado"
+     },
+     {
+      "id": "IID_アレクトーガルム",
+      "es": "Garo de Alecto"
+     },
+     {
+      "id": "IID_ニーザ産のガルム",
+      "es": "Garo de Niiza"
+     },
+     {
+      "id": "IID_嫌なガルム",
+      "es": "Garo rancio"
+     }
+    ],
     "reward_es": "8000 G, 100 Prestigio, Brebaje"
    },
    {
@@ -451645,6 +451962,20 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "aliases": [
+     "Entomosfera",
+     "Entomosfera grande"
+    ],
+    "deliver_items": [
+     {
+      "id": "IID_虫真珠",
+      "es": "Entomosfera"
+     },
+     {
+      "id": "IID_大粒の虫真珠",
+      "es": "Entomosfera grande"
+     }
+    ],
     "reward_es": "10000 G, 50 Prestigio, Voltiolito, Voltiolito"
    },
    {
@@ -451694,6 +452025,40 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "aliases": [
+     "Espada de Da Mina",
+     "Hacha de Da Mina",
+     "Lanza de Da Mina",
+     "Arco de Da Mina",
+     "Guanteletes Da Mina",
+     "Escudo de Da Mina"
+    ],
+    "deliver_items": [
+     {
+      "id": "IID_ダ・ミナの剣",
+      "es": "Espada de Da Mina"
+     },
+     {
+      "id": "IID_ダ・ミナの斧",
+      "es": "Hacha de Da Mina"
+     },
+     {
+      "id": "IID_ダ・ミナの槍",
+      "es": "Lanza de Da Mina"
+     },
+     {
+      "id": "IID_ダ・ミナの弓",
+      "es": "Arco de Da Mina"
+     },
+     {
+      "id": "IID_ダ・ミナの籠手",
+      "es": "Guanteletes Da Mina"
+     },
+     {
+      "id": "IID_ダ・ミナの盾",
+      "es": "Escudo de Da Mina"
+     }
+    ],
     "reward_es": "20000 G, 100 Prestigio, Hierba del tormento, Hierba del tormento"
    },
    {
@@ -451742,6 +452107,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_屋敷の鍵",
+      "es": "Llave león alado"
+     }
+    ],
     "reward_es": "0 G, 100 Prestigio, Rocío de la paz"
    },
    {
@@ -451790,6 +452161,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_ギスコの財宝",
+      "es": "Tesoro de Gisco"
+     }
+    ],
     "reward_es": "5000 G, 80 Prestigio, Almanaque de Morfis"
    },
    {
@@ -451885,6 +452262,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_古代の石板",
+      "es": "Tablilla arcaica"
+     }
+    ],
     "reward_es": "500 G, 30 Prestigio, Poción"
    },
    {
@@ -451934,6 +452317,22 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "search_at": [
+     {
+      "item": {
+       "id": "IID_魂の結晶",
+       "es": "Cristal espiritual"
+      },
+      "spot": "死将の塚",
+      "spot_es": "Túmulo de los guerreros"
+     }
+    ],
+    "deliver_items": [
+     {
+      "id": "IID_魂の結晶",
+      "es": "Cristal espiritual"
+     }
+    ],
     "reward_es": "0 G, 30 Prestigio, Bastón monacal"
    },
    {
@@ -451982,6 +452381,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_砂虫肉",
+      "es": "Carne de gusano"
+     }
+    ],
     "reward_es": "3000 G, 80 Prestigio, Heliolito, Heliolito"
    },
    {
@@ -452032,6 +452437,69 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "search_at": [
+     {
+      "item": {
+       "id": "IID_ジュラの彫像",
+       "es": "Efigie de Jurah"
+      },
+      "spot": "ゴーラ草原帯",
+      "spot_es": "Pradera de Gaura"
+     },
+     {
+      "item": {
+       "id": "IID_ユ・ファスの彫像",
+       "es": "Efigie de Yu Phas"
+      },
+      "spot": "ブロンテス湖",
+      "spot_es": "Lago Brontes"
+     },
+     {
+      "item": {
+       "id": "IID_フォトナの彫像",
+       "es": "Efigie de Fortuna"
+      },
+      "spot": "ソレル神殿",
+      "spot_es": "Templo de Solel"
+     },
+     {
+      "item": {
+       "id": "IID_カーラの彫像",
+       "es": "Efigie de Kalla"
+      },
+      "spot": "ウツナ峠",
+      "spot_es": "Paso de Utuna"
+     }
+    ],
+    "aliases": [
+     "estatuilla",
+     "estatuillas",
+     "estatua",
+     "escultura",
+     "figura",
+     "Efigie de Jurah",
+     "Efigie de Kalla",
+     "Efigie de Yu Phas",
+     "Efigie de Fortuna"
+    ],
+    "deliver_items": [
+     {
+      "id": "IID_ジュラの彫像",
+      "es": "Efigie de Jurah"
+     },
+     {
+      "id": "IID_カーラの彫像",
+      "es": "Efigie de Kalla"
+     },
+     {
+      "id": "IID_ユ・ファスの彫像",
+      "es": "Efigie de Yu Phas"
+     },
+     {
+      "id": "IID_フォトナの彫像",
+      "es": "Efigie de Fortuna"
+     }
+    ],
     "reward_es": "5000 G, 100 Prestigio, Manual de equitación, Manual de corazas, Manual de vuelo"
    },
    {
@@ -452302,6 +452770,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_菫色のブローチ",
+      "es": "Broche violeta"
+     }
+    ],
     "reward_es": "3000 G, 100 Prestigio"
    },
    {
@@ -452345,6 +452819,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_大人の頬紅",
+      "es": "Colorete"
+     }
+    ],
     "reward_es": "0 G, 10 Prestigio, Amuleto marítimo"
    },
    {
@@ -452458,6 +452938,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_復興資材",
+      "es": "Materiales de obra"
+     }
+    ],
     "reward_es": "3000 G, 100 Prestigio"
    },
    {
@@ -452497,6 +452983,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_復興資材",
+      "es": "Materiales de obra"
+     }
+    ],
     "reward_es": "30000 G, 100 Prestigio"
    },
    {
@@ -452534,6 +453026,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_復興資材",
+      "es": "Materiales de obra"
+     }
+    ],
     "reward_es": "2000 G, 100 Prestigio"
    },
    {
@@ -452573,6 +453071,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_復興資材",
+      "es": "Materiales de obra"
+     }
+    ],
     "reward_es": "5000 G, 100 Prestigio"
    },
    {
@@ -452610,6 +453114,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_復興資材",
+      "es": "Materiales de obra"
+     }
+    ],
     "reward_es": "10000 G, 100 Prestigio"
    },
    {
@@ -452655,6 +453165,12 @@ window.WIKI={
     ],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_ダグザの神盾",
+      "es": "Escudo divino"
+     }
+    ],
     "reward_es": "10000 G, 100 Prestigio"
    },
    {
@@ -452700,6 +453216,12 @@ window.WIKI={
     ],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_黄金の兜",
+      "es": "Yelmo dorado"
+     }
+    ],
     "reward_es": "10000 G, 100 Prestigio"
    },
    {
@@ -452788,6 +453310,12 @@ window.WIKI={
     ],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_砂漠の太陽石",
+      "es": "Heliolito desértico"
+     }
+    ],
     "reward_es": "10000 G, 100 Prestigio"
    },
    {
@@ -452833,6 +453361,22 @@ window.WIKI={
     ],
     "battalions": [],
     "mounts": [],
+    "search_at": [
+     {
+      "item": {
+       "id": "IID_ビャクダンの香木",
+       "es": "Rama de sándalo"
+      },
+      "spot": "ブリガディア峠",
+      "spot_es": "Paso del Brigadier"
+     }
+    ],
+    "deliver_items": [
+     {
+      "id": "IID_ビャクダンの香木",
+      "es": "Rama de sándalo"
+     }
+    ],
     "reward_es": "10000 G, 100 Prestigio"
    },
    {
@@ -452878,6 +453422,12 @@ window.WIKI={
     ],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_アンゼリカ",
+      "es": "Angélica"
+     }
+    ],
     "reward_es": "10000 G, 100 Prestigio"
    },
    {
@@ -452921,6 +453471,22 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "search_at": [
+     {
+      "item": {
+       "id": "IID_詩人の碑の写し",
+       "es": "Poema transcrito"
+      },
+      "spot": "アトラ山頂",
+      "spot_es": "Pico del Atla"
+     }
+    ],
+    "deliver_items": [
+     {
+      "id": "IID_詩人の碑の写し",
+      "es": "Poema transcrito"
+     }
+    ],
     "reward_es": "reclutamiento"
    },
    {
@@ -452966,6 +453532,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_デザートローズ",
+      "es": "Rosa áurea"
+     }
+    ],
     "reward_es": "reclutamiento"
    },
    {
@@ -453011,6 +453583,22 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "search_at": [
+     {
+      "item": {
+       "id": "IID_碧き心臓",
+       "es": "Corazón cerúleo"
+      },
+      "spot": "碧晶洞穴",
+      "spot_es": "Cavernas Esmeralda"
+     }
+    ],
+    "deliver_items": [
+     {
+      "id": "IID_碧き心臓",
+      "es": "Corazón cerúleo"
+     }
+    ],
     "reward_es": "reclutamiento"
    },
    {
@@ -453563,6 +454151,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_ヒシバナ",
+      "es": "Flor tetra"
+     }
+    ],
     "reward_es": "5500 G, 100 Prestigio"
    },
    {
@@ -453600,6 +454194,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_ホワイトトラウト",
+      "es": "Trucha blanca"
+     }
+    ],
     "reward_es": "5500 G, 300 Prestigio"
    },
    {
@@ -453637,6 +454237,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_玉鋼",
+      "es": "Acero tamahagane"
+     }
+    ],
     "reward_es": "5500 G, 320 Prestigio"
    },
    {
@@ -453674,6 +454280,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_メララ",
+      "es": "Melara"
+     }
+    ],
     "reward_es": "5500 G, 320 Prestigio"
    },
    {
@@ -453711,6 +454323,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_サンノミ",
+      "es": "Trifruto"
+     }
+    ],
     "reward_es": "5500 G, 320 Prestigio"
    },
    {
@@ -453748,6 +454366,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_カーネボニート",
+      "es": "Bonito carnoso"
+     }
+    ],
     "reward_es": "5500 G, 320 Prestigio"
    },
    {
@@ -453785,6 +454409,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_ハードフィッシュ",
+      "es": "Pez acero"
+     }
+    ],
     "reward_es": "5500 G, 320 Prestigio"
    },
    {
@@ -453822,6 +454452,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_ラドンローチ",
+      "es": "Locha del Ladon"
+     }
+    ],
     "reward_es": "5500 G, 320 Prestigio"
    },
    {
@@ -453859,6 +454495,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_ロカ",
+      "es": "Rocarraíz"
+     }
+    ],
     "reward_es": "5500 G, 320 Prestigio"
    },
    {
@@ -453896,6 +454538,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_コーシャルーガー",
+      "es": "Sollo del Kothar"
+     }
+    ],
     "reward_es": "5500 G, 350 Prestigio"
    },
    {
@@ -453933,6 +454581,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_サバクキビ",
+      "es": "Mijo desértico"
+     }
+    ],
     "reward_es": "5500 G, 350 Prestigio"
    },
    {
@@ -453970,6 +454624,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_毒石",
+      "es": "Toxolito"
+     }
+    ],
     "reward_es": "5500 G, 350 Prestigio"
    },
    {
@@ -454007,6 +454667,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_リルフィッシュ",
+      "es": "Piraña de Lir"
+     }
+    ],
     "reward_es": "5500 G, 350 Prestigio"
    },
    {
@@ -454044,6 +454710,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_海星石",
+      "es": "Ocealito"
+     }
+    ],
     "reward_es": "5500 G, 350 Prestigio"
    },
    {
@@ -454831,6 +455503,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_スウィートリーフ",
+      "es": "Sacarila"
+     }
+    ],
     "reward_es": "0 G, 150 Prestigio"
    },
    {
@@ -454875,6 +455553,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_スパイスリーフ",
+      "es": "Pimientina"
+     }
+    ],
     "reward_es": "0 G, 180 Prestigio"
    },
    {
@@ -454919,6 +455603,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_ビターリーフ",
+      "es": "Agrarica"
+     }
+    ],
     "reward_es": "0 G, 200 Prestigio"
    },
    {
@@ -454974,6 +455664,12 @@ window.WIKI={
     ],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_ワンダーリーフ",
+      "es": "Calicanto"
+     }
+    ],
     "reward_es": "0 G, 200 Prestigio"
    },
    {
@@ -455113,6 +455809,12 @@ window.WIKI={
     ],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_ヒンガシャ",
+      "es": "Hingosha"
+     }
+    ],
     "reward_es": "0 G, 0 Prestigio, Collar de baile"
    },
    {
@@ -455152,6 +455854,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_錬成石",
+      "es": "Piedra de refinado"
+     }
+    ],
     "reward_es": "600 G, 30 Prestigio"
    },
    {
@@ -455243,6 +455951,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_ウラノタイト",
+      "es": "Ouranolito"
+     }
+    ],
     "reward_es": "0 G, 80 Prestigio, Arco tempestad"
    },
    {
@@ -455288,6 +456002,22 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "search_at": [
+     {
+      "item": {
+       "id": "IID_魂の結晶",
+       "es": "Cristal espiritual"
+      },
+      "spot": "死将の塚",
+      "spot_es": "Túmulo de los guerreros"
+     }
+    ],
+    "deliver_items": [
+     {
+      "id": "IID_魂の結晶",
+      "es": "Cristal espiritual"
+     }
+    ],
     "reward_es": "0 G, 30 Prestigio, Bastón monacal"
    },
    {
@@ -455333,6 +456063,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_朱印の密書",
+      "es": "Carta lacrada"
+     }
+    ],
     "reward_es": "1000 G, 30 Prestigio"
    },
    {
@@ -455382,6 +456118,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_朱印の密書",
+      "es": "Carta lacrada"
+     }
+    ],
     "reward_es": "0 G, 200 Prestigio, Licencia intermedia"
    },
    {
@@ -455478,6 +456220,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_フラーマ",
+      "es": "Vial de flamma"
+     }
+    ],
     "reward_es": "3000 G, 30 Prestigio, Acero wootz, Acero wootz"
    },
    {
@@ -455528,6 +456276,12 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "deliver_items": [
+     {
+      "id": "IID_公女の宝剣",
+      "es": "Espada histórica"
+     }
+    ],
     "reward_es": "0 G, 0 Prestigio, Insignia incandescente"
    },
    {
@@ -455575,6 +456329,12 @@ window.WIKI={
      {
       "id": "RID_ダグザンゾウ",
       "es": "Elefante saramita"
+     }
+    ],
+    "deliver_items": [
+     {
+      "id": "IID_ハクレン",
+      "es": "Hakuren"
      }
     ],
     "reward_es": "10000 G, 50 Prestigio"
@@ -531989,6 +532749,10 @@ window.WIKI={
     [
      "Equipo y tier list",
      "<p>Consenso de varias listas<span class=\"gu-com\" title=\"Dato de la comunidad\"><span class=\"sr-only\">(dato de la comunidad)</span></span>. Coste = apoyo con Dietrich / Prestigio; «Cap.» es el primero en que puedes pagarlo haciendo todo.</p>\n<div class=\"tw\"><table class=\"md\"><tr><th>Unidad</th><th>Coste</th><th>Cap.</th><th>Nota</th><th>Rol</th></tr><tr><td><a href=\"#/personaje/PID_ディートリヒ\">Dietrich</a></td><td>—</td><td>1</td><td>S</td><td>Espadachín crítico y cebo (Shido)</td></tr><tr><td><a href=\"#/personaje/PID_エスメラルダ\">Esmeralda</a></td><td>—</td><td>2</td><td>S</td><td>Tanque con lanzas arrojadizas</td></tr><tr><td><a href=\"#/personaje/PID_ファビオ\">Fabio</a></td><td>—</td><td>1</td><td>A+/S−</td><td>Mago negro de alcance 3 (Vate)</td></tr><tr><td><a href=\"#/personaje/PID_ノクチュラ\">Noctula</a></td><td>1/6</td><td>8</td><td>A+</td><td>Tanque de esquiva (Púgil → Guerrero)</td></tr><tr><td><a href=\"#/personaje/PID_キロイカ\">Kiroc</a></td><td>1/4 + 3× Agua pura</td><td>6</td><td>A</td><td>Arquero barato (Tirador)</td></tr><tr><td><a href=\"#/personaje/PID_オリンピア\">Olympia</a></td><td>3/6</td><td>8</td><td>A</td><td>Maga crítica y Nosferatu</td></tr><tr><td><a href=\"#/personaje/PID_ヨーカイ\">Yang Jie</a></td><td>—</td><td>4</td><td>A−</td><td>Sanador con Físico</td></tr><tr><td><a href=\"#/personaje/PID_ウルタンド\">Ultand</a></td><td>3/5</td><td>7</td><td>A−</td><td>Guardián junto a los tanques</td></tr><tr><td><a href=\"#/personaje/PID_シモン\">Simon</a></td><td>3/7</td><td>8</td><td>A−</td><td>Pegador resistente (Guerrero)</td></tr><tr><td><a href=\"#/personaje/PID_グザラン\">Guzran</a></td><td>3/8</td><td>9</td><td>A−</td><td>Delantero esquivo</td></tr><tr><td><a href=\"#/personaje/PID_ダンテ\">Dante</a></td><td>2/8 + 8000 G</td><td>9</td><td>B+/A−</td><td>Apoyo de Golpe y crítico (8000 G)</td></tr><tr><td><a href=\"#/personaje/PID_ミカエラ\">Mikaela</a></td><td>—</td><td>4</td><td>B+</td><td>Flanqueadora (Ala Celeste)</td></tr><tr><td><a href=\"#/personaje/PID_イオ\">Io</a></td><td>2/3 + 800 G</td><td>5</td><td>B+</td><td>Caballería (Cuadriguero)</td></tr><tr><td><a href=\"#/personaje/PID_ゴライアス\">Goliath</a></td><td>3/6 + 3× Comida de gigante</td><td>8</td><td>B+</td><td>Muro (Hoplita)</td></tr><tr><td><a href=\"#/personaje/PID_マクシム\">Maxim</a></td><td>3/6</td><td>8</td><td>B+</td><td>Esquiva y Trocar</td></tr><tr><td><a href=\"#/personaje/PID_ウーシュラ\">Ursula</a></td><td>3/7</td><td>9</td><td>B+</td><td>Carro para el equipo</td></tr><tr><td><a href=\"#/personaje/PID_ゲイツ\">Gaitz</a></td><td>3/10</td><td>12</td><td>B+</td><td>Tanque; solo en esta ruta</td></tr><tr><td><a href=\"#/personaje/PID_ピーテル\">Peter</a></td><td>3/8</td><td>9</td><td>B+</td><td>Arquero para las técnicas secretas</td></tr></table></div>\n<p>Builds según tu roster: <a href=\"#/equipo?ir=eq-equipamiento\">Mi partida › Equipo</a>.</p>"
+    ],
+    [
+     "Plazas por capítulo y roster",
+     "<p>Plazas libres, además de Dietrich (puestos que se eligen; los fijos no cuentan):</p>\n<div class=\"tw\"><table class=\"md\"><tr><th>Parte y capítulo</th><th>Libres</th><th>Fijos</th></tr><tr><td>Parte 1, cap. 1</td><td>0</td><td>Fabio</td></tr><tr><td>Parte 1, cap. 2</td><td>1</td><td>Esmeralda</td></tr><tr><td>Parte 1, cap. 3</td><td>2</td><td>—</td></tr><tr><td>Parte 1, cap. 4</td><td>4</td><td>4 de otras casas (clasificatoria)</td></tr><tr><td>Parte 1, cap. 5</td><td>4</td><td>—</td></tr><tr><td>Parte 1, cap. 6 y 7</td><td>5</td><td>4 de otras casas (clasificatorias)</td></tr><tr><td>Parte 1, cap. 8</td><td>5</td><td>—</td></tr><tr><td>Parte 1, cap. 9</td><td>6</td><td>—</td></tr><tr><td>Parte 1, caps. 10–11</td><td>7</td><td>—</td></tr><tr><td>Parte 1, cap. 12</td><td>7</td><td>Fabio</td></tr><tr><td>Parte 2, cap. 1</td><td>8</td><td>Theodora</td></tr><tr><td>Parte 2, caps. 2–4 y 6</td><td>12</td><td>Theodora y Bertrand</td></tr><tr><td>Parte 2, cap. 5</td><td>12</td><td>Theodora, Bertrand y Eshmel</td></tr></table></div>\n<ul>\n<li><b>Parte 2 solo cuenta con lo reclutado en la Parte 1.</b> Ninguna unidad se une sola al empezarla y el reclutamiento no vuelve hasta la Parte 3, así que los 12 puestos libres se llenan con reclutas de la Parte 1. Sin reclutar no hay plaza, aunque la unidad exista. Los apoyos se conservan; el Prestigio, el oro y el convoy, no.</li>\n<li><b>Roster de 13</b> (Dietrich y 12): el tope de la Parte 2. Se eligen por la nota de la Parte 1 y por la nota final, porque el final pesa más que el capítulo<span class=\"gu-com\" title=\"Dato de la comunidad\"><span class=\"sr-only\">(dato de la comunidad)</span></span>.</li>\n<li><b>Núcleo de la Parte 1</b> (8 con Dietrich): <a href=\"#/personaje/PID_ディートリヒ\">Dietrich</a>, <a href=\"#/personaje/PID_エスメラルダ\">Esmeralda</a>, <a href=\"#/personaje/PID_ファビオ\">Fabio</a>, <a href=\"#/personaje/PID_ヨーカイ\">Yang Jie</a>, <a href=\"#/personaje/PID_キロイカ\">Kiroc</a>, <a href=\"#/personaje/PID_ノクチュラ\">Noctula</a>, <a href=\"#/personaje/PID_オリンピア\">Olympia</a> y <a href=\"#/personaje/PID_グザラン\">Guzran</a>. Con 4 puestos libres en los caps. 4–5 hasta Kiroc, el cuarto lo ocupa Mikaela.</li>\n<li><b>Añadidos para la Parte 2:</b> <a href=\"#/personaje/PID_ミカエラ\">Mikaela</a>, <a href=\"#/personaje/PID_ウルタンド\">Ultand</a>, <a href=\"#/personaje/PID_ゴライアス\">Goliath</a>, <a href=\"#/personaje/PID_ピーテル\">Peter</a> y <a href=\"#/personaje/PID_ダンテ\">Dante</a>. Se reclutan igualmente en la Parte 1 (antes del cap. 12); en la Parte 2 la «Puesta al día» sube a los de menor nivel.</li>\n<li><b>Quedan fuera</b> <a href=\"#/personaje/PID_シモン\">Simon</a>, <a href=\"#/personaje/PID_イオ\">Io</a>, <a href=\"#/personaje/PID_マクシム\">Maxim</a> y <a href=\"#/personaje/PID_ゲイツ\">Gaitz</a>: nota final baja<span class=\"gu-com\" title=\"Dato de la comunidad\"><span class=\"sr-only\">(dato de la comunidad)</span></span>. Io sirve de puente en los caps. 5–6 si hace falta caballería.</li>\n<li><b>Plazo del roster.</b> Los rangos de Prestigio piden hasta el 8 (Guzran, Peter y Dante) y el apoyo 3 con Dietrich a 1400 puntos; con regalo, comida y obra son unas 4–5 semanas de cupo por unidad, con las comidas compartidas. Todo cabe antes del cap. 10. En una primera ruta el techo del tiempo libre del cap. 6 queda en 2580 (el rango 4 de Kiroc pide 2800: faltan unas 8 tropas de la Respondedora o llega con la batalla, cap. 7), el del cap. 8 en 4660 (el rango 6 de Noctula, Olympia y Goliath pide 4800: faltan unas 5 tropas o llega en el cap. 9) y el del cap. 9 en 7130, con margen sobre el rango 8 (6800). Ultand (rango 5) puede pasar del cap. 7 al 8.</li>\n</ul>"
     ],
     [
      "Métodos de minmax",

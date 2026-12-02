@@ -23,7 +23,7 @@ function searchIndex() {
   Object.entries(SKILLS).forEach(([k, s]) => add('Clases', s.es && nm(s), t('Habilidad'), href('habilidad', k), [s.es, s.en], (ic.skill || {})[k]));
   Object.entries(SPOTS).forEach(([k, s]) => add('Lugares', s.es && nm(s), tx(s, 'kind'), href('lugar', k), [s.es, s.en, s.jp]));
   // the subtitle names the routes: route versions of one quest share its name
-  Object.values(QUEST).forEach(q => add('Misiones', q.es && nm(q), list([t(q.kind), questRoutesEs(q)]), href('mision', q.id), [q.es, q.en]));
+  Object.values(QUEST).forEach(q => add('Misiones', q.es && nm(q), list([t(q.kind), questRoutesEs(q)]), href('mision', q.id), [q.es, q.en, ...(q.aliases || [])]));
   Object.values(PARA).forEach(p => add('Misiones', p.es && nm(p), `${t('Desvío de {l}', { l: p.lord })} · ${paraRoutes(p).map(r => ROUTE_NAME[r]).join(', ')}`, href('desvio', p.id), [p.es, p.en, p.lord]));
   Object.values(((window.WIKI_EXT || {}).batallas || {}).b || {}).forEach(b => add('Batallas', gt(b.t), [t(b.k), (b.r || []).join(', ')].filter(Boolean).join(' · '), href('batalla', b.id), [b.t, b.id]));
   // mechanics sections come from pages/sistemas.js (research sections dropped there)

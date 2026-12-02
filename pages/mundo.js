@@ -159,7 +159,13 @@
     return sp ? t('{p} reconstruido', { p: L('lugar', sp) }) : '';
   };
   /** where to Search for the item the quest needs: the spots whose quest-only drop it unlocks */
-  const searchFor = id => Object.entries(SPOTS).flatMap(([k, s]) => (s.search?.drops || []).filter(x => x.item && dropQuests(s, x).some(q => q.id === id)).map(x => `${L('lugar', k)}: ${itemL(x.item)}`));
+  const searchFor = id => (QUEST[id]?.search_at || []).map(x => `${L('lugar', x.spot)}: ${itemL(x.item)}`);
+
+  /** shops that sell a delivery item: place link, price, and a note when the place is closed on this route (Cai's Part 1) */
+  const buyAt = i => (ITEMS[i.id]?.obtain || []).filter(o => o.type === 'tienda').map(sourceSpot).filter((sp, k, a) => sp && SPOTS[sp] && a.indexOf(sp) === k).map(sp => {
+    const o = ITEMS[i.id].obtain.find(x => x.type === 'tienda' && sourceSpot(x) === sp);
+    return `${L('lugar', sp)}${o.price ? ` ${gold(o.price)}` : ''}${spotAccess(sp).ok ? '' : ` <small>(${t('cerrado en esta ruta')})</small>`}`; });
+  const deliverWhere = q => ul((q.deliver_items || []).map(i => li(itemL(i), list(buyAt(i)) || t('no se vende'))));
 
   function mision(id) {
     const q = QUEST[id];
@@ -176,7 +182,7 @@
         [t('Nueva vuelta'), (q.nth_route || 1) >= 2 ? t('Solo al repetir la ruta (nueva vuelta)') : ''],
         [t('Entregar'), list(deliver)], [t('Prestigio necesario'), q.renown_req ? String(q.renown_req) : ''],
         [t('Se desbloquea con'), list((q.flags_req || []).map(flagTx).filter(Boolean))],
-        [t('Dónde buscar'), list(searchFor(id))],
+        [t('Dónde buscar'), list(searchFor(id))], [t('Dónde conseguirlos'), q.deliver_items?.length > 1 ? deliverWhere(q) : ''],
         [t('Requisitos'), (q.prereq || []).map(x => (QUEST[x] ? L('mision', x) : nl(x))).filter(Boolean).join(q.prereq_any ? ` ${t('o')} ` : ', ')],
         [t('Nivel recomendado'), q.recommended_lv != null ? String(q.recommended_lv) : ''], [t('Recompensa'), reward(q)],
         [t('Abre el paso'), list(Object.values(W.map?.checkpoints || {}).filter(g => g.cai_subquest?.id === id).map(g => L('lugar', g.spot, g.es) + ` <small>${t('(ruta de Cai)')}</small>`))],
