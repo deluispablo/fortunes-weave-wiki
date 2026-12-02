@@ -36,6 +36,8 @@ const tl = s => (LANG === 'en' && EN_DICT().ui?.[s] == null ? s : t(s));
 const dataTx = s => (s && LANG === 'en' && EN_DICT().ui?.[s] == null ? gt(s) : t(s));
 /** an entity's name in the reader's language: x.en / x.es (a string is read as Spanish game text) */
 const nm = x => (x == null ? '' : typeof x === 'string' ? gt(x) : LANG === 'en' ? (x.en || gt(x.es) || '') : (x.es ?? x.en ?? ''));
+/** a unit's name plus the one it goes by before joining, when the game gives one («Maxim (Jester)») */
+const nmAlias = pid => { const c = CHARS[pid], a = c?.profile?.alias; return nm(c) + (a ? ` (${gt(a)})` : ''); };
 /** a paired field: tx(skill, 'desc') → desc_en | desc_es; tx(tip, 'text') → text_en | text (game text, through gt) */
 const tx = (x, f) => (!x ? '' : LANG === 'en' ? (x[f + '_en'] || gt(x[f + '_es'] ?? x[f]) || '') : (x[f + '_es'] ?? x[f] ?? ''));
 /** dates: es «23 nov 2026», en «Nov 23, 2026» (m 1–12) */

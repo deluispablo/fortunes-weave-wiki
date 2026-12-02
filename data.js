@@ -11855,7 +11855,7 @@ window.WIKI={
     "birthday": "18/9",
     "birth_year": 1429,
     "height_cm": 177,
-    "alias": null,
+    "alias": "Jester",
     "affiliation": {
      "bid": "BID_マクシム所属前_ベルトラン",
      "clan_es": "Neutral",
@@ -12428,7 +12428,7 @@ window.WIKI={
      "birthday_when": null,
      "birth_year": 1429,
      "height_cm": 177,
-     "alias": null,
+     "alias": "Jester",
      "affiliation": {
       "bid": "BID_マクシム所属前_ベルトラン",
       "clan_es": "Neutral",

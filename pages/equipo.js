@@ -359,7 +359,7 @@
     // «Elegir equipo»: one dialog with every face (a tap cycles no → quiero → tengo, a story unit in or out; the lord is always in), the
     // suggestions on top: «Completar equipo» (teamFill) or, from a gap's «Arreglar», who covers that role
     const cell = (p, why = '') => { const s = st(p), soon = capPos(route, from(p)) > at, label = why || (s === 'no' ? (soon ? esc(capShort(CAPS[from(p)])) : '') : t(STW[s]) + (soon ? ' · ' + esc(capShort(CAPS[from(p)])) : ''));
-      return `<button type="button" class="eq-face st-${s}${s !== 'no' ? ' on' : ''}" data-eq="${esc(p)}" aria-pressed="${s !== 'no'}" aria-label="${esc(nm(CHARS[p]))}: ${esc(t(STW[s] || 'no está en el equipo'))}">${face(p, 'eq-fimg')}<span>${esc(nm(CHARS[p]))}</span>` +
+      return `<button type="button" class="eq-face st-${s}${s !== 'no' ? ' on' : ''}" data-eq="${esc(p)}" aria-pressed="${s !== 'no'}" aria-label="${esc(nmAlias(p))}: ${esc(t(STW[s] || 'no está en el equipo'))}">${face(p, 'eq-fimg')}<span>${esc(nmAlias(p))}</span>` +
         `${label ? `<small>${esc(label)}</small>` : ''}</button>`; };
     const fill = teamFill(route, key, c), gapsAll = teamGaps(route, key, plan.prio.map(x => x.pid), plan.builds);
     const fixG = teamUi.fix && gapsAll.find(g => g.role === teamUi.fix), sug = fixG ? fixG.picks.map(x => ({ pid: x.pid, why: t('cubre {r}', { r: roleName(fixG.role) }) })) : fill;
