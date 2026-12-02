@@ -138,7 +138,13 @@ function teamSlots(b, gear, route, key, pick = {}) {
   const ag = gear?.acc?.iid && eq.has(gear.acc.iid) ? gear.acc.iid : find(kind) || find('acc') || '';
   const g = has('g', k => eq.has(k)) ? pick.g : ag;
   const sp = magic ? teamSpells(b.pid, magic, key) : [];
-  return { c, next: c === sc.c ? sc.next : null, w0, w1, g, magic, spells: sp.map(x => x[1]), spellIds: sp.map(x => x[0]),
+  // the other inventory slots: up to 3 more weapons on hand (a type not carried yet first) and 3 more equipment pieces open here (one per kind first)
+  const spread = (xs, kindOf) => { const seen = new Set([w0, w1].filter(Boolean).map(kindOf)), a = xs.filter(k => !seen.has(kindOf(k)) && seen.add(kindOf(k)));
+    return [...a, ...xs.filter(k => !a.includes(k))].slice(0, 3); };
+  const moreW = magic ? [] : spread(onHand.filter(k => k !== w0 && k !== w1), ty);
+  const kinds = [kind, ...['acc', 'escudo', 'baston'].filter(x => x !== kind)], openG = kinds.flatMap(t2 => (cat[t2] || []).filter(x => x.idx >= 0 && x.idx <= here && eq.has(x.iid) && !isCursed(x.iid) && x.iid !== g).map(x => [x.iid, t2]));
+  const firstG = kinds.map(t2 => openG.find(x => x[1] === t2)?.[0]).filter(Boolean), moreG = [...new Set([...firstG, ...openG.map(x => x[0])])].slice(0, 3);
+  return { c, next: c === sc.c ? sc.next : null, w0, w1, g, magic, spells: sp.map(x => x[1]), spellIds: sp.map(x => x[0]), more: { w: moreW, g: moreG },
     auto: { c: !(pick.c && c === pick.c), w0: !has('w0', k => ws.includes(k)), w1: !has('w1', k => ws.includes(k)), g: !has('g', k => eq.has(k)) }, cls, ws };
 }
 /** the gear row (teamGear) follows the unit's weapon 1 when it differs (a hand pick, a weapon the build names, a caster) */
