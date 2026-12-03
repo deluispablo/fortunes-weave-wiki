@@ -176,7 +176,8 @@ function stageRows(st, prev = null) {  // `prev` (the «Ahora» stage): the «Ob
 }
 /** one variant card (teamVariants row `c`): a box with its heading (kinds, name), why, the class steps with their chapter and exam, then two
     blocks that never mix: «Ahora» (the class reached at `key`, what it can use there) and «Objetivo» (the build's last class with a chapter,
-    at that chapter); a divine end class with no chapter in the data is named without numbers. Then what it gives up, its mounts and, in
+    at that chapter; a divine class's is Part 3 chapter 4, when the Templo del Halo opens); a later class out of this part's reach is named
+    without numbers. Then what it gives up, its mounts and, in
     Equipo, the «Usar esta build» tap (`buttons`; the build in use shows as a state, not a live button) */
 function variantCardHtml(pid, c, route, key, { rec = null, pick = null, buttons = false, hl = 4, seen = null } = {}) {
   const h1 = hl + 1, h2 = Math.min(6, hl + 2);  // card title one level under the «Variantes de build» heading, its blocks one more
@@ -189,8 +190,7 @@ function variantCardHtml(pid, c, route, key, { rec = null, pick = null, buttons 
   const nowAt = [c.b.start, ...c.b.steps.map(x => x.jid)].lastIndexOf(c.nowC), nowB = i => (i === nowAt ? ` <b class="bd-now">${t('ahora')}</b>` : '');  // the «Ahora» class, marked as the catalog marks it
   const steps = [`<li>${jobIco(c.b.start, pid)}${L('clase', c.b.start)} <span class="mut">· ${t('clase de inicio')}</span>${nowB(0)}</li>`, ...c.b.steps.map((x, i) => `<li>${jobIco(x.jid, pid)}${L('clase', x.jid)} <span class="mut">· ${
     [esc(tx(CLASSES[x.jid], 'tier')), CLASSES[x.jid].exam_requirements_es && t('examen: {r}', { r: esc(dataTx(CLASSES[x.jid].exam_requirements_es)) }), x.key ? t('desde el {c}', { c: chapMid(teamStepKey(route, key, x.key)) }) : t('sin capítulo en los datos')].filter(Boolean).join(' · ')}</span>${nowB(i + 1)}</li>`)].join('');
-  const fin = c.final && (c.final.divine ? t('Objetivo final: {c}, clase divina. Su objeto está en una sala del Templo del Halo, que se abre con las cinco Llaves del Halo; los datos no fijan el capítulo, así que aquí no hay números para ella.', { c: L('clase', c.final.jid) })
-    : t('Objetivo final: {c}; su nivel recomendado no se alcanza en esta parte, así que aquí no hay números para ella.', { c: L('clase', c.final.jid) }));
+  const fin = c.final && t('Objetivo final: {c}; su nivel recomendado no se alcanza en esta parte, así que aquí no hay números para ella.', { c: L('clase', c.final.jid) });
   // a block already drawn on an earlier card of this unit (`seen`: html → that card's name) is named, not repeated
   const name = esc(c.o ? tx(c.o, 'name') : t('Build calculada')), once = (html, msg) => {
     if (!seen || !html) return html; const o = seen.get(html); if (!o) { seen.set(html, name); return html; }

@@ -3,15 +3,18 @@
 
 /* ---------------- equipment per unit («Equipamiento» in Equipo) ---------------- */
 const RANK_OF = { espada: 'Sword', lanza: 'Lance', hacha: 'Axe', arco: 'Bow', punos: 'Brawl', 'magia-negra': 'BlackMagic', 'magia-blanca': 'WhiteMagic' };
-/** shortcut: the wiki does not know each unit's weapon rank, so the chapter caps it (game scale 1 E, 3 D, 5 C, 7 B, 9 A): 3 (D, iron)
-    in the prologue and before Part 1 chapter 6, 5 (C) for the rest of Part 1, 7 (B, silver) from Part 2. */
+/** shortcut: a unit's weapon rank is its own proficiency EXP; the game has no per-chapter rank gate (the one limit, Variable
+    成長制限_技能 = 4 (D+), is set only for Theodora's chapter 1 battle SC13_00 and cleared at its end) and an exam passes with ranks
+    missing (Job 不合格係数), so neither the chapter nor the class fixes it. The page reads no save, so the chapter caps it (game scale
+    1 E, 3 D, 5 C, 7 B, 9 A): 3 (D, iron) in the prologue and before Part 1 chapter 6, 5 (C) for the rest of Part 1, 7 (B, silver) from
+    Part 2; upgrade if the page ever reads the save's ranks. */
 const teamRankCap = key => { const c = CAPS[key]; return !c ? 5 : c.part >= 2 ? 7 : c.part === 0 || c.n < 6 ? 3 : 5; };
 /** a weapon's rating in Mejores armas for the chapter's part (S 0, A 1, B 2, unrated 9) */
 const teamTierN = (iid, key) => { const r = armsTier(iid, CAPS[key]?.part || 1); return r ? ARMS_RANK[r.tier] ?? 9 : 9; };
 /** the class `b` is in at chapter `key`: the last step of its build whose exam chapter is reached */
 const teamClassAt = (b, route, key) => { const i = chapIdx(route, key); let j = b.start; (b.steps || []).forEach(s => { if (s.key && chapIdx(route, s.key) <= i) j = s.jid; }); return j; };
-/** estimated Con (Fue ÷ 5) at the chapter's lowest recommended level: base + personal growth per level, plus a personal «Con +N» (Peso pesado)
-    (shortcut: no class modifiers) */
+/** Con at the chapter's lowest recommended level: ⌊Fue ÷ 5⌋ + the «Con +N» reductions (Skill 効果 21, here a personal one: Peso pesado),
+    as the game's attack speed does (main 0x6e0aac); Fue is teamStat's estimate (personal base and growth, class growth and flat modifiers) */
 const teamCon = (pid, key, cls) => Math.floor(teamStat(pid, cls, key, 'Str') / 5) + teamWants(pid).con;
 
 /* ---------------- synergy: what a unit's personal skills ask of its gear and what each piece gives (game text and weapon data) ---------------- */
@@ -25,8 +28,9 @@ const teamWants = pid => (TEAM_WANTS[pid] ??= (() => { const d = (teamCombat(pid
 /** Atk bonuses of the unit's personal skills learnt by level `lv` (game text «Ata +N»): throw (lance|hacha) and throwAtk, statusAtk */
 const teamSkillAtk = (pid, lv) => { const ps = (teamCombat(pid).personal_skills || []).filter(x => (x.level || 1) <= lv), atk = re => Math.max(0, ...ps.filter(x => re.test(x.desc || '')).map(x => +(/Ata \+(\d+)/.exec(x.desc)?.[1] || 0)));
   return { throw: teamWants(pid).throw, throwAtk: atk(/al arrojar un/), statusAtk: atk(/padece un estado alterado/) }; };
-/** a piece's weight on unit `pid` (Músculo: ×0.8; shortcut: rounded down, the game's rounding is not in the data) */
-const teamWt = (pid, iid) => Math.floor((ITEMS[iid]?.weapon?.weight || 0) * teamWants(pid).wmul);
+/** the weight unit `pid` carries with pieces `iids` (weapon + equipped accessories, shields included: Unit::GetWeight sums every equipped
+    種類 13 piece, main 0x6e9dc0). Músculo multiplies the sum by 値/100 = 0.8 (0x85ee58) and the game truncates it once (fcvtzs, 0x6e0abc) */
+const teamWt = (pid, ...iids) => Math.floor(iids.reduce((n, x) => n + (ITEMS[x]?.weapon?.weight || 0), 0) * teamWants(pid).wmul);
 /** a thrown weapon: a lance or axe that also reaches 2 squares (the game's throwing lances, 所持スキル 投擲槍, are exactly the lances with range 1–2) */
 const itemThrow = iid => { const w = ITEMS[iid]?.weapon, ty = w && armaKey(w.type || ''); return (ty === 'lanza' || ty === 'hacha') && (w.range?.[1] || 1) >= 2 ? ty : ''; };
 /** the status a piece inflicts, from its game text («inflige Veneno», «puede infligir Confusión»; a weapon «envenenado/a» poisons through its art) */
@@ -50,10 +54,10 @@ const teamNoDodge = (cls, roles = []) => roles.includes('tanque') || (CLASSES[cl
 function teamEquipWhy(iid, c) {
   const it = ITEMS[iid], w = it?.weapon || {}, e = it?.effect_es || '', sec = it?.section || '';
   const con = teamCon(c.pid, c.key, c.cls), base = c.w0 ? teamWt(c.pid, c.w0) : 0, conB = +(/Con \+(\d+)/.exec(e)?.[1] || 0), spdB = w.stat_bonus?.Spd || 0;
-  const loss0 = Math.max(0, base - con), loss1 = Math.max(0, base + teamWt(c.pid, iid) - con - conB), dAS = spdB - (loss1 - loss0);
+  const loss0 = Math.max(0, base - con), loss1 = Math.max(0, teamWt(c.pid, c.w0, iid) - con - conB), dAS = spdB - (loss1 - loss0);
   const f = teamFight(c.pid, c.cls, c.key, con), dbl0 = teamDblGap(f, c.w0) >= 0, dbl1 = teamDblGap(f, c.w0, iid) >= 0, noDodge = teamNoDodge(c.cls, c.roles);  // the one double-attack rounding
   const hand = ACC_RULES.find(r => r.name === it?.es && r.test(c.cls, { pid: c.pid, key: c.key, loss: loss0, roles: c.roles, magic: c.magic }));
-  if (dbl0 && !dbl1 && !/^Escudos/.test(sec)) return null;  // it would cost the double attack (a shield comes off in combat for free)
+  if (dbl0 && !dbl1) return null;  // it would cost the double attack (a shield weighs like any accessory: Unit::GetWeight)
   if (conB && loss0 > 0 && !dbl0 && dbl1) return [1, t('Con +{n}: sin el peso que le sobra llega al ataque doble', { n: conB })];
   if (spdB && !dbl0 && dbl1) return [1, t('Vel +{n}: llega al ataque doble', { n: spdB })];
   const pay = itemPays(iid);
@@ -63,7 +67,7 @@ function teamEquipWhy(iid, c) {
   if (hand) return [3, t(hand.why)];
   if (conB && loss0 > 0 && noDodge) return [4, t('Con +{n}: recupera {m} de velocidad de ataque y no vive de la esquiva', { n: conB, m: Math.min(conB, loss0) })];
   if (/ataque doble/.test(e) && dbl1 && dAS >= 0) return [5, t('ya ataca dos veces: el segundo golpe pega más')];
-  if (/^Escudos/.test(sec) && c.roles.includes('tanque')) return [6, t('tanque: más defensa; se quita en combate sin gastar turno')];
+  if (/^Escudos/.test(sec) && c.roles.includes('tanque')) return [6, t('tanque: más defensa')];
   return null;
 }
 /** the equipment for a unit (c as teamEquipWhy) among `cands` (iids open here, best rated first): the one with the strongest reason, or none */
@@ -85,10 +89,12 @@ const teamFoe = (key, st) => {
 /** the unit and the chapter's typical enemy for teamWeaponCmp (lv: the chapter's lowest recommended level, for skills learnt by level) */
 const teamFight = (pid, cls, key, con) => ({ pid, con, lv: teamUnitLv(pid, key), spd: teamStat(pid, cls, key, 'Spd'), str: teamStat(pid, cls, key, 'Str'), foeSpd: teamFoe(key, 'Spd'), foeDef: teamFoe(key, 'Def') });
 /** attack speed above the double-attack line with weapon `iid` (≥ 0: doubles the typical enemy; < 0: how much it falls short). VA = Vel −
-    max(0, weight − Con); double at VA ≥ enemy Vel + 4. Estimates: only a sure double counts (Vel rounded down, the enemy's rounded up).
+    max(0, weight − Con) (main 0x6e0970); double at VA − enemy VA > 3, i.e. ≥ 4 (0x7a00dc). shortcut: the typical enemy's weapon is unknown,
+    so its VA is taken as its Vel (its weight can only lower it, so a double shown here holds). Only a sure double counts (Vel rounded
+    down, the enemy's rounded up).
     `g`: an equipment piece carried too (its weight adds; its Con +N and Vel bonus count) */
 const teamDblGap = (f, iid, g = '') => { const conB = g ? +(/Con \+(\d+)/.exec(ITEMS[g]?.effect_es || '')?.[1] || 0) : 0, spdB = g ? ITEMS[g]?.weapon?.stat_bonus?.Spd || 0 : 0;
-  return Math.floor(f.spd + spdB) - Math.max(0, (iid ? teamWt(f.pid, iid) : 0) + (g ? teamWt(f.pid, g) : 0) - f.con - conB) - Math.ceil(f.foeSpd + 4); };
+  return Math.floor(f.spd + spdB) - Math.max(0, teamWt(f.pid, iid, g) - f.con - conB) - Math.ceil(f.foeSpd + 4); };
 /** the double-attack margin of unit `pid` in class `cls` at `key` with weapon `iid` and equipment `g` (the number Equipo and the ficha show) */
 const teamDouble = (pid, cls, key, iid, g = '') => teamDblGap(teamFight(pid, cls, key, teamCon(pid, key, cls)), iid, g);
 /** damage per round of weapon `iid` on the chapter's typical enemy: first hit + the double's second hit when it is sure, minus one point per

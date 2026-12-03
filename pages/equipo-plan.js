@@ -87,7 +87,9 @@ function teamJoin(pid, route, key) {
   const jk = route ? joinKeyFor(pid, route, key) : null, cap = CAPS[jk];
   if (!cap || cap.part !== 1 || !scoutedOn(pid, route)) return null;
   const bs = ((window.WIKI_EXT || {}).preparacion_batallas?.rutas?.[route] || []).filter(x => x.cap === cap.n && x.nivel?.recluta);
-  const lv = bs.at(-1)?.nivel.recluta || cap.level?.[0];  // shortcut: 勧誘 0 means the army's base level − 1, not in the data; the range's floor stands in
+  // 勧誘 0: the army's base level − 1 (main 0x717ee0), base = the mean of the 10 highest unit levels, truncated, clamped to the chapter's
+  // BattleField レベル range (0x122fbc0). shortcut: the page does not know your army, so it sits at the range's floor (teamLv)
+  const lv = bs.at(-1)?.nivel.recluta || (cap.level?.[0] ? Math.max(1, cap.level[0] - 1) : 0);
   const at = lvPath(pid).filter(([l]) => l <= lv).pop();
   return lv && at ? { lv, key: jk, jid: at[1], es: at[2] } : null;
 }
@@ -200,8 +202,10 @@ function teamPath(pid, target, route, weapon, key, all = false) {
   return best ? { path: best.path, weapon: w } : null;
 }
 /* ---------------- skills and arts to equip for a build (game data: masteries, the unit's learn table, class Técnicas+N) ---------------- */
-// shortcut: 5 skill slots and 3 base art slots are the in-game screen's numbers (guide «Habilidades › Ranuras»); the data tables do not hold
-// them. Técnicas+1/+2/+3 (SID_戦技装備＋N, a class skill) add art slots, up to 6.
+// Slots are constants of the executable, the same for every level, class and rank: an equipped skill (種類 1) is added only while the
+// unit holds ≤ 4 (Unit equip, main 0x6ce4f4; the auto-equip passes 5, 0x6cf944; a list of ≥ 6 is trimmed, 0x6d0158). Arts (種類 2):
+// 3 + the highest 値 of the unit's Skill 効果 5 (UnitSkillList::GetMaxValue, 0x6ce0ac / 0x6cfbd0; the menu repeats it at 0x15ecec8):
+// Técnicas+1/+2/+3 (SID_戦技装備＋N), held only as a class skill (Job 所持スキル), do not stack — the best one counts, so 6 at most.
 const SKILL_SLOTS = 5, ART_SLOTS = 3;
 const PROF_RANK = { E: 1, 'E+': 2, D: 3, 'D+': 4, C: 5, 'C+': 6, B: 7, 'B+': 8, A: 9, 'A+': 10, S: 10, 'S+': 11 };
 /** stats a skill text raises or uses: the words the goals look for (game text) */
@@ -232,7 +236,8 @@ function teamKit(pid, b, s, goal, key) {
   [s.w0, s.w1].filter(Boolean).forEach(iid => { const n = /Otorga(?: a [^ ]+)? la técnica ([^.]+)\./.exec(ITEMS[iid]?.effect_es || '')?.[1], id = n && byName[n];
     if (id && !(itemOwner(iid) && itemOwner(iid) !== pid)) cand.push({ id, art: true, d: SKILLS[id].desc_es || '', sc: 1e4, from: { iid }, own: true }); });
   const uniq = xs => xs.filter((x, i) => xs.findIndex(y => y.id === x.id) === i).sort((a, z) => z.sc - a.sc || a.id.localeCompare(z.id));
-  const artSlots = Math.min(6, ART_SLOTS + Math.max(0, ...(tgt.skills || []).map(x => +(/^SID_戦技装備＋(\d)/.exec(x.id)?.[1] || 0)).map(n => ({ 1: 1, 2: 2, 3: 3 })[n] || 0)));
+  // the stage's own class (Técnicas+N are class skills; the best one counts); the data writes N as a full-width digit
+  const artSlots = Math.min(6, ART_SLOTS + Math.max(0, ...((CLASSES[s.c] || tgt).skills || []).map(x => ({ '１': 1, '２': 2, '３': 3, 1: 1, 2: 2, 3: 3 })[/^SID_戦技装備[＋+](.)/.exec(x.id)?.[1]] || 0)));
   const out = x => ({ id: x.id, from: x.from, why: x.own ? t('la otorga su arma') : why(x.d, x.rec) || (!x.art ? '' : WEAPON_NAMES.includes(x.from.prof) ? t('técnica del arma que lleva') : t('técnica de {p}', { p: t(x.from.prof) })) });
   // only what serves the goal (a skill with no reason is no recommendation: the slot stays free); arts always fill their slots
   return { skills: uniq(cand.filter(x => !x.art)).map(out).filter(x => x.why).slice(0, SKILL_SLOTS), arts: uniq(cand.filter(x => x.art)).slice(0, artSlots).map(out), artSlots };
@@ -266,7 +271,7 @@ const teamBuildAt = (b, cls) => { const i = b.steps.findIndex(x => x.jid === cls
     skills and arts to equip and how to use it). `goal`: teamKit's goal */
 function teamStage(pid, b, cls, route, k, goal) {
   const bb = teamBuildAt(b, cls), s = teamSlots(bb, null, route, k, cls), f = teamFight(pid, cls, k, teamCon(pid, k, cls));
-  const dbl = s.dbl ?? teamDblGap(f, '', /^Escudos/.test(ITEMS[s.g]?.section || '') ? '' : s.g);  // spells: no weapon weight; the equipment's Vel/Con count
+  const dbl = s.dbl ?? teamDblGap(f, '', s.g);  // spells: no weapon weight; the equipment's Vel/Con count
   const st = { c: cls, key: k, b: bb, s, dbl, dmg: s.w0 ? teamRoundDmg(f, s.w0) : 0 };
   st.use = teamUse(pid, st, k);
   st.kit = teamKit(pid, bb, s, goal, k);
@@ -274,8 +279,8 @@ function teamStage(pid, b, cls, route, k, goal) {
 }
 /** `pid`'s build variants on `route` at `key`: every valid published build (or the computed one when none) as a card {id, o, b, jids, now,
     goal, final, kinds, why: {kind: text}, trade}. now: the stage of the class reached at `key` (teamStage); goal: the stage of the build's
-    last class with an exam chapter, at that chapter, when not reached yet; final: a later class with no chapter in the data (a divine
-    class: its object waits in the Templo del Halo) — no numbers for it. s, dbl, kit and use alias `now`. kinds (all about `now`): «doble»
+    last class with an exam chapter, at that chapter, when not reached yet (a divine class: Part 3 chapter 4, teamBuild); final: a later
+    class whose recommended level no chapter reaches — no numbers for it. s, dbl, kit and use alias `now`. kinds (all about `now`): «doble»
     (it doubles the chapter's typical enemy, most margin), else «cerca» (closest to doubling), «pasivas» (most weapons its personal skills
     or own weapon reward), «natural» (the first published build), «equipo» (what teamChoose recommends around `plan`'s team). Cards with
     none are the other published builds. Order: doble/cerca, pasivas, natural, equipo, the rest */
@@ -292,7 +297,7 @@ function teamVariants(pid, route, key, plan = null) {
     const last = b.steps.filter(x => x.key).at(-1), goalS = last && chapIdx(route, last.key) > here ? last : null;
     const fin = b.steps.filter(x => !x.key).at(-1) || null;
     const mounts = teamMountPlan(pid, jids, route, key, b.mounts_pref || {}).map(m => m.rid).filter(Boolean);
-    return { id: o?.id || '', o, b, jids, mounts, nowC, goalS, final: fin ? { jid: fin.jid, divine: CLASSES[fin.jid]?.tier === 5 } : null, kinds: [], why: {} };
+    return { id: o?.id || '', o, b, jids, mounts, nowC, goalS, final: fin ? { jid: fin.jid } : null, kinds: [], why: {} };
   }).filter(Boolean);
   if (!cards.length) return [];
   // kinds come from the stage the build aims at (its «Objetivo», else «Ahora»), with that stage's gear (one pass, without the kit)
@@ -460,7 +465,10 @@ function teamBuild(pid, route, key, pick) {
   const steps = path.map(jid => {
     const k = CLASSES[jid], g = teamGrowth(pid, jid), lv = k.recommended_level || null;
     const floor = Math.max(from, examIdx, teamLicenceIdx(route, k.licence), teamClassIdx(jid, route));  // = classFromIdx where the class exists; a start class missing on the route still waits for exams
-    const at = lv ? teamFirst(route, floor, x => x.level && x.level[1] >= lv) : -1;
+    // a divine class (tier 5) has no recommended level: its object waits in a Templo del Halo room (Dng_022 chests), the spot opens in
+    // Part 3 from chapter 4 (game data, «4章以降»; Hub_000_Part3 shows it then) and each room takes one Llave del Halo
+    // (Dng_022 AccessOpenDoor), the keys being Part 3 chests (Dng_040, Dng_200_V5, Dng_300_V2/V5, Dng_400_V1)
+    const at = k.tier === 5 ? teamFirst(route, floor, x => x.part === 3 && x.n >= 4) : lv ? teamFirst(route, floor, x => x.level && x.level[1] >= lv) : -1;
     if (at >= 0) from = at;
     const floors = STAT_KEYS.filter(s => (k.certification_floors?.[s] || 0) > (cb.base?.[s] || 0)).map(s => [s, k.certification_floors[s]]);
     const kind = k.mount_kind || null, keep = kind && prevKind === kind, lost = kind && prevKind && prevKind !== kind;

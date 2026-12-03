@@ -488,6 +488,8 @@ details.card > summary { cursor: pointer; }
 .bt-map circle { stroke: #000; stroke-width: 1.2; cursor: pointer; }
 .bt-en { fill: #e05555; } .bt-boss { fill: #f0c040; stroke: #7a1010 !important; stroke-width: 2 !important; }
 .bt-rf { fill: none !important; stroke: #ff6b6b !important; stroke-width: 2.2 !important; }
+.bt-map rect.bt-zone { fill: #ff6b6b22; stroke: #ff6b6b; stroke-width: 1.5; stroke-dasharray: 4 2; pointer-events: none; }
+.bt-zsw { background: #ff6b6b22; border: 1px dashed #ff6b6b; }
 .bt-al { fill: #4f9ee8; } .bt-ps { fill: #4f9ee880; stroke-dasharray: 2 1; } .bt-rn { fill: #e8954f; } .bt-ot { fill: #7ccf8a; }
 .bt-cell { margin: 8px 0; padding: 6px 8px; background: var(--surface2); border-radius: var(--r1); font-size: var(--fs-small); min-height: 2.6em; }
 .bt-leg { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: var(--fs-small); color: var(--tx2); margin: 4px 0; }
@@ -497,6 +499,7 @@ details.card > summary { cursor: pointer; }
 .bt-dot.bt-en { background: #e05555; } .bt-dot.bt-boss { background: #f0c040; } .bt-dot.bt-al { background: #4f9ee8; } .bt-dot.bt-ps { background: #4f9ee880; }
 .bt-dot.bt-rn { background: #e8954f; } .bt-dot.bt-ot { background: #7ccf8a; } .bt-dot.bt-rf { border: 2px solid #ff6b6b; background: none; }
 .bt-tag { display: inline-block; font-size: 10px; padding: 0 5px; border-radius: 4px; background: var(--surface2); color: var(--tx2); white-space: nowrap; }
+.bt-tag.bt-tar { white-space: normal; }
 .bt-tb { background: var(--acc-soft); color: var(--tx); } .bt-td { color: var(--red); } .bt-tdrop { color: var(--green); }
 
 /* ---------- planner, missables, mechanics, tutorials ---------- */

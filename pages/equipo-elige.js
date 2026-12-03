@@ -141,7 +141,7 @@ function teamSlots(b, gear, route, key, at = null) {
     return [...a, ...xs.filter(k => !a.includes(k))].slice(0, 3); };
   const moreW = magic ? [] : spread(onHand.filter(k => k !== w0 && k !== w1), ty);
   const moreG = ranked.map(x => x[0]).filter(k => k !== g).slice(0, 3);  // the same ranking: other pieces with a reason, none that only weigh
-  return { c, next: c === sc.c ? sc.next : null, w0, w1, g, gWhy, magic, dbl: w0 ? teamDblGap(fight, w0, /^Escudos/.test(ITEMS[g]?.section || '') ? '' : g) : null, /* a shield comes off in combat to double */ spells: sp.map(x => x[1]), spellIds: sp.map(x => x[0]), more: { w: moreW, g: moreG } };
+  return { c, next: c === sc.c ? sc.next : null, w0, w1, g, gWhy, magic, dbl: w0 ? teamDblGap(fight, w0, g) : null, /* a shield weighs too (Unit::GetWeight) */ spells: sp.map(x => x[1]), spellIds: sp.map(x => x[0]), more: { w: moreW, g: moreG } };
 }
 /** the gear row (teamGear) follows the unit's weapon 1 when it differs (a weapon the build names, a caster) */
 function teamGearSync(g, s, route, key) {

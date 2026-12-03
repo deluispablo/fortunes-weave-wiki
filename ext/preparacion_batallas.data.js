@@ -1103,11 +1103,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -1121,10 +1123,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -1154,11 +1161,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 7,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -1170,11 +1181,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 5,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -1186,10 +1201,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 8,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -1201,11 +1221,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Jinete de ornius",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -1217,11 +1241,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -1235,11 +1261,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -1251,11 +1281,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -1269,11 +1301,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -1285,11 +1321,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -1301,11 +1341,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -1319,10 +1361,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -1334,11 +1381,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -1350,11 +1401,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -1366,11 +1421,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -1384,10 +1441,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -1399,11 +1461,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -1415,11 +1481,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 6,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -1431,11 +1501,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 6,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -1447,11 +1521,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 6,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -1463,11 +1541,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -1479,10 +1561,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 5,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -1494,11 +1581,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "tutorial",
        "apoyo": 1,
        "prestigio": 2,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -1510,11 +1601,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -1528,11 +1621,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 6,
-       "clase": "Jinete de ornius",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -1544,11 +1641,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 4,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -1560,11 +1661,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -1576,11 +1681,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 3,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -1594,10 +1701,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 9,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -1609,11 +1721,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -1625,11 +1741,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -1641,11 +1761,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 5,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -1657,11 +1781,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -1673,10 +1801,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -1688,11 +1821,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 8,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -1704,11 +1841,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 7,
-       "clase": "Jinete de ornius",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -1720,10 +1861,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -1735,10 +1881,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 6,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -1882,11 +2033,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -1901,13 +2054,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -1935,14 +2094,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 7,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -1951,14 +2115,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 5,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -1967,13 +2136,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 8,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -1982,14 +2157,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Jinete de ornius",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -1998,11 +2178,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -2017,14 +2199,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -2033,11 +2220,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -2052,14 +2241,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -2068,14 +2262,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -2084,11 +2283,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -2103,13 +2304,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -2118,14 +2325,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -2134,14 +2346,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -2150,11 +2367,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -2169,13 +2388,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -2184,14 +2409,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -2200,14 +2430,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 6,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -2216,14 +2451,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 6,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -2232,14 +2472,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 6,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -2248,14 +2493,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -2264,13 +2514,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 5,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -2279,14 +2535,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "tutorial",
        "apoyo": 1,
        "prestigio": 2,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -2295,11 +2556,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -2314,14 +2577,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 6,
-       "clase": "Jinete de ornius",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -2330,14 +2598,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 4,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -2346,14 +2619,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -2362,11 +2640,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 3,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -2381,13 +2661,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 9,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -2396,14 +2682,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -2412,14 +2703,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -2428,14 +2724,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 5,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -2444,14 +2745,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -2460,13 +2766,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -2475,14 +2787,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 8,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -2491,14 +2808,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 7,
-       "clase": "Jinete de ornius",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -2507,13 +2829,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -2522,13 +2850,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 6,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       }
      ]
@@ -2800,11 +3134,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -2820,13 +3156,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -2856,14 +3198,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 7,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -2873,14 +3220,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 5,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -2890,13 +3242,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 8,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -2906,14 +3264,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Jinete de ornius",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -2923,11 +3286,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -2943,14 +3308,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -2960,11 +3330,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -2980,14 +3352,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -2997,14 +3374,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -3014,11 +3396,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -3034,13 +3418,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -3050,14 +3440,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -3067,14 +3462,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -3084,11 +3484,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -3104,13 +3506,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -3120,14 +3528,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -3137,14 +3550,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 6,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -3154,14 +3572,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 6,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -3171,14 +3594,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 6,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -3188,14 +3616,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -3205,13 +3638,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 5,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -3221,14 +3660,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "tutorial",
        "apoyo": 1,
        "prestigio": 2,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -3238,11 +3682,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -3258,14 +3704,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 6,
-       "clase": "Jinete de ornius",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -3275,14 +3726,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 4,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -3292,14 +3748,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -3309,11 +3770,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 3,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -3329,13 +3792,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 9,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -3345,14 +3814,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -3362,14 +3836,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -3379,14 +3858,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 5,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -3396,14 +3880,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -3413,13 +3902,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -3429,14 +3924,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 8,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -3446,14 +3946,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 7,
-       "clase": "Jinete de ornius",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -3463,13 +3968,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -3479,13 +3990,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 6,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       }
@@ -3760,11 +4277,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -3780,13 +4299,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -4643,11 +5168,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -4662,13 +5189,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -5629,11 +6162,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -5648,13 +6183,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -5682,7 +6223,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 7,
-       "clase": "Soldado",
+       "clase": "Soldado acorazado",
        "armas": [
         "espada",
         "hacha",
@@ -5698,26 +6239,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 5,
-       "clase": "Gladiador",
+       "clase": "Forajido",
        "armas": [
         "espada",
         "guanteletes",
         "hacha"
-       ],
-       "encaja": [
-        "acorazado"
-       ]
-      },
-      {
-       "n": "Lilian",
-       "pid": "PID_リリアン",
-       "estado": "reclutable",
-       "apoyo": 2,
-       "prestigio": 8,
-       "clase": "Cazador",
-       "armas": [
-        "arco",
-        "espada"
        ],
        "encaja": [
         "acorazado"
@@ -5729,7 +6255,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Jinete de ornius",
+       "clase": "Jinete ligero",
        "armas": [
         "espada",
         "hacha",
@@ -5745,30 +6271,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Augur",
+       "clase": "Mirmidón",
        "armas": [
         "espada",
-        "guanteletes",
-        "hacha",
-        "magia blanca",
-        "magia negra"
-       ],
-       "encaja": [
-        "acorazado",
-        "acorazado (magia)"
-       ]
-      },
-      {
-       "n": "Mu",
-       "pid": "PID_ムウ",
-       "estado": "reclutable",
-       "apoyo": 3,
-       "prestigio": 9,
-       "clase": "Gladiador",
-       "armas": [
-        "espada",
-        "guanteletes",
-        "hacha"
+        "lanza"
        ],
        "encaja": [
         "acorazado"
@@ -5780,9 +6286,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Augur",
+       "clase": "Sacerdote",
        "armas": [
-        "espada",
         "guanteletes",
         "hacha",
         "magia blanca",
@@ -5799,11 +6304,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Gladiador",
+       "clase": "Mirmidón",
        "armas": [
         "espada",
-        "guanteletes",
-        "hacha"
+        "lanza"
        ],
        "encaja": [
         "acorazado"
@@ -5815,7 +6319,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Soldado",
+       "clase": "Soldado acorazado",
        "armas": [
         "espada",
         "hacha",
@@ -5831,11 +6335,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Augur",
+       "clase": "Chamán",
        "armas": [
         "espada",
         "guanteletes",
-        "hacha",
         "magia blanca",
         "magia negra"
        ],
@@ -5850,7 +6353,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Cazador",
+       "clase": "Pícaro",
        "armas": [
         "arco",
         "espada"
@@ -5865,7 +6368,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Gladiador",
+       "clase": "Forajido",
        "armas": [
         "espada",
         "guanteletes",
@@ -5881,11 +6384,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Gladiador",
+       "clase": "Mirmidón",
        "armas": [
         "espada",
-        "guanteletes",
-        "hacha"
+        "lanza"
        ],
        "encaja": [
         "acorazado"
@@ -5897,9 +6399,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Augur",
+       "clase": "Sacerdote",
        "armas": [
-        "espada",
         "guanteletes",
         "hacha",
         "magia blanca",
@@ -5916,7 +6417,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Cazador",
+       "clase": "Pícaro",
        "armas": [
         "arco",
         "espada"
@@ -5931,11 +6432,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Gladiador",
+       "clase": "Ala Celeste",
        "armas": [
         "espada",
-        "guanteletes",
-        "hacha"
+        "lanza"
        ],
        "encaja": [
         "acorazado"
@@ -5947,7 +6447,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 6,
-       "clase": "Soldado",
+       "clase": "Jinete ligero",
        "armas": [
         "espada",
         "hacha",
@@ -5963,7 +6463,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 6,
-       "clase": "Soldado",
+       "clase": "Jinete ligero",
        "armas": [
         "espada",
         "hacha",
@@ -5979,11 +6479,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 6,
-       "clase": "Gladiador",
+       "clase": "Mirmidón",
        "armas": [
         "espada",
-        "guanteletes",
-        "hacha"
+        "lanza"
        ],
        "encaja": [
         "acorazado"
@@ -5995,26 +6494,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Gladiador",
+       "clase": "Forajido",
        "armas": [
         "espada",
         "guanteletes",
         "hacha"
-       ],
-       "encaja": [
-        "acorazado"
-       ]
-      },
-      {
-       "n": "Halvin",
-       "pid": "PID_ハルヴィン",
-       "estado": "reclutable",
-       "apoyo": 3,
-       "prestigio": 5,
-       "clase": "Cazador",
-       "armas": [
-        "arco",
-        "espada"
        ],
        "encaja": [
         "acorazado"
@@ -6026,11 +6510,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "tutorial",
        "apoyo": 1,
        "prestigio": 2,
-       "clase": "Gladiador",
+       "clase": "Mirmidón",
        "armas": [
         "espada",
-        "guanteletes",
-        "hacha"
+        "lanza"
        ],
        "encaja": [
         "acorazado"
@@ -6042,9 +6525,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Augur",
+       "clase": "Sacerdote",
        "armas": [
-        "espada",
         "guanteletes",
         "hacha",
         "magia blanca",
@@ -6061,27 +6543,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 6,
-       "clase": "Jinete de ornius",
+       "clase": "Jinete de ornius acorazado",
        "armas": [
         "espada",
         "hacha",
         "lanza"
-       ],
-       "encaja": [
-        "acorazado"
-       ]
-      },
-      {
-       "n": "Noctula",
-       "pid": "PID_ノクチュラ",
-       "estado": "reclutable",
-       "apoyo": 1,
-       "prestigio": 4,
-       "clase": "Gladiador",
-       "armas": [
-        "espada",
-        "guanteletes",
-        "hacha"
        ],
        "encaja": [
         "acorazado"
@@ -6093,7 +6559,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Soldado",
+       "clase": "Jinete ligero",
        "armas": [
         "espada",
         "hacha",
@@ -6109,9 +6575,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 3,
-       "clase": "Augur",
+       "clase": "Sacerdote",
        "armas": [
-        "espada",
         "guanteletes",
         "hacha",
         "magia blanca",
@@ -6128,7 +6593,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 9,
-       "clase": "Cazador",
+       "clase": "Pícaro",
        "armas": [
         "arco",
         "espada"
@@ -6143,10 +6608,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Soldado",
+       "clase": "Ala Celeste",
        "armas": [
         "espada",
-        "hacha",
         "lanza"
        ],
        "encaja": [
@@ -6159,7 +6623,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Gladiador",
+       "clase": "Forajido",
        "armas": [
         "espada",
         "guanteletes",
@@ -6175,42 +6639,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 5,
-       "clase": "Gladiador",
+       "clase": "Forajido",
        "armas": [
         "espada",
         "guanteletes",
         "hacha"
-       ],
-       "encaja": [
-        "acorazado"
-       ]
-      },
-      {
-       "n": "Benditz",
-       "pid": "PID_ベンディッツ",
-       "estado": "reclutable",
-       "apoyo": 3,
-       "prestigio": 9,
-       "clase": "Soldado",
-       "armas": [
-        "espada",
-        "hacha",
-        "lanza"
-       ],
-       "encaja": [
-        "acorazado"
-       ]
-      },
-      {
-       "n": "Inyoni",
-       "pid": "PID_イニオニ",
-       "estado": "reclutable",
-       "apoyo": 3,
-       "prestigio": 8,
-       "clase": "Cazador",
-       "armas": [
-        "arco",
-        "espada"
        ],
        "encaja": [
         "acorazado"
@@ -6222,7 +6655,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 8,
-       "clase": "Soldado",
+       "clase": "Soldado acorazado",
        "armas": [
         "espada",
         "hacha",
@@ -6238,10 +6671,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 7,
-       "clase": "Jinete de ornius",
+       "clase": "Ala Celeste",
        "armas": [
         "espada",
-        "hacha",
         "lanza"
        ],
        "encaja": [
@@ -6254,7 +6686,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Cazador",
+       "clase": "Pícaro",
        "armas": [
         "arco",
         "espada"
@@ -6269,7 +6701,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 6,
-       "clase": "Cazador",
+       "clase": "Pícaro",
        "armas": [
         "arco",
         "espada"
@@ -6504,14 +6936,41 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
      "magia_mejor_que_fisico": true,
      "reclutas_que_encajan": [
       {
+       "n": "Tialla",
+       "pid": "PID_ティアラ",
+       "estado": "auto",
+       "apoyo": 1,
+       "prestigio": 5,
+       "clase": "Plebeyo",
+       "armas": [
+        "arco",
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
+       ],
+       "encaja": [
+        "bestia",
+        "volador"
+       ]
+      },
+      {
        "n": "Peter",
        "pid": "PID_ピーテル",
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Arquero",
+       "clase": "Plebeyo",
        "armas": [
-        "arco"
+        "arco",
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "bestia",
@@ -7002,10 +7461,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Sacerdote",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
+        "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -7021,11 +7483,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Arquero",
+       "clase": "Plebeyo",
        "armas": [
-        "arco"
+        "arco",
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
+        "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -7035,8 +7505,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Sacerdote",
+       "clase": "Augur",
        "armas": [
+        "espada",
         "guanteletes",
         "hacha",
         "magia blanca",
@@ -7790,10 +8261,34 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Sacerdote",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
+        "espada",
         "guanteletes",
         "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
+       ],
+       "encaja": [
+        "acorazado",
+        "acorazado (magia)"
+       ]
+      },
+      {
+       "n": "Peter",
+       "pid": "PID_ピーテル",
+       "estado": "auto",
+       "apoyo": 1,
+       "prestigio": 5,
+       "clase": "Plebeyo",
+       "armas": [
+        "arco",
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -7808,8 +8303,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Sacerdote",
+       "clase": "Augur",
        "armas": [
+        "espada",
         "guanteletes",
         "hacha",
         "magia blanca",
@@ -8692,10 +9188,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Sacerdote",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
+        "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -8711,11 +9210,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Arquero",
+       "clase": "Plebeyo",
        "armas": [
-        "arco"
+        "arco",
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
+        "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -8725,8 +9232,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Sacerdote",
+       "clase": "Augur",
        "armas": [
+        "espada",
         "guanteletes",
         "hacha",
         "magia blanca",
@@ -9537,15 +10045,100 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
      "magia_mejor_que_fisico": false,
      "reclutas_que_encajan": [
       {
+       "n": "Tialla",
+       "pid": "PID_ティアラ",
+       "estado": "reclutable",
+       "apoyo": 3,
+       "prestigio": 9,
+       "clase": "Plebeyo",
+       "armas": [
+        "arco",
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
+       ],
+       "encaja": [
+        "bestia"
+       ]
+      },
+      {
        "n": "Peter",
        "pid": "PID_ピーテル",
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
+       ],
+       "encaja": [
+        "bestia"
+       ]
+      },
+      {
+       "n": "Ultand",
+       "pid": "PID_ウルタンド",
+       "estado": "reclutable",
+       "apoyo": 3,
+       "prestigio": 5,
+       "clase": "Plebeyo",
+       "armas": [
+        "arco",
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
+       ],
+       "encaja": [
+        "bestia"
+       ]
+      },
+      {
+       "n": "Fabio",
+       "pid": "PID_ファビオ",
+       "estado": "auto",
+       "apoyo": 1,
+       "prestigio": 5,
+       "clase": "Plebeyo",
+       "armas": [
+        "arco",
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
+       ],
+       "encaja": [
+        "bestia"
+       ]
+      },
+      {
+       "n": "Esmeralda",
+       "pid": "PID_エスメラルダ",
+       "estado": "auto",
+       "apoyo": 1,
+       "prestigio": 5,
+       "clase": "Plebeyo",
+       "armas": [
+        "arco",
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "bestia"
@@ -9557,10 +10150,195 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 8,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
+       ],
+       "encaja": [
+        "bestia"
+       ]
+      },
+      {
+       "n": "Lysander",
+       "pid": "PID_ライサンダー",
+       "estado": "reclutable",
+       "apoyo": 3,
+       "prestigio": 6,
+       "clase": "Plebeyo",
+       "armas": [
+        "arco",
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
+       ],
+       "encaja": [
+        "bestia"
+       ]
+      },
+      {
+       "n": "Buccar",
+       "pid": "PID_バッカニア",
+       "estado": "reclutable",
+       "apoyo": 3,
+       "prestigio": 8,
+       "clase": "Plebeyo",
+       "armas": [
+        "arco",
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
+       ],
+       "encaja": [
+        "bestia"
+       ]
+      },
+      {
+       "n": "Sirocco",
+       "pid": "PID_シロッコ",
+       "estado": "reclutable",
+       "apoyo": 3,
+       "prestigio": 9,
+       "clase": "Plebeyo",
+       "armas": [
+        "arco",
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
+       ],
+       "encaja": [
+        "bestia"
+       ]
+      },
+      {
+       "n": "Mu",
+       "pid": "PID_ムウ",
+       "estado": "reclutable",
+       "apoyo": 3,
+       "prestigio": 7,
+       "clase": "Plebeyo",
+       "armas": [
+        "arco",
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
+       ],
+       "encaja": [
+        "bestia"
+       ]
+      },
+      {
+       "n": "Olympia",
+       "pid": "PID_オリンピア",
+       "estado": "reclutable",
+       "apoyo": 3,
+       "prestigio": 6,
+       "clase": "Plebeyo",
+       "armas": [
+        "arco",
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
+       ],
+       "encaja": [
+        "bestia"
+       ]
+      },
+      {
+       "n": "Gaitz",
+       "pid": "PID_ゲイツ",
+       "estado": "reclutable",
+       "apoyo": 3,
+       "prestigio": 10,
+       "clase": "Plebeyo",
+       "armas": [
+        "arco",
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
+       ],
+       "encaja": [
+        "bestia"
+       ]
+      },
+      {
+       "n": "Maxim",
+       "pid": "PID_マクシム",
+       "estado": "reclutable",
+       "apoyo": 3,
+       "prestigio": 6,
+       "clase": "Plebeyo",
+       "armas": [
+        "arco",
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
+       ],
+       "encaja": [
+        "bestia"
+       ]
+      },
+      {
+       "n": "Goliath",
+       "pid": "PID_ゴライアス",
+       "estado": "reclutable",
+       "apoyo": 3,
+       "prestigio": 6,
+       "clase": "Plebeyo",
+       "armas": [
+        "arco",
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
+       ],
+       "encaja": [
+        "bestia"
+       ]
+      },
+      {
+       "n": "Dante",
+       "pid": "PID_ダンテ",
+       "estado": "reclutable",
+       "apoyo": 2,
+       "prestigio": 8,
+       "clase": "Plebeyo",
+       "armas": [
+        "arco",
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "bestia"
@@ -9572,10 +10350,75 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
+       ],
+       "encaja": [
+        "bestia"
+       ]
+      },
+      {
+       "n": "Simon",
+       "pid": "PID_シモン",
+       "estado": "reclutable",
+       "apoyo": 3,
+       "prestigio": 7,
+       "clase": "Plebeyo",
+       "armas": [
+        "arco",
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
+       ],
+       "encaja": [
+        "bestia"
+       ]
+      },
+      {
+       "n": "Ludia",
+       "pid": "PID_ルルディヤー",
+       "estado": "reclutable",
+       "apoyo": 3,
+       "prestigio": 9,
+       "clase": "Plebeyo",
+       "armas": [
+        "arco",
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
+       ],
+       "encaja": [
+        "bestia"
+       ]
+      },
+      {
+       "n": "Fianna",
+       "pid": "PID_フィアナ",
+       "estado": "reclutable",
+       "apoyo": 3,
+       "prestigio": 7,
+       "clase": "Plebeyo",
+       "armas": [
+        "arco",
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "bestia"
@@ -9587,10 +10430,115 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
+       ],
+       "encaja": [
+        "bestia"
+       ]
+      },
+      {
+       "n": "Loretta",
+       "pid": "PID_ロレッタ",
+       "estado": "reclutable",
+       "apoyo": 3,
+       "prestigio": 9,
+       "clase": "Plebeyo",
+       "armas": [
+        "arco",
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
+       ],
+       "encaja": [
+        "bestia"
+       ]
+      },
+      {
+       "n": "Ninae",
+       "pid": "PID_ニネ",
+       "estado": "reclutable",
+       "apoyo": 3,
+       "prestigio": 8,
+       "clase": "Plebeyo",
+       "armas": [
+        "arco",
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
+       ],
+       "encaja": [
+        "bestia"
+       ]
+      },
+      {
+       "n": "Sha Lan",
+       "pid": "PID_サラン",
+       "estado": "reclutable",
+       "apoyo": 3,
+       "prestigio": 10,
+       "clase": "Plebeyo",
+       "armas": [
+        "arco",
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
+       ],
+       "encaja": [
+        "bestia"
+       ]
+      },
+      {
+       "n": "Nezha",
+       "pid": "PID_ナジャ",
+       "estado": "reclutable",
+       "apoyo": 3,
+       "prestigio": 10,
+       "clase": "Plebeyo",
+       "armas": [
+        "arco",
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
+       ],
+       "encaja": [
+        "bestia"
+       ]
+      },
+      {
+       "n": "Dadao",
+       "pid": "PID_ダイトウ",
+       "estado": "reclutable",
+       "apoyo": 3,
+       "prestigio": 10,
+       "clase": "Plebeyo",
+       "armas": [
+        "arco",
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "bestia"
@@ -9602,10 +10550,135 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
+       ],
+       "encaja": [
+        "bestia"
+       ]
+      },
+      {
+       "n": "Guzran",
+       "pid": "PID_グザラン",
+       "estado": "reclutable",
+       "apoyo": 3,
+       "prestigio": 8,
+       "clase": "Plebeyo",
+       "armas": [
+        "arco",
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
+       ],
+       "encaja": [
+        "bestia"
+       ]
+      },
+      {
+       "n": "Sofia",
+       "pid": "PID_ソフィア",
+       "estado": "reclutable",
+       "apoyo": 3,
+       "prestigio": 9,
+       "clase": "Plebeyo",
+       "armas": [
+        "arco",
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
+       ],
+       "encaja": [
+        "bestia"
+       ]
+      },
+      {
+       "n": "Nydine",
+       "pid": "PID_ヌディーヌ",
+       "estado": "reclutable",
+       "apoyo": 2,
+       "prestigio": 5,
+       "clase": "Plebeyo",
+       "armas": [
+        "arco",
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
+       ],
+       "encaja": [
+        "bestia"
+       ]
+      },
+      {
+       "n": "Noctula",
+       "pid": "PID_ノクチュラ",
+       "estado": "reclutable",
+       "apoyo": 1,
+       "prestigio": 6,
+       "clase": "Plebeyo",
+       "armas": [
+        "arco",
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
+       ],
+       "encaja": [
+        "bestia"
+       ]
+      },
+      {
+       "n": "Io",
+       "pid": "PID_イオ",
+       "estado": "reclutable",
+       "apoyo": 2,
+       "prestigio": 3,
+       "clase": "Plebeyo",
+       "armas": [
+        "arco",
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
+       ],
+       "encaja": [
+        "bestia"
+       ]
+      },
+      {
+       "n": "Yang Jie",
+       "pid": "PID_ヨーカイ",
+       "estado": "tutorial",
+       "apoyo": 1,
+       "prestigio": 2,
+       "clase": "Plebeyo",
+       "armas": [
+        "arco",
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "bestia"
@@ -9617,10 +10690,95 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
+       ],
+       "encaja": [
+        "bestia"
+       ]
+      },
+      {
+       "n": "Catania",
+       "pid": "PID_カターニャ",
+       "estado": "reclutable",
+       "apoyo": 1,
+       "prestigio": 8,
+       "clase": "Plebeyo",
+       "armas": [
+        "arco",
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
+       ],
+       "encaja": [
+        "bestia"
+       ]
+      },
+      {
+       "n": "Zarcone",
+       "pid": "PID_ザーコネ",
+       "estado": "reclutable",
+       "apoyo": 3,
+       "prestigio": 7,
+       "clase": "Plebeyo",
+       "armas": [
+        "arco",
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
+       ],
+       "encaja": [
+        "bestia"
+       ]
+      },
+      {
+       "n": "Majide",
+       "pid": "PID_マジーデ",
+       "estado": "reclutable",
+       "apoyo": 3,
+       "prestigio": 8,
+       "clase": "Plebeyo",
+       "armas": [
+        "arco",
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
+       ],
+       "encaja": [
+        "bestia"
+       ]
+      },
+      {
+       "n": "Benditz",
+       "pid": "PID_ベンディッツ",
+       "estado": "reclutable",
+       "apoyo": 2,
+       "prestigio": 7,
+       "clase": "Plebeyo",
+       "armas": [
+        "arco",
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "bestia"
@@ -9632,10 +10790,55 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
+       ],
+       "encaja": [
+        "bestia"
+       ]
+      },
+      {
+       "n": "Jasmine",
+       "pid": "PID_ジャスミン",
+       "estado": "reclutable",
+       "apoyo": 3,
+       "prestigio": 9,
+       "clase": "Plebeyo",
+       "armas": [
+        "arco",
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
+       ],
+       "encaja": [
+        "bestia"
+       ]
+      },
+      {
+       "n": "Alexandra",
+       "pid": "PID_アレキサンドラ",
+       "estado": "reclutable",
+       "apoyo": 3,
+       "prestigio": 8,
+       "clase": "Plebeyo",
+       "armas": [
+        "arco",
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "bestia"
@@ -9647,10 +10850,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 4,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "bestia"
@@ -9662,10 +10870,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 9,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "bestia"
@@ -9946,11 +11159,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -9964,10 +11179,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -9979,11 +11199,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 5,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -9997,11 +11219,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -10015,11 +11239,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -10047,10 +11275,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 8,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -10062,11 +11295,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 6,
-       "clase": "Jinete de ornius",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -10078,11 +11315,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -10094,11 +11335,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -10112,11 +11355,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -10128,11 +11375,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 6,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -10146,11 +11395,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -10162,11 +11415,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 6,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -10178,11 +11435,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 6,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -10194,11 +11455,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 8,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -10212,10 +11475,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -10227,11 +11495,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -10243,11 +11515,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -10259,11 +11535,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -10277,10 +11555,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -10292,11 +11575,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -10308,11 +11595,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -10324,11 +11615,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -10342,11 +11635,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -10358,11 +11655,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -10374,10 +11675,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -10389,11 +11695,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -10405,11 +11715,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -10423,11 +11735,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 5,
-       "clase": "Jinete de ornius",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -10439,11 +11755,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 6,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -10455,11 +11775,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 3,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -10471,11 +11795,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "tutorial",
        "apoyo": 1,
        "prestigio": 2,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -10489,10 +11815,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -10504,11 +11835,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 8,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -10520,11 +11855,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -10536,11 +11875,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -10552,11 +11895,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 7,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -10568,10 +11915,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -10583,11 +11935,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -10599,11 +11955,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Jinete de ornius",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -10615,10 +11975,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 4,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -10630,10 +11995,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 9,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -10944,11 +12314,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -10964,13 +12336,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -10980,11 +12358,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 5,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -11000,11 +12380,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -11020,14 +12402,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -11054,13 +12441,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 8,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -11070,14 +12463,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 6,
-       "clase": "Jinete de ornius",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -11087,14 +12485,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -11104,11 +12507,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -11124,14 +12529,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -11141,11 +12551,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 6,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -11161,14 +12573,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -11178,14 +12595,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 6,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -11195,14 +12617,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 6,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -11212,11 +12639,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 8,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -11232,13 +12661,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -11248,14 +12683,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -11265,14 +12705,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -11282,11 +12727,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -11302,13 +12749,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -11318,14 +12771,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -11335,14 +12793,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -11352,11 +12815,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -11372,14 +12837,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -11389,14 +12859,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -11406,13 +12881,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -11422,14 +12903,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -11439,11 +12925,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -11459,14 +12947,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 5,
-       "clase": "Jinete de ornius",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -11476,14 +12969,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 6,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -11493,14 +12991,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 3,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -11510,11 +13013,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "tutorial",
        "apoyo": 1,
        "prestigio": 2,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -11530,13 +13035,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -11546,14 +13057,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 8,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -11563,14 +13079,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -11580,14 +13101,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -11597,14 +13123,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 7,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -11614,13 +13145,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -11630,14 +13167,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -11647,14 +13189,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Jinete de ornius",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -11664,13 +13211,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 4,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -11680,13 +13233,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 9,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       }
@@ -12029,11 +13588,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -12049,14 +13610,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -13222,17 +14788,20 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
        "encaja": [
         "acorazado",
-        "montado"
+        "montado",
+        "volador"
        ]
       },
       {
@@ -13241,15 +14810,20 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
-        "montado"
+        "montado",
+        "volador"
        ]
       },
       {
@@ -14338,11 +15912,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -14358,14 +15934,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -15050,7 +16631,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
      "recluta": 20
     },
     "victoria": [
-     "Derrota a SC12_12_ケートゥス"
+     "Derrota a Cetus"
     ],
     "derrota": null,
     "consejo_juego": "Presiento que te vendrá bien contar con caballería para cubrir las distancias entre tus tropas. Y con algunos arqueros para que se encarguen de los enemigos voladores.",
@@ -15330,10 +16911,51 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Cazador",
+       "clase": "Arquero",
+       "armas": [
+        "arco"
+       ],
+       "encaja": [
+        "bestia",
+        "volador"
+       ]
+      },
+      {
+       "n": "Fabio",
+       "pid": "PID_ファビオ",
+       "estado": "auto",
+       "apoyo": 1,
+       "prestigio": 5,
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
+       ],
+       "encaja": [
+        "bestia",
+        "volador"
+       ]
+      },
+      {
+       "n": "Esmeralda",
+       "pid": "PID_エスメラルダ",
+       "estado": "auto",
+       "apoyo": 1,
+       "prestigio": 5,
+       "clase": "Plebeyo",
+       "armas": [
+        "arco",
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "bestia",
@@ -15346,10 +16968,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 8,
-       "clase": "Cazador",
+       "clase": "Arquero",
        "armas": [
-        "arco",
-        "espada"
+        "arco"
        ],
        "encaja": [
         "bestia",
@@ -15362,7 +16983,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Cazador",
+       "clase": "Pícaro",
        "armas": [
         "arco",
         "espada"
@@ -15378,7 +16999,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Cazador",
+       "clase": "Pícaro",
        "armas": [
         "arco",
         "espada"
@@ -15394,10 +17015,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Cazador",
+       "clase": "Arquero",
        "armas": [
-        "arco",
-        "espada"
+        "arco"
        ],
        "encaja": [
         "bestia",
@@ -15410,10 +17030,25 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Cazador",
+       "clase": "Pícaro",
        "armas": [
         "arco",
         "espada"
+       ],
+       "encaja": [
+        "bestia",
+        "volador"
+       ]
+      },
+      {
+       "n": "Benditz",
+       "pid": "PID_ベンディッツ",
+       "estado": "reclutable",
+       "apoyo": 2,
+       "prestigio": 7,
+       "clase": "Cuadriguero",
+       "armas": [
+        "arco"
        ],
        "encaja": [
         "bestia",
@@ -15426,10 +17061,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Cazador",
+       "clase": "Arquero",
        "armas": [
-        "arco",
-        "espada"
+        "arco"
        ],
        "encaja": [
         "bestia",
@@ -15442,7 +17076,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 4,
-       "clase": "Cazador",
+       "clase": "Pícaro",
        "armas": [
         "arco",
         "espada"
@@ -15458,7 +17092,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 9,
-       "clase": "Cazador",
+       "clase": "Pícaro",
        "armas": [
         "arco",
         "espada"
@@ -16119,15 +17753,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Chamán",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
+        "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
        "encaja": [
-        "montado"
+        "montado",
+        "volador"
        ]
       },
       {
@@ -16136,14 +17774,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Soldado acorazado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "montado"
+        "montado",
+        "volador"
        ]
       },
       {
@@ -16152,7 +17795,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Forajido",
+       "clase": "Gladiador",
        "armas": [
         "espada",
         "guanteletes",
@@ -17252,16 +18895,20 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Chamán",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
+        "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
        "encaja": [
         "acorazado",
-        "montado"
+        "montado",
+        "volador"
        ]
       },
       {
@@ -17270,15 +18917,20 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Soldado acorazado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
-        "montado"
+        "montado",
+        "volador"
        ]
       },
       {
@@ -17287,7 +18939,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Forajido",
+       "clase": "Gladiador",
        "armas": [
         "espada",
         "guanteletes",
@@ -18453,17 +20105,21 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Chamán",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
+        "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
        "encaja": [
         "acorazado",
         "acorazado (magia)",
-        "montado"
+        "montado",
+        "volador"
        ]
       },
       {
@@ -18472,15 +20128,21 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Soldado acorazado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
-        "montado"
+        "acorazado (magia)",
+        "montado",
+        "volador"
        ]
       },
       {
@@ -18489,7 +20151,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Forajido",
+       "clase": "Gladiador",
        "armas": [
         "espada",
         "guanteletes",
@@ -19347,11 +21009,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -19366,13 +21030,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -19381,11 +21051,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 6,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -19400,14 +21072,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -19416,14 +21093,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -19432,11 +21114,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -19451,14 +21135,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -19498,14 +21187,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -19514,11 +21208,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -19533,14 +21229,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -19549,11 +21250,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -19568,14 +21271,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -19584,14 +21292,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -19600,11 +21313,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 6,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -19619,13 +21334,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -19634,14 +21355,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -19650,14 +21376,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -19666,11 +21397,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -19685,13 +21418,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 8,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -19700,14 +21439,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 5,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -19716,14 +21460,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 6,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -19732,14 +21481,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 6,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -19748,14 +21502,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 6,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -19764,14 +21523,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 5,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -19780,13 +21544,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -19795,14 +21565,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -19811,11 +21586,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "tutorial",
        "apoyo": 1,
        "prestigio": 2,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -19830,14 +21607,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 5,
-       "clase": "Jinete de ornius",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -19846,14 +21628,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 3,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -19862,14 +21649,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -19878,11 +21670,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -19897,13 +21691,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 7,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -19912,14 +21712,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -19928,14 +21733,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 4,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -19944,14 +21754,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -19960,14 +21775,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 8,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -19976,13 +21796,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 9,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -19991,14 +21817,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -20007,14 +21838,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 6,
-       "clase": "Jinete de ornius",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -20023,13 +21859,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -20038,13 +21880,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 6,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       }
      ]
@@ -20466,11 +22314,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -20486,13 +22336,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -20502,11 +22358,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 6,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -20522,14 +22380,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -20539,14 +22402,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -20556,11 +22424,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -20576,14 +22446,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -20626,14 +22501,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -20643,11 +22523,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -20663,14 +22545,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -20680,11 +22567,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -20700,14 +22589,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -20717,14 +22611,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -20734,11 +22633,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 6,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -20754,13 +22655,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -20770,14 +22677,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -20787,14 +22699,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -20804,11 +22721,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -20824,13 +22743,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 8,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -20840,14 +22765,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 5,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -20857,14 +22787,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 6,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -20874,14 +22809,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 6,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -20891,14 +22831,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 6,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -20908,14 +22853,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 5,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -20925,13 +22875,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -20941,14 +22897,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -20958,11 +22919,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "tutorial",
        "apoyo": 1,
        "prestigio": 2,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -20978,14 +22941,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 5,
-       "clase": "Jinete de ornius",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -20995,14 +22963,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 3,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -21012,14 +22985,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -21029,11 +23007,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -21049,13 +23029,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 7,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -21065,14 +23051,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -21082,14 +23073,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 4,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -21099,14 +23095,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -21116,14 +23117,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 8,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -21133,13 +23139,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 9,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -21149,14 +23161,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -21166,14 +23183,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 6,
-       "clase": "Jinete de ornius",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -21183,13 +23205,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -21199,13 +23227,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 6,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       }
@@ -21288,8 +23322,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "Gladiador": 4
      },
      "por_arma": {
-      "espada": 7,
       "arco": 7,
+      "espada": 7,
       "magia negra": 5,
       "hacha": 4,
       "lanza": 1
@@ -21561,11 +23595,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -21579,11 +23615,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -22425,11 +24465,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -22445,14 +24487,20 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)",
+        "inframundo"
        ]
       },
       {
@@ -23709,17 +25757,20 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
        "encaja": [
         "acorazado",
-        "montado"
+        "montado",
+        "volador"
        ]
       },
       {
@@ -23728,15 +25779,20 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
-        "montado"
+        "montado",
+        "volador"
        ]
       },
       {
@@ -24552,9 +26608,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Augur",
+       "clase": "Sacerdote",
        "armas": [
-        "espada",
         "guanteletes",
         "hacha",
         "magia blanca",
@@ -24566,29 +26621,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        ]
       },
       {
-       "n": "Peter",
-       "pid": "PID_ピーテル",
-       "estado": "reclutable",
-       "apoyo": 3,
-       "prestigio": 7,
-       "clase": "Cazador",
-       "armas": [
-        "arco",
-        "espada"
-       ],
-       "encaja": [
-        "acorazado"
-       ]
-      },
-      {
        "n": "Ultand",
        "pid": "PID_ウルタンド",
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 6,
-       "clase": "Augur",
+       "clase": "Sacerdote",
        "armas": [
-        "espada",
         "guanteletes",
         "hacha",
         "magia blanca",
@@ -24605,7 +26644,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Soldado",
+       "clase": "Soldado acorazado",
        "armas": [
         "espada",
         "hacha",
@@ -24621,7 +26660,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Gladiador",
+       "clase": "Forajido",
        "armas": [
         "espada",
         "guanteletes",
@@ -24637,11 +26676,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -24656,14 +26697,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -24703,7 +26749,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Soldado",
+       "clase": "Soldado acorazado",
        "armas": [
         "espada",
         "hacha",
@@ -24719,30 +26765,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Augur",
+       "clase": "Mirmidón",
        "armas": [
         "espada",
-        "guanteletes",
-        "hacha",
-        "magia blanca",
-        "magia negra"
-       ],
-       "encaja": [
-        "acorazado",
-        "acorazado (magia)"
-       ]
-      },
-      {
-       "n": "Mu",
-       "pid": "PID_ムウ",
-       "estado": "reclutable",
-       "apoyo": 3,
-       "prestigio": 9,
-       "clase": "Gladiador",
-       "armas": [
-        "espada",
-        "guanteletes",
-        "hacha"
+        "lanza"
        ],
        "encaja": [
         "acorazado"
@@ -24754,9 +26780,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Augur",
+       "clase": "Sacerdote",
        "armas": [
-        "espada",
         "guanteletes",
         "hacha",
         "magia blanca",
@@ -24773,11 +26798,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Gladiador",
+       "clase": "Mirmidón",
        "armas": [
         "espada",
-        "guanteletes",
-        "hacha"
+        "lanza"
        ],
        "encaja": [
         "acorazado"
@@ -24789,7 +26813,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Soldado",
+       "clase": "Soldado acorazado",
        "armas": [
         "espada",
         "hacha",
@@ -24805,11 +26829,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 6,
-       "clase": "Augur",
+       "clase": "Chamán",
        "armas": [
         "espada",
         "guanteletes",
-        "hacha",
         "magia blanca",
         "magia negra"
        ],
@@ -24824,7 +26847,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Cazador",
+       "clase": "Pícaro",
        "armas": [
         "arco",
         "espada"
@@ -24839,7 +26862,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Gladiador",
+       "clase": "Forajido",
        "armas": [
         "espada",
         "guanteletes",
@@ -24855,11 +26878,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Gladiador",
+       "clase": "Mirmidón",
        "armas": [
         "espada",
-        "guanteletes",
-        "hacha"
+        "lanza"
        ],
        "encaja": [
         "acorazado"
@@ -24871,9 +26893,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Augur",
+       "clase": "Sacerdote",
        "armas": [
-        "espada",
         "guanteletes",
         "hacha",
         "magia blanca",
@@ -24890,7 +26911,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 8,
-       "clase": "Cazador",
+       "clase": "Pícaro",
        "armas": [
         "arco",
         "espada"
@@ -24905,11 +26926,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 5,
-       "clase": "Gladiador",
+       "clase": "Ala Celeste",
        "armas": [
         "espada",
-        "guanteletes",
-        "hacha"
+        "lanza"
        ],
        "encaja": [
         "acorazado"
@@ -24921,7 +26941,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 6,
-       "clase": "Soldado",
+       "clase": "Jinete ligero",
        "armas": [
         "espada",
         "hacha",
@@ -24937,7 +26957,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 6,
-       "clase": "Soldado",
+       "clase": "Jinete ligero",
        "armas": [
         "espada",
         "hacha",
@@ -24953,11 +26973,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 6,
-       "clase": "Gladiador",
+       "clase": "Mirmidón",
        "armas": [
         "espada",
-        "guanteletes",
-        "hacha"
+        "lanza"
        ],
        "encaja": [
         "acorazado"
@@ -24969,26 +26988,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 5,
-       "clase": "Gladiador",
+       "clase": "Forajido",
        "armas": [
         "espada",
         "guanteletes",
         "hacha"
-       ],
-       "encaja": [
-        "acorazado"
-       ]
-      },
-      {
-       "n": "Halvin",
-       "pid": "PID_ハルヴィン",
-       "estado": "reclutable",
-       "apoyo": 3,
-       "prestigio": 7,
-       "clase": "Cazador",
-       "armas": [
-        "arco",
-        "espada"
        ],
        "encaja": [
         "acorazado"
@@ -25000,11 +27004,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Gladiador",
+       "clase": "Mirmidón",
        "armas": [
         "espada",
-        "guanteletes",
-        "hacha"
+        "lanza"
        ],
        "encaja": [
         "acorazado"
@@ -25016,9 +27019,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "tutorial",
        "apoyo": 1,
        "prestigio": 2,
-       "clase": "Augur",
+       "clase": "Sacerdote",
        "armas": [
-        "espada",
         "guanteletes",
         "hacha",
         "magia blanca",
@@ -25035,27 +27037,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 5,
-       "clase": "Jinete de ornius",
+       "clase": "Jinete de ornius acorazado",
        "armas": [
         "espada",
         "hacha",
         "lanza"
-       ],
-       "encaja": [
-        "acorazado"
-       ]
-      },
-      {
-       "n": "Noctula",
-       "pid": "PID_ノクチュラ",
-       "estado": "reclutable",
-       "apoyo": 1,
-       "prestigio": 3,
-       "clase": "Gladiador",
-       "armas": [
-        "espada",
-        "guanteletes",
-        "hacha"
        ],
        "encaja": [
         "acorazado"
@@ -25067,7 +27053,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Soldado",
+       "clase": "Jinete ligero",
        "armas": [
         "espada",
         "hacha",
@@ -25083,9 +27069,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Augur",
+       "clase": "Sacerdote",
        "armas": [
-        "espada",
         "guanteletes",
         "hacha",
         "magia blanca",
@@ -25102,7 +27087,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 7,
-       "clase": "Cazador",
+       "clase": "Pícaro",
        "armas": [
         "arco",
         "espada"
@@ -25117,10 +27102,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Soldado",
+       "clase": "Ala Celeste",
        "armas": [
         "espada",
-        "hacha",
         "lanza"
        ],
        "encaja": [
@@ -25133,7 +27117,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 4,
-       "clase": "Gladiador",
+       "clase": "Forajido",
        "armas": [
         "espada",
         "guanteletes",
@@ -25149,42 +27133,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Gladiador",
+       "clase": "Forajido",
        "armas": [
         "espada",
         "guanteletes",
         "hacha"
-       ],
-       "encaja": [
-        "acorazado"
-       ]
-      },
-      {
-       "n": "Benditz",
-       "pid": "PID_ベンディッツ",
-       "estado": "reclutable",
-       "apoyo": 1,
-       "prestigio": 8,
-       "clase": "Soldado",
-       "armas": [
-        "espada",
-        "hacha",
-        "lanza"
-       ],
-       "encaja": [
-        "acorazado"
-       ]
-      },
-      {
-       "n": "Inyoni",
-       "pid": "PID_イニオニ",
-       "estado": "reclutable",
-       "apoyo": 1,
-       "prestigio": 9,
-       "clase": "Cazador",
-       "armas": [
-        "arco",
-        "espada"
        ],
        "encaja": [
         "acorazado"
@@ -25196,7 +27149,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Soldado",
+       "clase": "Soldado acorazado",
        "armas": [
         "espada",
         "hacha",
@@ -25212,10 +27165,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 6,
-       "clase": "Jinete de ornius",
+       "clase": "Ala Celeste",
        "armas": [
         "espada",
-        "hacha",
         "lanza"
        ],
        "encaja": [
@@ -25228,7 +27180,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Cazador",
+       "clase": "Pícaro",
        "armas": [
         "arco",
         "espada"
@@ -25243,7 +27195,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 6,
-       "clase": "Cazador",
+       "clase": "Pícaro",
        "armas": [
         "arco",
         "espada"
@@ -25372,10 +27324,49 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Cazador",
+       "clase": "Arquero",
+       "armas": [
+        "arco"
+       ],
+       "encaja": [
+        "bestia"
+       ]
+      },
+      {
+       "n": "Bonaventure",
+       "pid": "PID_ボナパルテ",
+       "estado": "auto",
+       "apoyo": 1,
+       "prestigio": 5,
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
+       ],
+       "encaja": [
+        "bestia"
+       ]
+      },
+      {
+       "n": "Tobias",
+       "pid": "PID_トビヤス",
+       "estado": "auto",
+       "apoyo": 1,
+       "prestigio": 5,
+       "clase": "Plebeyo",
+       "armas": [
+        "arco",
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "bestia"
@@ -25402,7 +27393,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Cazador",
+       "clase": "Pícaro",
        "armas": [
         "arco",
         "espada"
@@ -25417,7 +27408,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 8,
-       "clase": "Cazador",
+       "clase": "Pícaro",
        "armas": [
         "arco",
         "espada"
@@ -25432,10 +27423,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Cazador",
+       "clase": "Arquero",
        "armas": [
-        "arco",
-        "espada"
+        "arco"
        ],
        "encaja": [
         "bestia"
@@ -25447,10 +27437,24 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 7,
-       "clase": "Cazador",
+       "clase": "Pícaro",
        "armas": [
         "arco",
         "espada"
+       ],
+       "encaja": [
+        "bestia"
+       ]
+      },
+      {
+       "n": "Benditz",
+       "pid": "PID_ベンディッツ",
+       "estado": "reclutable",
+       "apoyo": 1,
+       "prestigio": 8,
+       "clase": "Cuadriguero",
+       "armas": [
+        "arco"
        ],
        "encaja": [
         "bestia"
@@ -25462,10 +27466,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 9,
-       "clase": "Cazador",
+       "clase": "Arquero",
        "armas": [
-        "arco",
-        "espada"
+        "arco"
        ],
        "encaja": [
         "bestia"
@@ -25477,7 +27480,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Cazador",
+       "clase": "Pícaro",
        "armas": [
         "arco",
         "espada"
@@ -25492,7 +27495,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 6,
-       "clase": "Cazador",
+       "clase": "Pícaro",
        "armas": [
         "arco",
         "espada"
@@ -26008,15 +28011,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Chamán",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
+        "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
        "encaja": [
-        "montado"
+        "montado",
+        "volador"
        ]
       },
       {
@@ -26025,14 +28032,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Soldado acorazado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "montado"
+        "montado",
+        "volador"
        ]
       },
       {
@@ -26041,9 +28053,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Arquero",
+       "clase": "Cazador",
        "armas": [
-        "arco"
+        "arco",
+        "espada"
        ],
        "encaja": [
         "montado",
@@ -26056,7 +28069,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Jinete ligero",
+       "clase": "Jinete de ornius",
        "armas": [
         "espada",
         "hacha",
@@ -26966,10 +28979,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Chamán",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
+        "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -26983,11 +28999,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Soldado acorazado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "montado"
@@ -26999,9 +29019,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Arquero",
+       "clase": "Cazador",
        "armas": [
-        "arco"
+        "arco",
+        "espada"
        ],
        "encaja": [
         "montado"
@@ -27013,7 +29034,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Jinete ligero",
+       "clase": "Jinete de ornius",
        "armas": [
         "espada",
         "hacha",
@@ -27836,7 +29857,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Sacerdote",
+       "clase": "Obispo",
        "armas": [
         "guanteletes",
         "hacha",
@@ -27854,7 +29875,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Arquero",
+       "clase": "Tirador",
        "armas": [
         "arco"
        ],
@@ -27868,12 +29889,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 6,
-       "clase": "Sacerdote",
+       "clase": "Guardián",
        "armas": [
-        "guanteletes",
-        "hacha",
-        "magia blanca",
-        "magia negra"
+        "lanza",
+        "magia blanca"
        ],
        "encaja": [
         "acorazado",
@@ -27886,14 +29905,14 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Soldado acorazado",
+       "clase": "Guardián",
        "armas": [
-        "espada",
-        "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -27902,7 +29921,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Forajido",
+       "clase": "Guerrero",
        "armas": [
         "espada",
         "guanteletes",
@@ -27918,16 +29937,20 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Chamán",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
+        "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
        "encaja": [
         "acorazado",
-        "acorazado (magia)"
+        "acorazado (magia)",
+        "volador"
        ]
       },
       {
@@ -27936,14 +29959,20 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Soldado acorazado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)",
+        "volador"
        ]
       },
       {
@@ -27952,11 +29981,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Arquero",
+       "clase": "Cazador",
        "armas": [
-        "arco"
+        "arco",
+        "espada"
        ],
        "encaja": [
+        "acorazado",
         "volador"
        ]
       },
@@ -27966,7 +29997,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Jinete ligero",
+       "clase": "Jinete de ornius",
        "armas": [
         "espada",
         "hacha",
@@ -27982,7 +30013,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Soldado acorazado",
+       "clase": "Catafracto",
        "armas": [
         "espada",
         "hacha",
@@ -27998,10 +30029,26 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Mirmidón",
+       "clase": "Shido",
        "armas": [
         "espada",
         "lanza"
+       ],
+       "encaja": [
+        "acorazado"
+       ]
+      },
+      {
+       "n": "Mu",
+       "pid": "PID_ムウ",
+       "estado": "reclutable",
+       "apoyo": 3,
+       "prestigio": 9,
+       "clase": "Guerrero",
+       "armas": [
+        "espada",
+        "guanteletes",
+        "hacha"
        ],
        "encaja": [
         "acorazado"
@@ -28013,7 +30060,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Sacerdote",
+       "clase": "Obispo",
        "armas": [
         "guanteletes",
         "hacha",
@@ -28031,7 +30078,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Mirmidón",
+       "clase": "Shido",
        "armas": [
         "espada",
         "lanza"
@@ -28046,9 +30093,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Soldado acorazado",
+       "clase": "Hoplita",
        "armas": [
-        "espada",
         "hacha",
         "lanza"
        ],
@@ -28062,7 +30108,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 6,
-       "clase": "Chamán",
+       "clase": "Vate",
        "armas": [
         "espada",
         "guanteletes",
@@ -28080,7 +30126,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Pícaro",
+       "clase": "Rastreador",
        "armas": [
         "arco",
         "espada"
@@ -28096,7 +30142,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Forajido",
+       "clase": "Guerrero",
        "armas": [
         "espada",
         "guanteletes",
@@ -28112,7 +30158,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Mirmidón",
+       "clase": "Shido",
        "armas": [
         "espada",
         "lanza"
@@ -28127,15 +30173,12 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Sacerdote",
+       "clase": "Trovador",
        "armas": [
-        "guanteletes",
-        "hacha",
         "magia blanca",
         "magia negra"
        ],
        "encaja": [
-        "acorazado",
         "acorazado (magia)"
        ]
       },
@@ -28145,7 +30188,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 8,
-       "clase": "Pícaro",
+       "clase": "Rastreador",
        "armas": [
         "arco",
         "espada"
@@ -28161,7 +30204,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 5,
-       "clase": "Ala Celeste",
+       "clase": "Shido",
        "armas": [
         "espada",
         "lanza"
@@ -28176,7 +30219,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 6,
-       "clase": "Jinete ligero",
+       "clase": "Jinete de baus",
        "armas": [
         "espada",
         "hacha",
@@ -28192,7 +30235,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 6,
-       "clase": "Jinete ligero",
+       "clase": "Jinete bardado",
        "armas": [
         "espada",
         "hacha",
@@ -28208,7 +30251,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 6,
-       "clase": "Mirmidón",
+       "clase": "Shido",
        "armas": [
         "espada",
         "lanza"
@@ -28223,7 +30266,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 5,
-       "clase": "Forajido",
+       "clase": "Guerrero",
        "armas": [
         "espada",
         "guanteletes",
@@ -28239,11 +30282,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Arquero",
+       "clase": "Jinete arquero",
        "armas": [
-        "arco"
+        "arco",
+        "espada"
        ],
        "encaja": [
+        "acorazado",
         "volador"
        ]
       },
@@ -28253,7 +30298,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Mirmidón",
+       "clase": "Shido",
        "armas": [
         "espada",
         "lanza"
@@ -28268,7 +30313,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "tutorial",
        "apoyo": 1,
        "prestigio": 2,
-       "clase": "Sacerdote",
+       "clase": "Obispo",
        "armas": [
         "guanteletes",
         "hacha",
@@ -28286,11 +30331,29 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 5,
-       "clase": "Jinete de ornius acorazado",
+       "clase": "Caladrio",
        "armas": [
         "espada",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia negra"
+       ],
+       "encaja": [
+        "acorazado",
+        "acorazado (magia)"
+       ]
+      },
+      {
+       "n": "Noctula",
+       "pid": "PID_ノクチュラ",
+       "estado": "reclutable",
+       "apoyo": 1,
+       "prestigio": 3,
+       "clase": "Guerrero",
+       "armas": [
+        "espada",
+        "guanteletes",
+        "hacha"
        ],
        "encaja": [
         "acorazado"
@@ -28302,7 +30365,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Jinete ligero",
+       "clase": "Jinete bardado",
        "armas": [
         "espada",
         "hacha",
@@ -28318,7 +30381,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Sacerdote",
+       "clase": "Obispo",
        "armas": [
         "guanteletes",
         "hacha",
@@ -28336,7 +30399,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 7,
-       "clase": "Pícaro",
+       "clase": "Rastreador",
        "armas": [
         "arco",
         "espada"
@@ -28352,9 +30415,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Ala Celeste",
+       "clase": "Jinete de baus",
        "armas": [
         "espada",
+        "hacha",
         "lanza"
        ],
        "encaja": [
@@ -28367,7 +30431,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 4,
-       "clase": "Forajido",
+       "clase": "Guerrero",
        "armas": [
         "espada",
         "guanteletes",
@@ -28383,7 +30447,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Forajido",
+       "clase": "Guerrero",
        "armas": [
         "espada",
         "guanteletes",
@@ -28413,7 +30477,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 9,
-       "clase": "Arquero",
+       "clase": "Tirador",
        "armas": [
         "arco"
        ],
@@ -28427,9 +30491,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Soldado acorazado",
+       "clase": "Hoplita",
        "armas": [
-        "espada",
         "hacha",
         "lanza"
        ],
@@ -28443,9 +30506,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 6,
-       "clase": "Ala Celeste",
+       "clase": "Jinete de baus",
        "armas": [
         "espada",
+        "hacha",
         "lanza"
        ],
        "encaja": [
@@ -28458,7 +30522,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Pícaro",
+       "clase": "Rastreador",
        "armas": [
         "arco",
         "espada"
@@ -28474,7 +30538,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 6,
-       "clase": "Pícaro",
+       "clase": "Rastreador",
        "armas": [
         "arco",
         "espada"
@@ -28723,11 +30787,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -28742,13 +30808,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -28757,11 +30829,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -28776,11 +30850,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -28795,14 +30871,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 6,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -28811,14 +30892,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 6,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -28827,13 +30913,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 7,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -28842,14 +30934,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Jinete de ornius",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -28858,14 +30955,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -28874,11 +30976,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -28893,14 +30997,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -28928,14 +31037,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -28944,14 +31058,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -28960,11 +31079,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -28979,14 +31100,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 6,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -28995,14 +31121,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -29011,11 +31142,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 5,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -29030,13 +31163,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -29045,14 +31184,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 5,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -29061,14 +31205,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -29077,14 +31226,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -29093,11 +31247,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -29112,14 +31268,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -29128,14 +31289,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 5,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -29144,13 +31310,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -29159,14 +31331,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 3,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -29175,11 +31352,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -29194,14 +31373,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Jinete de ornius",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -29210,14 +31394,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -29226,14 +31415,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 6,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -29242,11 +31436,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -29261,14 +31457,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "tutorial",
        "apoyo": 1,
        "prestigio": 2,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -29277,14 +31478,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 5,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -29293,14 +31499,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -29309,14 +31520,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -29325,13 +31541,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 7,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -29340,14 +31562,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 4,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -29356,14 +31583,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Jinete de ornius",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -29372,13 +31604,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 4,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -29387,13 +31625,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       }
      ]
@@ -29707,11 +31951,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -29726,13 +31972,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -29741,11 +31993,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -29760,11 +32014,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -29779,14 +32035,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 6,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -29795,14 +32056,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 6,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -29811,13 +32077,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 7,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -29826,14 +32098,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Jinete de ornius",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -29842,14 +32119,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -29858,11 +32140,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -29877,14 +32161,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -29912,14 +32201,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -29928,14 +32222,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -29944,11 +32243,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -29963,14 +32264,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 6,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -29979,14 +32285,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -29995,11 +32306,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 5,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -30014,13 +32327,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -30029,14 +32348,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 5,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -30045,14 +32369,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -30061,14 +32390,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -30077,11 +32411,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -30096,14 +32432,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -30112,14 +32453,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 5,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -30128,13 +32474,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -30143,14 +32495,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 3,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -30159,11 +32516,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -30178,14 +32537,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Jinete de ornius",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -30194,14 +32558,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -30210,14 +32579,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 6,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -30226,11 +32600,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -30245,14 +32621,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "tutorial",
        "apoyo": 1,
        "prestigio": 2,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -30261,14 +32642,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 5,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -30277,14 +32663,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -30293,14 +32684,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -30309,13 +32705,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 7,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -30324,14 +32726,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 4,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -30340,14 +32747,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Jinete de ornius",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -30356,13 +32768,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 4,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -30371,13 +32789,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Cazador",
+       "clase": "Plebeyo",
        "armas": [
         "arco",
-        "espada"
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       }
      ]
@@ -30695,14 +33119,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -30711,11 +33140,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -30730,14 +33161,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
-        "acorazado"
+        "acorazado",
+        "acorazado (magia)"
        ]
       },
       {
@@ -31823,15 +34259,20 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
-        "montado"
+        "montado",
+        "volador"
        ]
       },
       {
@@ -31840,17 +34281,20 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
        "encaja": [
         "acorazado",
-        "montado"
+        "montado",
+        "volador"
        ]
       },
       {
@@ -31859,15 +34303,20 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
-        "montado"
+        "montado",
+        "volador"
        ]
       },
       {
@@ -32880,14 +35329,20 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
+        "inframundo",
         "montado"
        ]
       },
@@ -32897,11 +35352,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -32918,14 +35375,20 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
+        "inframundo",
         "montado"
        ]
       },
@@ -33961,9 +36424,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Augur",
+       "clase": "Sacerdote",
        "armas": [
-        "espada",
         "guanteletes",
         "hacha",
         "magia blanca",
@@ -33981,13 +36443,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Cazador",
+       "clase": "Arquero",
        "armas": [
-        "arco",
-        "espada"
+        "arco"
        ],
        "encaja": [
-        "acorazado",
         "montado"
        ]
       },
@@ -33997,9 +36457,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Augur",
+       "clase": "Sacerdote",
        "armas": [
-        "espada",
         "guanteletes",
         "hacha",
         "magia blanca",
@@ -34017,11 +36476,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Augur",
+       "clase": "Chamán",
        "armas": [
         "espada",
         "guanteletes",
-        "hacha",
         "magia blanca",
         "magia negra"
        ],
@@ -34037,7 +36495,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 6,
-       "clase": "Soldado",
+       "clase": "Soldado acorazado",
        "armas": [
         "espada",
         "hacha",
@@ -34054,7 +36512,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 6,
-       "clase": "Gladiador",
+       "clase": "Forajido",
        "armas": [
         "espada",
         "guanteletes",
@@ -34071,13 +36529,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 7,
-       "clase": "Cazador",
+       "clase": "Arquero",
        "armas": [
-        "arco",
-        "espada"
+        "arco"
        ],
        "encaja": [
-        "acorazado",
         "montado"
        ]
       },
@@ -34087,7 +36543,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Jinete de ornius",
+       "clase": "Jinete ligero",
        "armas": [
         "espada",
         "hacha",
@@ -34104,14 +36560,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Soldado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -34121,11 +36582,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Augur",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
         "hacha",
+        "lanza",
         "magia blanca",
         "magia negra"
        ],
@@ -34141,14 +36604,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Gladiador",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
         "guanteletes",
-        "hacha"
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -34178,11 +36646,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Gladiador",
+       "clase": "Mirmidón",
        "armas": [
         "espada",
-        "guanteletes",
-        "hacha"
+        "lanza"
        ],
        "encaja": [
         "acorazado",
@@ -34195,7 +36662,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Soldado",
+       "clase": "Soldado acorazado",
        "armas": [
         "espada",
         "hacha",
@@ -34212,11 +36679,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Augur",
+       "clase": "Chamán",
        "armas": [
         "espada",
         "guanteletes",
-        "hacha",
         "magia blanca",
         "magia negra"
        ],
@@ -34232,7 +36698,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 6,
-       "clase": "Gladiador",
+       "clase": "Forajido",
        "armas": [
         "espada",
         "guanteletes",
@@ -34249,11 +36715,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Gladiador",
+       "clase": "Mirmidón",
        "armas": [
         "espada",
-        "guanteletes",
-        "hacha"
+        "lanza"
        ],
        "encaja": [
         "acorazado",
@@ -34266,9 +36731,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 5,
-       "clase": "Augur",
+       "clase": "Sacerdote",
        "armas": [
-        "espada",
         "guanteletes",
         "hacha",
         "magia blanca",
@@ -34286,7 +36750,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Cazador",
+       "clase": "Pícaro",
        "armas": [
         "arco",
         "espada"
@@ -34302,11 +36766,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 5,
-       "clase": "Gladiador",
+       "clase": "Ala Celeste",
        "armas": [
         "espada",
-        "guanteletes",
-        "hacha"
+        "lanza"
        ],
        "encaja": [
         "acorazado",
@@ -34319,7 +36782,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Soldado",
+       "clase": "Jinete ligero",
        "armas": [
         "espada",
         "hacha",
@@ -34336,7 +36799,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Soldado",
+       "clase": "Jinete ligero",
        "armas": [
         "espada",
         "hacha",
@@ -34353,9 +36816,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Augur",
+       "clase": "Sacerdote",
        "armas": [
-        "espada",
         "guanteletes",
         "hacha",
         "magia blanca",
@@ -34373,11 +36835,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Gladiador",
+       "clase": "Mirmidón",
        "armas": [
         "espada",
-        "guanteletes",
-        "hacha"
+        "lanza"
        ],
        "encaja": [
         "acorazado",
@@ -34390,7 +36851,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 5,
-       "clase": "Gladiador",
+       "clase": "Forajido",
        "armas": [
         "espada",
         "guanteletes",
@@ -34407,13 +36868,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Cazador",
+       "clase": "Arquero",
        "armas": [
-        "arco",
-        "espada"
+        "arco"
        ],
        "encaja": [
-        "acorazado",
         "montado"
        ]
       },
@@ -34423,11 +36882,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 3,
-       "clase": "Gladiador",
+       "clase": "Mirmidón",
        "armas": [
         "espada",
-        "guanteletes",
-        "hacha"
+        "lanza"
        ],
        "encaja": [
         "acorazado",
@@ -34440,9 +36898,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Augur",
+       "clase": "Sacerdote",
        "armas": [
-        "espada",
         "guanteletes",
         "hacha",
         "magia blanca",
@@ -34460,28 +36917,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Jinete de ornius",
+       "clase": "Jinete de ornius acorazado",
        "armas": [
         "espada",
         "hacha",
         "lanza"
-       ],
-       "encaja": [
-        "acorazado",
-        "montado"
-       ]
-      },
-      {
-       "n": "Noctula",
-       "pid": "PID_ノクチュラ",
-       "estado": "reclutable",
-       "apoyo": 3,
-       "prestigio": 8,
-       "clase": "Gladiador",
-       "armas": [
-        "espada",
-        "guanteletes",
-        "hacha"
        ],
        "encaja": [
         "acorazado",
@@ -34494,7 +36934,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 6,
-       "clase": "Soldado",
+       "clase": "Jinete ligero",
        "armas": [
         "espada",
         "hacha",
@@ -34511,9 +36951,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Augur",
+       "clase": "Sacerdote",
        "armas": [
-        "espada",
         "guanteletes",
         "hacha",
         "magia blanca",
@@ -34531,10 +36970,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "tutorial",
        "apoyo": 1,
        "prestigio": 2,
-       "clase": "Soldado",
+       "clase": "Ala Celeste",
        "armas": [
         "espada",
-        "hacha",
         "lanza"
        ],
        "encaja": [
@@ -34548,7 +36986,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 5,
-       "clase": "Gladiador",
+       "clase": "Forajido",
        "armas": [
         "espada",
         "guanteletes",
@@ -34565,7 +37003,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Gladiador",
+       "clase": "Forajido",
        "armas": [
         "espada",
         "guanteletes",
@@ -34582,14 +37020,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Soldado",
+       "clase": "Cuadriguero",
        "armas": [
-        "espada",
-        "hacha",
-        "lanza"
+        "arco"
        ],
        "encaja": [
-        "acorazado",
         "montado"
        ]
       },
@@ -34599,13 +37034,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 7,
-       "clase": "Cazador",
+       "clase": "Arquero",
        "armas": [
-        "arco",
-        "espada"
+        "arco"
        ],
        "encaja": [
-        "acorazado",
         "montado"
        ]
       },
@@ -34615,7 +37048,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 4,
-       "clase": "Soldado",
+       "clase": "Soldado acorazado",
        "armas": [
         "espada",
         "hacha",
@@ -34632,10 +37065,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Jinete de ornius",
+       "clase": "Ala Celeste",
        "armas": [
         "espada",
-        "hacha",
         "lanza"
        ],
        "encaja": [
@@ -34649,7 +37081,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 4,
-       "clase": "Cazador",
+       "clase": "Pícaro",
        "armas": [
         "arco",
         "espada"
@@ -34665,7 +37097,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Cazador",
+       "clase": "Pícaro",
        "armas": [
         "arco",
         "espada"
@@ -35171,14 +37603,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Soldado acorazado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -35188,13 +37625,41 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Mirmidón",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
-        "lanza"
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
+        "montado"
+       ]
+      },
+      {
+       "n": "Mu",
+       "pid": "PID_ムウ",
+       "estado": "auto",
+       "apoyo": 1,
+       "prestigio": 5,
+       "clase": "Plebeyo",
+       "armas": [
+        "arco",
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
+       ],
+       "encaja": [
+        "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -35204,8 +37669,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Sacerdote",
+       "clase": "Augur",
        "armas": [
+        "espada",
         "guanteletes",
         "hacha",
         "magia blanca",
@@ -36424,15 +38890,22 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Soldado acorazado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
-        "montado"
+        "acorazado (magia)",
+        "inframundo",
+        "montado",
+        "volador"
        ]
       },
       {
@@ -36441,14 +38914,46 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Mirmidón",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
-        "lanza"
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
-        "montado"
+        "acorazado (magia)",
+        "inframundo",
+        "montado",
+        "volador"
+       ]
+      },
+      {
+       "n": "Mu",
+       "pid": "PID_ムウ",
+       "estado": "auto",
+       "apoyo": 1,
+       "prestigio": 5,
+       "clase": "Plebeyo",
+       "armas": [
+        "arco",
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
+       ],
+       "encaja": [
+        "acorazado",
+        "acorazado (magia)",
+        "inframundo",
+        "montado",
+        "volador"
        ]
       },
       {
@@ -36457,8 +38962,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Sacerdote",
+       "clase": "Augur",
        "armas": [
+        "espada",
         "guanteletes",
         "hacha",
         "magia blanca",
@@ -37320,7 +39826,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Sacerdote",
+       "clase": "Obispo",
        "armas": [
         "guanteletes",
         "hacha",
@@ -37339,7 +39845,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Arquero",
+       "clase": "Tirador",
        "armas": [
         "arco"
        ],
@@ -37353,12 +39859,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Sacerdote",
+       "clase": "Guardián",
        "armas": [
-        "guanteletes",
-        "hacha",
-        "magia blanca",
-        "magia negra"
+        "lanza",
+        "magia blanca"
        ],
        "encaja": [
         "acorazado",
@@ -37372,7 +39876,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Chamán",
+       "clase": "Vate",
        "armas": [
         "espada",
         "guanteletes",
@@ -37391,14 +39895,14 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 6,
-       "clase": "Soldado acorazado",
+       "clase": "Guardián",
        "armas": [
-        "espada",
-        "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -37408,7 +39912,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 6,
-       "clase": "Forajido",
+       "clase": "Guerrero",
        "armas": [
         "espada",
         "guanteletes",
@@ -37425,7 +39929,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 7,
-       "clase": "Arquero",
+       "clase": "Tirador",
        "armas": [
         "arco"
        ],
@@ -37439,7 +39943,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Jinete ligero",
+       "clase": "Jinete de baus",
        "armas": [
         "espada",
         "hacha",
@@ -37456,14 +39960,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Soldado acorazado",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
+        "guanteletes",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -37473,13 +39982,41 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Mirmidón",
+       "clase": "Plebeyo",
        "armas": [
+        "arco",
         "espada",
-        "lanza"
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
        ],
        "encaja": [
         "acorazado",
+        "acorazado (magia)",
+        "montado"
+       ]
+      },
+      {
+       "n": "Mu",
+       "pid": "PID_ムウ",
+       "estado": "auto",
+       "apoyo": 1,
+       "prestigio": 5,
+       "clase": "Plebeyo",
+       "armas": [
+        "arco",
+        "espada",
+        "guanteletes",
+        "hacha",
+        "lanza",
+        "magia blanca",
+        "magia negra"
+       ],
+       "encaja": [
+        "acorazado",
+        "acorazado (magia)",
         "montado"
        ]
       },
@@ -37489,8 +40026,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "auto",
        "apoyo": 1,
        "prestigio": 5,
-       "clase": "Sacerdote",
+       "clase": "Augur",
        "armas": [
+        "espada",
         "guanteletes",
         "hacha",
         "magia blanca",
@@ -37508,7 +40046,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Mirmidón",
+       "clase": "Shido",
        "armas": [
         "espada",
         "lanza"
@@ -37524,9 +40062,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Soldado acorazado",
+       "clase": "Hoplita",
        "armas": [
-        "espada",
         "hacha",
         "lanza"
        ],
@@ -37541,7 +40078,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Chamán",
+       "clase": "Vate",
        "armas": [
         "espada",
         "guanteletes",
@@ -37560,7 +40097,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 6,
-       "clase": "Forajido",
+       "clase": "Guerrero",
        "armas": [
         "espada",
         "guanteletes",
@@ -37577,7 +40114,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Mirmidón",
+       "clase": "Shido",
        "armas": [
         "espada",
         "lanza"
@@ -37593,17 +40130,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 5,
-       "clase": "Sacerdote",
+       "clase": "Trovador",
        "armas": [
-        "guanteletes",
-        "hacha",
         "magia blanca",
         "magia negra"
        ],
        "encaja": [
-        "acorazado",
-        "acorazado (magia)",
-        "montado"
+        "acorazado (magia)"
        ]
       },
       {
@@ -37612,7 +40145,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Pícaro",
+       "clase": "Rastreador",
        "armas": [
         "arco",
         "espada"
@@ -37628,7 +40161,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 5,
-       "clase": "Ala Celeste",
+       "clase": "Shido",
        "armas": [
         "espada",
         "lanza"
@@ -37644,7 +40177,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Jinete ligero",
+       "clase": "Jinete de baus",
        "armas": [
         "espada",
         "hacha",
@@ -37661,7 +40194,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Jinete ligero",
+       "clase": "Jinete bardado",
        "armas": [
         "espada",
         "hacha",
@@ -37678,7 +40211,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Sacerdote",
+       "clase": "Obispo",
        "armas": [
         "guanteletes",
         "hacha",
@@ -37697,7 +40230,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Mirmidón",
+       "clase": "Shido",
        "armas": [
         "espada",
         "lanza"
@@ -37713,7 +40246,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 5,
-       "clase": "Forajido",
+       "clase": "Guerrero",
        "armas": [
         "espada",
         "guanteletes",
@@ -37730,11 +40263,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Arquero",
+       "clase": "Jinete arquero",
        "armas": [
-        "arco"
+        "arco",
+        "espada"
        ],
        "encaja": [
+        "acorazado",
         "montado"
        ]
       },
@@ -37744,7 +40279,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 3,
-       "clase": "Mirmidón",
+       "clase": "Shido",
        "armas": [
         "espada",
         "lanza"
@@ -37760,7 +40295,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 7,
-       "clase": "Sacerdote",
+       "clase": "Obispo",
        "armas": [
         "guanteletes",
         "hacha",
@@ -37779,11 +40314,30 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Jinete de ornius acorazado",
+       "clase": "Caladrio",
        "armas": [
         "espada",
         "hacha",
-        "lanza"
+        "lanza",
+        "magia negra"
+       ],
+       "encaja": [
+        "acorazado",
+        "acorazado (magia)",
+        "montado"
+       ]
+      },
+      {
+       "n": "Noctula",
+       "pid": "PID_ノクチュラ",
+       "estado": "reclutable",
+       "apoyo": 3,
+       "prestigio": 8,
+       "clase": "Guerrero",
+       "armas": [
+        "espada",
+        "guanteletes",
+        "hacha"
        ],
        "encaja": [
         "acorazado",
@@ -37796,7 +40350,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 6,
-       "clase": "Jinete ligero",
+       "clase": "Jinete bardado",
        "armas": [
         "espada",
         "hacha",
@@ -37813,7 +40367,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 8,
-       "clase": "Sacerdote",
+       "clase": "Obispo",
        "armas": [
         "guanteletes",
         "hacha",
@@ -37832,9 +40386,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "tutorial",
        "apoyo": 1,
        "prestigio": 2,
-       "clase": "Ala Celeste",
+       "clase": "Jinete de baus",
        "armas": [
         "espada",
+        "hacha",
         "lanza"
        ],
        "encaja": [
@@ -37848,7 +40403,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 5,
-       "clase": "Forajido",
+       "clase": "Guerrero",
        "armas": [
         "espada",
         "guanteletes",
@@ -37865,7 +40420,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Forajido",
+       "clase": "Guerrero",
        "armas": [
         "espada",
         "guanteletes",
@@ -37896,7 +40451,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 7,
-       "clase": "Arquero",
+       "clase": "Tirador",
        "armas": [
         "arco"
        ],
@@ -37910,9 +40465,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 4,
-       "clase": "Soldado acorazado",
+       "clase": "Hoplita",
        "armas": [
-        "espada",
         "hacha",
         "lanza"
        ],
@@ -37927,9 +40481,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Ala Celeste",
+       "clase": "Jinete de baus",
        "armas": [
         "espada",
+        "hacha",
         "lanza"
        ],
        "encaja": [
@@ -37943,7 +40498,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 4,
-       "clase": "Pícaro",
+       "clase": "Rastreador",
        "armas": [
         "arco",
         "espada"
@@ -37959,7 +40514,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 9,
-       "clase": "Pícaro",
+       "clase": "Rastreador",
        "armas": [
         "arco",
         "espada"
@@ -46517,9 +49072,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 9,
-      "clase": "Augur",
+      "clase": "Sacerdote",
       "armas": [
-       "espada",
        "guanteletes",
        "hacha",
        "magia blanca",
@@ -46535,10 +49089,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 8,
-      "clase": "Cazador",
+      "clase": "Arquero",
       "armas": [
-       "arco",
-       "espada"
+       "arco"
       ],
       "encaja": [
        "montado"
@@ -46550,9 +49103,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 5,
-      "clase": "Augur",
+      "clase": "Sacerdote",
       "armas": [
-       "espada",
        "guanteletes",
        "hacha",
        "magia blanca",
@@ -46568,11 +49120,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Augur",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
        "guanteletes",
        "hacha",
+       "lanza",
        "magia blanca",
        "magia negra"
       ],
@@ -46586,11 +49140,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Soldado",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
+       "guanteletes",
        "hacha",
-       "lanza"
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "montado"
@@ -46618,10 +49176,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 2,
       "prestigio": 8,
-      "clase": "Cazador",
+      "clase": "Arquero",
       "armas": [
-       "arco",
-       "espada"
+       "arco"
       ],
       "encaja": [
        "montado"
@@ -46633,7 +49190,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 6,
-      "clase": "Jinete de ornius",
+      "clase": "Jinete ligero",
       "armas": [
        "espada",
        "hacha",
@@ -46649,7 +49206,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 8,
-      "clase": "Soldado",
+      "clase": "Soldado acorazado",
       "armas": [
        "espada",
        "hacha",
@@ -46665,29 +49222,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 9,
-      "clase": "Augur",
+      "clase": "Mirmidón",
       "armas": [
        "espada",
-       "guanteletes",
-       "hacha",
-       "magia blanca",
-       "magia negra"
-      ],
-      "encaja": [
-       "montado"
-      ]
-     },
-     {
-      "n": "Mu",
-      "pid": "PID_ムウ",
-      "estado": "reclutable",
-      "apoyo": 3,
-      "prestigio": 7,
-      "clase": "Gladiador",
-      "armas": [
-       "espada",
-       "guanteletes",
-       "hacha"
+       "lanza"
       ],
       "encaja": [
        "montado"
@@ -46699,9 +49237,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 6,
-      "clase": "Augur",
+      "clase": "Sacerdote",
       "armas": [
-       "espada",
        "guanteletes",
        "hacha",
        "magia blanca",
@@ -46717,7 +49254,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 10,
-      "clase": "Soldado",
+      "clase": "Jinete ligero",
       "armas": [
        "espada",
        "hacha",
@@ -46733,11 +49270,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 6,
-      "clase": "Gladiador",
+      "clase": "Mirmidón",
       "armas": [
        "espada",
-       "guanteletes",
-       "hacha"
+       "lanza"
       ],
       "encaja": [
        "montado"
@@ -46749,7 +49285,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 6,
-      "clase": "Soldado",
+      "clase": "Soldado acorazado",
       "armas": [
        "espada",
        "hacha",
@@ -46765,11 +49301,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 2,
       "prestigio": 8,
-      "clase": "Augur",
+      "clase": "Chamán",
       "armas": [
        "espada",
        "guanteletes",
-       "hacha",
        "magia blanca",
        "magia negra"
       ],
@@ -46783,7 +49318,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 7,
-      "clase": "Cazador",
+      "clase": "Pícaro",
       "armas": [
        "arco",
        "espada"
@@ -46798,7 +49333,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 7,
-      "clase": "Gladiador",
+      "clase": "Forajido",
       "armas": [
        "espada",
        "guanteletes",
@@ -46814,11 +49349,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 9,
-      "clase": "Gladiador",
+      "clase": "Mirmidón",
       "armas": [
        "espada",
-       "guanteletes",
-       "hacha"
+       "lanza"
       ],
       "encaja": [
        "montado"
@@ -46830,9 +49364,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 7,
-      "clase": "Augur",
+      "clase": "Sacerdote",
       "armas": [
-       "espada",
        "guanteletes",
        "hacha",
        "magia blanca",
@@ -46848,7 +49381,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 9,
-      "clase": "Cazador",
+      "clase": "Pícaro",
       "armas": [
        "arco",
        "espada"
@@ -46863,11 +49396,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 9,
-      "clase": "Gladiador",
+      "clase": "Ala Celeste",
       "armas": [
        "espada",
-       "guanteletes",
-       "hacha"
+       "lanza"
       ],
       "encaja": [
        "montado"
@@ -46879,7 +49411,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 8,
-      "clase": "Soldado",
+      "clase": "Jinete ligero",
       "armas": [
        "espada",
        "hacha",
@@ -46895,9 +49427,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 10,
-      "clase": "Augur",
+      "clase": "Sacerdote",
       "armas": [
-       "espada",
        "guanteletes",
        "hacha",
        "magia blanca",
@@ -46913,11 +49444,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 10,
-      "clase": "Gladiador",
+      "clase": "Mirmidón",
       "armas": [
        "espada",
-       "guanteletes",
-       "hacha"
+       "lanza"
       ],
       "encaja": [
        "montado"
@@ -46929,7 +49459,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 10,
-      "clase": "Gladiador",
+      "clase": "Forajido",
       "armas": [
        "espada",
        "guanteletes",
@@ -46945,10 +49475,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 9,
-      "clase": "Cazador",
+      "clase": "Arquero",
       "armas": [
-       "arco",
-       "espada"
+       "arco"
       ],
       "encaja": [
        "montado"
@@ -46960,11 +49489,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 8,
-      "clase": "Gladiador",
+      "clase": "Mirmidón",
       "armas": [
        "espada",
-       "guanteletes",
-       "hacha"
+       "lanza"
       ],
       "encaja": [
        "montado"
@@ -46976,9 +49504,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 9,
-      "clase": "Augur",
+      "clase": "Sacerdote",
       "armas": [
-       "espada",
        "guanteletes",
        "hacha",
        "magia blanca",
@@ -46994,27 +49521,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 2,
       "prestigio": 5,
-      "clase": "Jinete de ornius",
+      "clase": "Jinete de ornius acorazado",
       "armas": [
        "espada",
        "hacha",
        "lanza"
-      ],
-      "encaja": [
-       "montado"
-      ]
-     },
-     {
-      "n": "Noctula",
-      "pid": "PID_ノクチュラ",
-      "estado": "reclutable",
-      "apoyo": 1,
-      "prestigio": 6,
-      "clase": "Gladiador",
-      "armas": [
-       "espada",
-       "guanteletes",
-       "hacha"
       ],
       "encaja": [
        "montado"
@@ -47026,7 +49537,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 2,
       "prestigio": 3,
-      "clase": "Soldado",
+      "clase": "Jinete ligero",
       "armas": [
        "espada",
        "hacha",
@@ -47042,9 +49553,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "tutorial",
       "apoyo": 1,
       "prestigio": 2,
-      "clase": "Augur",
+      "clase": "Sacerdote",
       "armas": [
-       "espada",
        "guanteletes",
        "hacha",
        "magia blanca",
@@ -47060,7 +49570,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 8,
-      "clase": "Cazador",
+      "clase": "Pícaro",
       "armas": [
        "arco",
        "espada"
@@ -47075,10 +49585,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 1,
       "prestigio": 8,
-      "clase": "Soldado",
+      "clase": "Ala Celeste",
       "armas": [
        "espada",
-       "hacha",
        "lanza"
       ],
       "encaja": [
@@ -47091,7 +49600,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 7,
-      "clase": "Gladiador",
+      "clase": "Forajido",
       "armas": [
        "espada",
        "guanteletes",
@@ -47107,7 +49616,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 8,
-      "clase": "Gladiador",
+      "clase": "Forajido",
       "armas": [
        "espada",
        "guanteletes",
@@ -47123,11 +49632,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 2,
       "prestigio": 7,
-      "clase": "Soldado",
+      "clase": "Cuadriguero",
       "armas": [
-       "espada",
-       "hacha",
-       "lanza"
+       "arco"
       ],
       "encaja": [
        "montado"
@@ -47139,10 +49646,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 8,
-      "clase": "Cazador",
+      "clase": "Arquero",
       "armas": [
-       "arco",
-       "espada"
+       "arco"
       ],
       "encaja": [
        "montado"
@@ -47154,7 +49660,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 9,
-      "clase": "Soldado",
+      "clase": "Soldado acorazado",
       "armas": [
        "espada",
        "hacha",
@@ -47170,10 +49676,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 8,
-      "clase": "Jinete de ornius",
+      "clase": "Ala Celeste",
       "armas": [
        "espada",
-       "hacha",
        "lanza"
       ],
       "encaja": [
@@ -47186,7 +49691,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 1,
       "prestigio": 4,
-      "clase": "Cazador",
+      "clase": "Pícaro",
       "armas": [
        "arco",
        "espada"
@@ -47201,7 +49706,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 1,
       "prestigio": 9,
-      "clase": "Cazador",
+      "clase": "Pícaro",
       "armas": [
        "arco",
        "espada"
@@ -47328,10 +49833,49 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 8,
-      "clase": "Cazador",
+      "clase": "Arquero",
+      "armas": [
+       "arco"
+      ],
+      "encaja": [
+       "bestia"
+      ]
+     },
+     {
+      "n": "Fabio",
+      "pid": "PID_ファビオ",
+      "estado": "auto",
+      "apoyo": 1,
+      "prestigio": 5,
+      "clase": "Plebeyo",
       "armas": [
        "arco",
-       "espada"
+       "espada",
+       "guanteletes",
+       "hacha",
+       "lanza",
+       "magia blanca",
+       "magia negra"
+      ],
+      "encaja": [
+       "bestia"
+      ]
+     },
+     {
+      "n": "Esmeralda",
+      "pid": "PID_エスメラルダ",
+      "estado": "auto",
+      "apoyo": 1,
+      "prestigio": 5,
+      "clase": "Plebeyo",
+      "armas": [
+       "arco",
+       "espada",
+       "guanteletes",
+       "hacha",
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "bestia"
@@ -47343,10 +49887,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 2,
       "prestigio": 8,
-      "clase": "Cazador",
+      "clase": "Arquero",
       "armas": [
-       "arco",
-       "espada"
+       "arco"
       ],
       "encaja": [
        "bestia"
@@ -47358,7 +49901,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 7,
-      "clase": "Cazador",
+      "clase": "Pícaro",
       "armas": [
        "arco",
        "espada"
@@ -47373,7 +49916,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 9,
-      "clase": "Cazador",
+      "clase": "Pícaro",
       "armas": [
        "arco",
        "espada"
@@ -47388,10 +49931,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 9,
-      "clase": "Cazador",
+      "clase": "Arquero",
       "armas": [
-       "arco",
-       "espada"
+       "arco"
       ],
       "encaja": [
        "bestia"
@@ -47403,10 +49945,24 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 8,
-      "clase": "Cazador",
+      "clase": "Pícaro",
       "armas": [
        "arco",
        "espada"
+      ],
+      "encaja": [
+       "bestia"
+      ]
+     },
+     {
+      "n": "Benditz",
+      "pid": "PID_ベンディッツ",
+      "estado": "reclutable",
+      "apoyo": 2,
+      "prestigio": 7,
+      "clase": "Cuadriguero",
+      "armas": [
+       "arco"
       ],
       "encaja": [
        "bestia"
@@ -47418,10 +49974,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 8,
-      "clase": "Cazador",
+      "clase": "Arquero",
       "armas": [
-       "arco",
-       "espada"
+       "arco"
       ],
       "encaja": [
        "bestia"
@@ -47433,7 +49988,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 1,
       "prestigio": 4,
-      "clase": "Cazador",
+      "clase": "Pícaro",
       "armas": [
        "arco",
        "espada"
@@ -47448,7 +50003,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 1,
       "prestigio": 9,
-      "clase": "Cazador",
+      "clase": "Pícaro",
       "armas": [
        "arco",
        "espada"
@@ -47575,10 +50130,49 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 7,
-      "clase": "Cazador",
+      "clase": "Arquero",
+      "armas": [
+       "arco"
+      ],
+      "encaja": [
+       "bestia"
+      ]
+     },
+     {
+      "n": "Bonaventure",
+      "pid": "PID_ボナパルテ",
+      "estado": "auto",
+      "apoyo": 1,
+      "prestigio": 5,
+      "clase": "Plebeyo",
       "armas": [
        "arco",
-       "espada"
+       "espada",
+       "guanteletes",
+       "hacha",
+       "lanza",
+       "magia blanca",
+       "magia negra"
+      ],
+      "encaja": [
+       "bestia"
+      ]
+     },
+     {
+      "n": "Tobias",
+      "pid": "PID_トビヤス",
+      "estado": "auto",
+      "apoyo": 1,
+      "prestigio": 5,
+      "clase": "Plebeyo",
+      "armas": [
+       "arco",
+       "espada",
+       "guanteletes",
+       "hacha",
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "bestia"
@@ -47605,7 +50199,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 9,
-      "clase": "Cazador",
+      "clase": "Pícaro",
       "armas": [
        "arco",
        "espada"
@@ -47620,7 +50214,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 2,
       "prestigio": 8,
-      "clase": "Cazador",
+      "clase": "Pícaro",
       "armas": [
        "arco",
        "espada"
@@ -47635,10 +50229,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 7,
-      "clase": "Cazador",
+      "clase": "Arquero",
       "armas": [
-       "arco",
-       "espada"
+       "arco"
       ],
       "encaja": [
        "bestia"
@@ -47650,10 +50243,24 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 2,
       "prestigio": 7,
-      "clase": "Cazador",
+      "clase": "Pícaro",
       "armas": [
        "arco",
        "espada"
+      ],
+      "encaja": [
+       "bestia"
+      ]
+     },
+     {
+      "n": "Benditz",
+      "pid": "PID_ベンディッツ",
+      "estado": "reclutable",
+      "apoyo": 1,
+      "prestigio": 8,
+      "clase": "Cuadriguero",
+      "armas": [
+       "arco"
       ],
       "encaja": [
        "bestia"
@@ -47665,10 +50272,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 1,
       "prestigio": 9,
-      "clase": "Cazador",
+      "clase": "Arquero",
       "armas": [
-       "arco",
-       "espada"
+       "arco"
       ],
       "encaja": [
        "bestia"
@@ -47680,7 +50286,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 10,
-      "clase": "Cazador",
+      "clase": "Pícaro",
       "armas": [
        "arco",
        "espada"
@@ -47695,7 +50301,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 1,
       "prestigio": 6,
-      "clase": "Cazador",
+      "clase": "Pícaro",
       "armas": [
        "arco",
        "espada"
@@ -47972,9 +50578,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 9,
-      "clase": "Augur",
+      "clase": "Sacerdote",
       "armas": [
-       "espada",
        "guanteletes",
        "hacha",
        "magia blanca",
@@ -47990,10 +50595,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 8,
-      "clase": "Cazador",
+      "clase": "Arquero",
       "armas": [
-       "arco",
-       "espada"
+       "arco"
       ],
       "encaja": [
        "montado"
@@ -48005,9 +50609,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 5,
-      "clase": "Augur",
+      "clase": "Sacerdote",
       "armas": [
-       "espada",
        "guanteletes",
        "hacha",
        "magia blanca",
@@ -48023,11 +50626,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Augur",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
        "guanteletes",
        "hacha",
+       "lanza",
        "magia blanca",
        "magia negra"
       ],
@@ -48041,11 +50646,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Soldado",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
+       "guanteletes",
        "hacha",
-       "lanza"
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "montado"
@@ -48073,10 +50682,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 2,
       "prestigio": 8,
-      "clase": "Cazador",
+      "clase": "Arquero",
       "armas": [
-       "arco",
-       "espada"
+       "arco"
       ],
       "encaja": [
        "montado"
@@ -48088,7 +50696,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 6,
-      "clase": "Jinete de ornius",
+      "clase": "Jinete ligero",
       "armas": [
        "espada",
        "hacha",
@@ -48104,7 +50712,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 8,
-      "clase": "Soldado",
+      "clase": "Soldado acorazado",
       "armas": [
        "espada",
        "hacha",
@@ -48120,29 +50728,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 9,
-      "clase": "Augur",
+      "clase": "Mirmidón",
       "armas": [
        "espada",
-       "guanteletes",
-       "hacha",
-       "magia blanca",
-       "magia negra"
-      ],
-      "encaja": [
-       "montado"
-      ]
-     },
-     {
-      "n": "Mu",
-      "pid": "PID_ムウ",
-      "estado": "reclutable",
-      "apoyo": 3,
-      "prestigio": 7,
-      "clase": "Gladiador",
-      "armas": [
-       "espada",
-       "guanteletes",
-       "hacha"
+       "lanza"
       ],
       "encaja": [
        "montado"
@@ -48154,9 +50743,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 6,
-      "clase": "Augur",
+      "clase": "Sacerdote",
       "armas": [
-       "espada",
        "guanteletes",
        "hacha",
        "magia blanca",
@@ -48172,7 +50760,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 10,
-      "clase": "Soldado",
+      "clase": "Jinete ligero",
       "armas": [
        "espada",
        "hacha",
@@ -48188,11 +50776,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 6,
-      "clase": "Gladiador",
+      "clase": "Mirmidón",
       "armas": [
        "espada",
-       "guanteletes",
-       "hacha"
+       "lanza"
       ],
       "encaja": [
        "montado"
@@ -48204,7 +50791,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 6,
-      "clase": "Soldado",
+      "clase": "Soldado acorazado",
       "armas": [
        "espada",
        "hacha",
@@ -48220,11 +50807,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 2,
       "prestigio": 8,
-      "clase": "Augur",
+      "clase": "Chamán",
       "armas": [
        "espada",
        "guanteletes",
-       "hacha",
        "magia blanca",
        "magia negra"
       ],
@@ -48238,7 +50824,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 7,
-      "clase": "Cazador",
+      "clase": "Pícaro",
       "armas": [
        "arco",
        "espada"
@@ -48253,7 +50839,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 7,
-      "clase": "Gladiador",
+      "clase": "Forajido",
       "armas": [
        "espada",
        "guanteletes",
@@ -48269,11 +50855,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 9,
-      "clase": "Gladiador",
+      "clase": "Mirmidón",
       "armas": [
        "espada",
-       "guanteletes",
-       "hacha"
+       "lanza"
       ],
       "encaja": [
        "montado"
@@ -48285,9 +50870,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 7,
-      "clase": "Augur",
+      "clase": "Sacerdote",
       "armas": [
-       "espada",
        "guanteletes",
        "hacha",
        "magia blanca",
@@ -48303,7 +50887,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 9,
-      "clase": "Cazador",
+      "clase": "Pícaro",
       "armas": [
        "arco",
        "espada"
@@ -48318,11 +50902,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 9,
-      "clase": "Gladiador",
+      "clase": "Ala Celeste",
       "armas": [
        "espada",
-       "guanteletes",
-       "hacha"
+       "lanza"
       ],
       "encaja": [
        "montado"
@@ -48334,7 +50917,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 8,
-      "clase": "Soldado",
+      "clase": "Jinete ligero",
       "armas": [
        "espada",
        "hacha",
@@ -48350,9 +50933,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 10,
-      "clase": "Augur",
+      "clase": "Sacerdote",
       "armas": [
-       "espada",
        "guanteletes",
        "hacha",
        "magia blanca",
@@ -48368,11 +50950,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 10,
-      "clase": "Gladiador",
+      "clase": "Mirmidón",
       "armas": [
        "espada",
-       "guanteletes",
-       "hacha"
+       "lanza"
       ],
       "encaja": [
        "montado"
@@ -48384,7 +50965,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 10,
-      "clase": "Gladiador",
+      "clase": "Forajido",
       "armas": [
        "espada",
        "guanteletes",
@@ -48400,10 +50981,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 9,
-      "clase": "Cazador",
+      "clase": "Arquero",
       "armas": [
-       "arco",
-       "espada"
+       "arco"
       ],
       "encaja": [
        "montado"
@@ -48415,11 +50995,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 8,
-      "clase": "Gladiador",
+      "clase": "Mirmidón",
       "armas": [
        "espada",
-       "guanteletes",
-       "hacha"
+       "lanza"
       ],
       "encaja": [
        "montado"
@@ -48431,9 +51010,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 9,
-      "clase": "Augur",
+      "clase": "Sacerdote",
       "armas": [
-       "espada",
        "guanteletes",
        "hacha",
        "magia blanca",
@@ -48449,27 +51027,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 2,
       "prestigio": 5,
-      "clase": "Jinete de ornius",
+      "clase": "Jinete de ornius acorazado",
       "armas": [
        "espada",
        "hacha",
        "lanza"
-      ],
-      "encaja": [
-       "montado"
-      ]
-     },
-     {
-      "n": "Noctula",
-      "pid": "PID_ノクチュラ",
-      "estado": "reclutable",
-      "apoyo": 1,
-      "prestigio": 6,
-      "clase": "Gladiador",
-      "armas": [
-       "espada",
-       "guanteletes",
-       "hacha"
       ],
       "encaja": [
        "montado"
@@ -48481,7 +51043,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 2,
       "prestigio": 3,
-      "clase": "Soldado",
+      "clase": "Jinete ligero",
       "armas": [
        "espada",
        "hacha",
@@ -48497,9 +51059,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "tutorial",
       "apoyo": 1,
       "prestigio": 2,
-      "clase": "Augur",
+      "clase": "Sacerdote",
       "armas": [
-       "espada",
        "guanteletes",
        "hacha",
        "magia blanca",
@@ -48515,7 +51076,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 8,
-      "clase": "Cazador",
+      "clase": "Pícaro",
       "armas": [
        "arco",
        "espada"
@@ -48530,10 +51091,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 1,
       "prestigio": 8,
-      "clase": "Soldado",
+      "clase": "Ala Celeste",
       "armas": [
        "espada",
-       "hacha",
        "lanza"
       ],
       "encaja": [
@@ -48546,7 +51106,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 7,
-      "clase": "Gladiador",
+      "clase": "Forajido",
       "armas": [
        "espada",
        "guanteletes",
@@ -48562,7 +51122,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 8,
-      "clase": "Gladiador",
+      "clase": "Forajido",
       "armas": [
        "espada",
        "guanteletes",
@@ -48578,11 +51138,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 2,
       "prestigio": 7,
-      "clase": "Soldado",
+      "clase": "Cuadriguero",
       "armas": [
-       "espada",
-       "hacha",
-       "lanza"
+       "arco"
       ],
       "encaja": [
        "montado"
@@ -48594,10 +51152,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 8,
-      "clase": "Cazador",
+      "clase": "Arquero",
       "armas": [
-       "arco",
-       "espada"
+       "arco"
       ],
       "encaja": [
        "montado"
@@ -48609,7 +51166,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 9,
-      "clase": "Soldado",
+      "clase": "Soldado acorazado",
       "armas": [
        "espada",
        "hacha",
@@ -48625,10 +51182,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 8,
-      "clase": "Jinete de ornius",
+      "clase": "Ala Celeste",
       "armas": [
        "espada",
-       "hacha",
        "lanza"
       ],
       "encaja": [
@@ -48641,7 +51197,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 1,
       "prestigio": 4,
-      "clase": "Cazador",
+      "clase": "Pícaro",
       "armas": [
        "arco",
        "espada"
@@ -48656,7 +51212,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 1,
       "prestigio": 9,
-      "clase": "Cazador",
+      "clase": "Pícaro",
       "armas": [
        "arco",
        "espada"
@@ -48937,11 +51493,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Augur",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
        "guanteletes",
        "hacha",
+       "lanza",
        "magia blanca",
        "magia negra"
       ],
@@ -48955,10 +51513,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Cazador",
+      "clase": "Plebeyo",
       "armas": [
        "arco",
-       "espada"
+       "espada",
+       "guanteletes",
+       "hacha",
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "montado"
@@ -48988,7 +51551,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 2,
       "prestigio": 7,
-      "clase": "Soldado",
+      "clase": "Soldado acorazado",
       "armas": [
        "espada",
        "hacha",
@@ -49004,7 +51567,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 5,
-      "clase": "Gladiador",
+      "clase": "Forajido",
       "armas": [
        "espada",
        "guanteletes",
@@ -49020,10 +51583,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 2,
       "prestigio": 8,
-      "clase": "Cazador",
+      "clase": "Arquero",
       "armas": [
-       "arco",
-       "espada"
+       "arco"
       ],
       "encaja": [
        "montado"
@@ -49035,7 +51597,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 8,
-      "clase": "Jinete de ornius",
+      "clase": "Jinete ligero",
       "armas": [
        "espada",
        "hacha",
@@ -49051,29 +51613,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 9,
-      "clase": "Augur",
+      "clase": "Mirmidón",
       "armas": [
        "espada",
-       "guanteletes",
-       "hacha",
-       "magia blanca",
-       "magia negra"
-      ],
-      "encaja": [
-       "montado"
-      ]
-     },
-     {
-      "n": "Mu",
-      "pid": "PID_ムウ",
-      "estado": "reclutable",
-      "apoyo": 3,
-      "prestigio": 9,
-      "clase": "Gladiador",
-      "armas": [
-       "espada",
-       "guanteletes",
-       "hacha"
+       "lanza"
       ],
       "encaja": [
        "montado"
@@ -49085,9 +51628,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 8,
-      "clase": "Augur",
+      "clase": "Sacerdote",
       "armas": [
-       "espada",
        "guanteletes",
        "hacha",
        "magia blanca",
@@ -49103,11 +51645,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 10,
-      "clase": "Gladiador",
+      "clase": "Mirmidón",
       "armas": [
        "espada",
-       "guanteletes",
-       "hacha"
+       "lanza"
       ],
       "encaja": [
        "montado"
@@ -49119,7 +51660,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 7,
-      "clase": "Soldado",
+      "clase": "Soldado acorazado",
       "armas": [
        "espada",
        "hacha",
@@ -49135,11 +51676,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 10,
-      "clase": "Augur",
+      "clase": "Chamán",
       "armas": [
        "espada",
        "guanteletes",
-       "hacha",
        "magia blanca",
        "magia negra"
       ],
@@ -49153,7 +51693,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 10,
-      "clase": "Cazador",
+      "clase": "Pícaro",
       "armas": [
        "arco",
        "espada"
@@ -49168,7 +51708,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 8,
-      "clase": "Gladiador",
+      "clase": "Forajido",
       "armas": [
        "espada",
        "guanteletes",
@@ -49184,11 +51724,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 9,
-      "clase": "Gladiador",
+      "clase": "Mirmidón",
       "armas": [
        "espada",
-       "guanteletes",
-       "hacha"
+       "lanza"
       ],
       "encaja": [
        "montado"
@@ -49200,9 +51739,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 8,
-      "clase": "Augur",
+      "clase": "Sacerdote",
       "armas": [
-       "espada",
        "guanteletes",
        "hacha",
        "magia blanca",
@@ -49218,7 +51756,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 10,
-      "clase": "Cazador",
+      "clase": "Pícaro",
       "armas": [
        "arco",
        "espada"
@@ -49233,11 +51771,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 7,
-      "clase": "Gladiador",
+      "clase": "Ala Celeste",
       "armas": [
        "espada",
-       "guanteletes",
-       "hacha"
+       "lanza"
       ],
       "encaja": [
        "montado"
@@ -49249,7 +51786,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 6,
-      "clase": "Soldado",
+      "clase": "Jinete ligero",
       "armas": [
        "espada",
        "hacha",
@@ -49265,7 +51802,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 6,
-      "clase": "Soldado",
+      "clase": "Jinete ligero",
       "armas": [
        "espada",
        "hacha",
@@ -49281,11 +51818,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 6,
-      "clase": "Gladiador",
+      "clase": "Mirmidón",
       "armas": [
        "espada",
-       "guanteletes",
-       "hacha"
+       "lanza"
       ],
       "encaja": [
        "montado"
@@ -49297,7 +51833,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 7,
-      "clase": "Gladiador",
+      "clase": "Forajido",
       "armas": [
        "espada",
        "guanteletes",
@@ -49313,10 +51849,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 5,
-      "clase": "Cazador",
+      "clase": "Arquero",
       "armas": [
-       "arco",
-       "espada"
+       "arco"
       ],
       "encaja": [
        "montado"
@@ -49328,11 +51863,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "tutorial",
       "apoyo": 1,
       "prestigio": 2,
-      "clase": "Gladiador",
+      "clase": "Mirmidón",
       "armas": [
        "espada",
-       "guanteletes",
-       "hacha"
+       "lanza"
       ],
       "encaja": [
        "montado"
@@ -49344,9 +51878,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 9,
-      "clase": "Augur",
+      "clase": "Sacerdote",
       "armas": [
-       "espada",
        "guanteletes",
        "hacha",
        "magia blanca",
@@ -49362,27 +51895,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 1,
       "prestigio": 6,
-      "clase": "Jinete de ornius",
+      "clase": "Jinete de ornius acorazado",
       "armas": [
        "espada",
        "hacha",
        "lanza"
-      ],
-      "encaja": [
-       "montado"
-      ]
-     },
-     {
-      "n": "Noctula",
-      "pid": "PID_ノクチュラ",
-      "estado": "reclutable",
-      "apoyo": 1,
-      "prestigio": 4,
-      "clase": "Gladiador",
-      "armas": [
-       "espada",
-       "guanteletes",
-       "hacha"
       ],
       "encaja": [
        "montado"
@@ -49394,7 +51911,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 10,
-      "clase": "Soldado",
+      "clase": "Jinete ligero",
       "armas": [
        "espada",
        "hacha",
@@ -49410,9 +51927,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 2,
       "prestigio": 3,
-      "clase": "Augur",
+      "clase": "Sacerdote",
       "armas": [
-       "espada",
        "guanteletes",
        "hacha",
        "magia blanca",
@@ -49428,7 +51944,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 1,
       "prestigio": 9,
-      "clase": "Cazador",
+      "clase": "Pícaro",
       "armas": [
        "arco",
        "espada"
@@ -49443,10 +51959,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 10,
-      "clase": "Soldado",
+      "clase": "Ala Celeste",
       "armas": [
        "espada",
-       "hacha",
        "lanza"
       ],
       "encaja": [
@@ -49459,7 +51974,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 8,
-      "clase": "Gladiador",
+      "clase": "Forajido",
       "armas": [
        "espada",
        "guanteletes",
@@ -49475,7 +51990,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 2,
       "prestigio": 5,
-      "clase": "Gladiador",
+      "clase": "Forajido",
       "armas": [
        "espada",
        "guanteletes",
@@ -49491,11 +52006,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 9,
-      "clase": "Soldado",
+      "clase": "Cuadriguero",
       "armas": [
-       "espada",
-       "hacha",
-       "lanza"
+       "arco"
       ],
       "encaja": [
        "montado"
@@ -49507,10 +52020,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 8,
-      "clase": "Cazador",
+      "clase": "Arquero",
       "armas": [
-       "arco",
-       "espada"
+       "arco"
       ],
       "encaja": [
        "montado"
@@ -49522,7 +52034,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 1,
       "prestigio": 8,
-      "clase": "Soldado",
+      "clase": "Soldado acorazado",
       "armas": [
        "espada",
        "hacha",
@@ -49538,10 +52050,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 2,
       "prestigio": 7,
-      "clase": "Jinete de ornius",
+      "clase": "Ala Celeste",
       "armas": [
        "espada",
-       "hacha",
        "lanza"
       ],
       "encaja": [
@@ -49554,7 +52065,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 8,
-      "clase": "Cazador",
+      "clase": "Pícaro",
       "armas": [
        "arco",
        "espada"
@@ -49569,7 +52080,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 2,
       "prestigio": 6,
-      "clase": "Cazador",
+      "clase": "Pícaro",
       "armas": [
        "arco",
        "espada"
@@ -49862,9 +52373,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 10,
-      "clase": "Augur",
+      "clase": "Sacerdote",
       "armas": [
-       "espada",
        "guanteletes",
        "hacha",
        "magia blanca",
@@ -49880,10 +52390,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 7,
-      "clase": "Cazador",
+      "clase": "Arquero",
       "armas": [
-       "arco",
-       "espada"
+       "arco"
       ],
       "encaja": [
        "montado"
@@ -49895,9 +52404,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 6,
-      "clase": "Augur",
+      "clase": "Sacerdote",
       "armas": [
-       "espada",
        "guanteletes",
        "hacha",
        "magia blanca",
@@ -49913,7 +52421,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 9,
-      "clase": "Soldado",
+      "clase": "Soldado acorazado",
       "armas": [
        "espada",
        "hacha",
@@ -49929,7 +52437,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 8,
-      "clase": "Gladiador",
+      "clase": "Forajido",
       "armas": [
        "espada",
        "guanteletes",
@@ -49945,11 +52453,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Augur",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
        "guanteletes",
        "hacha",
+       "lanza",
        "magia blanca",
        "magia negra"
       ],
@@ -49963,11 +52473,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Soldado",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
+       "guanteletes",
        "hacha",
-       "lanza"
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "montado"
@@ -50010,7 +52524,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 8,
-      "clase": "Soldado",
+      "clase": "Soldado acorazado",
       "armas": [
        "espada",
        "hacha",
@@ -50026,29 +52540,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Augur",
+      "clase": "Mirmidón",
       "armas": [
        "espada",
-       "guanteletes",
-       "hacha",
-       "magia blanca",
-       "magia negra"
-      ],
-      "encaja": [
-       "montado"
-      ]
-     },
-     {
-      "n": "Mu",
-      "pid": "PID_ムウ",
-      "estado": "reclutable",
-      "apoyo": 3,
-      "prestigio": 9,
-      "clase": "Gladiador",
-      "armas": [
-       "espada",
-       "guanteletes",
-       "hacha"
+       "lanza"
       ],
       "encaja": [
        "montado"
@@ -50060,9 +52555,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 9,
-      "clase": "Augur",
+      "clase": "Sacerdote",
       "armas": [
-       "espada",
        "guanteletes",
        "hacha",
        "magia blanca",
@@ -50078,11 +52572,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 9,
-      "clase": "Gladiador",
+      "clase": "Mirmidón",
       "armas": [
        "espada",
-       "guanteletes",
-       "hacha"
+       "lanza"
       ],
       "encaja": [
        "montado"
@@ -50094,7 +52587,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 9,
-      "clase": "Soldado",
+      "clase": "Soldado acorazado",
       "armas": [
        "espada",
        "hacha",
@@ -50110,11 +52603,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 6,
-      "clase": "Augur",
+      "clase": "Chamán",
       "armas": [
        "espada",
        "guanteletes",
-       "hacha",
        "magia blanca",
        "magia negra"
       ],
@@ -50128,7 +52620,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 9,
-      "clase": "Cazador",
+      "clase": "Pícaro",
       "armas": [
        "arco",
        "espada"
@@ -50143,7 +52635,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 7,
-      "clase": "Gladiador",
+      "clase": "Forajido",
       "armas": [
        "espada",
        "guanteletes",
@@ -50159,11 +52651,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 7,
-      "clase": "Gladiador",
+      "clase": "Mirmidón",
       "armas": [
        "espada",
-       "guanteletes",
-       "hacha"
+       "lanza"
       ],
       "encaja": [
        "montado"
@@ -50175,9 +52666,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 9,
-      "clase": "Augur",
+      "clase": "Sacerdote",
       "armas": [
-       "espada",
        "guanteletes",
        "hacha",
        "magia blanca",
@@ -50193,7 +52683,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 2,
       "prestigio": 8,
-      "clase": "Cazador",
+      "clase": "Pícaro",
       "armas": [
        "arco",
        "espada"
@@ -50208,11 +52698,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 5,
-      "clase": "Gladiador",
+      "clase": "Ala Celeste",
       "armas": [
        "espada",
-       "guanteletes",
-       "hacha"
+       "lanza"
       ],
       "encaja": [
        "montado"
@@ -50224,7 +52713,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 6,
-      "clase": "Soldado",
+      "clase": "Jinete ligero",
       "armas": [
        "espada",
        "hacha",
@@ -50240,7 +52729,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 6,
-      "clase": "Soldado",
+      "clase": "Jinete ligero",
       "armas": [
        "espada",
        "hacha",
@@ -50256,11 +52745,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 2,
       "prestigio": 6,
-      "clase": "Gladiador",
+      "clase": "Mirmidón",
       "armas": [
        "espada",
-       "guanteletes",
-       "hacha"
+       "lanza"
       ],
       "encaja": [
        "montado"
@@ -50272,7 +52760,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 2,
       "prestigio": 5,
-      "clase": "Gladiador",
+      "clase": "Forajido",
       "armas": [
        "espada",
        "guanteletes",
@@ -50288,10 +52776,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 7,
-      "clase": "Cazador",
+      "clase": "Arquero",
       "armas": [
-       "arco",
-       "espada"
+       "arco"
       ],
       "encaja": [
        "montado"
@@ -50303,11 +52790,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 8,
-      "clase": "Gladiador",
+      "clase": "Mirmidón",
       "armas": [
        "espada",
-       "guanteletes",
-       "hacha"
+       "lanza"
       ],
       "encaja": [
        "montado"
@@ -50319,9 +52805,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "tutorial",
       "apoyo": 1,
       "prestigio": 2,
-      "clase": "Augur",
+      "clase": "Sacerdote",
       "armas": [
-       "espada",
        "guanteletes",
        "hacha",
        "magia blanca",
@@ -50337,27 +52822,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 5,
-      "clase": "Jinete de ornius",
+      "clase": "Jinete de ornius acorazado",
       "armas": [
        "espada",
        "hacha",
        "lanza"
-      ],
-      "encaja": [
-       "montado"
-      ]
-     },
-     {
-      "n": "Noctula",
-      "pid": "PID_ノクチュラ",
-      "estado": "reclutable",
-      "apoyo": 1,
-      "prestigio": 3,
-      "clase": "Gladiador",
-      "armas": [
-       "espada",
-       "guanteletes",
-       "hacha"
       ],
       "encaja": [
        "montado"
@@ -50369,7 +52838,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 10,
-      "clase": "Soldado",
+      "clase": "Jinete ligero",
       "armas": [
        "espada",
        "hacha",
@@ -50385,9 +52854,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 9,
-      "clase": "Augur",
+      "clase": "Sacerdote",
       "armas": [
-       "espada",
        "guanteletes",
        "hacha",
        "magia blanca",
@@ -50403,7 +52871,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 2,
       "prestigio": 7,
-      "clase": "Cazador",
+      "clase": "Pícaro",
       "armas": [
        "arco",
        "espada"
@@ -50418,10 +52886,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 7,
-      "clase": "Soldado",
+      "clase": "Ala Celeste",
       "armas": [
        "espada",
-       "hacha",
        "lanza"
       ],
       "encaja": [
@@ -50434,7 +52901,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 1,
       "prestigio": 4,
-      "clase": "Gladiador",
+      "clase": "Forajido",
       "armas": [
        "espada",
        "guanteletes",
@@ -50450,7 +52917,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 8,
-      "clase": "Gladiador",
+      "clase": "Forajido",
       "armas": [
        "espada",
        "guanteletes",
@@ -50466,11 +52933,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 1,
       "prestigio": 8,
-      "clase": "Soldado",
+      "clase": "Cuadriguero",
       "armas": [
-       "espada",
-       "hacha",
-       "lanza"
+       "arco"
       ],
       "encaja": [
        "montado"
@@ -50482,10 +52947,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 1,
       "prestigio": 9,
-      "clase": "Cazador",
+      "clase": "Arquero",
       "armas": [
-       "arco",
-       "espada"
+       "arco"
       ],
       "encaja": [
        "montado"
@@ -50497,7 +52961,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 8,
-      "clase": "Soldado",
+      "clase": "Soldado acorazado",
       "armas": [
        "espada",
        "hacha",
@@ -50513,10 +52977,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 1,
       "prestigio": 6,
-      "clase": "Jinete de ornius",
+      "clase": "Ala Celeste",
       "armas": [
        "espada",
-       "hacha",
        "lanza"
       ],
       "encaja": [
@@ -50529,7 +52992,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 10,
-      "clase": "Cazador",
+      "clase": "Pícaro",
       "armas": [
        "arco",
        "espada"
@@ -50544,7 +53007,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 1,
       "prestigio": 6,
-      "clase": "Cazador",
+      "clase": "Pícaro",
       "armas": [
        "arco",
        "espada"
@@ -50770,10 +53233,51 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 8,
-      "clase": "Cazador",
+      "clase": "Arquero",
+      "armas": [
+       "arco"
+      ],
+      "encaja": [
+       "bestia",
+       "volador"
+      ]
+     },
+     {
+      "n": "Fabio",
+      "pid": "PID_ファビオ",
+      "estado": "auto",
+      "apoyo": 1,
+      "prestigio": 5,
+      "clase": "Plebeyo",
       "armas": [
        "arco",
-       "espada"
+       "espada",
+       "guanteletes",
+       "hacha",
+       "lanza",
+       "magia blanca",
+       "magia negra"
+      ],
+      "encaja": [
+       "bestia",
+       "volador"
+      ]
+     },
+     {
+      "n": "Esmeralda",
+      "pid": "PID_エスメラルダ",
+      "estado": "auto",
+      "apoyo": 1,
+      "prestigio": 5,
+      "clase": "Plebeyo",
+      "armas": [
+       "arco",
+       "espada",
+       "guanteletes",
+       "hacha",
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "bestia",
@@ -50786,10 +53290,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 2,
       "prestigio": 8,
-      "clase": "Cazador",
+      "clase": "Arquero",
       "armas": [
-       "arco",
-       "espada"
+       "arco"
       ],
       "encaja": [
        "bestia",
@@ -50802,7 +53305,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 7,
-      "clase": "Cazador",
+      "clase": "Pícaro",
       "armas": [
        "arco",
        "espada"
@@ -50818,7 +53321,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 9,
-      "clase": "Cazador",
+      "clase": "Pícaro",
       "armas": [
        "arco",
        "espada"
@@ -50834,10 +53337,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 9,
-      "clase": "Cazador",
+      "clase": "Arquero",
       "armas": [
-       "arco",
-       "espada"
+       "arco"
       ],
       "encaja": [
        "bestia",
@@ -50850,10 +53352,25 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 8,
-      "clase": "Cazador",
+      "clase": "Pícaro",
       "armas": [
        "arco",
        "espada"
+      ],
+      "encaja": [
+       "bestia",
+       "volador"
+      ]
+     },
+     {
+      "n": "Benditz",
+      "pid": "PID_ベンディッツ",
+      "estado": "reclutable",
+      "apoyo": 2,
+      "prestigio": 7,
+      "clase": "Cuadriguero",
+      "armas": [
+       "arco"
       ],
       "encaja": [
        "bestia",
@@ -50866,10 +53383,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 8,
-      "clase": "Cazador",
+      "clase": "Arquero",
       "armas": [
-       "arco",
-       "espada"
+       "arco"
       ],
       "encaja": [
        "bestia",
@@ -50882,7 +53398,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 1,
       "prestigio": 4,
-      "clase": "Cazador",
+      "clase": "Pícaro",
       "armas": [
        "arco",
        "espada"
@@ -50898,7 +53414,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 1,
       "prestigio": 9,
-      "clase": "Cazador",
+      "clase": "Pícaro",
       "armas": [
        "arco",
        "espada"
@@ -51111,15 +53627,41 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
     "magia_mejor_que_fisico": true,
     "reclutas_que_encajan": [
      {
+      "n": "Tialla",
+      "pid": "PID_ティアラ",
+      "estado": "auto",
+      "apoyo": 1,
+      "prestigio": 5,
+      "clase": "Plebeyo",
+      "armas": [
+       "arco",
+       "espada",
+       "guanteletes",
+       "hacha",
+       "lanza",
+       "magia blanca",
+       "magia negra"
+      ],
+      "encaja": [
+       "bestia",
+       "volador"
+      ]
+     },
+     {
       "n": "Peter",
       "pid": "PID_ピーテル",
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Cazador",
+      "clase": "Plebeyo",
       "armas": [
        "arco",
-       "espada"
+       "espada",
+       "guanteletes",
+       "hacha",
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "bestia",
@@ -51132,10 +53674,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 2,
       "prestigio": 8,
-      "clase": "Cazador",
+      "clase": "Arquero",
       "armas": [
-       "arco",
-       "espada"
+       "arco"
       ],
       "encaja": [
        "bestia",
@@ -51148,7 +53689,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 10,
-      "clase": "Cazador",
+      "clase": "Pícaro",
       "armas": [
        "arco",
        "espada"
@@ -51164,7 +53705,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 10,
-      "clase": "Cazador",
+      "clase": "Pícaro",
       "armas": [
        "arco",
        "espada"
@@ -51180,10 +53721,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 5,
-      "clase": "Cazador",
+      "clase": "Arquero",
       "armas": [
-       "arco",
-       "espada"
+       "arco"
       ],
       "encaja": [
        "bestia",
@@ -51196,10 +53736,25 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 1,
       "prestigio": 9,
-      "clase": "Cazador",
+      "clase": "Pícaro",
       "armas": [
        "arco",
        "espada"
+      ],
+      "encaja": [
+       "bestia",
+       "volador"
+      ]
+     },
+     {
+      "n": "Benditz",
+      "pid": "PID_ベンディッツ",
+      "estado": "reclutable",
+      "apoyo": 3,
+      "prestigio": 9,
+      "clase": "Cuadriguero",
+      "armas": [
+       "arco"
       ],
       "encaja": [
        "bestia",
@@ -51212,10 +53767,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 8,
-      "clase": "Cazador",
+      "clase": "Arquero",
       "armas": [
-       "arco",
-       "espada"
+       "arco"
       ],
       "encaja": [
        "bestia",
@@ -51228,7 +53782,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 8,
-      "clase": "Cazador",
+      "clase": "Pícaro",
       "armas": [
        "arco",
        "espada"
@@ -51244,7 +53798,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 2,
       "prestigio": 6,
-      "clase": "Cazador",
+      "clase": "Pícaro",
       "armas": [
        "arco",
        "espada"
@@ -51471,10 +54025,51 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 7,
-      "clase": "Cazador",
+      "clase": "Arquero",
+      "armas": [
+       "arco"
+      ],
+      "encaja": [
+       "bestia",
+       "volador"
+      ]
+     },
+     {
+      "n": "Bonaventure",
+      "pid": "PID_ボナパルテ",
+      "estado": "auto",
+      "apoyo": 1,
+      "prestigio": 5,
+      "clase": "Plebeyo",
       "armas": [
        "arco",
-       "espada"
+       "espada",
+       "guanteletes",
+       "hacha",
+       "lanza",
+       "magia blanca",
+       "magia negra"
+      ],
+      "encaja": [
+       "bestia",
+       "volador"
+      ]
+     },
+     {
+      "n": "Tobias",
+      "pid": "PID_トビヤス",
+      "estado": "auto",
+      "apoyo": 1,
+      "prestigio": 5,
+      "clase": "Plebeyo",
+      "armas": [
+       "arco",
+       "espada",
+       "guanteletes",
+       "hacha",
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "bestia",
@@ -51503,7 +54098,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 9,
-      "clase": "Cazador",
+      "clase": "Pícaro",
       "armas": [
        "arco",
        "espada"
@@ -51519,7 +54114,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 2,
       "prestigio": 8,
-      "clase": "Cazador",
+      "clase": "Pícaro",
       "armas": [
        "arco",
        "espada"
@@ -51535,10 +54130,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 7,
-      "clase": "Cazador",
+      "clase": "Arquero",
       "armas": [
-       "arco",
-       "espada"
+       "arco"
       ],
       "encaja": [
        "bestia",
@@ -51551,10 +54145,25 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 2,
       "prestigio": 7,
-      "clase": "Cazador",
+      "clase": "Pícaro",
       "armas": [
        "arco",
        "espada"
+      ],
+      "encaja": [
+       "bestia",
+       "volador"
+      ]
+     },
+     {
+      "n": "Benditz",
+      "pid": "PID_ベンディッツ",
+      "estado": "reclutable",
+      "apoyo": 1,
+      "prestigio": 8,
+      "clase": "Cuadriguero",
+      "armas": [
+       "arco"
       ],
       "encaja": [
        "bestia",
@@ -51567,10 +54176,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 1,
       "prestigio": 9,
-      "clase": "Cazador",
+      "clase": "Arquero",
       "armas": [
-       "arco",
-       "espada"
+       "arco"
       ],
       "encaja": [
        "bestia",
@@ -51583,7 +54191,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 10,
-      "clase": "Cazador",
+      "clase": "Pícaro",
       "armas": [
        "arco",
        "espada"
@@ -51599,7 +54207,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 1,
       "prestigio": 6,
-      "clase": "Cazador",
+      "clase": "Pícaro",
       "armas": [
        "arco",
        "espada"
@@ -52049,16 +54657,20 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Chamán",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
        "guanteletes",
+       "hacha",
+       "lanza",
        "magia blanca",
        "magia negra"
       ],
       "encaja": [
        "acorazado",
        "acorazado (magia)",
+       "bestia",
        "montado"
       ]
      },
@@ -52068,14 +54680,20 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Soldado acorazado",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
+       "guanteletes",
        "hacha",
-       "lanza"
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "acorazado",
+       "acorazado (magia)",
+       "bestia",
        "montado"
       ]
      },
@@ -52085,7 +54703,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Forajido",
+      "clase": "Gladiador",
       "armas": [
        "espada",
        "guanteletes",
@@ -53059,16 +55677,20 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Sacerdote",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
+       "espada",
        "guanteletes",
        "hacha",
+       "lanza",
        "magia blanca",
        "magia negra"
       ],
       "encaja": [
        "acorazado",
        "acorazado (magia)",
+       "bestia",
        "montado"
       ]
      },
@@ -53078,11 +55700,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Arquero",
+      "clase": "Plebeyo",
       "armas": [
-       "arco"
+       "arco",
+       "espada",
+       "guanteletes",
+       "hacha",
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
+       "acorazado",
+       "acorazado (magia)",
        "bestia",
        "montado"
       ]
@@ -53093,8 +55723,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Sacerdote",
+      "clase": "Augur",
       "armas": [
+       "espada",
        "guanteletes",
        "hacha",
        "magia blanca",
@@ -54169,16 +56800,20 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Chamán",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
        "guanteletes",
+       "hacha",
+       "lanza",
        "magia blanca",
        "magia negra"
       ],
       "encaja": [
        "acorazado",
        "acorazado (magia)",
+       "bestia",
        "montado"
       ]
      },
@@ -54188,14 +56823,20 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Soldado acorazado",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
+       "guanteletes",
        "hacha",
-       "lanza"
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "acorazado",
+       "acorazado (magia)",
+       "bestia",
        "montado"
       ]
      },
@@ -54205,11 +56846,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Arquero",
+      "clase": "Cazador",
       "armas": [
-       "arco"
+       "arco",
+       "espada"
       ],
       "encaja": [
+       "acorazado",
        "bestia",
        "montado"
       ]
@@ -54220,7 +56863,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Jinete ligero",
+      "clase": "Jinete de ornius",
       "armas": [
        "espada",
        "hacha",
@@ -55349,17 +57992,21 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Chamán",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
        "guanteletes",
+       "hacha",
+       "lanza",
        "magia blanca",
        "magia negra"
       ],
       "encaja": [
        "acorazado",
        "acorazado (magia)",
-       "montado"
+       "montado",
+       "volador"
       ]
      },
      {
@@ -55368,15 +58015,21 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Soldado acorazado",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
+       "guanteletes",
        "hacha",
-       "lanza"
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "acorazado",
-       "montado"
+       "acorazado (magia)",
+       "montado",
+       "volador"
       ]
      },
      {
@@ -55385,7 +58038,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Forajido",
+      "clase": "Gladiador",
       "armas": [
        "espada",
        "guanteletes",
@@ -56650,15 +59303,21 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Soldado acorazado",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
+       "guanteletes",
        "hacha",
-       "lanza"
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "acorazado",
-       "montado"
+       "acorazado (magia)",
+       "montado",
+       "volador"
       ]
      },
      {
@@ -56667,14 +59326,44 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Mirmidón",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
-       "lanza"
+       "guanteletes",
+       "hacha",
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "acorazado",
-       "montado"
+       "acorazado (magia)",
+       "montado",
+       "volador"
+      ]
+     },
+     {
+      "n": "Mu",
+      "pid": "PID_ムウ",
+      "estado": "auto",
+      "apoyo": 1,
+      "prestigio": 5,
+      "clase": "Plebeyo",
+      "armas": [
+       "arco",
+       "espada",
+       "guanteletes",
+       "hacha",
+       "lanza",
+       "magia blanca",
+       "magia negra"
+      ],
+      "encaja": [
+       "acorazado",
+       "acorazado (magia)",
+       "montado",
+       "volador"
       ]
      },
      {
@@ -56683,8 +59372,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Sacerdote",
+      "clase": "Augur",
       "armas": [
+       "espada",
        "guanteletes",
        "hacha",
        "magia blanca",
@@ -57783,17 +60473,21 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Chamán",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
        "guanteletes",
+       "hacha",
+       "lanza",
        "magia blanca",
        "magia negra"
       ],
       "encaja": [
        "acorazado",
        "acorazado (magia)",
-       "montado"
+       "montado",
+       "volador"
       ]
      },
      {
@@ -57802,15 +60496,21 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Soldado acorazado",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
+       "guanteletes",
        "hacha",
-       "lanza"
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "acorazado",
-       "montado"
+       "acorazado (magia)",
+       "montado",
+       "volador"
       ]
      },
      {
@@ -57819,11 +60519,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Arquero",
+      "clase": "Cazador",
       "armas": [
-       "arco"
+       "arco",
+       "espada"
       ],
       "encaja": [
+       "acorazado",
        "montado",
        "volador"
       ]
@@ -57834,7 +60536,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Jinete ligero",
+      "clase": "Jinete de ornius",
       "armas": [
        "espada",
        "hacha",
@@ -58748,15 +61450,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Chamán",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
        "guanteletes",
+       "hacha",
+       "lanza",
        "magia blanca",
        "magia negra"
       ],
       "encaja": [
-       "acorazado"
+       "acorazado",
+       "volador"
       ]
      },
      {
@@ -58765,14 +61471,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Soldado acorazado",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
+       "guanteletes",
        "hacha",
-       "lanza"
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
-       "acorazado"
+       "acorazado",
+       "volador"
       ]
      },
      {
@@ -58781,7 +61492,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Forajido",
+      "clase": "Gladiador",
       "armas": [
        "espada",
        "guanteletes",
@@ -59644,15 +62355,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Sacerdote",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
+       "espada",
        "guanteletes",
        "hacha",
+       "lanza",
        "magia blanca",
        "magia negra"
       ],
       "encaja": [
-       "acorazado"
+       "acorazado",
+       "volador"
       ]
      },
      {
@@ -59661,11 +62376,18 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Arquero",
+      "clase": "Plebeyo",
       "armas": [
-       "arco"
+       "arco",
+       "espada",
+       "guanteletes",
+       "hacha",
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
+       "acorazado",
        "volador"
       ]
      },
@@ -59675,8 +62397,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Sacerdote",
+      "clase": "Augur",
       "armas": [
+       "espada",
        "guanteletes",
        "hacha",
        "magia blanca",
@@ -60677,14 +63400,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Soldado acorazado",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
+       "guanteletes",
        "hacha",
-       "lanza"
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
-       "acorazado"
+       "acorazado",
+       "volador"
       ]
      },
      {
@@ -60693,13 +63421,40 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Mirmidón",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
-       "lanza"
+       "guanteletes",
+       "hacha",
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
-       "acorazado"
+       "acorazado",
+       "volador"
+      ]
+     },
+     {
+      "n": "Mu",
+      "pid": "PID_ムウ",
+      "estado": "auto",
+      "apoyo": 1,
+      "prestigio": 5,
+      "clase": "Plebeyo",
+      "armas": [
+       "arco",
+       "espada",
+       "guanteletes",
+       "hacha",
+       "lanza",
+       "magia blanca",
+       "magia negra"
+      ],
+      "encaja": [
+       "acorazado",
+       "volador"
       ]
      },
      {
@@ -60708,8 +63463,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Sacerdote",
+      "clase": "Augur",
       "armas": [
+       "espada",
        "guanteletes",
        "hacha",
        "magia blanca",
@@ -61555,15 +64311,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Chamán",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
        "guanteletes",
+       "hacha",
+       "lanza",
        "magia blanca",
        "magia negra"
       ],
       "encaja": [
-       "acorazado"
+       "acorazado",
+       "volador"
       ]
      },
      {
@@ -61572,14 +64332,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Soldado acorazado",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
+       "guanteletes",
        "hacha",
-       "lanza"
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
-       "acorazado"
+       "acorazado",
+       "volador"
       ]
      },
      {
@@ -61588,11 +64353,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Arquero",
+      "clase": "Cazador",
       "armas": [
-       "arco"
+       "arco",
+       "espada"
       ],
       "encaja": [
+       "acorazado",
        "volador"
       ]
      },
@@ -61602,7 +64369,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Jinete ligero",
+      "clase": "Jinete de ornius",
       "armas": [
        "espada",
        "hacha",
@@ -62252,6 +65019,46 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       ]
      },
      {
+      "n": "Fabio",
+      "pid": "PID_ファビオ",
+      "estado": "auto",
+      "apoyo": 1,
+      "prestigio": 5,
+      "clase": "Plebeyo",
+      "armas": [
+       "arco",
+       "espada",
+       "guanteletes",
+       "hacha",
+       "lanza",
+       "magia blanca",
+       "magia negra"
+      ],
+      "encaja": [
+       "bestia"
+      ]
+     },
+     {
+      "n": "Esmeralda",
+      "pid": "PID_エスメラルダ",
+      "estado": "auto",
+      "apoyo": 1,
+      "prestigio": 5,
+      "clase": "Plebeyo",
+      "armas": [
+       "arco",
+       "espada",
+       "guanteletes",
+       "hacha",
+       "lanza",
+       "magia blanca",
+       "magia negra"
+      ],
+      "encaja": [
+       "bestia"
+      ]
+     },
+     {
       "n": "Lilian",
       "pid": "PID_リリアン",
       "estado": "reclutable",
@@ -62527,6 +65334,66 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "clase": "Arquero",
       "armas": [
        "arco"
+      ],
+      "encaja": [
+       "bestia"
+      ]
+     },
+     {
+      "n": "Buccar",
+      "pid": "PID_バッカニア",
+      "estado": "auto",
+      "apoyo": 1,
+      "prestigio": 5,
+      "clase": "Plebeyo",
+      "armas": [
+       "arco",
+       "espada",
+       "guanteletes",
+       "hacha",
+       "lanza",
+       "magia blanca",
+       "magia negra"
+      ],
+      "encaja": [
+       "bestia"
+      ]
+     },
+     {
+      "n": "Sirocco",
+      "pid": "PID_シロッコ",
+      "estado": "auto",
+      "apoyo": 1,
+      "prestigio": 5,
+      "clase": "Plebeyo",
+      "armas": [
+       "arco",
+       "espada",
+       "guanteletes",
+       "hacha",
+       "lanza",
+       "magia blanca",
+       "magia negra"
+      ],
+      "encaja": [
+       "bestia"
+      ]
+     },
+     {
+      "n": "Mu",
+      "pid": "PID_ムウ",
+      "estado": "auto",
+      "apoyo": 1,
+      "prestigio": 5,
+      "clase": "Plebeyo",
+      "armas": [
+       "arco",
+       "espada",
+       "guanteletes",
+       "hacha",
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "bestia"
@@ -63215,15 +66082,21 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Soldado acorazado",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
+       "guanteletes",
        "hacha",
-       "lanza"
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "acorazado",
-       "montado"
+       "acorazado (magia)",
+       "montado",
+       "volador"
       ]
      },
      {
@@ -63232,14 +66105,44 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Mirmidón",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
-       "lanza"
+       "guanteletes",
+       "hacha",
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "acorazado",
-       "montado"
+       "acorazado (magia)",
+       "montado",
+       "volador"
+      ]
+     },
+     {
+      "n": "Mu",
+      "pid": "PID_ムウ",
+      "estado": "auto",
+      "apoyo": 1,
+      "prestigio": 5,
+      "clase": "Plebeyo",
+      "armas": [
+       "arco",
+       "espada",
+       "guanteletes",
+       "hacha",
+       "lanza",
+       "magia blanca",
+       "magia negra"
+      ],
+      "encaja": [
+       "acorazado",
+       "acorazado (magia)",
+       "montado",
+       "volador"
       ]
      },
      {
@@ -63248,8 +66151,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Sacerdote",
+      "clase": "Augur",
       "armas": [
+       "espada",
        "guanteletes",
        "hacha",
        "magia blanca",
@@ -64281,17 +67185,21 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Chamán",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
        "guanteletes",
+       "hacha",
+       "lanza",
        "magia blanca",
        "magia negra"
       ],
       "encaja": [
        "acorazado",
        "acorazado (magia)",
-       "montado"
+       "montado",
+       "volador"
       ]
      },
      {
@@ -64300,15 +67208,21 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Soldado acorazado",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
+       "guanteletes",
        "hacha",
-       "lanza"
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "acorazado",
-       "montado"
+       "acorazado (magia)",
+       "montado",
+       "volador"
       ]
      },
      {
@@ -64317,11 +67231,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Arquero",
+      "clase": "Cazador",
       "armas": [
-       "arco"
+       "arco",
+       "espada"
       ],
       "encaja": [
+       "acorazado",
        "montado",
        "volador"
       ]
@@ -64332,7 +67248,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Jinete ligero",
+      "clase": "Jinete de ornius",
       "armas": [
        "espada",
        "hacha",
@@ -65121,17 +68037,20 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Augur",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
        "guanteletes",
        "hacha",
+       "lanza",
        "magia blanca",
        "magia negra"
       ],
       "encaja": [
        "acorazado",
-       "acorazado (magia)"
+       "acorazado (magia)",
+       "volador"
       ]
      },
      {
@@ -65140,13 +68059,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Cazador",
+      "clase": "Plebeyo",
       "armas": [
        "arco",
-       "espada"
+       "espada",
+       "guanteletes",
+       "hacha",
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "acorazado",
+       "acorazado (magia)",
        "volador"
       ]
      },
@@ -66009,11 +68934,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Augur",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
        "guanteletes",
        "hacha",
+       "lanza",
        "magia blanca",
        "magia negra"
       ],
@@ -66027,10 +68954,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Cazador",
+      "clase": "Plebeyo",
       "armas": [
        "arco",
-       "espada"
+       "espada",
+       "guanteletes",
+       "hacha",
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "montado"
@@ -67345,11 +70277,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 9,
-      "clase": "Augur",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
        "guanteletes",
        "hacha",
+       "lanza",
        "magia blanca",
        "magia negra"
       ],
@@ -67363,10 +70297,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 8,
-      "clase": "Cazador",
+      "clase": "Plebeyo",
       "armas": [
        "arco",
-       "espada"
+       "espada",
+       "guanteletes",
+       "hacha",
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "montado"
@@ -67378,11 +70317,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 5,
-      "clase": "Augur",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
        "guanteletes",
        "hacha",
+       "lanza",
        "magia blanca",
        "magia negra"
       ],
@@ -67396,11 +70337,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Augur",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
        "guanteletes",
        "hacha",
+       "lanza",
        "magia blanca",
        "magia negra"
       ],
@@ -67414,11 +70357,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "auto",
       "apoyo": 1,
       "prestigio": 5,
-      "clase": "Soldado",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
+       "guanteletes",
        "hacha",
-       "lanza"
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "montado"
@@ -67446,10 +70393,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 2,
       "prestigio": 8,
-      "clase": "Cazador",
+      "clase": "Plebeyo",
       "armas": [
        "arco",
-       "espada"
+       "espada",
+       "guanteletes",
+       "hacha",
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "montado"
@@ -67461,11 +70413,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 6,
-      "clase": "Jinete de ornius",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
+       "guanteletes",
        "hacha",
-       "lanza"
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "montado"
@@ -67477,11 +70433,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 8,
-      "clase": "Soldado",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
+       "guanteletes",
        "hacha",
-       "lanza"
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "montado"
@@ -67493,11 +70453,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 9,
-      "clase": "Augur",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
        "guanteletes",
        "hacha",
+       "lanza",
        "magia blanca",
        "magia negra"
       ],
@@ -67511,11 +70473,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 7,
-      "clase": "Gladiador",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
        "guanteletes",
-       "hacha"
+       "hacha",
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "montado"
@@ -67527,11 +70493,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 6,
-      "clase": "Augur",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
        "guanteletes",
        "hacha",
+       "lanza",
        "magia blanca",
        "magia negra"
       ],
@@ -67545,11 +70513,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 10,
-      "clase": "Soldado",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
+       "guanteletes",
        "hacha",
-       "lanza"
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "montado"
@@ -67561,11 +70533,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 6,
-      "clase": "Gladiador",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
        "guanteletes",
-       "hacha"
+       "hacha",
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "montado"
@@ -67577,11 +70553,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 6,
-      "clase": "Soldado",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
+       "guanteletes",
        "hacha",
-       "lanza"
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "montado"
@@ -67593,11 +70573,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 2,
       "prestigio": 8,
-      "clase": "Augur",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
        "guanteletes",
        "hacha",
+       "lanza",
        "magia blanca",
        "magia negra"
       ],
@@ -67611,10 +70593,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 7,
-      "clase": "Cazador",
+      "clase": "Plebeyo",
       "armas": [
        "arco",
-       "espada"
+       "espada",
+       "guanteletes",
+       "hacha",
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "montado"
@@ -67626,11 +70613,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 7,
-      "clase": "Gladiador",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
        "guanteletes",
-       "hacha"
+       "hacha",
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "montado"
@@ -67642,11 +70633,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 9,
-      "clase": "Gladiador",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
        "guanteletes",
-       "hacha"
+       "hacha",
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "montado"
@@ -67658,11 +70653,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 7,
-      "clase": "Augur",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
        "guanteletes",
        "hacha",
+       "lanza",
        "magia blanca",
        "magia negra"
       ],
@@ -67676,10 +70673,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 9,
-      "clase": "Cazador",
+      "clase": "Plebeyo",
       "armas": [
        "arco",
-       "espada"
+       "espada",
+       "guanteletes",
+       "hacha",
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "montado"
@@ -67691,11 +70693,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 9,
-      "clase": "Gladiador",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
        "guanteletes",
-       "hacha"
+       "hacha",
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "montado"
@@ -67707,11 +70713,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 8,
-      "clase": "Soldado",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
+       "guanteletes",
        "hacha",
-       "lanza"
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "montado"
@@ -67723,11 +70733,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 10,
-      "clase": "Augur",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
        "guanteletes",
        "hacha",
+       "lanza",
        "magia blanca",
        "magia negra"
       ],
@@ -67741,11 +70753,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 10,
-      "clase": "Gladiador",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
        "guanteletes",
-       "hacha"
+       "hacha",
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "montado"
@@ -67757,11 +70773,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 10,
-      "clase": "Gladiador",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
        "guanteletes",
-       "hacha"
+       "hacha",
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "montado"
@@ -67773,10 +70793,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 9,
-      "clase": "Cazador",
+      "clase": "Plebeyo",
       "armas": [
        "arco",
-       "espada"
+       "espada",
+       "guanteletes",
+       "hacha",
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "montado"
@@ -67788,11 +70813,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 8,
-      "clase": "Gladiador",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
        "guanteletes",
-       "hacha"
+       "hacha",
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "montado"
@@ -67804,11 +70833,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 9,
-      "clase": "Augur",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
        "guanteletes",
        "hacha",
+       "lanza",
        "magia blanca",
        "magia negra"
       ],
@@ -67822,11 +70853,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 2,
       "prestigio": 5,
-      "clase": "Jinete de ornius",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
+       "guanteletes",
        "hacha",
-       "lanza"
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "montado"
@@ -67838,11 +70873,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 1,
       "prestigio": 6,
-      "clase": "Gladiador",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
        "guanteletes",
-       "hacha"
+       "hacha",
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "montado"
@@ -67854,11 +70893,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 2,
       "prestigio": 3,
-      "clase": "Soldado",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
+       "guanteletes",
        "hacha",
-       "lanza"
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "montado"
@@ -67870,11 +70913,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "tutorial",
       "apoyo": 1,
       "prestigio": 2,
-      "clase": "Augur",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
        "guanteletes",
        "hacha",
+       "lanza",
        "magia blanca",
        "magia negra"
       ],
@@ -67888,10 +70933,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 8,
-      "clase": "Cazador",
+      "clase": "Plebeyo",
       "armas": [
        "arco",
-       "espada"
+       "espada",
+       "guanteletes",
+       "hacha",
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "montado"
@@ -67903,11 +70953,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 1,
       "prestigio": 8,
-      "clase": "Soldado",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
+       "guanteletes",
        "hacha",
-       "lanza"
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "montado"
@@ -67919,11 +70973,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 7,
-      "clase": "Gladiador",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
        "guanteletes",
-       "hacha"
+       "hacha",
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "montado"
@@ -67935,11 +70993,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 8,
-      "clase": "Gladiador",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
        "guanteletes",
-       "hacha"
+       "hacha",
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "montado"
@@ -67951,11 +71013,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 2,
       "prestigio": 7,
-      "clase": "Soldado",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
+       "guanteletes",
        "hacha",
-       "lanza"
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "montado"
@@ -67967,10 +71033,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 8,
-      "clase": "Cazador",
+      "clase": "Plebeyo",
       "armas": [
        "arco",
-       "espada"
+       "espada",
+       "guanteletes",
+       "hacha",
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "montado"
@@ -67982,11 +71053,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 9,
-      "clase": "Soldado",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
+       "guanteletes",
        "hacha",
-       "lanza"
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "montado"
@@ -67998,11 +71073,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 8,
-      "clase": "Jinete de ornius",
+      "clase": "Plebeyo",
       "armas": [
+       "arco",
        "espada",
+       "guanteletes",
        "hacha",
-       "lanza"
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "montado"
@@ -68014,10 +71093,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 1,
       "prestigio": 4,
-      "clase": "Cazador",
+      "clase": "Plebeyo",
       "armas": [
        "arco",
-       "espada"
+       "espada",
+       "guanteletes",
+       "hacha",
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "montado"
@@ -68029,10 +71113,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 1,
       "prestigio": 9,
-      "clase": "Cazador",
+      "clase": "Plebeyo",
       "armas": [
        "arco",
-       "espada"
+       "espada",
+       "guanteletes",
+       "hacha",
+       "lanza",
+       "magia blanca",
+       "magia negra"
       ],
       "encaja": [
        "montado"
@@ -68288,7 +71377,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
  "huecos": [
   "Turno de entrada de los refuerzos (scripts sin decodificar).",
   "Prestigio del jugador en cada capítulo: los reclutas se listan con su prestigio exigido, no filtrados.",
-  "Clase de los reclutas = autonivel al nivel mínimo del capítulo; si lo reclutas más tarde llega con otra.",
+  "Clase de los reclutas = autonivel al nivel de llegada: 勧誘 − 1; sin 勧誘, el nivel base del ejército − 1, aquí el mínimo del capítulo − 1 (el ejército puede subirlo hasta el máximo − 1). Si lo reclutas más tarde llega con otra.",
   "Parte 3 sin incluir; misiones con batalla aleatoria (encuentros EC_/EU_) sin composición fija.",
   "Def−Res usa la base de la clase (Job), no los atributos reales del enemigo."
  ]

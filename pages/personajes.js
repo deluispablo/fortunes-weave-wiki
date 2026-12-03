@@ -210,8 +210,8 @@ function recruitDeal(pid, route) {
     const quests = recruitQuests(c).filter(q => questOnRoute(q, route)).map(q => li(L('mision', q.id), [esc(dx(q.goal || '')), list((q.deliver || []).map(nl)), list((q.where || []).map(nl))].filter(Boolean).join(' · ')));
     // auto-levelling while not recruited: only units that are recruited (lords, story joiners and Eshmel never wait); explained once in the guide
     const late = Object.values(c.routes || {}).some(x => x.recruit_key) && factOnly(dx(p.combat?.join_level));
-    return c.routes && Object.keys(c.routes).length ? `<details><summary>${t('Otras rutas')}</summary>${ul(rows)}</details>` + (quests.length ? `<h4>${t('Misión de reclutamiento (ruta de {r})', { r: esc(ROUTE_NAME[route]) })}</h4>${ul(quests)}` : '') +
-      (late ? `<p class="mut">${esc(sentence(late))} <a href="#/guia/experiencia-y-niveles">${t('Experiencia y niveles')}</a>.</p>` : '') : '';
+    return (c.routes && Object.keys(c.routes).length ? `<details><summary>${t('Otras rutas')}</summary>${ul(rows)}</details>` + (quests.length ? `<h4>${t('Misión de reclutamiento (ruta de {r})', { r: esc(ROUTE_NAME[route]) })}</h4>${ul(quests)}` : '') +
+      (late ? `<p class="mut">${esc(sentence(late))} <a href="#/guia/experiencia-y-niveles">${t('Experiencia y niveles')}</a>.</p>` : '') : '');
   }
 
   function build(c, p) {
@@ -290,7 +290,7 @@ function recruitDeal(pid, route) {
       return `<tr><td>${i ? '' : t('Nv {n}', { n: tc.nivel })}</td><td>${L('habilidad', x.sid, x.es)}</td><td>${x.hp_consumo ?? ''}</td><td>${x.usos ?? '—'}</td>` +
         `<td>${prev?.rafaga === x.sid ? t('En ráfaga') : i ? t('Grado {n}', { n: i + 1 }) + (prev?.umbral ? ` ${t('(medidor {u})', { u: prev.umbral })}` : '') : ''}</td></tr>`; })).join('');
     return `<details><summary>${t('Ignición: {x}', { x: esc(dx(s.tipo_es)) })}</summary><p>${esc(dx(I.tipos[s.tipo]?.ayuda || ''))}</p>` +
-      `<div class="tw"><table><tr><th>${t('Nivel')}</th><th>${t('Técnica')}</th><th>${t('Ignic.')}</th><th>${t('Usos')}</th><th>${t('Versión')}</th></tr>${rows}</table></div>` +
+      `<div class="tw"><table><tr><th>${t('Nivel')}</th><th>${t('Técnica')}</th><th>${t('PV (% máx.)')}</th><th>${t('Usos')}</th><th>${t('Versión')}</th></tr>${rows}</table></div>` +
       `<p class="mut">${t('Ráfaga, medidor y tesoros malditos:')} <a href="#/mecanicas?ir=ignicion">${t('Tablas de combate')}</a> · <a href="#/guia/ignicion">${t('Guía: Ignición')}</a>.</p></details>`;
   }
   /** pairs of `pid` with a conversation that closes at the end of Part `n` (apoyos_ventana) */
@@ -365,7 +365,7 @@ function recruitDeal(pid, route) {
     const mine = plan && plan.builds.find(b => b.pid === c.id);
     // three tabs: what matters in your run first (route, requirement, team build, gifts, Percha; the profile folded), the reference build, supports (endings folded: spoilers)
     const rel = related(c, p), res = summary(c, p) + (rel ? `<h4>${t('Misiones y desvíos')}${route ? ` (${t('ruta de {r}', { r: esc(ROUTE_NAME[route]) })})` : ''}</h4>${rel}` : ''), fin = endings(c);
-    const partida = (route ? recruitment(c, p, route) : '') +
+    const partida = (p.recruit?.part3 ? `<p>${esc(dx(p.recruit.part3))}</p>` : '') + (route ? recruitment(c, p, route) : '') +  // Part 3 joins (Hub_000_Part3 Enter_A1_Part3)
       (mine ? `<h4>${t('Build en tu equipo')}</h4>${teamBuildHtml(mine, plan.mounts[c.id], route, ctxGet().key, true)}` : '') +
       dagsion(c, route) + gifts(c, p) + perch(p) + (window.frasesBlock ? frasesBlock(c.id) : '') + (res ? `<details><summary>${t('Resumen y misiones')}</summary>${res}</details>` : '');
     return ficha(head, [

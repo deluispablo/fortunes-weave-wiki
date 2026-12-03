@@ -26,8 +26,8 @@ const CALC = (() => {
   const EFF_T = { 騎兵: 'jinete', 飛行: 'volador', 重装: 'acorazado', 獣: 'bestia', 冥魔: 'nomuerto', 竜: 'dragon' };
   /** effectiveness of weapon w against unit types: 2 (eficaz), 3 (muy eficaz) or 1; only the highest counts */
   const eff = (w, types) => Math.max(1, ...sk(w).map(s => s.match(/^SID_(.+?)(有効|特効)$/)).filter(m => m && types.includes(EFF_T[m[1]])).map(m => (m[2] === '特効' ? 3 : 2)));
-  /** a dismounted class (JID_…下馬) has no entry of its own: its mounted class (base stats, growth), with the dismount flat modifiers
-      (shortcut: the mounted class's growth, the data keeps no growth row for the dismounted class) */
+  /** a dismounted class (JID_…下馬) has no entry of its own: its mounted class (base stats, growth), with the dismount flat modifiers.
+      Job.bin's 22 下馬 rows carry the same class growth and growth modifiers as their mounted class, so the growth is exact */
   const cls = jid => CLASSES[jid] || CLASSES[String(jid || '').replace(/下馬$/, '')];
   const flat = jid => CLASSES[jid]?.flat_modifiers || cls(jid)?.dismounted?.flat_modifiers || {};
   /** weight of the shields and accessories in an item list (it adds to the weapon's weight) */

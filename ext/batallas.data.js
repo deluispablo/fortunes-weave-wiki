@@ -13,7 +13,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    "En Normal y Difícil cada enemigo suma un ajuste propio a sus stats base.",
    "Person: las tres columnas son idénticas en las 83 filas, así que las habilidades y barreras extra no cambian con la dificultad.",
    "Rango de nivel = BattleField (mín.–máx. por ruta, parte y capítulo); probablemente los límites del nivel base dinámico.",
-   "Refuerzos: grupos con nombre de refuerzo o punto de aparición; el turno en que entran está en los scripts (sin decodificar).",
+   "Refuerzos: grupos con nombre de refuerzo o punto de aparición. Cuándo entran (ar) sale del guion del mapa: turno de los EventEntryPhase/Turn, zona de EventEntryArea (o la variable que marca y comprueba una función de cada turno; máx. = tope de su contador), caída de una unidad (EventEntryDie*); el resto, «evento del guion». En el mapa final, portales (DistributeSummonedEnemy).",
    "Condiciones de victoria: algunas vienen indicadas por el mapa; si no, se deducen de los enemigos marcados como objetivo."
   ]
  },
@@ -94,6 +94,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
   "IID_カーラの聖弓": "Arco de Kalla",
   "SID_大地の天冠": "Halo terrenal",
   "SID_SC00_05_冷狂の歌": "Canto de frescor",
+  "PID_トロイア": "Troy",
   "PID_カイ": "Cai",
   "PID_ピーテル": "Peter",
   "PID_ティアラ": "Tialla",
@@ -1020,7 +1021,6 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
   "PID_SC30_08_強亡者_バーディンガー": "Soldado del inframundo",
   "PID_SC30_08_強亡者_カラドリオス": "Soldado del inframundo",
   "PID_SC30_08_強亡者_ドラグーン": "Soldado del inframundo",
-  "PID_トロイア": "Troy",
   "JID_バトルモンク": "Monje soldado",
   "PID_ベルトラン": "Bertrand",
   "PID_SC00_06_ダグザ竜": "Dagda",
@@ -2611,7 +2611,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
   },
   {
    "id": "TID_転移片元２",
-   "es": "",
+   "es": "Teletransporte de ida: entrada 2",
    "c": "#c96fdb",
    "mv": [
     0,
@@ -2622,7 +2622,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
   },
   {
    "id": "TID_転移片元１",
-   "es": "",
+   "es": "Teletransporte de ida: entrada 1",
    "c": "#efcf75",
    "mv": [
     0,
@@ -2655,7 +2655,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
   },
   {
    "id": "TID_転移片先２",
-   "es": "",
+   "es": "Teletransporte de ida: salida 2",
    "c": "#c96fdb",
    "mv": [
     0,
@@ -2666,7 +2666,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
   },
   {
    "id": "TID_転移片先１",
-   "es": "",
+   "es": "Teletransporte de ida: salida 1",
    "c": "#efcf75",
    "mv": [
     0,
@@ -2724,7 +2724,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
   },
   {
    "id": "TID_転移双先１",
-   "es": "",
+   "es": "Teletransporte de ida y vuelta: salida 1",
    "c": "#e1e164",
    "mv": [
     0,
@@ -2735,7 +2735,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
   },
   {
    "id": "TID_転移双先２",
-   "es": "",
+   "es": "Teletransporte de ida y vuelta: salida 2",
    "c": "#ff99ff",
    "mv": [
     0,
@@ -2768,7 +2768,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
   },
   {
    "id": "TID_転移双元１",
-   "es": "",
+   "es": "Teletransporte de ida y vuelta: entrada 1",
    "c": "#e1e164",
    "mv": [
     0,
@@ -2779,7 +2779,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
   },
   {
    "id": "TID_転移双元２",
-   "es": "",
+   "es": "Teletransporte de ida y vuelta: entrada 2",
    "c": "#ff99ff",
    "mv": [
     0,
@@ -3375,7 +3375,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
   },
   {
    "id": "TID_汎用ZOC２",
-   "es": "ZOC",
+   "es": "Zona de control 2",
    "c": "#ff99ff",
    "mv": [
     0,
@@ -3386,7 +3386,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
   },
   {
    "id": "TID_汎用ZOC１",
-   "es": "ZOC",
+   "es": "Zona de control 1",
    "c": "#e1e164",
    "mv": [
     0,
@@ -3461,6 +3461,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "sp": [
     "帝都ダグシオン"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Eshmel."
    ],
    "lv": [
     40,
@@ -3543,6 +3547,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        29,
@@ -3585,6 +3594,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       3,
+       -1
+      ]
+     ],
      "xy": [
       [
        30,
@@ -3650,6 +3666,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "sp": [
     "帝都ダグシオン"
+   ],
+   "win": [
+    "Derrota a todos los enemigos"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Eshmel."
    ],
    "lv": [
     40,
@@ -3780,6 +3803,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    "sp": [
     "帝都ダグシオン"
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Eshmel."
+   ],
    "lv": [
     40,
     40
@@ -3837,6 +3864,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "20",
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        16,
@@ -3926,6 +3958,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "sp": [
     "帝都ダグシオン"
+   ],
+   "win": [
+    "Derrota a todos los enemigos"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Eshmel."
    ],
    "lv": [
     40,
@@ -4055,6 +4094,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "sp": [
     "コンロンの里"
+   ],
+   "win": [
+    "Derrota a todos los enemigos"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Eshmel o Hong Hua."
    ],
    "lv": [
     40,
@@ -4540,6 +4586,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        11,
@@ -4582,6 +4633,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        10,
@@ -4628,6 +4684,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        11,
@@ -4770,6 +4831,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "win": [
     "Derrota a Lind"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Eshmel, Hong Hua o Troy."
    ],
    "lv": [
     40,
@@ -5273,6 +5338,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "win": [
     "Hazte con la joya roja."
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Cai."
    ],
    "lv": [
     1,
@@ -5855,6 +5924,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "win": [
     "Derrota a Goliath"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Cai."
    ],
    "adv": "Te enfrentarás a un grupo de unidades especializadas en la lucha cuerpo a cuerpo, principalmente. Atácalas con magia y proyectiles desde lejos para asegurarte la victoria.",
    "rec": {
@@ -6561,6 +6634,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "win": [
     "Derrota a Zarcone"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Cai, Theodora o Orchel."
    ],
    "adv": "Lucharás contra un grupo variado, pero la estrategia de ataques lejanos debería bastar para dar buena cuenta de tus rivales. Y, si portas armas de bronce, mejor que mejor.",
    "rec": {
@@ -7323,6 +7400,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    "win": [
     "Derrota a Benditz"
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Cai, Dietrich o Anatolia."
+   ],
    "adv": "Auguro que te medirás a Cuadrigueros y soldados acorazados. Los primeros emplean arcos; atácalos cuerpo a cuerpo. Contra las unidades acorazadas, lo más eficaz es la magia.",
    "rec": {
     "cl": [
@@ -7991,6 +8072,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    "win": [
     "Derrota a Nuzzuo"
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Cai."
+   ],
    "adv": "La escasa visibilidad te obligará a moverte con cuidado si no quieres que el enemigo te coja desprevenido. Usa armas de alta calidad y recurre a la magia para equilibrar la balanza.",
    "rec": {
     "cl": [],
@@ -8415,6 +8500,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.+3",
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       2,
+       2
+      ]
+     ],
      "xy": [
       [
        19,
@@ -8437,6 +8529,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.+3",
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       3,
+       3
+      ]
+     ],
      "xy": [
       [
        4,
@@ -8456,6 +8555,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      "lv": "ej.+3",
      "rf": 1,
      "tn": "13",
+     "ar": [
+      [
+       "t",
+       4,
+       4
+      ]
+     ],
      "xy": [
       [
        20,
@@ -8479,11 +8585,40 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      "lv": "ej.+3",
      "rf": 1,
      "tn": "13",
+     "ar": [
+      [
+       "t",
+       8,
+       8
+      ]
+     ],
      "xy": [
       [
        23,
        15
-      ],
+      ]
+     ]
+    },
+    {
+     "n": "Guerrero har hali",
+     "p": "PID_SC11_07_猟兵",
+     "c": "JID_猟兵",
+     "it": [
+      [
+       "IID_青銅の弓"
+      ]
+     ],
+     "lv": "ej.+3",
+     "rf": 1,
+     "tn": "13",
+     "ar": [
+      [
+       "t",
+       13,
+       13
+      ]
+     ],
+     "xy": [
       [
        23,
        17
@@ -8584,6 +8719,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "win": [
     "Derrota a Inyoni"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Cai, Talimun o Leda."
    ],
    "adv": "El enemigo se decantará por el uso de arcos para atacar a distancia. Equípate con objetos curativos y recurre a la magia para contrarrestarlo.",
    "rec": {
@@ -9299,6 +9438,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "win": [
     "Derrota a Leda"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Cai."
    ],
    "adv": "Pronto tendrás que medirte a un poderoso rival. Preséntate a un Examen de aptitud para acceder a una clase Intermedia. Recurre a aliados con altas capacidades mágicas y defensivas.",
    "rec": {
@@ -10173,6 +10316,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    "win": [
     "Derrota a Zenzele"
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Cai o Ultand."
+   ],
    "adv": "Preveo una batalla con escasa visibilidad. Lleva arqueros para contrarrestar a las unidades voladoras del enemigo. Y quizá la bendición de alguna deidad te despeje la vista...",
    "rec": {
     "cl": [
@@ -10275,7 +10422,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ]
     },
     {
-     "n": "SC11_11_巨鳥ルフ",
+     "n": "Ruc",
      "p": "PID_SC11_11_巨鳥ルフ",
      "c": "JID_巨鳥ルフ",
      "it": [
@@ -10297,7 +10444,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ]
     },
     {
-     "n": "SC11_11_タテジマオオカミ",
+     "n": "Lobo rayado",
      "p": "PID_SC11_11_タテジマオオカミ",
      "c": "JID_タテジマオオカミ",
      "it": [
@@ -10346,7 +10493,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ]
     },
     {
-     "n": "SC11_11_巨鳥ルフ",
+     "n": "Ruc",
      "p": "PID_SC11_11_巨鳥ルフ",
      "c": "JID_巨鳥ルフ",
      "it": [
@@ -10379,7 +10526,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ]
     },
     {
-     "n": "SC11_11_タテジマオオカミ",
+     "n": "Lobo rayado",
      "p": "PID_SC11_11_タテジマオオカミ",
      "c": "JID_タテジマオオカミ",
      "it": [
@@ -10401,7 +10548,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ]
     },
     {
-     "n": "SC11_11_巨鳥ルフ",
+     "n": "Ruc",
      "p": "PID_SC11_11_巨鳥ルフ",
      "c": "JID_巨鳥ルフ",
      "it": [
@@ -10423,7 +10570,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ]
     },
     {
-     "n": "SC11_11_タテジマオオカミ",
+     "n": "Lobo rayado",
      "p": "PID_SC11_11_タテジマオオカミ",
      "c": "JID_タテジマオオカミ",
      "it": [
@@ -10564,6 +10711,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "win": [
     "Derrota a Theodora"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Cai."
    ],
    "adv": "Es probable que te enfrentes a jinetes de ornius y soldados acorazados, así que equípate con magia blanca y pociones para sanar a tus tropas. Lo van a necesitar...",
    "rec": {
@@ -11278,6 +11429,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    "win": [
     "Derrota a Harrison"
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Cai o Bertrand."
+   ],
    "adv": "Vaticino un rival imponente, pero con ciertos puntos débiles. Usa la magia contra las unidades acorazadas, ataca cuerpo a cuerpo a los arqueros... y busca refuerzos, si es posible.",
    "rec": {
     "cl": [
@@ -11909,6 +12064,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       1,
+       1
+      ]
+     ],
      "xy": [
       [
        4,
@@ -11939,6 +12101,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       1,
+       1
+      ]
+     ],
      "xy": [
       [
        5,
@@ -11968,6 +12137,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       1,
+       1
+      ]
+     ],
      "xy": [
       [
        3,
@@ -11994,6 +12170,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       1,
+       1
+      ]
+     ],
      "xy": [
       [
        6,
@@ -12020,6 +12203,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       1,
+       1
+      ]
+     ],
      "xy": [
       [
        6,
@@ -12064,6 +12254,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "win": [
     "Derrota a Bertrand y Castor"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Cai."
    ],
    "adv": "En la próxima batalla te verás separado de tus aliados, así que tendrás que buscar una forma de sanarlos a distancia. Si el terreno es un obstáculo para los jinetes, haz que desmonten.",
    "rec": {
@@ -13208,6 +13402,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      "2/10"
     ]
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Dietrich o Fabio."
+   ],
    "lv": [
     1,
     1
@@ -13387,6 +13585,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    "win": [
     "Derrota a Orejas Rojas"
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Dietrich o Esmeralda."
+   ],
    "lv": [
     2,
     2
@@ -13474,6 +13676,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      "lv": "ej.",
      "rf": 1,
      "tn": "4",
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        17,
@@ -13497,6 +13704,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      "lv": "ej.",
      "rf": 1,
      "tn": "6",
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        12,
@@ -13599,6 +13811,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "win": [
     "Derrota a Anatolia"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Dietrich."
    ],
    "lv": [
     2,
@@ -13712,6 +13928,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       2,
+       2
+      ]
+     ],
      "xy": [
       [
        12,
@@ -13749,6 +13972,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "rf": 1,
      "tn": "5",
+     "ar": [
+      [
+       "t",
+       2,
+       2
+      ]
+     ],
      "xy": [
       [
        9,
@@ -13779,6 +14009,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       2,
+       2
+      ]
+     ],
      "xy": [
       [
        12,
@@ -13810,6 +14047,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "rf": 1,
      "tn": "3",
+     "ar": [
+      [
+       "t",
+       2,
+       2
+      ]
+     ],
      "xy": [
       [
        10,
@@ -13840,6 +14084,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       2,
+       2
+      ]
+     ],
      "xy": [
       [
        8,
@@ -13877,6 +14128,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "rf": 1,
      "tn": "4",
+     "ar": [
+      [
+       "t",
+       2,
+       2
+      ]
+     ],
      "xy": [
       [
        6,
@@ -13947,6 +14205,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "win": [
     "Derrota a Benditz"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Dietrich, Cai o Anatolia."
    ],
    "adv": "Auguro que te medirás a Cuadrigueros y soldados acorazados. Los primeros emplean arcos; atácalos cuerpo a cuerpo. Contra las unidades acorazadas, lo más eficaz es la magia.",
    "rec": {
@@ -14600,7 +14862,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
     "Acciona todos los mecanismos."
    ],
    "lose": [
-    "Pasan … turnos o Dietrich cae."
+    "Pasan 10 turnos o Dietrich cae."
    ],
    "adv": "Los elefantes de guerra son temibles, pero recuerda cuán efectivas resultan las lanzas contra unidades montadas. Usa también armas de proyectiles y unidades con alta movilidad.",
    "rec": {
@@ -15069,6 +15331,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "win": [
     "Derrota a Alexandra"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Dietrich, Theodora o Leda."
    ],
    "adv": "Las Alas Celestes harán acto de presencia en la próxima batalla. Combátelas con arqueros y usa unidades con Coraza para protegerlos. ¡Espera al momento justo para atacar!",
    "rec": {
@@ -16240,6 +16506,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    "win": [
     "Derrota a Creek y Nathan"
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Dietrich, Orchel o Talimun."
+   ],
    "adv": "Te las verás con unidades montadas de alta movilidad. Supongo que no tengo que decirte cómo combatirlas. Procura armarte a conciencia para la batalla.",
    "rec": {
     "cl": [
@@ -17318,7 +17588,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
     ]
    ],
    "win": [
-    "Derrota a SC12_12_ケートゥス"
+    "Derrota a Cetus"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Dietrich."
    ],
    "adv": "Presiento que te vendrá bien contar con caballería para cubrir las distancias entre tus tropas. Y con algunos arqueros para que se encarguen de los enemigos voladores.",
    "rec": {
@@ -17360,7 +17634,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "e": [
     {
-     "n": "SC12_12_ケートゥス",
+     "n": "Cetus",
      "p": "PID_SC12_12_ケートゥス",
      "c": "JID_ケートゥス",
      "it": [
@@ -17418,7 +17692,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ]
     },
     {
-     "n": "SC12_12_サンドヴィーグル",
+     "n": "Guivre",
      "p": "PID_SC12_12_サンドヴィーグル",
      "c": "JID_サンドヴィーグル",
      "it": [
@@ -17441,7 +17715,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ]
     },
     {
-     "n": "SC12_12_サンドヴィーグル",
+     "n": "Guivre",
      "p": "PID_SC12_12_サンドヴィーグル",
      "c": "JID_サンドヴィーグル",
      "it": [
@@ -17464,7 +17738,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ]
     },
     {
-     "n": "SC12_12_サンドヴィーグル",
+     "n": "Guivre",
      "p": "PID_SC12_12_サンドヴィーグル",
      "c": "JID_サンドヴィーグル",
      "it": [
@@ -17570,6 +17844,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "win": [
     "Derrota a Zenon"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Dietrich."
    ],
    "adv": "El terreno será poco transitable y, por si fuera poco, la visibilidad resultará escasa. Presenta a tus tropas a exámenes de aptitud para alcanzar clases Intermedias.",
    "rec": {
@@ -18137,6 +18415,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "win": [
     "Derrota a Anatolia"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Dietrich."
    ],
    "adv": "Necesitarás clases capaces de sortear obstáculos de baja altura para romper las filas enemigas. Y también tropas resistentes para soportar los embates incesantes del rival.",
    "rec": {
@@ -19067,6 +19349,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "win": [
     "Derrota a Bertrand"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Dietrich."
    ],
    "adv": "Mucho cuidado: preveo trampas ocultas en el suelo. Vaticino que te enfrentarás a una mezcla de infantería y unidades voladoras. Traza una estrategia para lidiar con ambas.",
    "rec": {
@@ -20190,6 +20476,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    "win": [
     "Derrota a Mars"
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Dietrich."
+   ],
    "adv": "Para combatir al enemigo, deberás dividir tus fuerzas. Cualquier apoyo lejano que puedas brindarles facilitará su tarea, así que recurre a magos y arqueros, si dispones de ellos.",
    "rec": {
     "cl": [
@@ -20762,6 +21052,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0,
       0
      ],
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        0,
@@ -20810,6 +21105,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0,
       0
      ],
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        1,
@@ -20857,6 +21157,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       15,
       0,
       0
+     ],
+     "ar": [
+      [
+       "e"
+      ]
      ],
      "xy": [
       [
@@ -20966,6 +21271,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    "win": [
     "Logra que Theodora alcance el objetivo."
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Theodora."
+   ],
    "lv": [
     1,
     1
@@ -21002,10 +21311,6 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       [
        24,
        4
-      ],
-      [
-       27,
-       9
       ]
      ]
     },
@@ -21036,7 +21341,73 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       [
        29,
        2
-      ],
+      ]
+     ]
+    },
+    {
+     "n": "Guerrero har hali",
+     "p": "PID_SC13_00_猟兵",
+     "c": "JID_猟兵",
+     "it": [
+      [
+       "IID_青銅の剣"
+      ]
+     ],
+     "lv": "1",
+     "st": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3
+     ],
+     "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
+     "xy": [
+      [
+       27,
+       9
+      ]
+     ]
+    },
+    {
+     "n": "Guerrero har hali",
+     "p": "PID_SC13_00_猟兵",
+     "c": "JID_猟兵",
+     "it": [
+      [
+       "IID_青銅の弓"
+      ]
+     ],
+     "lv": "1",
+     "st": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3
+     ],
+     "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
+     "xy": [
       [
        29,
        7
@@ -21090,6 +21461,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        30,
@@ -21124,6 +21500,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       3
      ],
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        29,
@@ -21154,6 +21535,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        26,
@@ -21185,6 +21571,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        29,
@@ -21239,6 +21630,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       2,
+       2
+      ]
+     ],
      "xy": [
       [
        19,
@@ -21265,6 +21663,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       2,
+       2
+      ]
+     ],
      "xy": [
       [
        18,
@@ -21300,6 +21705,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "win": [
     "Derrota a Dyan"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Theodora."
    ],
    "lv": [
     2,
@@ -21650,6 +22059,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "win": [
     "Derrota a Idi"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Theodora o Orchel."
    ],
    "lv": [
     2,
@@ -22426,6 +22839,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    "win": [
     "Derrota a Zarcone"
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Theodora, Cai o Orchel."
+   ],
    "adv": "Lucharás contra un grupo variado, pero la estrategia de ataques lejanos debería bastar para dar buena cuenta de tus rivales. Y, si portas armas de bronce, mejor que mejor.",
    "rec": {
     "cl": [
@@ -23177,6 +23594,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "win": [
     "Derrota a Bartholomé"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Theodora, Talimun o Anatolia."
    ],
    "adv": "Tu oponente poseerá una fuerza extraordinaria... Se moverá a gran velocidad y sus ataques serán demoledores. Recurre a unidades resistentes y lleva sanadores para curarlas.",
    "rec": {
@@ -24025,6 +24446,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    "win": [
     "Derrota a Bertrand"
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Theodora."
+   ],
    "lv": [
     7,
     11
@@ -24156,6 +24581,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "win": [
     "Derrota a Bahr Vahn"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Theodora."
    ],
    "adv": "Puede que cuentes con ventaja numérica, pero no peques de exceso de confianza. Tengo un mal presentimiento... Debes prepararte para luchar contra muertos vivientes.",
    "rec": {
@@ -24751,6 +25180,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "win": [
     "Derrota a Alexandra"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Theodora, Dietrich o Leda."
    ],
    "adv": "Las Alas Celestes harán acto de presencia en la próxima batalla. Combátelas con arqueros y usa unidades con Coraza para protegerlos. ¡Espera al momento justo para atacar!",
    "rec": {
@@ -25916,7 +26349,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
     "Derrota a Nuzzuo"
    ],
    "lose": [
-    "Pasan … turnos o Theodora cae."
+    "Pasan 20 turnos o Theodora cae."
    ],
    "adv": "¡El enemigo empleará armas envenenadas! Ten antídotos a mano y presenta a tus tropas a exámenes de aptitud para alcanzar clases Intermedias.",
    "rec": {
@@ -26448,6 +26881,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       2,
+       2
+      ]
+     ],
      "xy": [
       [
        7,
@@ -26502,6 +26942,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       2,
+       2
+      ]
+     ],
      "xy": [
       [
        9,
@@ -26544,6 +26991,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       2,
+       2
+      ]
+     ],
      "xy": [
       [
        8,
@@ -26586,6 +27040,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       7,
+       7
+      ]
+     ],
      "xy": [
       [
        15,
@@ -26640,6 +27101,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       12,
+       12
+      ]
+     ],
      "xy": [
       [
        14,
@@ -26682,6 +27150,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       12,
+       12
+      ]
+     ],
      "xy": [
       [
        15,
@@ -26754,6 +27229,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    "win": [
     "Hazte con el epimenio."
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Theodora."
+   ],
    "adv": "Maldición, presiento una lucha ante bestias enormes... Combátelas con arcos de caza y prepara varios antídotos, porque su mordedura es venenosa.",
    "rec": {
     "cl": [
@@ -26798,7 +27277,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "e": [
     {
-     "n": "SC13_10_ディガンマ_本物",
+     "n": "Digamma (real)",
      "p": "PID_SC13_10_ディガンマ_本物",
      "c": "JID_ディガンマ",
      "it": [
@@ -26841,7 +27320,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ]
     },
     {
-     "n": "SC13_10_ディガンマ_偽物_A",
+     "n": "Digamma (copia)",
      "p": "PID_SC13_10_ディガンマ_偽物_A",
      "c": "JID_ディガンマ",
      "it": [
@@ -26894,7 +27373,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ]
     },
     {
-     "n": "SC13_10_ディガンマ_弱点",
+     "n": "Digamma (punto débil)",
      "p": "PID_SC13_10_ディガンマ_弱点",
      "c": "JID_ディガンマ",
      "it": [
@@ -26939,7 +27418,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ]
     },
     {
-     "n": "SC13_10_ディガンマ_偽物",
+     "n": "Digamma (copia)",
      "p": "PID_SC13_10_ディガンマ_偽物",
      "c": "JID_ディガンマ",
      "it": [
@@ -27084,7 +27563,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ]
     },
     {
-     "n": "SC13_10_ディガンマ_弱点",
+     "n": "Digamma (punto débil)",
      "p": "PID_SC13_10_ディガンマ_弱点",
      "c": "JID_ディガンマ",
      "it": [
@@ -27137,7 +27616,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ]
     },
     {
-     "n": "SC13_10_ディガンマ_弱点",
+     "n": "Digamma (punto débil)",
      "p": "PID_SC13_10_ディガンマ_弱点",
      "c": "JID_ディガンマ",
      "it": [
@@ -27194,7 +27673,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ]
     },
     {
-     "n": "SC13_10_ディガンマ_弱点_A",
+     "n": "Digamma (punto débil)",
      "p": "PID_SC13_10_ディガンマ_弱点_A",
      "c": "JID_ディガンマ",
      "it": [
@@ -27239,7 +27718,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ]
     },
     {
-     "n": "SC13_10_ディガンマ_弱点_A",
+     "n": "Digamma (punto débil)",
      "p": "PID_SC13_10_ディガンマ_弱点_A",
      "c": "JID_ディガンマ",
      "it": [
@@ -27369,11 +27848,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
     ]
    ],
    "win": [
-    "Al cabo de … turnos, tus unidades tienen más orbes que el enemigo.",
+    "Al cabo de 12 turnos, tus unidades tienen más orbes que el enemigo.",
     "Obtén un orbe o haz que el enemigo pierda uno."
    ],
    "lose": [
-    "Al cabo de … turnos, el enemigo tiene más orbes que tú.",
+    "Al cabo de 12 turnos, el enemigo tiene más orbes que tú.",
     "Un enemigo obtiene un orbe o una de tus unidades lo pierde."
    ],
    "adv": "Auguro que te enzarzarás en una competición con el rival que consistirá en hacerse con el mayor número de objetos. Recuerda hacerles sitio en el inventario.",
@@ -27798,6 +28277,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "win": [
     "Derrota a Cai"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Theodora."
    ],
    "adv": "Vas a medirte a enemigos que atacarán a distancia con magia y arcos, de modo que deberías desplegar tropas capaces de soportar ese tipo de tácticas.",
    "rec": {
@@ -28655,6 +29138,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    "win": [
     "Derrota a Dyan"
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Theodora."
+   ],
    "adv": "Conque te propones asaltar una fortaleza inexpugnable... Ten en cuenta que el enemigo dispondrá de tropas anticaballería. ¡Protege a tus unidades montadas!",
    "rec": {
     "cl": [
@@ -29322,6 +29809,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.-2",
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        11,
@@ -29376,6 +29868,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.-4",
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        13,
@@ -29398,6 +29895,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.-4",
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        13,
@@ -29416,6 +29918,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.-4",
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        21,
@@ -29438,6 +29945,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.-7",
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        23,
@@ -29488,6 +30000,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.-1",
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        12,
@@ -29522,6 +30039,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        13,
@@ -29555,6 +30077,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        22,
@@ -29588,6 +30115,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        23,
@@ -29623,6 +30155,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "win": [
     "Derrota a Bjor"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Leda."
    ],
    "lv": [
     1,
@@ -30029,6 +30565,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "win": [
     "Derrota a Balboa"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Leda."
    ],
    "lv": [
     2,
@@ -30512,10 +31052,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
     "カーラ神殿"
    ],
    "win": [
-    "Al cabo de … turnos, el número de llamas azules es mayor que el de llamas rojas."
+    "Al cabo de 10 turnos, el número de llamas azules es mayor que el de llamas rojas."
    ],
    "lose": [
-    "Al cabo de … turnos, el número de llamas rojas es mayor que el de llamas azules."
+    "Al cabo de 10 turnos, el número de llamas rojas es mayor que el de llamas azules."
    ],
    "lv": [
     2,
@@ -30866,6 +31406,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "win": [
     "Logra que Leda alcance el objetivo."
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Leda."
    ],
    "adv": "Las armas normales serán poco efectivas ante las unidades acorazadas a las que vas a medirte. La magia resultará mucho más eficaz. Si necesitas más aliados, no dudes en reclutarlos.",
    "rec": {
@@ -31328,6 +31872,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       2,
+       5
+      ]
+     ],
      "xy": [
       [
        15,
@@ -31370,6 +31921,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       2,
+       5
+      ]
+     ],
      "xy": [
       [
        18,
@@ -31412,18 +31970,17 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       2,
+       5
+      ]
+     ],
      "xy": [
       [
        11,
        28
-      ],
-      [
-       28,
-       24
-      ],
-      [
-       11,
-       19
       ]
      ]
     },
@@ -31738,6 +32295,52 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      "c": "JID_兵士",
      "it": [
       [
+       "IID_鉄の槍"
+      ]
+     ],
+     "lv": "ej.",
+     "sn": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "sh": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "rf": 1,
+     "xy": [
+      [
+       28,
+       24
+      ],
+      [
+       11,
+       19
+      ]
+     ]
+    },
+    {
+     "n": "Soldado de Lechner",
+     "p": "PID_SC14_05_兵士",
+     "c": "JID_兵士",
+     "it": [
+      [
        "IID_鉄の剣"
       ]
      ],
@@ -31809,6 +32412,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        11,
@@ -31851,6 +32459,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        11,
@@ -31915,6 +32528,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "win": [
     "Derrota a Jasmine"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Leda, Orchel o Anatolia."
    ],
    "adv": "Vas a enfrentarte a soldados de gran capacidad defensiva, pero poco acostumbrados a lidiar con la magia negra. Las hachas también pueden ayudar a quebrar sus armaduras.",
    "rec": {
@@ -32703,6 +33320,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "win": [
     "Derrota a Alexandra"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Leda, Dietrich o Theodora."
    ],
    "adv": "Las Alas Celestes harán acto de presencia en la próxima batalla. Combátelas con arqueros y usa unidades con Coraza para protegerlos. ¡Espera al momento justo para atacar!",
    "rec": {
@@ -33870,6 +34491,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    "win": [
     "Derrota a Lechner"
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Leda."
+   ],
    "adv": "Esta será tu primera batalla contra las huestes del inframundo. ¿Tienes armas aptas para combatirlas? Ah, y aprovecha las catapultas.",
    "rec": {
     "cl": [],
@@ -34426,6 +35051,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       3,
+       9
+      ]
+     ],
      "xy": [
       [
        9,
@@ -34714,6 +35346,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "win": [
     "Derrota a Inyoni"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Leda, Cai o Talimun."
    ],
    "adv": "El enemigo se decantará por el uso de arcos para atacar a distancia. Equípate con objetos curativos y recurre a la magia para contrarrestarlo.",
    "rec": {
@@ -35415,6 +36051,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    "win": [
     "Derrota a Cai"
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Leda."
+   ],
    "adv": "Presenta a tus tropas a exámenes de aptitud para acceder a clases Intermedias. Debes contar con unidades defensivas, especialistas en ataques a distancia y algunos magos.",
    "rec": {
     "cl": [
@@ -35754,6 +36394,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       6,
       0
      ],
+     "ar": [
+      [
+       "t",
+       1,
+       1
+      ]
+     ],
      "xy": [
       [
        10,
@@ -36031,6 +36678,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       3,
+       3
+      ]
+     ],
      "xy": [
       [
        2,
@@ -36079,6 +36733,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       3,
+       3
+      ]
+     ],
      "xy": [
       [
        3,
@@ -36132,6 +36793,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       3,
+       3
+      ]
+     ],
      "xy": [
       [
        9,
@@ -36177,6 +36845,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       3,
+       3
+      ]
+     ],
      "xy": [
       [
        18,
@@ -36264,6 +36939,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "win": [
     "Derrota a Theodora"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Leda."
    ],
    "adv": "Los muros dividirán tus tropas, de modo que asegúrate de desplegar unidades capaces de soportar largos envites o, en su defecto, que puedan sanar a distancia.",
    "rec": {
@@ -37238,6 +37917,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    "win": [
     "Derrota a Guillermo y Mahna"
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Leda."
+   ],
    "adv": "Uf, más muertos vivientes... No escatimes en las armas que resultan más efectivas contra ellos, y procura desplegar caballería con alta movilidad para combatirlos.",
    "rec": {
     "cl": [
@@ -37829,6 +38512,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0,
       0
      ],
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        10,
@@ -37876,6 +38564,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0,
       0
      ],
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        10,
@@ -37919,6 +38612,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0,
       0,
       0
+     ],
+     "ar": [
+      [
+       "e"
+      ]
      ],
      "xy": [
       [
@@ -37964,6 +38662,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0,
       0
      ],
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        10,
@@ -37987,6 +38690,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       "SID_冥府の加護"
      ],
      "lv": "ej.+4",
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        9,
@@ -38007,6 +38715,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       "SID_冥府の加護"
      ],
      "lv": "ej.",
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        9,
@@ -38050,6 +38763,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       -2,
       0,
       0
+     ],
+     "ar": [
+      [
+       "e"
+      ]
      ],
      "xy": [
       [
@@ -38099,6 +38817,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0,
       0
      ],
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        10,
@@ -38119,6 +38842,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       "SID_冥府の加護"
      ],
      "lv": "ej.+4",
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        2,
@@ -38139,6 +38867,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       "SID_冥府の加護"
      ],
      "lv": "ej.+2",
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        4,
@@ -38159,6 +38892,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       "SID_冥府の加護"
      ],
      "lv": "ej.",
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        16,
@@ -38202,6 +38940,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0,
       0,
       0
+     ],
+     "ar": [
+      [
+       "e"
+      ]
      ],
      "xy": [
       [
@@ -38273,6 +39016,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "win": [
     "Derrota a Bertrand"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Leda."
    ],
    "adv": "El enemigo atacará con todas sus fuerzas, empleando magia y ataques a distancia. Despliega tropas capaces de soportar ese tipo de ataques y sanadores para apoyarlas.",
    "rec": {
@@ -39081,6 +39828,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    "win": [
     "Activa todos los mecanismos."
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Dietrich o Theodora."
+   ],
    "adv": "Auguro que la visibilidad será limitada. Lleva tropas defensivas para protegerte ante ataques por sorpresa, o mejor recurre a alguna bendición que te permita vigilar al enemigo.",
    "rec": {
     "cl": [
@@ -39521,6 +40272,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "win": [
     "Derrota a Oso del Atla"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor o Leda."
    ],
    "adv": "Las bestias a las que te medirás serán venenosas y, por si fuera poco, muy ágiles. Lleva antídotos para lidiar con el veneno y unidades acorazadas para frenar a esos engendros.",
    "rec": {
@@ -40061,6 +40816,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        28,
@@ -40103,6 +40863,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        29,
@@ -40151,6 +40916,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        30,
@@ -41113,7 +41883,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
     "Recupera todo el cargamento de Vandahl o derrota a todos los enemigos."
    ],
    "lose": [
-    "Un bandido con cargamento alcanza el objetivo, o bien … o Talimun caen."
+    "Un bandido con cargamento alcanza el objetivo, o bien tu señor o Talimun caen."
    ],
    "adv": "Debes prepararte para hacer frente a unidades voladoras. Despliega clases de gran movilidad que te permitan perseguir a los enemigos más problemáticos.",
    "rec": {
@@ -41469,6 +42239,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "win": [
     "Derrota a Gigante anómalo"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor o Solel."
    ],
    "adv": "Vas a vértelas con un rival de tamaño imponente. Necesitarás tropas que ataquen con magia y con armas de proyectiles, mas no descuides otras clases para adaptarte a toda circunstancia.",
    "rec": {
@@ -42192,6 +42966,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      "bt": "LID_ダグザ突撃兵団",
      "rf": 1,
      "fz": 1,
+     "ar": [
+      [
+       "t",
+       3,
+       3
+      ]
+     ],
      "xy": [
       [
        3,
@@ -42210,6 +42991,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "28",
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       1,
+       1
+      ]
+     ],
      "xy": [
       [
        15,
@@ -42360,7 +43148,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
     "Derrota a Centurio"
    ],
    "lose": [
-    "Un enemigo alcanza el objetivo, o bien … o Cai caen."
+    "Un enemigo alcanza el objetivo, o bien tu señor o Cai caen."
    ],
    "adv": "No permitas que el enemigo alcance su objetivo. Despliega tropas con alta movilidad para bloquearle el paso y para llegar a ubicaciones que ofrezcan distintas ventajas.",
    "rec": {
@@ -43013,6 +43801,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       4,
+       4
+      ]
+     ],
      "xy": [
       [
        25,
@@ -43059,6 +43854,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       4,
+       4
+      ]
+     ],
      "xy": [
       [
        24,
@@ -43102,11 +43904,14 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "bt": "LID_ダグザ弓兵隊",
      "rf": 1,
-     "xy": [
+     "ar": [
       [
-       28,
-       16
-      ],
+       "t",
+       4,
+       4
+      ]
+     ],
+     "xy": [
       [
        28,
        16
@@ -43148,6 +43953,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       4,
+       4
+      ]
+     ],
      "xy": [
       [
        28,
@@ -43190,10 +44002,63 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        28,
        14
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del Templo",
+     "p": "PID_SCXX_00_ローグ_計略",
+     "c": "JID_ローグ",
+     "it": [
+      [
+       "IID_ダ・ミナの弓"
+      ]
+     ],
+     "lv": "33",
+     "sn": [
+      4,
+      -2,
+      0,
+      0,
+      0,
+      0,
+      4,
+      0,
+      0,
+      0
+     ],
+     "sh": [
+      4,
+      -2,
+      0,
+      0,
+      0,
+      0,
+      4,
+      0,
+      0,
+      0
+     ],
+     "bt": "LID_ダグザ弓兵隊",
+     "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
+     "xy": [
+      [
+       28,
+       16
       ]
      ]
     },
@@ -43232,6 +44097,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        28,
@@ -43274,6 +44144,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        27,
@@ -43419,6 +44294,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      "La batalla de Zanbar",
      "10/18"
     ]
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor o Orchel."
    ],
    "adv": "Lucharás en terreno difícil y ante una legión de enemigos, así que prepárate a conciencia para la batalla. Sugiero que eches mano de tropas versadas en la magia negra.",
    "rec": {
@@ -44046,6 +44925,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "31",
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       5,
+       5
+      ]
+     ],
      "xy": [
       [
        2,
@@ -44062,7 +44948,55 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       [
        3,
        29
+      ]
+     ]
+    },
+    {
+     "n": "Secuaz de Jarcham",
+     "p": "PID_SCXX_06_天翼兵",
+     "c": "JID_天翼兵",
+     "it": [
+      [
+       "IID_手槍"
+      ]
+     ],
+     "lv": "31",
+     "rf": 1,
+     "ar": [
+      [
+       "t",
+       5,
+       5
+      ]
+     ],
+     "xy": [
+      [
+       3,
+       12
       ],
+      [
+       2,
+       29
+      ]
+     ]
+    },
+    {
+     "n": "Secuaz de Jarcham",
+     "p": "PID_SCXX_06_天翼兵",
+     "c": "JID_天翼兵",
+     "it": [
+      [
+       "IID_鉄の槍"
+      ]
+     ],
+     "lv": "31",
+     "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
+     "xy": [
       [
        22,
        15
@@ -44088,15 +45022,12 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "31",
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
-      [
-       3,
-       12
-      ],
-      [
-       2,
-       29
-      ],
       [
        22,
        18
@@ -44200,7 +45131,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
     "Logra que Anatolia alcance el objetivo o derrota a la hidra pentacéfala."
    ],
    "lose": [
-    "Tres kunlunitas son eliminados, o bien … o Anatolia caen."
+    "Tres kunlunitas son eliminados, o bien tu señor o Anatolia caen."
    ],
    "adv": "Unas bestias enormes y venenosas te cerrarán el paso. Usa armas que sean eficaces contra ellas, lleva antídotos y despliega tropas de gran movilidad para cubrir más terreno.",
    "rec": {
@@ -44728,10 +45659,6 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       [
        6,
        7
-      ],
-      [
-       0,
-       0
       ]
      ]
     },
@@ -44773,10 +45700,6 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       [
        16,
        7
-      ],
-      [
-       0,
-       0
       ]
      ]
     },
@@ -44818,6 +45741,98 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       [
        7,
        11
+      ]
+     ]
+    },
+    {
+     "n": "Digamma",
+     "p": "PID_SCXX_07_ディガンマ_弱点X",
+     "c": "JID_ディガンマ",
+     "it": [
+      [
+       "IID_ディガンマ_魔攻_鉄"
+      ]
+     ],
+     "lv": "25",
+     "sn": [
+      0,
+      -2,
+      -1,
+      0,
+      10,
+      0,
+      5,
+      3,
+      0,
+      0
+     ],
+     "sh": [
+      0,
+      -2,
+      -1,
+      0,
+      10,
+      0,
+      5,
+      3,
+      0,
+      0
+     ],
+     "ar": [
+      [
+       "e"
+      ]
+     ],
+     "xy": [
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "n": "Digamma",
+     "p": "PID_SCXX_07_ディガンマ_弱点Y",
+     "c": "JID_ディガンマ",
+     "it": [
+      [
+       "IID_ディガンマ_魔攻_鉄"
+      ]
+     ],
+     "lv": "27",
+     "sn": [
+      0,
+      -2,
+      1,
+      0,
+      10,
+      0,
+      8,
+      -1,
+      0,
+      0
+     ],
+     "sh": [
+      0,
+      -2,
+      1,
+      0,
+      10,
+      0,
+      8,
+      -1,
+      0,
+      0
+     ],
+     "ar": [
+      [
+       "e"
+      ]
+     ],
+     "xy": [
+      [
+       0,
+       0
       ]
      ]
     }
@@ -44983,10 +45998,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
     ]
    ],
    "win": [
-    "Resiste durante … turnos."
+    "Resiste durante 10 turnos."
    ],
    "lose": [
-    "Un enemigo alcanza el objetivo, o bien … o Dietrich caen."
+    "Un enemigo alcanza el objetivo, o bien tu señor o Dietrich caen."
    ],
    "adv": "Deberás defenderte ante una horda de enemigos. Ciérrales el paso con tus unidades más resistentes y lleva sanadores para apoyarlas. Que todos pongan su granito de arena.",
    "rec": {
@@ -45356,6 +46371,23 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       3,
+       3
+      ],
+      [
+       "t",
+       5,
+       5
+      ],
+      [
+       "t",
+       7,
+       10
+      ]
+     ],
      "xy": [
       [
        19,
@@ -45378,6 +46410,23 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "30",
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       3,
+       3
+      ],
+      [
+       "t",
+       5,
+       5
+      ],
+      [
+       "t",
+       7,
+       10
+      ]
+     ],
      "xy": [
       [
        1,
@@ -45396,6 +46445,23 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "30",
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       3,
+       3
+      ],
+      [
+       "t",
+       5,
+       5
+      ],
+      [
+       "t",
+       7,
+       10
+      ]
+     ],
      "xy": [
       [
        2,
@@ -45414,6 +46480,23 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "30",
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       4,
+       4
+      ],
+      [
+       "t",
+       6,
+       6
+      ],
+      [
+       "t",
+       7,
+       10
+      ]
+     ],
      "xy": [
       [
        12,
@@ -45432,6 +46515,23 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "30",
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       4,
+       4
+      ],
+      [
+       "t",
+       6,
+       6
+      ],
+      [
+       "t",
+       7,
+       10
+      ]
+     ],
      "xy": [
       [
        11,
@@ -45513,6 +46613,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      "Ambiciones enfrentadas",
      "6/9"
     ]
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Cai."
    ],
    "lv": [
     11,
@@ -45751,6 +46855,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
     "Elimina una barrera enemiga y derrota a todas las unidades rivales.",
     "Acaba con todas las barreras y unidades enemigas."
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Cai."
+   ],
    "lv": [
     16,
     22
@@ -45779,7 +46887,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "e": [
     {
-     "n": "KL_02_巨大ユニット1",
+     "n": "Jinete de elefantes",
      "p": "PID_KL_02_巨大ユニット1",
      "c": "JID_戦象兵",
      "it": [],
@@ -45792,7 +46900,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ]
     },
     {
-     "n": "KL_02_巨大ユニット2",
+     "n": "Jinete de elefantes",
      "p": "PID_KL_02_巨大ユニット2",
      "c": "JID_戦象兵",
      "it": [],
@@ -45856,6 +46964,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      "Extrañas lealtades",
      "3/1"
     ]
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Theodora."
    ],
    "lv": [
     3,
@@ -46075,6 +47187,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    "win": [
     "Derrota a Borges"
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Dietrich."
+   ],
    "lv": [
     4,
     8
@@ -46179,6 +47295,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    "win": [
     "Derrota a Aguirre"
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Dietrich."
+   ],
    "lv": [
     4,
     8
@@ -46279,6 +47399,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "win": [
     "Derrota a Sepente"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Dietrich."
    ],
    "lv": [
     4,
@@ -46384,6 +47508,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    "win": [
     "Derrota a Camilo"
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Dietrich."
+   ],
    "lv": [
     4,
     8
@@ -46487,6 +47615,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "win": [
     "Derrota a Il-Lara"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Dietrich."
    ],
    "lv": [
     4,
@@ -46592,6 +47724,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    "win": [
     "Derrota a Cabaye"
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Dietrich."
+   ],
    "lv": [
     4,
     8
@@ -46695,6 +47831,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "win": [
     "Derrota a Damien"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Dietrich."
    ],
    "lv": [
     4,
@@ -46800,6 +47940,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    "win": [
     "Derrota a Berenguela"
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Dietrich."
+   ],
    "lv": [
     4,
     8
@@ -46904,6 +48048,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    "win": [
     "Derrota a Oko"
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Dietrich."
+   ],
    "lv": [
     4,
     8
@@ -47006,7 +48154,14 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
     ]
    ],
    "win": [
-    "Derrota a Ianuarius y Lind"
+    "Derrota a todos los enemigos"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Con Cai al mando: cae Cai, Theodora o Bertrand.",
+    "Con Dietrich al mando: cae Dietrich, Theodora o Bertrand.",
+    "Con Theodora al mando: cae Theodora o Bertrand.",
+    "Con Leda al mando: cae Leda, Theodora o Bertrand."
    ],
    "adv": "La guerra ha comenzado... ¿Han alcanzado todos tus aliados una clase Avanzada? Si no es así, preséntalos a exámenes. Y procura desplegar varios tipos de tropas. ¡Mucha suerte!",
    "rec": {
@@ -48076,6 +49231,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       1,
+       1
+      ]
+     ],
      "xy": [
       [
        28,
@@ -48102,6 +49264,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       1,
+       1
+      ]
+     ],
      "xy": [
       [
        30,
@@ -48128,6 +49297,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       1,
+       1
+      ]
+     ],
      "xy": [
       [
        30,
@@ -48154,6 +49330,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       1,
+       1
+      ]
+     ],
      "xy": [
       [
        28,
@@ -48180,6 +49363,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       1,
+       1
+      ]
+     ],
      "xy": [
       [
        29,
@@ -48194,6 +49384,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      "it": [],
      "lv": "ej.+1",
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       1,
+       1
+      ]
+     ],
      "xy": [
       [
        30,
@@ -48208,6 +49405,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      "it": [],
      "lv": "ej.+1",
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       1,
+       1
+      ]
+     ],
      "xy": [
       [
        30,
@@ -48222,6 +49426,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      "it": [],
      "lv": "ej.+1",
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       1,
+       1
+      ]
+     ],
      "xy": [
       [
        28,
@@ -48236,6 +49447,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      "it": [],
      "lv": "ej.+1",
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       1,
+       1
+      ]
+     ],
      "xy": [
       [
        29,
@@ -48279,6 +49497,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "win": [
     "Derrota a Ianuarius y Lind"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Con Cai al mando: cae Cai, Bertrand o Theodora.",
+    "Con Dietrich al mando: cae Dietrich, Bertrand o Theodora.",
+    "Con Theodora al mando: cae Theodora o Bertrand.",
+    "Con Leda al mando: cae Leda, Bertrand o Theodora."
    ],
    "adv": "¿Queda alguien que no haya alcanzado una clase Avanzada? De ser así, ponle remedio. Lleva tropas de gran movilidad: la caballería y las unidades voladoras resultarán muy útiles.",
    "rec": {
@@ -48940,6 +50165,23 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.",
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       2,
+       2
+      ],
+      [
+       "t",
+       5,
+       5
+      ],
+      [
+       "t",
+       8,
+       8
+      ]
+     ],
      "xy": [
       [
        2,
@@ -48962,14 +50204,27 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.",
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       6,
+       6
+      ],
+      [
+       "t",
+       8,
+       8
+      ],
+      [
+       "t",
+       12,
+       12
+      ]
+     ],
      "xy": [
       [
        1,
        10
-      ],
-      [
-       30,
-       7
       ]
      ]
     },
@@ -48984,14 +50239,27 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.",
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       6,
+       6
+      ],
+      [
+       "t",
+       8,
+       8
+      ],
+      [
+       "t",
+       12,
+       12
+      ]
+     ],
      "xy": [
       [
        1,
        12
-      ],
-      [
-       30,
-       14
       ]
      ]
     },
@@ -49006,6 +50274,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       "SID_障壁"
      ],
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       16,
+       16
+      ]
+     ],
      "xy": [
       [
        5,
@@ -49024,6 +50299,18 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.",
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       8,
+       8
+      ],
+      [
+       "t",
+       10,
+       10
+      ]
+     ],
      "xy": [
       [
        30,
@@ -49042,10 +50329,82 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.",
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       8,
+       8
+      ],
+      [
+       "t",
+       10,
+       10
+      ]
+     ],
      "xy": [
       [
        29,
        25
+      ]
+     ]
+    },
+    {
+     "n": "Soldado imperial",
+     "p": "PID_SC30_01_ダグザ軍_ドラグーン",
+     "c": "JID_ドラグーン",
+     "it": [
+      [
+       "IID_銀の斧"
+      ]
+     ],
+     "lv": "ej.",
+     "rf": 1,
+     "ar": [
+      [
+       "t",
+       15,
+       15
+      ],
+      [
+       "t",
+       17,
+       17
+      ]
+     ],
+     "xy": [
+      [
+       30,
+       7
+      ]
+     ]
+    },
+    {
+     "n": "Soldado imperial",
+     "p": "PID_SC30_01_ダグザ軍_ドラグーン",
+     "c": "JID_ドラグーン",
+     "it": [
+      [
+       "IID_銀の槍"
+      ]
+     ],
+     "lv": "ej.",
+     "rf": 1,
+     "ar": [
+      [
+       "t",
+       15,
+       15
+      ],
+      [
+       "t",
+       17,
+       17
+      ]
+     ],
+     "xy": [
+      [
+       30,
+       14
       ]
      ]
     },
@@ -49498,6 +50857,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "win": [
     "Derrota a Gilchris"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Con Cai al mando: cae Cai, Bertrand o Theodora.",
+    "Con Dietrich al mando: cae Dietrich, Bertrand o Theodora.",
+    "Con Theodora al mando: cae Theodora o Bertrand.",
+    "Con Leda al mando: cae Leda, Bertrand o Theodora."
    ],
    "adv": "En la próxima batalla deberás moverte por espacios estrechos. Aprovéchalo desplegando tropas acorazadas que bloqueen el paso mientras tus arqueros acribillan al enemigo.",
    "rec": {
@@ -50095,6 +51461,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      "lv": "ej.+5",
      "boss": 1,
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       2,
+       2
+      ]
+     ],
      "xy": [
       [
        2,
@@ -50113,17 +51486,71 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.",
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       2,
+       2
+      ]
+     ],
      "xy": [
       [
        1,
        9
+      ]
+     ]
+    },
+    {
+     "n": "Soldado de Arago",
+     "p": "PID_SC30_03_ダグザ軍_バーディンガー",
+     "c": "JID_バーディンガー",
+     "it": [
+      [
+       "IID_銀の槍"
+      ]
+     ],
+     "lv": "ej.",
+     "rf": 1,
+     "ar": [
+      [
+       "t",
+       2,
+       2
+      ]
+     ],
+     "xy": [
+      [
+       1,
+       10
+      ]
+     ]
+    },
+    {
+     "n": "Soldado de Arago",
+     "p": "PID_SC30_03_ダグザ軍_バーディンガー",
+     "c": "JID_バーディンガー",
+     "it": [
+      [
+       "IID_銀の剣"
+      ]
+     ],
+     "lv": "ej.",
+     "rf": 1,
+     "ar": [
+      [
+       "t",
+       3,
+       3
       ],
+      [
+       "t",
+       5,
+       5
+      ]
+     ],
+     "xy": [
       [
        20,
-       20
-      ],
-      [
-       13,
        20
       ]
      ]
@@ -50139,17 +51566,21 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.",
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       3,
+       3
+      ],
+      [
+       "t",
+       5,
+       5
+      ]
+     ],
      "xy": [
       [
-       1,
-       10
-      ],
-      [
        21,
-       20
-      ],
-      [
-       15,
        20
       ]
      ]
@@ -50165,6 +51596,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.",
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       5,
+       5
+      ]
+     ],
      "xy": [
       [
        14,
@@ -50183,6 +51621,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.",
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       5,
+       5
+      ]
+     ],
      "xy": [
       [
        16,
@@ -50201,6 +51646,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.",
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       7,
+       7
+      ]
+     ],
      "xy": [
       [
        13,
@@ -50219,6 +51671,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.",
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       7,
+       7
+      ]
+     ],
      "xy": [
       [
        15,
@@ -50237,6 +51696,18 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       "SID_障壁"
      ],
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       9,
+       9
+      ],
+      [
+       "t",
+       11,
+       11
+      ]
+     ],
      "xy": [
       [
        13,
@@ -50255,6 +51726,26 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.",
      "rf": 1,
+     "ar": [
+      [
+       "z",
+       1,
+       1,
+       12,
+       20,
+       3
+      ],
+      [
+       "t",
+       5,
+       5
+      ],
+      [
+       "t",
+       7,
+       7
+      ]
+     ],
      "xy": [
       [
        6,
@@ -50273,6 +51764,16 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.",
      "rf": 1,
+     "ar": [
+      [
+       "z",
+       1,
+       1,
+       12,
+       20,
+       3
+      ]
+     ],
      "xy": [
       [
        1,
@@ -50281,6 +51782,66 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       [
        1,
        10
+      ]
+     ]
+    },
+    {
+     "n": "Soldado de Arago",
+     "p": "PID_SC30_03_ダグザ軍_バーディンガー",
+     "c": "JID_バーディンガー",
+     "it": [
+      [
+       "IID_銀の剣"
+      ]
+     ],
+     "lv": "ej.",
+     "rf": 1,
+     "ar": [
+      [
+       "t",
+       7,
+       7
+      ],
+      [
+       "t",
+       9,
+       9
+      ]
+     ],
+     "xy": [
+      [
+       13,
+       20
+      ]
+     ]
+    },
+    {
+     "n": "Soldado de Arago",
+     "p": "PID_SC30_03_ダグザ軍_バーディンガー",
+     "c": "JID_バーディンガー",
+     "it": [
+      [
+       "IID_銀の槍"
+      ]
+     ],
+     "lv": "ej.",
+     "rf": 1,
+     "ar": [
+      [
+       "t",
+       7,
+       7
+      ],
+      [
+       "t",
+       9,
+       9
+      ]
+     ],
+     "xy": [
+      [
+       15,
+       20
       ]
      ]
     },
@@ -50295,6 +51856,16 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.",
      "rf": 1,
+     "ar": [
+      [
+       "z",
+       1,
+       1,
+       12,
+       20,
+       3
+      ]
+     ],
      "xy": [
       [
        6,
@@ -50313,6 +51884,16 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.",
      "rf": 1,
+     "ar": [
+      [
+       "z",
+       1,
+       1,
+       12,
+       20,
+       3
+      ]
+     ],
      "xy": [
       [
        7,
@@ -50768,6 +52349,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "win": [
     "Derrota a Lind"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Con Cai al mando: cae Cai, Bertrand o Theodora.",
+    "Con Dietrich al mando: cae Dietrich, Bertrand o Theodora.",
+    "Con Theodora al mando: cae Theodora o Bertrand.",
+    "Con Leda al mando: cae Leda, Bertrand o Theodora."
    ],
    "adv": "Me temo que tendrás que lidiar con un alud de enemigos voladores. Usa arqueros para despacharlos, pero lleva también sanadores... Preveo que los vas a necesitar.",
    "rec": {
@@ -51495,6 +53083,16 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       "SID_障壁"
      ],
      "rf": 1,
+     "ar": [
+      [
+       "z",
+       1,
+       6,
+       23,
+       13,
+       2
+      ]
+     ],
      "xy": [
       [
        9,
@@ -51517,6 +53115,16 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.",
      "rf": 1,
+     "ar": [
+      [
+       "z",
+       8,
+       10,
+       17,
+       17,
+       2
+      ]
+     ],
      "xy": [
       [
        10,
@@ -51525,7 +53133,31 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       [
        14,
        3
-      ],
+      ]
+     ]
+    },
+    {
+     "n": "Soldado imperial",
+     "p": "PID_SC30_05_ダグザ軍_カラドリオス",
+     "c": "JID_カラドリオス",
+     "it": [
+      [
+       "IID_アイスブレード"
+      ]
+     ],
+     "lv": "ej.",
+     "rf": 1,
+     "ar": [
+      [
+       "z",
+       8,
+       16,
+       17,
+       21,
+       2
+      ]
+     ],
+     "xy": [
       [
        10,
        30
@@ -51547,11 +53179,77 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.",
      "rf": 1,
+     "ar": [
+      [
+       "z",
+       1,
+       6,
+       23,
+       13,
+       2
+      ]
+     ],
      "xy": [
       [
        1,
        13
+      ]
+     ]
+    },
+    {
+     "n": "Soldado imperial",
+     "p": "PID_SC30_05_ダグザ軍_ドラグーン",
+     "c": "JID_ドラグーン",
+     "it": [
+      [
+       "IID_銀の槍"
+      ]
+     ],
+     "lv": "ej.",
+     "rf": 1,
+     "ar": [
+      [
+       "z",
+       1,
+       6,
+       23,
+       13,
+       2
+      ]
+     ],
+     "xy": [
+      [
+       1,
+       18
       ],
+      [
+       23,
+       18
+      ]
+     ]
+    },
+    {
+     "n": "Soldado imperial",
+     "p": "PID_SC30_05_ダグザ軍_ドラグーン",
+     "c": "JID_ドラグーン",
+     "it": [
+      [
+       "IID_銀の斧"
+      ]
+     ],
+     "lv": "ej.",
+     "rf": 1,
+     "ar": [
+      [
+       "z",
+       8,
+       16,
+       17,
+       21,
+       2
+      ]
+     ],
+     "xy": [
       [
        1,
        22
@@ -51573,15 +53271,17 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.",
      "rf": 1,
+     "ar": [
+      [
+       "z",
+       8,
+       16,
+       17,
+       21,
+       2
+      ]
+     ],
      "xy": [
-      [
-       1,
-       18
-      ],
-      [
-       23,
-       18
-      ],
       [
        23,
        27
@@ -51980,6 +53680,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    "win": [
     "Derrota a Dagda"
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Con Cai al mando: cae Cai, Bertrand o Theodora.",
+    "Con Dietrich al mando: cae Dietrich, Bertrand o Theodora.",
+    "Con Theodora al mando: cae Theodora o Bertrand.",
+    "Con Leda al mando: cae Leda, Bertrand o Theodora."
+   ],
    "adv": "Te aguarda un enemigo extraordinariamente poderoso. Envía a tus unidades mejor entrenadas, así como magos y arqueros para atacar a distancia, lejos de su alcance.",
    "rec": {
     "cl": [
@@ -52111,7 +53818,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ]
     },
     {
-     "n": "SC30_06_ゴーレム強",
+     "n": "Gólem",
      "p": "PID_SC30_06_ゴーレム強",
      "c": "JID_ゴーレム",
      "it": [
@@ -52217,7 +53924,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ]
     },
     {
-     "n": "SC30_06_ゴーレム",
+     "n": "Gólem",
      "p": "PID_SC30_06_ゴーレム",
      "c": "JID_ゴーレム",
      "it": [
@@ -52277,7 +53984,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ]
     },
     {
-     "n": "SC30_06_ゴーレム",
+     "n": "Gólem",
      "p": "PID_SC30_06_ゴーレム",
      "c": "JID_ゴーレム",
      "it": [
@@ -52446,7 +54153,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ]
     },
     {
-     "n": "SC30_06_ゴーレム",
+     "n": "Gólem",
      "p": "PID_SC30_06_ゴーレム",
      "c": "JID_ゴーレム",
      "it": [
@@ -52731,6 +54438,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "fz": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        19,
@@ -52739,7 +54451,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ]
     },
     {
-     "n": "SC30_06_ゴーレム",
+     "n": "Gólem",
      "p": "PID_SC30_06_ゴーレム",
      "c": "JID_ゴーレム",
      "it": [
@@ -52753,6 +54465,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       "SID_障壁"
      ],
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        16,
@@ -52783,6 +54500,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      "lv": "ej.",
      "bt": "LID_ダグザ聖女隊",
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        22,
@@ -52802,6 +54524,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      "lv": "ej.",
      "bt": "LID_雷魔法兵団",
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        17,
@@ -52820,6 +54547,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.",
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        12,
@@ -52838,6 +54570,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.",
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        14,
@@ -52860,6 +54597,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.",
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        22,
@@ -52878,6 +54620,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.",
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        1,
@@ -52886,14 +54633,6 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       [
        2,
        15
-      ],
-      [
-       2,
-       15
-      ],
-      [
-       1,
-       29
       ]
      ]
     },
@@ -52908,6 +54647,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.",
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        2,
@@ -52924,7 +54668,31 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       [
        30,
        14
-      ],
+      ]
+     ]
+    },
+    {
+     "n": "Soldado imperial",
+     "p": "PID_SC30_06_近衛兵_ドラグーン",
+     "c": "JID_ドラグーン",
+     "it": [
+      [
+       "IID_銀の斧"
+      ]
+     ],
+     "lv": "ej.",
+     "rf": 1,
+     "ar": [
+      [
+       "z",
+       12,
+       1,
+       20,
+       10,
+       2
+      ]
+     ],
+     "xy": [
       [
        30,
        1
@@ -52932,7 +54700,31 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       [
        30,
        5
-      ],
+      ]
+     ]
+    },
+    {
+     "n": "Soldado imperial",
+     "p": "PID_SC30_06_近衛兵_ドラグーン",
+     "c": "JID_ドラグーン",
+     "it": [
+      [
+       "IID_銀の斧"
+      ]
+     ],
+     "lv": "ej.",
+     "rf": 1,
+     "ar": [
+      [
+       "z",
+       14,
+       11,
+       17,
+       16,
+       2
+      ]
+     ],
+     "xy": [
       [
        1,
        14
@@ -52940,6 +54732,38 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       [
        2,
        30
+      ]
+     ]
+    },
+    {
+     "n": "Soldado imperial",
+     "p": "PID_SC30_06_近衛兵_ドラグーン",
+     "c": "JID_ドラグーン",
+     "it": [
+      [
+       "IID_銀の槍"
+      ]
+     ],
+     "lv": "ej.",
+     "rf": 1,
+     "ar": [
+      [
+       "z",
+       14,
+       11,
+       17,
+       16,
+       2
+      ]
+     ],
+     "xy": [
+      [
+       2,
+       15
+      ],
+      [
+       1,
+       29
       ]
      ]
     },
@@ -52954,6 +54778,16 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.",
      "rf": 1,
+     "ar": [
+      [
+       "z",
+       14,
+       11,
+       17,
+       16,
+       2
+      ]
+     ],
      "xy": [
       [
        22,
@@ -53364,6 +55198,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0,
       0
      ],
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        13,
@@ -53404,6 +55243,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "win": [
     "Derrota a Lyrah"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Con Cai al mando: cae Cai, Bertrand o Theodora.",
+    "Con Dietrich al mando: cae Dietrich, Bertrand o Theodora.",
+    "Con Theodora al mando: cae Theodora o Bertrand.",
+    "Con Leda al mando: cae Leda, Bertrand o Theodora."
    ],
    "adv": "Es indudable que vas a medirte a tropas del inframundo. Usa las armas ante las que son más vulnerables, lleva objetos útiles y no descuides las clases de tus tropas.",
    "rec": {
@@ -54039,6 +55885,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0,
       0
      ],
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        10,
@@ -54057,6 +55908,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.",
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        1,
@@ -54079,6 +55935,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.",
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        21,
@@ -54097,6 +55958,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.",
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        21,
@@ -54115,6 +55981,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.",
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        21,
@@ -54137,6 +56008,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.",
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        1,
@@ -54159,6 +56035,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.",
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        9,
@@ -54181,6 +56062,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.",
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        11,
@@ -54592,7 +56478,14 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
     ]
    ],
    "win": [
-    "Logra que … alcance el objetivo."
+    "Logra que tu señor alcance el objetivo."
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Con Cai al mando: cae Cai, Bertrand o Theodora.",
+    "Con Dietrich al mando: cae Dietrich, Bertrand o Theodora.",
+    "Con Theodora al mando: cae Theodora o Bertrand.",
+    "Con Leda al mando: cae Leda, Bertrand o Theodora."
    ],
    "lv": [
     35,
@@ -55264,6 +57157,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       11,
+       25
+      ]
+     ],
      "xy": [
       [
        1,
@@ -55276,10 +57176,6 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       [
        2,
        1
-      ],
-      [
-       1,
-       11
       ]
      ]
     },
@@ -55321,6 +57217,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       11,
+       25
+      ]
+     ],
      "xy": [
       [
        20,
@@ -55374,6 +57277,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       9,
+       25
+      ]
+     ],
      "xy": [
       [
        8,
@@ -55423,6 +57333,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       9,
+       25
+      ]
+     ],
      "xy": [
       [
        9,
@@ -55472,6 +57389,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       13,
+       25
+      ]
+     ],
      "xy": [
       [
        1,
@@ -55492,6 +57416,58 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       [
        21,
        12
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC30_08_強亡者_バーディンガー",
+     "c": "JID_バーディンガー",
+     "it": [
+      [
+       "IID_銀の剣"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "sn": [
+      0,
+      5,
+      5,
+      0,
+      0,
+      0,
+      0,
+      30,
+      0,
+      0
+     ],
+     "sh": [
+      0,
+      5,
+      5,
+      0,
+      0,
+      0,
+      0,
+      30,
+      0,
+      0
+     ],
+     "rf": 1,
+     "ar": [
+      [
+       "t",
+       13,
+       25
+      ]
+     ],
+     "xy": [
+      [
+       1,
+       11
       ]
      ]
     }
@@ -55887,6 +57863,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    "win": [
     "Derrota a Dagda"
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Con Cai al mando: cae Cai, Theodora o Bertrand.",
+    "Con Dietrich al mando: cae Dietrich, Theodora o Bertrand.",
+    "Con Theodora al mando: cae Theodora o Bertrand.",
+    "Con Leda al mando: cae Leda, Theodora o Bertrand."
+   ],
    "lv": [
     35,
     40
@@ -55988,6 +57971,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0,
       0
      ],
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        8,
@@ -56043,6 +58031,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0,
       0,
       0
+     ],
+     "ar": [
+      [
+       "e"
+      ]
      ],
      "xy": [
       [
@@ -56116,6 +58109,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0,
       0
      ],
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        10,
@@ -56160,6 +58158,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0,
       0
      ],
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        14,
@@ -56199,6 +58202,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0,
       0,
       0
+     ],
+     "ar": [
+      [
+       "e"
+      ]
      ],
      "xy": [
       [
@@ -56440,6 +58448,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        14,
@@ -56466,6 +58479,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        15,
@@ -56495,6 +58513,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        13,
@@ -56524,6 +58547,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        1,
@@ -56553,6 +58581,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        2,
@@ -56579,6 +58612,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        4,
@@ -56609,6 +58647,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        18,
@@ -56638,6 +58681,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        19,
@@ -56681,6 +58729,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "win": [
     "Derrota a Breza"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
    ],
    "adv": "Veo un portal que expelerá un miasma tóxico. Lo rodea por completo, y las tropas expuestas a él sufrirán graves perjuicios, así que entrénalas para mejorar su resistencia.",
    "rec": {
@@ -58024,6 +60076,16 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "z",
+       6,
+       17,
+       18,
+       21,
+       2
+      ]
+     ],
      "xy": [
       [
        18,
@@ -58069,6 +60131,16 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "z",
+       6,
+       17,
+       18,
+       21,
+       2
+      ]
+     ],
      "xy": [
       [
        18,
@@ -58114,6 +60186,16 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "z",
+       6,
+       17,
+       18,
+       21,
+       2
+      ]
+     ],
      "xy": [
       [
        2,
@@ -58159,6 +60241,16 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "z",
+       6,
+       17,
+       18,
+       21,
+       2
+      ]
+     ],
      "xy": [
       [
        6,
@@ -58211,6 +60303,16 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "z",
+       1,
+       1,
+       18,
+       8,
+       3
+      ]
+     ],
      "xy": [
       [
        1,
@@ -58253,6 +60355,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "win": [
     "Derrota a Shenlo"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
    ],
    "adv": "¿Ha alcanzado alguien ya una clase Suprema? Sería menester. El miasma al que te enfrentarás deteriorará las armas; conviene evitarlo o aprovechar la bendición de alguna deidad.",
    "rec": {
@@ -59059,6 +61165,16 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.+3",
      "rf": 1,
+     "ar": [
+      [
+       "z",
+       11,
+       13,
+       22,
+       30,
+       2
+      ]
+     ],
      "xy": [
       [
        1,
@@ -59084,6 +61200,16 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.+3",
      "rf": 1,
+     "ar": [
+      [
+       "z",
+       1,
+       13,
+       15,
+       30,
+       2
+      ]
+     ],
      "xy": [
       [
        11,
@@ -59105,6 +61231,16 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.+3",
      "rf": 1,
+     "ar": [
+      [
+       "z",
+       1,
+       13,
+       15,
+       30,
+       2
+      ]
+     ],
      "xy": [
       [
        13,
@@ -59126,6 +61262,16 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.+3",
      "rf": 1,
+     "ar": [
+      [
+       "z",
+       1,
+       13,
+       15,
+       30,
+       2
+      ]
+     ],
      "xy": [
       [
        30,
@@ -59168,6 +61314,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "win": [
     "Derrota a Hanno"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
    ],
    "adv": "La batalla se presenta feroz, así que procura que todas tus tropas hayan alcanzado una clase Suprema. Habrá poca visibilidad por el miasma; alguna bendición divina ayudaría.",
    "rec": {
@@ -60274,6 +62424,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    "win": [
     "Derrota a Baozi"
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
+   ],
    "adv": "Nuestros enemigos son cada vez más poderosos... Procura que todas las tropas alcancen una clase Suprema. El miasma afectará a la puntería, pero quizá haya forma de aprovecharlo.",
    "rec": {
     "cl": [],
@@ -60914,6 +63068,23 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.+3",
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       3,
+       3
+      ],
+      [
+       "t",
+       5,
+       5
+      ],
+      [
+       "t",
+       7,
+       7
+      ]
+     ],
      "xy": [
       [
        26,
@@ -60935,6 +63106,23 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.+3",
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       3,
+       3
+      ],
+      [
+       "t",
+       5,
+       5
+      ],
+      [
+       "t",
+       7,
+       7
+      ]
+     ],
      "xy": [
       [
        26,
@@ -60956,6 +63144,23 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.+3",
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       11,
+       11
+      ],
+      [
+       "t",
+       13,
+       13
+      ],
+      [
+       "t",
+       15,
+       15
+      ]
+     ],
      "xy": [
       [
        26,
@@ -60977,6 +63182,23 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.+3",
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       11,
+       11
+      ],
+      [
+       "t",
+       13,
+       13
+      ],
+      [
+       "t",
+       15,
+       15
+      ]
+     ],
      "xy": [
       [
        26,
@@ -61063,6 +63285,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "win": [
     "Derrota a Drake"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
    ],
    "adv": "El miasma del próximo portal reducirá puntería y esquiva, aunque puedes evitarlo si usas la cabeza. Las clases Supremas son imprescindibles, y despliega todas las divinas que puedas.",
    "rec": {
@@ -62241,6 +64467,18 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.+6",
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       4,
+       4
+      ],
+      [
+       "t",
+       6,
+       6
+      ]
+     ],
      "xy": [
       [
        20,
@@ -62262,11 +64500,52 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.+6",
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       4,
+       4
+      ],
+      [
+       "t",
+       6,
+       6
+      ]
+     ],
      "xy": [
       [
        21,
        30
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_09_バトルマスター",
+     "c": "JID_バトルマスター",
+     "it": [
+      [
+       "IID_銀の斧"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+6",
+     "rf": 1,
+     "ar": [
+      [
+       "t",
+       8,
+       8
       ],
+      [
+       "t",
+       11,
+       11
+      ]
+     ],
+     "xy": [
       [
        1,
        12
@@ -62290,6 +64569,18 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.+6",
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       8,
+       8
+      ],
+      [
+       "t",
+       11,
+       11
+      ]
+     ],
      "xy": [
       [
        1,
@@ -62311,6 +64602,18 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.+6",
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       9,
+       9
+      ],
+      [
+       "t",
+       12,
+       12
+      ]
+     ],
      "xy": [
       [
        30,
@@ -62336,6 +64639,18 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.+6",
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       4,
+       4
+      ],
+      [
+       "t",
+       8,
+       8
+      ]
+     ],
      "xy": [
       [
        28,
@@ -62344,22 +64659,54 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       [
        30,
        28
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_09_ドラゴンマスター",
+     "c": "JID_ドラゴンマスター",
+     "it": [
+      [
+       "IID_銀の斧"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+6",
+     "rf": 1,
+     "ar": [
+      [
+       "t",
+       10,
+       10
       ],
+      [
+       "t",
+       12,
+       12
+      ],
+      [
+       "t",
+       14,
+       14
+      ],
+      [
+       "t",
+       16,
+       16
+      ],
+      [
+       "t",
+       18,
+       18
+      ]
+     ],
+     "xy": [
       [
        28,
        6
-      ],
-      [
-       3,
-       6
-      ],
-      [
-       1,
-       8
-      ],
-      [
-       3,
-       30
       ]
      ]
     },
@@ -62377,14 +64724,165 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.+6",
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       10,
+       10
+      ],
+      [
+       "t",
+       12,
+       12
+      ],
+      [
+       "t",
+       14,
+       14
+      ],
+      [
+       "t",
+       16,
+       16
+      ],
+      [
+       "t",
+       18,
+       18
+      ]
+     ],
      "xy": [
       [
        29,
        7
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_09_ドラゴンマスター",
+     "c": "JID_ドラゴンマスター",
+     "it": [
+      [
+       "IID_銀の斧"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+6",
+     "rf": 1,
+     "ar": [
+      [
+       "t",
+       11,
+       11
       ],
+      [
+       "t",
+       13,
+       13
+      ],
+      [
+       "t",
+       14,
+       14
+      ],
+      [
+       "t",
+       17,
+       17
+      ],
+      [
+       "t",
+       19,
+       19
+      ]
+     ],
+     "xy": [
+      [
+       3,
+       6
+      ],
+      [
+       1,
+       8
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_09_ドラゴンマスター",
+     "c": "JID_ドラゴンマスター",
+     "it": [
+      [
+       "IID_サガリス"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+6",
+     "rf": 1,
+     "ar": [
+      [
+       "t",
+       3,
+       3
+      ],
+      [
+       "t",
+       5,
+       5
+      ],
+      [
+       "t",
+       7,
+       7
+      ]
+     ],
+     "xy": [
       [
        2,
        29
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_09_ドラゴンマスター",
+     "c": "JID_ドラゴンマスター",
+     "it": [
+      [
+       "IID_銀の斧"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+6",
+     "rf": 1,
+     "ar": [
+      [
+       "t",
+       3,
+       3
+      ],
+      [
+       "t",
+       5,
+       5
+      ],
+      [
+       "t",
+       7,
+       7
+      ]
+     ],
+     "xy": [
+      [
+       3,
+       30
       ]
      ]
     }
@@ -62419,6 +64917,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "win": [
     "Derrota a Mahadu"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
    ],
    "adv": "El miasma del próximo portal reduce y aumenta a la vez el poder del enemigo y de tus tropas. Las clases Supremas son imprescindibles, y lleva todas las divinas que puedas.",
    "rec": {
@@ -63246,6 +65748,16 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.+5",
      "rf": 1,
+     "ar": [
+      [
+       "z",
+       1,
+       14,
+       21,
+       21,
+       2
+      ]
+     ],
      "xy": [
       [
        1,
@@ -63267,6 +65779,16 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.+5",
      "rf": 1,
+     "ar": [
+      [
+       "z",
+       1,
+       14,
+       21,
+       21,
+       2
+      ]
+     ],
      "xy": [
       [
        21,
@@ -63288,6 +65810,16 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.+5",
      "rf": 1,
+     "ar": [
+      [
+       "z",
+       1,
+       1,
+       21,
+       9,
+       3
+      ]
+     ],
      "xy": [
       [
        2,
@@ -63313,6 +65845,16 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.+5",
      "rf": 1,
+     "ar": [
+      [
+       "z",
+       1,
+       14,
+       21,
+       21,
+       2
+      ]
+     ],
      "xy": [
       [
        4,
@@ -63334,6 +65876,16 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.+5",
      "rf": 1,
+     "ar": [
+      [
+       "z",
+       1,
+       14,
+       21,
+       21,
+       2
+      ]
+     ],
      "xy": [
       [
        8,
@@ -63413,6 +65965,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "win": [
     "Derrota a Cohen y Mahna"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
    ],
    "adv": "El miasma del próximo portal reducirá puntería y esquiva. Tenlo en cuenta al preparar a tus tropas. Las clases Supremas son imprescindibles, y convendría disponer de alguna divina.",
    "rec": {
@@ -65381,6 +67937,23 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       3,
+       3
+      ],
+      [
+       "t",
+       5,
+       5
+      ],
+      [
+       "t",
+       8,
+       8
+      ]
+     ],
      "xy": [
       [
        30,
@@ -65430,6 +68003,28 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       8,
+       8
+      ],
+      [
+       "t",
+       12,
+       12
+      ],
+      [
+       "t",
+       14,
+       14
+      ],
+      [
+       "t",
+       16,
+       16
+      ]
+     ],
      "xy": [
       [
        30,
@@ -65486,14 +68081,27 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       12,
+       12
+      ],
+      [
+       "t",
+       14,
+       14
+      ],
+      [
+       "t",
+       16,
+       16
+      ]
+     ],
      "xy": [
       [
        29,
        29
-      ],
-      [
-       1,
-       1
       ]
      ]
     },
@@ -65535,6 +68143,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       10,
+       10
+      ]
+     ],
      "xy": [
       [
        12,
@@ -65542,6 +68157,65 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       ],
       [
        13,
+       1
+      ]
+     ]
+    },
+    {
+     "n": "Harpía",
+     "p": "PID_SC00_12_魔鳥ハルピア",
+     "c": "JID_魔鳥ハルピア",
+     "it": [
+      [
+       "IID_ハルピア_魔攻_銀"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+7",
+     "dsk": [
+      "SID_ストック１",
+      "SID_障壁"
+     ],
+     "bar": [
+      "IID_戦魂石"
+     ],
+     "sn": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      20,
+      0
+     ],
+     "sh": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      20,
+      0
+     ],
+     "rf": 1,
+     "ar": [
+      [
+       "t",
+       10,
+       10
+      ]
+     ],
+     "xy": [
+      [
+       1,
        1
       ]
      ]
@@ -65584,6 +68258,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       10,
+       10
+      ]
+     ],
      "xy": [
       [
        1,
@@ -65633,6 +68314,38 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       3,
+       3
+      ],
+      [
+       "t",
+       5,
+       5
+      ],
+      [
+       "t",
+       10,
+       10
+      ],
+      [
+       "t",
+       12,
+       12
+      ],
+      [
+       "t",
+       14,
+       14
+      ],
+      [
+       "t",
+       16,
+       16
+      ]
+     ],
      "xy": [
       [
        1,
@@ -65678,6 +68391,38 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "t",
+       3,
+       3
+      ],
+      [
+       "t",
+       5,
+       5
+      ],
+      [
+       "t",
+       10,
+       10
+      ],
+      [
+       "t",
+       12,
+       12
+      ],
+      [
+       "t",
+       14,
+       14
+      ],
+      [
+       "t",
+       16,
+       16
+      ]
+     ],
      "xy": [
       [
        3,
@@ -65713,6 +68458,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "win": [
     "Derrota a Lyrah"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
    ],
    "adv": "El momento de la verdad se aproxima... La batalla será larga y cruel, así que pertréchate del mejor equipo disponible y estudia bien qué clases de tropas desplegar.",
    "rec": {
@@ -66003,26 +68752,6 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       [
        15,
        7
-      ],
-      [
-       9,
-       14
-      ],
-      [
-       11,
-       14
-      ],
-      [
-       23,
-       9
-      ],
-      [
-       22,
-       13
-      ],
-      [
-       21,
-       23
       ]
      ]
     },
@@ -66071,26 +68800,6 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       [
        10,
        9
-      ],
-      [
-       22,
-       5
-      ],
-      [
-       28,
-       7
-      ],
-      [
-       25,
-       10
-      ],
-      [
-       23,
-       12
-      ],
-      [
-       29,
-       10
       ]
      ]
     },
@@ -66115,18 +68824,6 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       [
        12,
        8
-      ],
-      [
-       7,
-       18
-      ],
-      [
-       9,
-       25
-      ],
-      [
-       29,
-       28
       ]
      ]
     },
@@ -66184,6 +68881,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0,
       0
      ],
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        14,
@@ -66210,6 +68912,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "bar": [
       "IID_戦魂石"
+     ],
+     "ar": [
+      [
+       "e"
+      ]
      ],
      "xy": [
       [
@@ -66248,6 +68955,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.+5",
      "bt": "LID_炎魔法兵団",
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        2,
@@ -66268,6 +68980,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       "SID_冥府の加護"
      ],
      "lv": "ej.+5",
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        3,
@@ -66288,6 +69005,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       "SID_冥府の加護"
      ],
      "lv": "ej.+5",
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        4,
@@ -66308,6 +69030,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       "SID_冥府の加護"
      ],
      "lv": "ej.+5",
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        5,
@@ -66333,6 +69060,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.+5",
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        1,
@@ -66354,10 +69086,56 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.+5",
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        1,
        8
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_14_フォートレス",
+     "c": "JID_フォートレス",
+     "it": [
+      [
+       "IID_サガリス"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "ar": [
+      [
+       "e"
+      ]
+     ],
+     "xy": [
+      [
+       9,
+       14
+      ],
+      [
+       11,
+       14
+      ],
+      [
+       23,
+       9
+      ],
+      [
+       22,
+       13
+      ],
+      [
+       21,
+       23
       ]
      ]
     },
@@ -66374,6 +69152,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       "SID_冥府の加護"
      ],
      "lv": "ej.+5",
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        4,
@@ -66382,6 +69165,39 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       [
        7,
        29
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_14_ソードマスター",
+     "c": "JID_ソードマスター",
+     "it": [
+      [
+       "IID_銀の剣"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "ar": [
+      [
+       "e"
+      ]
+     ],
+     "xy": [
+      [
+       7,
+       18
+      ],
+      [
+       9,
+       25
+      ],
+      [
+       29,
+       28
       ]
      ]
     },
@@ -66399,6 +69215,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.+5",
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ],
+      [
+       "z",
+       20,
+       20,
+       30,
+       30,
+       5
+      ]
+     ],
      "xy": [
       [
        3,
@@ -66420,6 +69249,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.+5",
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ],
+      [
+       "z",
+       20,
+       20,
+       30,
+       30,
+       5
+      ]
+     ],
      "xy": [
       [
        5,
@@ -66440,6 +69282,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       "SID_冥府の加護"
      ],
      "lv": "ej.+5",
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        25,
@@ -66469,6 +69316,47 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
     },
     {
      "n": "Soldado del inframundo",
+     "p": "PID_SC00_14_マスターアーチ",
+     "c": "JID_マスターアーチ",
+     "it": [
+      [
+       "IID_銀の弓"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "ar": [
+      [
+       "e"
+      ]
+     ],
+     "xy": [
+      [
+       22,
+       5
+      ],
+      [
+       28,
+       7
+      ],
+      [
+       25,
+       10
+      ],
+      [
+       23,
+       12
+      ],
+      [
+       29,
+       10
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
      "p": "PID_SC00_14_フォートレス",
      "c": "JID_フォートレス",
      "it": [
@@ -66481,6 +69369,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.+5",
      "bt": "LID_乱闘兵団",
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        27,
@@ -66502,6 +69395,19 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.+5",
      "rf": 1,
+     "ar": [
+      [
+       "e"
+      ],
+      [
+       "z",
+       20,
+       20,
+       30,
+       30,
+       5
+      ]
+     ],
      "xy": [
       [
        30,
@@ -66514,7 +69420,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ]
     },
     {
-     "n": "SC00_14_トリガー",
+     "n": "Necrodragón",
      "p": "PID_SC00_14_トリガー",
      "c": "JID_ドラゴンゾンビ",
      "it": [
@@ -66532,6 +69438,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "bar": [
       "IID_戦魂石"
+     ],
+     "ar": [
+      [
+       "e"
+      ]
      ],
      "xy": [
       [
@@ -66569,6 +69480,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "bt": "LID_雷魔法兵団",
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        22,
@@ -66589,6 +69505,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       "SID_冥府の加護"
      ],
      "lv": "ej.+5",
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        28,
@@ -66613,6 +69534,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       "SID_冥府の加護"
      ],
      "lv": "ej.+5",
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        21,
@@ -66638,6 +69564,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.+5",
      "bt": "LID_ダグザ突撃兵団",
+     "ar": [
+      [
+       "e"
+      ]
+     ],
      "xy": [
       [
        15,
@@ -66666,6 +69597,16 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       "IID_戦魂石"
      ],
      "rf": 1,
+     "ar": [
+      [
+       "z",
+       20,
+       20,
+       30,
+       30,
+       5
+      ]
+     ],
      "xy": [
       [
        29,
@@ -66701,6 +69642,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "win": [
     "Derrota a Balor"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
    ],
    "rec": {
     "cl": [],
@@ -67417,6 +70362,14 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       "IID_戦魂石"
      ],
      "rf": 1,
+     "ar": [
+      [
+       "p",
+       "norte",
+       1,
+       0
+      ]
+     ],
      "xy": [
       [
        11,
@@ -67438,19 +70391,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.+5",
      "rf": 1,
+     "ar": [
+      [
+       "p",
+       "norte",
+       1,
+       4
+      ]
+     ],
      "xy": [
-      [
-       11,
-       4
-      ],
-      [
-       11,
-       4
-      ],
-      [
-       11,
-       4
-      ],
       [
        11,
        4
@@ -67472,9 +70421,46 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      "lv": "ej.+5",
      "dif": "D",
      "rf": 1,
+     "ar": [
+      [
+       "p",
+       "norte",
+       1,
+       4
+      ]
+     ],
      "xy": [
       [
        10,
+       4
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_グレートナイト",
+     "c": "JID_グレートナイト",
+     "it": [
+      [
+       "IID_銀の槍"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "norte",
+       1,
+       3
+      ]
+     ],
+     "xy": [
+      [
+       11,
        4
       ]
      ]
@@ -67493,15 +70479,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.+5",
      "rf": 1,
+     "ar": [
+      [
+       "p",
+       "norte",
+       1,
+       3
+      ]
+     ],
      "xy": [
-      [
-       10,
-       4
-      ],
-      [
-       10,
-       4
-      ],
       [
        10,
        4
@@ -67523,10 +70509,76 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      "lv": "ej.+5",
      "dif": "D",
      "rf": 1,
+     "ar": [
+      [
+       "p",
+       "norte",
+       1,
+       3
+      ]
+     ],
      "xy": [
       [
        13,
        3
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_グレートナイト",
+     "c": "JID_グレートナイト",
+     "it": [
+      [
+       "IID_銀の槍"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "norte",
+       1,
+       2
+      ]
+     ],
+     "xy": [
+      [
+       11,
+       4
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_ボウナイト",
+     "c": "JID_ボウナイト",
+     "it": [
+      [
+       "IID_銀の弓"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "norte",
+       1,
+       2
+      ]
+     ],
+     "xy": [
+      [
+       10,
+       4
       ]
      ]
     },
@@ -67544,11 +70596,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.+5",
      "rf": 1,
-     "xy": [
+     "ar": [
       [
-       13,
-       3
-      ],
+       "p",
+       "norte",
+       1,
+       2
+      ]
+     ],
+     "xy": [
       [
        13,
        3
@@ -67570,11 +70626,132 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      "lv": "ej.+5",
      "dif": "D",
      "rf": 1,
+     "ar": [
+      [
+       "p",
+       "norte",
+       1,
+       2
+      ]
+     ],
      "xy": [
       [
        10,
        3
-      ],
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_グレートナイト",
+     "c": "JID_グレートナイト",
+     "it": [
+      [
+       "IID_銀の槍"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "norte",
+       1,
+       1
+      ]
+     ],
+     "xy": [
+      [
+       11,
+       4
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_ボウナイト",
+     "c": "JID_ボウナイト",
+     "it": [
+      [
+       "IID_銀の弓"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "norte",
+       1,
+       1
+      ]
+     ],
+     "xy": [
+      [
+       10,
+       4
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_グレートナイト",
+     "c": "JID_グレートナイト",
+     "it": [
+      [
+       "IID_サガリス"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "norte",
+       1,
+       1
+      ]
+     ],
+     "xy": [
+      [
+       13,
+       3
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_セーレ",
+     "c": "JID_セーレ",
+     "it": [
+      [
+       "IID_リカバー"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "dif": "D",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "norte",
+       1,
+       1
+      ]
+     ],
+     "xy": [
       [
        10,
        3
@@ -67602,6 +70779,14 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       "IID_戦魂石"
      ],
      "rf": 1,
+     "ar": [
+      [
+       "p",
+       "norte",
+       1,
+       0
+      ]
+     ],
      "xy": [
       [
        18,
@@ -67623,26 +70808,18 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.+5",
      "rf": 1,
+     "ar": [
+      [
+       "p",
+       "norte",
+       1,
+       4
+      ]
+     ],
      "xy": [
       [
        19,
        4
-      ],
-      [
-       19,
-       4
-      ],
-      [
-       19,
-       4
-      ],
-      [
-       19,
-       4
-      ],
-      [
-       19,
-       5
       ]
      ]
     },
@@ -67661,9 +70838,46 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      "lv": "ej.+5",
      "dif": "D",
      "rf": 1,
+     "ar": [
+      [
+       "p",
+       "norte",
+       1,
+       4
+      ]
+     ],
      "xy": [
       [
        18,
+       4
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_ヴァルキュリウム",
+     "c": "JID_ヴァルキュリウム",
+     "it": [
+      [
+       "IID_ボルガノン"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "norte",
+       1,
+       3
+      ]
+     ],
+     "xy": [
+      [
+       19,
        4
       ]
      ]
@@ -67682,15 +70896,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.+5",
      "rf": 1,
+     "ar": [
+      [
+       "p",
+       "norte",
+       1,
+       3
+      ]
+     ],
      "xy": [
-      [
-       18,
-       4
-      ],
-      [
-       18,
-       4
-      ],
       [
        18,
        4
@@ -67712,6 +70926,14 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      "lv": "ej.+5",
      "dif": "D",
      "rf": 1,
+     "ar": [
+      [
+       "p",
+       "norte",
+       1,
+       3
+      ]
+     ],
      "xy": [
       [
        17,
@@ -67721,6 +70943,64 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
     },
     {
      "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_ヴァルキュリウム",
+     "c": "JID_ヴァルキュリウム",
+     "it": [
+      [
+       "IID_ボルガノン"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "norte",
+       1,
+       2
+      ]
+     ],
+     "xy": [
+      [
+       19,
+       4
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_オリハルディア",
+     "c": "JID_オリハルディア",
+     "it": [
+      [
+       "IID_銀の槍"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "norte",
+       1,
+       2
+      ]
+     ],
+     "xy": [
+      [
+       18,
+       4
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
      "p": "PID_SC00_15_オリハルディア",
      "c": "JID_オリハルディア",
      "it": [
@@ -67733,6 +71013,14 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.+5",
      "rf": 1,
+     "ar": [
+      [
+       "p",
+       "norte",
+       1,
+       2
+      ]
+     ],
      "xy": [
       [
        17,
@@ -67755,10 +71043,80 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      "lv": "ej.+5",
      "dif": "D",
      "rf": 1,
+     "ar": [
+      [
+       "p",
+       "norte",
+       1,
+       2
+      ]
+     ],
      "xy": [
       [
        19,
        5
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_ヴァルキュリウム",
+     "c": "JID_ヴァルキュリウム",
+     "it": [
+      [
+       "IID_ボルガノン"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "norte",
+       1,
+       1
+      ]
+     ],
+     "xy": [
+      [
+       19,
+       4
+      ],
+      [
+       19,
+       5
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_オリハルディア",
+     "c": "JID_オリハルディア",
+     "it": [
+      [
+       "IID_銀の槍"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "norte",
+       1,
+       1
+      ]
+     ],
+     "xy": [
+      [
+       18,
+       4
       ]
      ]
     },
@@ -67792,6 +71150,14 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "dif": "D",
      "rf": 1,
+     "ar": [
+      [
+       "p",
+       "norte",
+       1,
+       1
+      ]
+     ],
      "xy": [
       [
        20,
@@ -67820,6 +71186,14 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       "IID_戦魂石"
      ],
      "rf": 1,
+     "ar": [
+      [
+       "p",
+       "sur",
+       1,
+       0
+      ]
+     ],
      "xy": [
       [
        14,
@@ -67841,31 +71215,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.+5",
      "rf": 1,
+     "ar": [
+      [
+       "p",
+       "sur",
+       1,
+       4
+      ]
+     ],
      "xy": [
-      [
-       13,
-       29
-      ],
-      [
-       16,
-       29
-      ],
-      [
-       13,
-       29
-      ],
-      [
-       16,
-       29
-      ],
-      [
-       13,
-       29
-      ],
-      [
-       16,
-       29
-      ],
       [
        13,
        29
@@ -67891,14 +71249,51 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      "lv": "ej.+5",
      "dif": "D",
      "rf": 1,
+     "ar": [
+      [
+       "p",
+       "sur",
+       1,
+       4
+      ]
+     ],
      "xy": [
       [
        17,
        29
-      ],
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_ソードマスター",
+     "c": "JID_ソードマスター",
+     "it": [
+      [
+       "IID_銀の剣"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "sur",
+       1,
+       3
+      ]
+     ],
+     "xy": [
       [
        13,
-       30
+       29
+      ],
+      [
+       16,
+       29
       ]
      ]
     },
@@ -67917,6 +71312,14 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      "lv": "ej.+5",
      "bt": "LID_封魔兵団",
      "rf": 1,
+     "ar": [
+      [
+       "p",
+       "sur",
+       1,
+       3
+      ]
+     ],
      "xy": [
       [
        17,
@@ -67937,12 +71340,172 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       "SID_冥府の加護"
      ],
      "lv": "ej.+5",
+     "dif": "D",
      "rf": 1,
+     "ar": [
+      [
+       "p",
+       "sur",
+       1,
+       3
+      ]
+     ],
+     "xy": [
+      [
+       13,
+       30
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_ソードマスター",
+     "c": "JID_ソードマスター",
+     "it": [
+      [
+       "IID_銀の剣"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "sur",
+       1,
+       2
+      ]
+     ],
+     "xy": [
+      [
+       13,
+       29
+      ],
+      [
+       16,
+       29
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_覚者",
+     "c": "JID_覚者",
+     "it": [
+      [
+       "IID_ボルガノン"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "sur",
+       1,
+       2
+      ]
+     ],
      "xy": [
       [
        17,
        29
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_ワイズマン",
+     "c": "JID_ワイズマン",
+     "it": [
+      [
+       "IID_リカバー"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "bt": "LID_共鳴僧兵団",
+     "dif": "D",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "sur",
+       1,
+       2
+      ]
+     ],
+     "xy": [
+      [
+       17,
+       30
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_ソードマスター",
+     "c": "JID_ソードマスター",
+     "it": [
+      [
+       "IID_銀の剣"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "sur",
+       1,
+       1
+      ]
+     ],
+     "xy": [
+      [
+       13,
+       29
       ],
+      [
+       16,
+       29
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_覚者",
+     "c": "JID_覚者",
+     "it": [
+      [
+       "IID_ボルガノン"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "sur",
+       1,
+       1
+      ]
+     ],
+     "xy": [
       [
        17,
        29
@@ -67969,18 +71532,18 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      "bt": "LID_共鳴僧兵団",
      "dif": "D",
      "rf": 1,
+     "ar": [
+      [
+       "p",
+       "sur",
+       1,
+       1
+      ]
+     ],
      "xy": [
       [
        17,
        30
-      ],
-      [
-       17,
-       30
-      ],
-      [
-       1,
-       10
       ]
      ]
     },
@@ -68005,6 +71568,14 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       "IID_戦魂石"
      ],
      "rf": 1,
+     "ar": [
+      [
+       "p",
+       "oeste",
+       7,
+       0
+      ]
+     ],
      "xy": [
       [
        2,
@@ -68026,19 +71597,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.+5",
      "rf": 1,
+     "ar": [
+      [
+       "p",
+       "oeste",
+       7,
+       4
+      ]
+     ],
      "xy": [
-      [
-       4,
-       11
-      ],
-      [
-       4,
-       11
-      ],
-      [
-       4,
-       11
-      ],
       [
        4,
        11
@@ -68059,19 +71626,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.+5",
      "rf": 1,
+     "ar": [
+      [
+       "p",
+       "oeste",
+       7,
+       4
+      ]
+     ],
      "xy": [
-      [
-       4,
-       12
-      ],
-      [
-       4,
-       12
-      ],
-      [
-       4,
-       12
-      ],
       [
        4,
        12
@@ -68093,6 +71656,14 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      "lv": "ej.+5",
      "dif": "D",
      "rf": 1,
+     "ar": [
+      [
+       "p",
+       "oeste",
+       7,
+       4
+      ]
+     ],
      "xy": [
       [
        3,
@@ -68113,17 +71684,75 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       "SID_冥府の加護"
      ],
      "lv": "ej.+5",
-     "bt": "LID_乱闘兵団",
      "rf": 1,
+     "ar": [
+      [
+       "p",
+       "oeste",
+       7,
+       3
+      ]
+     ],
      "xy": [
       [
-       2,
-       10
-      ],
+       4,
+       11
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_バトルモンク",
+     "c": "JID_バトルモンク",
+     "it": [
       [
-       2,
-       10
-      ],
+       "IID_銀の籠手"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "oeste",
+       7,
+       3
+      ]
+     ],
+     "xy": [
+      [
+       4,
+       12
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_バトルマスター",
+     "c": "JID_バトルマスター",
+     "it": [
+      [
+       "IID_銀の剣"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "bt": "LID_乱闘兵団",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "oeste",
+       7,
+       3
+      ]
+     ],
+     "xy": [
       [
        2,
        10
@@ -68145,9 +71774,224 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      "lv": "ej.+5",
      "dif": "D",
      "rf": 1,
+     "ar": [
+      [
+       "p",
+       "oeste",
+       7,
+       3
+      ]
+     ],
      "xy": [
       [
        4,
+       10
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_バトルマスター",
+     "c": "JID_バトルマスター",
+     "it": [
+      [
+       "IID_銀の剣"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "oeste",
+       7,
+       2
+      ]
+     ],
+     "xy": [
+      [
+       4,
+       11
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_バトルモンク",
+     "c": "JID_バトルモンク",
+     "it": [
+      [
+       "IID_銀の籠手"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "oeste",
+       7,
+       2
+      ]
+     ],
+     "xy": [
+      [
+       4,
+       12
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_バトルマスター",
+     "c": "JID_バトルマスター",
+     "it": [
+      [
+       "IID_銀の剣"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "bt": "LID_乱闘兵団",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "oeste",
+       7,
+       2
+      ]
+     ],
+     "xy": [
+      [
+       2,
+       10
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_ワイズマン",
+     "c": "JID_ワイズマン",
+     "it": [
+      [
+       "IID_リカバー"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "bt": "LID_共鳴僧兵団",
+     "dif": "D",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "oeste",
+       7,
+       2
+      ]
+     ],
+     "xy": [
+      [
+       1,
+       10
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_バトルマスター",
+     "c": "JID_バトルマスター",
+     "it": [
+      [
+       "IID_銀の剣"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "oeste",
+       7,
+       1
+      ]
+     ],
+     "xy": [
+      [
+       4,
+       11
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_バトルモンク",
+     "c": "JID_バトルモンク",
+     "it": [
+      [
+       "IID_銀の籠手"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "oeste",
+       7,
+       1
+      ]
+     ],
+     "xy": [
+      [
+       4,
+       12
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_バトルマスター",
+     "c": "JID_バトルマスター",
+     "it": [
+      [
+       "IID_銀の剣"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "bt": "LID_乱闘兵団",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "oeste",
+       7,
+       1
+      ]
+     ],
+     "xy": [
+      [
+       2,
        10
       ]
      ]
@@ -68170,6 +72014,14 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      "lv": "ej.+5",
      "bt": "LID_共鳴僧兵団",
      "rf": 1,
+     "ar": [
+      [
+       "p",
+       "oeste",
+       7,
+       1
+      ]
+     ],
      "xy": [
       [
        1,
@@ -68192,6 +72044,14 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      "lv": "ej.+5",
      "dif": "D",
      "rf": 1,
+     "ar": [
+      [
+       "p",
+       "oeste",
+       7,
+       1
+      ]
+     ],
      "xy": [
       [
        1,
@@ -68220,6 +72080,14 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       "IID_戦魂石"
      ],
      "rf": 1,
+     "ar": [
+      [
+       "p",
+       "este",
+       7,
+       0
+      ]
+     ],
      "xy": [
       [
        27,
@@ -68241,19 +72109,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.+5",
      "rf": 1,
+     "ar": [
+      [
+       "p",
+       "este",
+       7,
+       4
+      ]
+     ],
      "xy": [
-      [
-       27,
-       14
-      ],
-      [
-       27,
-       14
-      ],
-      [
-       27,
-       14
-      ],
       [
        27,
        14
@@ -68274,19 +72138,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.+5",
      "rf": 1,
+     "ar": [
+      [
+       "p",
+       "este",
+       7,
+       4
+      ]
+     ],
      "xy": [
-      [
-       28,
-       14
-      ],
-      [
-       28,
-       14
-      ],
-      [
-       28,
-       14
-      ],
       [
        28,
        14
@@ -68308,6 +72168,14 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      "lv": "ej.+5",
      "dif": "D",
      "rf": 1,
+     "ar": [
+      [
+       "p",
+       "este",
+       7,
+       4
+      ]
+     ],
      "xy": [
       [
        28,
@@ -68328,17 +72196,75 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       "SID_冥府の加護"
      ],
      "lv": "ej.+5",
-     "bt": "LID_大蛇隊",
      "rf": 1,
+     "ar": [
+      [
+       "p",
+       "este",
+       7,
+       3
+      ]
+     ],
      "xy": [
       [
        27,
-       17
-      ],
+       14
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_ホーリーランサー",
+     "c": "JID_ホーリーランサー",
+     "it": [
       [
-       27,
-       17
-      ],
+       "IID_銀の槍"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "este",
+       7,
+       3
+      ]
+     ],
+     "xy": [
+      [
+       28,
+       14
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_フォートレス",
+     "c": "JID_フォートレス",
+     "it": [
+      [
+       "IID_銀の槍"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "bt": "LID_大蛇隊",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "este",
+       7,
+       3
+      ]
+     ],
+     "xy": [
       [
        27,
        17
@@ -68360,14 +72286,224 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      "lv": "ej.+5",
      "dif": "D",
      "rf": 1,
+     "ar": [
+      [
+       "p",
+       "este",
+       7,
+       3
+      ]
+     ],
      "xy": [
       [
        29,
        14
-      ],
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_フォートレス",
+     "c": "JID_フォートレス",
+     "it": [
+      [
+       "IID_銀の槍"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "este",
+       7,
+       2
+      ]
+     ],
+     "xy": [
+      [
+       27,
+       14
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_ホーリーランサー",
+     "c": "JID_ホーリーランサー",
+     "it": [
+      [
+       "IID_銀の槍"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "este",
+       7,
+       2
+      ]
+     ],
+     "xy": [
+      [
+       28,
+       14
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_フォートレス",
+     "c": "JID_フォートレス",
+     "it": [
+      [
+       "IID_銀の槍"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "bt": "LID_大蛇隊",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "este",
+       7,
+       2
+      ]
+     ],
+     "xy": [
+      [
+       27,
+       17
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_ホーリーランサー",
+     "c": "JID_ホーリーランサー",
+     "it": [
+      [
+       "IID_銀の槍"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "dif": "D",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "este",
+       7,
+       2
+      ]
+     ],
+     "xy": [
       [
        29,
        14
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_フォートレス",
+     "c": "JID_フォートレス",
+     "it": [
+      [
+       "IID_銀の槍"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "este",
+       7,
+       1
+      ]
+     ],
+     "xy": [
+      [
+       27,
+       14
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_ホーリーランサー",
+     "c": "JID_ホーリーランサー",
+     "it": [
+      [
+       "IID_銀の槍"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "este",
+       7,
+       1
+      ]
+     ],
+     "xy": [
+      [
+       28,
+       14
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_フォートレス",
+     "c": "JID_フォートレス",
+     "it": [
+      [
+       "IID_銀の槍"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "bt": "LID_大蛇隊",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "este",
+       7,
+       1
+      ]
+     ],
+     "xy": [
+      [
+       27,
+       17
       ]
      ]
     },
@@ -68388,6 +72524,14 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.+5",
      "rf": 1,
+     "ar": [
+      [
+       "p",
+       "este",
+       7,
+       1
+      ]
+     ],
      "xy": [
       [
        29,
@@ -68413,6 +72557,14 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      "lv": "ej.+5",
      "dif": "D",
      "rf": 1,
+     "ar": [
+      [
+       "p",
+       "este",
+       7,
+       1
+      ]
+     ],
      "xy": [
       [
        29,
@@ -68441,6 +72593,14 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       "IID_戦魂石"
      ],
      "rf": 1,
+     "ar": [
+      [
+       "p",
+       "noroeste",
+       4,
+       0
+      ]
+     ],
      "xy": [
       [
        2,
@@ -68462,6 +72622,14 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.+5",
      "rf": 1,
+     "ar": [
+      [
+       "p",
+       "noroeste",
+       4,
+       4
+      ]
+     ],
      "xy": [
       [
        2,
@@ -68470,23 +72638,32 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       [
        3,
        3
-      ],
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_ドラゴンマスター",
+     "c": "JID_ドラゴンマスター",
+     "it": [
       [
-       2,
-       3
-      ],
+       "IID_銀の槍"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "rf": 1,
+     "ar": [
       [
-       3,
+       "p",
+       "noroeste",
+       4,
        3
-      ],
-      [
-       2,
-       3
-      ],
-      [
-       3,
-       3
-      ],
+      ]
+     ],
+     "xy": [
       [
        2,
        3
@@ -68512,17 +72689,113 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      "lv": "ej.+5",
      "dif": "D",
      "rf": 1,
+     "ar": [
+      [
+       "p",
+       "noroeste",
+       4,
+       3
+      ]
+     ],
      "xy": [
       [
        4,
        1
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_ドラゴンマスター",
+     "c": "JID_ドラゴンマスター",
+     "it": [
+      [
+       "IID_銀の槍"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "noroeste",
+       4,
+       2
+      ]
+     ],
+     "xy": [
+      [
+       2,
+       3
       ],
+      [
+       3,
+       3
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_ドラゴンマスター",
+     "c": "JID_ドラゴンマスター",
+     "it": [
+      [
+       "IID_スレンドスピア"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "dif": "D",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "noroeste",
+       4,
+       2
+      ]
+     ],
+     "xy": [
       [
        4,
        1
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_ドラゴンマスター",
+     "c": "JID_ドラゴンマスター",
+     "it": [
+      [
+       "IID_銀の槍"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "noroeste",
+       4,
+       1
+      ]
+     ],
+     "xy": [
+      [
+       2,
+       3
       ],
       [
-       1,
+       3,
        3
       ]
      ]
@@ -68541,10 +72814,48 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.+5",
      "rf": 1,
+     "ar": [
+      [
+       "p",
+       "noroeste",
+       4,
+       1
+      ]
+     ],
      "xy": [
       [
        4,
        1
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_ドラゴンマスター",
+     "c": "JID_ドラゴンマスター",
+     "it": [
+      [
+       "IID_スレンドスピア"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "dif": "D",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "noroeste",
+       4,
+       1
+      ]
+     ],
+     "xy": [
+      [
+       1,
+       3
       ]
      ]
     },
@@ -68566,6 +72877,14 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       "IID_戦魂石"
      ],
      "rf": 1,
+     "ar": [
+      [
+       "p",
+       "suroeste",
+       10,
+       0
+      ]
+     ],
      "xy": [
       [
        1,
@@ -68587,34 +72906,18 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.+5",
      "rf": 1,
+     "ar": [
+      [
+       "p",
+       "suroeste",
+       10,
+       4
+      ]
+     ],
      "xy": [
       [
        1,
        27
-      ],
-      [
-       1,
-       27
-      ],
-      [
-       3,
-       28
-      ],
-      [
-       1,
-       27
-      ],
-      [
-       3,
-       28
-      ],
-      [
-       1,
-       27
-      ],
-      [
-       3,
-       28
       ]
      ]
     },
@@ -68633,7 +72936,48 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      "lv": "ej.+5",
      "dif": "D",
      "rf": 1,
+     "ar": [
+      [
+       "p",
+       "suroeste",
+       10,
+       4
+      ]
+     ],
      "xy": [
+      [
+       3,
+       28
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_ドラゴンマスター",
+     "c": "JID_ドラゴンマスター",
+     "it": [
+      [
+       "IID_銀の斧"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "suroeste",
+       10,
+       3
+      ]
+     ],
+     "xy": [
+      [
+       1,
+       27
+      ],
       [
        3,
        28
@@ -68655,39 +72999,173 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      "lv": "ej.+5",
      "dif": "D",
      "rf": 1,
+     "ar": [
+      [
+       "p",
+       "suroeste",
+       10,
+       3
+      ]
+     ],
      "xy": [
       [
        3,
        29
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_ドラゴンマスター",
+     "c": "JID_ドラゴンマスター",
+     "it": [
+      [
+       "IID_銀の斧"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "suroeste",
+       10,
+       2
+      ]
+     ],
+     "xy": [
+      [
+       1,
+       27
       ],
       [
        3,
+       28
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_ドラゴンマスター",
+     "c": "JID_ドラゴンマスター",
+     "it": [
+      [
+       "IID_サガリス"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "dif": "D",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "suroeste",
+       10,
+       2
+      ]
+     ],
+     "xy": [
+      [
+       3,
        29
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_ドラゴンマスター",
+     "c": "JID_ドラゴンマスター",
+     "it": [
+      [
+       "IID_銀の斧"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "suroeste",
+       10,
+       1
+      ]
+     ],
+     "xy": [
+      [
+       1,
+       27
       ],
+      [
+       3,
+       28
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_ドラゴンマスター",
+     "c": "JID_ドラゴンマスター",
+     "it": [
+      [
+       "IID_サガリス"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "suroeste",
+       10,
+       1
+      ]
+     ],
+     "xy": [
+      [
+       3,
+       29
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_ドラゴンマスター",
+     "c": "JID_ドラゴンマスター",
+     "it": [
+      [
+       "IID_サガリス"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "dif": "D",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "suroeste",
+       10,
+       1
+      ]
+     ],
+     "xy": [
       [
        3,
        30
-      ]
-     ]
-    },
-    {
-     "n": "Soldado del inframundo",
-     "p": "PID_SC00_15_ドラゴンマスター",
-     "c": "JID_ドラゴンマスター",
-     "it": [
-      [
-       "IID_サガリス"
-      ]
-     ],
-     "sk": [
-      "SID_冥府の加護"
-     ],
-     "lv": "ej.+5",
-     "rf": 1,
-     "xy": [
-      [
-       3,
-       29
       ]
      ]
     },
@@ -68709,6 +73187,14 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       "IID_戦魂石"
      ],
      "rf": 1,
+     "ar": [
+      [
+       "p",
+       "noreste",
+       10,
+       0
+      ]
+     ],
      "xy": [
       [
        27,
@@ -68730,70 +73216,18 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "lv": "ej.+5",
      "rf": 1,
+     "ar": [
+      [
+       "p",
+       "noreste",
+       10,
+       4
+      ]
+     ],
      "xy": [
       [
        27,
        3
-      ],
-      [
-       27,
-       3
-      ],
-      [
-       26,
-       2
-      ],
-      [
-       27,
-       3
-      ],
-      [
-       26,
-       2
-      ],
-      [
-       27,
-       3
-      ],
-      [
-       26,
-       2
-      ],
-      [
-       26,
-       1
-      ],
-      [
-       28,
-       27
-      ],
-      [
-       28,
-       27
-      ],
-      [
-       27,
-       28
-      ],
-      [
-       28,
-       27
-      ],
-      [
-       27,
-       28
-      ],
-      [
-       28,
-       27
-      ],
-      [
-       27,
-       28
-      ],
-      [
-       27,
-       29
       ]
      ]
     },
@@ -68812,7 +73246,174 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      "lv": "ej.+5",
      "dif": "D",
      "rf": 1,
+     "ar": [
+      [
+       "p",
+       "noreste",
+       10,
+       4
+      ]
+     ],
      "xy": [
+      [
+       26,
+       2
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_バイヴ・カハ",
+     "c": "JID_バイヴ・カハ",
+     "it": [
+      [
+       "IID_ボルガノン"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "noreste",
+       10,
+       3
+      ]
+     ],
+     "xy": [
+      [
+       27,
+       3
+      ],
+      [
+       26,
+       2
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_バイヴ・カハ",
+     "c": "JID_バイヴ・カハ",
+     "it": [
+      [
+       "IID_ボルガノン"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "dif": "D",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "noreste",
+       10,
+       3
+      ]
+     ],
+     "xy": [
+      [
+       26,
+       1
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_バイヴ・カハ",
+     "c": "JID_バイヴ・カハ",
+     "it": [
+      [
+       "IID_ボルガノン"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "noreste",
+       10,
+       2
+      ]
+     ],
+     "xy": [
+      [
+       27,
+       3
+      ],
+      [
+       26,
+       2
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_バイヴ・カハ",
+     "c": "JID_バイヴ・カハ",
+     "it": [
+      [
+       "IID_ボルガノン"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "dif": "D",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "noreste",
+       10,
+       2
+      ]
+     ],
+     "xy": [
+      [
+       26,
+       1
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_バイヴ・カハ",
+     "c": "JID_バイヴ・カハ",
+     "it": [
+      [
+       "IID_ボルガノン"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "noreste",
+       10,
+       1
+      ]
+     ],
+     "xy": [
+      [
+       27,
+       3
+      ],
       [
        26,
        2
@@ -68820,18 +73421,302 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       [
        26,
        1
-      ],
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_バイヴ・カハ弱",
+     "c": "JID_バイヴ・カハ",
+     "it": [
       [
-       26,
+       "IID_サンダーストーム"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "st": [
+      0,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      -3,
+      -10,
+      0,
+      0
+     ],
+     "dif": "D",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "noreste",
+       10,
        1
+      ]
+     ],
+     "xy": [
+      [
+       29,
+       3
+      ]
+     ]
+    },
+    {
+     "n": "Necrodragón",
+     "p": "PID_SC00_15_ドラゴンゾンビRD",
+     "c": "JID_ドラゴンゾンビ",
+     "it": [
+      [
+       "IID_ドラゴンゾンビ_物攻_銀"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+8",
+     "dsk": [
+      "SID_ストック１",
+      "SID_半障壁"
+     ],
+     "bar": [
+      "IID_戦魂石"
+     ],
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "sureste",
+       4,
+       0
+      ]
+     ],
+     "xy": [
+      [
+       28,
+       28
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_バイヴ・カハ",
+     "c": "JID_バイヴ・カハ",
+     "it": [
+      [
+       "IID_ボルガノン"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "sureste",
+       4,
+       4
+      ]
+     ],
+     "xy": [
+      [
+       28,
+       27
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_バイヴ・カハ",
+     "c": "JID_バイヴ・カハ",
+     "it": [
+      [
+       "IID_ボルガノン"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "dif": "D",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "sureste",
+       4,
+       4
+      ]
+     ],
+     "xy": [
+      [
+       27,
+       28
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_バイヴ・カハ",
+     "c": "JID_バイヴ・カハ",
+     "it": [
+      [
+       "IID_ボルガノン"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "sureste",
+       4,
+       3
+      ]
+     ],
+     "xy": [
+      [
+       28,
+       27
       ],
       [
        27,
        28
-      ],
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_バイヴ・カハ",
+     "c": "JID_バイヴ・カハ",
+     "it": [
+      [
+       "IID_ボルガノン"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "dif": "D",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "sureste",
+       4,
+       3
+      ]
+     ],
+     "xy": [
       [
        27,
        29
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_バイヴ・カハ",
+     "c": "JID_バイヴ・カハ",
+     "it": [
+      [
+       "IID_ボルガノン"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "sureste",
+       4,
+       2
+      ]
+     ],
+     "xy": [
+      [
+       28,
+       27
+      ],
+      [
+       27,
+       28
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_バイヴ・カハ",
+     "c": "JID_バイヴ・カハ",
+     "it": [
+      [
+       "IID_ボルガノン"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "dif": "D",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "sureste",
+       4,
+       2
+      ]
+     ],
+     "xy": [
+      [
+       27,
+       29
+      ]
+     ]
+    },
+    {
+     "n": "Soldado del inframundo",
+     "p": "PID_SC00_15_バイヴ・カハ",
+     "c": "JID_バイヴ・カハ",
+     "it": [
+      [
+       "IID_ボルガノン"
+      ]
+     ],
+     "sk": [
+      "SID_冥府の加護"
+     ],
+     "lv": "ej.+5",
+     "rf": 1,
+     "ar": [
+      [
+       "p",
+       "sureste",
+       4,
+       1
+      ]
+     ],
+     "xy": [
+      [
+       28,
+       27
+      ],
+      [
+       27,
+       28
       ],
       [
        27,
@@ -68866,42 +73751,18 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "dif": "D",
      "rf": 1,
-     "xy": [
+     "ar": [
       [
-       29,
-       3
-      ],
+       "p",
+       "sureste",
+       4,
+       1
+      ]
+     ],
+     "xy": [
       [
        27,
        30
-      ]
-     ]
-    },
-    {
-     "n": "Necrodragón",
-     "p": "PID_SC00_15_ドラゴンゾンビRD",
-     "c": "JID_ドラゴンゾンビ",
-     "it": [
-      [
-       "IID_ドラゴンゾンビ_物攻_銀"
-      ]
-     ],
-     "sk": [
-      "SID_冥府の加護"
-     ],
-     "lv": "ej.+8",
-     "dsk": [
-      "SID_ストック１",
-      "SID_半障壁"
-     ],
-     "bar": [
-      "IID_戦魂石"
-     ],
-     "rf": 1,
-     "xy": [
-      [
-       28,
-       28
       ]
      ]
     },
@@ -68960,6 +73821,12 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "bt": "LID_ダグザ突撃兵団",
      "rf": 1,
+     "ar": [
+      [
+       "q",
+       2
+      ]
+     ],
      "xy": [
       [
        7,
@@ -68997,6 +73864,12 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "bt": "LID_封魔兵団",
      "rf": 1,
+     "ar": [
+      [
+       "q",
+       2
+      ]
+     ],
      "xy": [
       [
        6,
@@ -69031,6 +73904,12 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "q",
+       2
+      ]
+     ],
      "xy": [
       [
        7,
@@ -69090,6 +73969,12 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "bt": "LID_乱闘兵団",
      "rf": 1,
+     "ar": [
+      [
+       "q",
+       3
+      ]
+     ],
      "xy": [
       [
        24,
@@ -69113,6 +73998,12 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      "lv": "ej.+8",
      "bt": "LID_ダグザ突撃兵団",
      "rf": 1,
+     "ar": [
+      [
+       "q",
+       3
+      ]
+     ],
      "xy": [
       [
        22,
@@ -69147,6 +74038,12 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "q",
+       3
+      ]
+     ],
      "xy": [
       [
        23,
@@ -69205,6 +74102,12 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "bt": "LID_ダグザ突撃兵団",
      "rf": 1,
+     "ar": [
+      [
+       "q",
+       4
+      ]
+     ],
      "xy": [
       [
        23,
@@ -69268,6 +74171,12 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "q",
+       4
+      ]
+     ],
      "xy": [
       [
        23,
@@ -69317,6 +74226,12 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "q",
+       4
+      ]
+     ],
      "xy": [
       [
        24,
@@ -69375,6 +74290,12 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "bt": "LID_乱闘兵団",
      "rf": 1,
+     "ar": [
+      [
+       "q",
+       5
+      ]
+     ],
      "xy": [
       [
        6,
@@ -69433,6 +74354,12 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "bt": "LID_ダグザ突撃兵団",
      "rf": 1,
+     "ar": [
+      [
+       "q",
+       5
+      ]
+     ],
      "xy": [
       [
        7,
@@ -69466,6 +74393,12 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "q",
+       5
+      ]
+     ],
      "xy": [
       [
        8,
@@ -69526,6 +74459,12 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "q",
+       6
+      ]
+     ],
      "xy": [
       [
        14,
@@ -69565,6 +74504,12 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "q",
+       6
+      ]
+     ],
      "xy": [
       [
        15,
@@ -69599,6 +74544,12 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "q",
+       6
+      ]
+     ],
      "xy": [
       [
        15,
@@ -69648,6 +74599,12 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "q",
+       7
+      ]
+     ],
      "xy": [
       [
        7,
@@ -69697,6 +74654,12 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "q",
+       7
+      ]
+     ],
      "xy": [
       [
        7,
@@ -69757,6 +74720,12 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "q",
+       7
+      ]
+     ],
      "xy": [
       [
        6,
@@ -69818,6 +74787,12 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "bt": "LID_乱闘兵団",
      "rf": 1,
+     "ar": [
+      [
+       "q",
+       8
+      ]
+     ],
      "xy": [
       [
        23,
@@ -69860,6 +74835,12 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
       0
      ],
      "rf": 1,
+     "ar": [
+      [
+       "q",
+       8
+      ]
+     ],
      "xy": [
       [
        23,
@@ -69894,6 +74875,12 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
      ],
      "bt": "LID_共鳴僧兵団",
      "rf": 1,
+     "ar": [
+      [
+       "q",
+       8
+      ]
+     ],
      "xy": [
       [
        24,
@@ -69934,6 +74921,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "win": [
     "Destruye el pilar del inframundo."
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
    ],
    "lv": [
     50,
@@ -69997,6 +74988,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
     "中スポット016",
     "中スポット030",
     "中スポット071"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
    ],
    "ps": [
     [
@@ -70158,6 +75153,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
     "叫獣峡谷",
     "アルマ大平原"
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
+   ],
    "ps": [
     [
      5,
@@ -70313,6 +75312,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
     "中スポット032",
     "中スポット065"
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
+   ],
    "ps": [
     [
      12,
@@ -70466,6 +75469,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
     "中スポット009",
     "中スポット010",
     "中スポット031"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
    ],
    "ps": [
     [
@@ -70624,6 +75631,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
     "中スポット063",
     "中スポット072"
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
+   ],
    "ps": [
     [
      4,
@@ -70775,6 +75786,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
     "闇夜峠",
     "日見峠",
     "落ち日の道"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
    ],
    "ps": [
     [
@@ -70931,6 +75946,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
     "未開のオアシス",
     "中スポット033"
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
+   ],
    "ps": [
     [
      13,
@@ -71083,6 +76102,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
     "果ての塔",
     "中スポット066"
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
+   ],
    "ps": [
     [
      21,
@@ -71233,6 +76256,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
     "骸の大流砂",
     "無風砂漠",
     "中スポット023"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
    ],
    "ps": [
     [
@@ -71386,6 +76413,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
     "ディオネ海流",
     "アイフ海峡"
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
+   ],
    "rain": 30,
    "ps": [
     [
@@ -71532,6 +76563,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    "sp": [
     "カリアネイラの港",
     "ダマセン岬"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
    ],
    "rain": 30,
    "ps": [
@@ -71680,6 +76715,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
     "パンドラの港町",
     "天馬岩"
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
+   ],
    "rain": 30,
    "ps": [
     [
@@ -71825,6 +76864,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    "ch": [],
    "sp": [
     "チェレ島"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
    ],
    "rain": 30,
    "ps": [
@@ -71972,6 +77015,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    "sp": [
     "バロールの島"
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
+   ],
    "rain": 30,
    "ps": [
     [
@@ -72115,6 +77162,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    "p": null,
    "r": [],
    "ch": [],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
+   ],
    "rain": 30,
    "ps": [
     [
@@ -72270,6 +77321,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
     "ソレル神殿",
     "ソナイ峠"
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
+   ],
    "ps": [
     [
      9,
@@ -72422,6 +77477,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
     "巨鳥の頸",
     "ファロの森",
     "ブリガディア峠"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
    ],
    "ps": [
     [
@@ -72576,6 +77635,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
     "ウツナ峠",
     "中スポット021"
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
+   ],
    "ps": [
     [
      15,
@@ -72723,6 +77786,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
     "ムズラの屍洞",
     "虫穴",
     "竜の目の祠"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
    ],
    "ps": [
     [
@@ -72873,6 +77940,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
     "蒼の洞窟",
     "海底洞窟"
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
+   ],
    "ps": [
     [
      14,
@@ -73017,6 +78088,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    "ch": [],
    "sp": [
     "クノール小洞窟"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
    ],
    "ps": [
     [
@@ -73164,6 +78239,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
     "ウルクル関",
     "湖畔の廃屋",
     "流浪者の古庭"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
    ],
    "rain": 30,
    "ps": [
@@ -73317,6 +78396,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
     "アレシフ塩田",
     "囁き岩"
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
+   ],
    "rain": 30,
    "ps": [
     [
@@ -73469,6 +78552,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
     "ゼートス大滝",
     "中スポット053",
     "中スポット054"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
    ],
    "rain": 30,
    "ps": [
@@ -73624,6 +78711,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
     "ニャサ集落跡",
     "晦ましの森"
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
+   ],
    "rain": 60,
    "ps": [
     [
@@ -73774,6 +78865,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
     "還らずの森",
     "イカロスの塔"
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
+   ],
    "rain": 50,
    "ps": [
     [
@@ -73922,6 +79017,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
     "ウズマリの海岸",
     "灰の古塔",
     "名もなき墓標"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
    ],
    "rain": 40,
    "ps": [
@@ -74090,6 +79189,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
     "中スポット041",
     "中スポット044"
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
+   ],
    "rain": 60,
    "ps": [
     [
@@ -74252,6 +79355,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
     "中スポット040",
     "中スポット042"
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
+   ],
    "rain": 50,
    "ps": [
     [
@@ -74411,6 +79518,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
     "中スポット039",
     "中スポット043",
     "中スポット067"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
    ],
    "rain": 40,
    "ps": [
@@ -74579,6 +79690,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
     "ソロモン用砂漠8",
     "ソロモン用砂漠16",
     "ソロモン用砂漠21"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
    ],
    "ps": [
     [
@@ -74749,6 +79864,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
     "ソロモン用砂漠17",
     "ソロモン用砂漠22"
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
+   ],
    "ps": [
     [
      20,
@@ -74912,6 +80031,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
     "ソロモン用砂漠18",
     "ソロモン用砂漠26",
     "ソロモン用砂漠30"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
    ],
    "ps": [
     [
@@ -75077,6 +80200,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
     "ソロモン用砂漠20",
     "ソロモン用砂漠28"
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
+   ],
    "ps": [
     [
      8,
@@ -75237,6 +80364,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
     "ダナン海分岐51",
     "ダナン海分岐72"
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
+   ],
    "rain": 40,
    "ps": [
     [
@@ -75364,6 +80495,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
     "ダナン海分岐47",
     "ダナン海分岐52"
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
+   ],
    "rain": 40,
    "ps": [
     [
@@ -75489,6 +80624,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
     "リル海分岐48",
     "リル海分岐55",
     "ダナン海分岐61"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
    ],
    "rain": 40,
    "ps": [
@@ -75616,6 +80755,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
     "ダナン海分岐50",
     "ダナン海分岐70"
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
+   ],
    "rain": 40,
    "ps": [
     [
@@ -75729,6 +80872,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    "ch": [],
    "sp": [
     "アファルの門"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
    ],
    "ps": [
     [
@@ -75876,6 +81023,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
     "アルシネウス大橋",
     "エンケラドゥス橋"
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
+   ],
    "ps": [
     [
      19,
@@ -76020,6 +81171,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    "ch": [],
    "sp": [
     "帝都ダグシオン"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae Eshmel."
    ],
    "ps": [
     [
@@ -77249,6 +82404,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    "sp": [
     "トリトパテル大回廊"
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
+   ],
    "ps": [
     [
      16,
@@ -77394,6 +82553,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    "sp": [
     "ヘカトンケイル大要塞"
    ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
+   ],
    "ps": [
     [
      11,
@@ -77538,6 +82701,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    "ch": [],
    "sp": [
     "フェザーン関"
+   ],
+   "lo": "datos: Person 強制スキル SID_敗北対象 de las unidades desplegadas en cada variante + el señor (Situation::GetLoseRuleName 0x7673d0 → 0x7670c0: cuenta al líder y a las unidades con SID_敗北対象, salvo SID_不死身) + guion del mapa (NsLoseRuleSetDestroyUnit, SID_敗北対象_自動削除); texto propio",
+   "lose": [
+    "Cae tu señor."
    ],
    "ps": [
     [

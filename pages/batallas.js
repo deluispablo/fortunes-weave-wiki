@@ -68,6 +68,16 @@
       (rows.length ? `<div class="tw"><table><tr><th>${t('Batalla')}</th><th>${t('Tipo')}</th><th>${t('Enemigos')}</th></tr>${body}</table></div>` : `<p class="mut">${t('Sin resultados con estos filtros.')}</p>`);
   }
 
+  /** when a reinforcement group enters, from the map script (ext_batallas arrivals): ['t', from, to] turn (to -1 = from then on),
+      ['z', x1, z1, x2, z2, max] a player unit steps into that box, ['d', name] after that unit falls, ['e'] another script event,
+      ['p', portal, first turn, Balor's HP bars (0 = the portal's large unit)] / ['q', gate] the final map's portals */
+  const arrTx = x => x[0] === 't' ? (x[2] === -1 ? t('llegan desde el turno {n}', { n: x[1] }) : x[1] === x[2] ? t('llegan en el turno {n}', { n: x[1] }) : t('llegan entre los turnos {a} y {b}', { a: x[1], b: x[2] }))
+    : x[0] === 'z' ? t('llegan al pisar la zona ({a}, {b})–({c}, {d})', { a: x[1], b: x[2], c: x[3], d: x[4] }) + (x[5] === 1 ? ' ' + t('(una vez)') : x[5] > 1 ? ' ' + t('(máx. {n} veces)', { n: x[5] }) : '')
+    : x[0] === 'd' ? t('llegan al caer {u}', { u: gt(x[1]) })
+    : x[0] === 'p' ? t('llegan por el portal {d} (se abre por primera vez en el turno {n})', { d: t(x[1]), n: x[2] }) + ' · ' + (x[3] ? t('con {n} barras de PV a Balor', { n: x[3] }) : t('vuelve cada vez que se abre su portal si ya no está en el mapa'))
+    : x[0] === 'q' ? t('llegan por un portal si la {n}.ª puerta del inframundo sigue en pie', { n: x[1] })
+    : t('llegan por un evento del guion');
+
   /* ---------- terrain grid ---------- */
   const terr = i => D.terr[i];
   function grid(b) {
@@ -81,11 +91,13 @@
     (b.a || []).forEach(u => u.xy.forEach(([x, z]) => mark(x, z, 'bt-al', un(u))));
     (b.o || []).forEach(u => u.xy.forEach(([x, z]) => mark(x, z, 'bt-ot', un(u))));
     (b.rnd || []).forEach(([x, z]) => mark(x, z, 'bt-rn', t('Enemigo aleatorio')));
+    const zones = [...new Set(b.e.flatMap(u => (u.ar || []).filter(a => a[0] === 'z').map(a => a.slice(1, 5).join())))].map(k => k.split(',').map(Number)).filter(([x1, z1, x2, z2]) => x2 >= ox && z2 >= oz && x1 < ox + w && z1 < oz + h);
+    zones.forEach(([x1, z1, x2, z2]) => marks.push(`<rect class="bt-zone" x="${(Math.max(x1, ox) - ox) * S}" y="${(Math.max(z1, oz) - oz) * S}" width="${(Math.min(x2, ox + w - 1) - Math.max(x1, ox) + 1) * S}" height="${(Math.min(z2, oz + h - 1) - Math.max(z1, oz) + 1) * S}"><title>${esc(t('zona que trae refuerzos ({a}, {b})–({c}, {d})', { a: x1, b: z1, c: x2, d: z2 }))}</title></rect>`));
     b.e.forEach(u => u.xy.forEach(([x, z]) => mark(x, z, 'bt-en' + (u.boss ? ' bt-boss' : '') + (u.rf ? ' bt-rf' : ''), un(u) + (u.rf ? ` (${t('refuerzo')})` : ''))));
     const used = [...new Map(m.pal.map(terr).filter(tr => tr.id !== 'TID_空' && !JP_ANY.test(tr.es)).map(tr => [tr.es + tr.c, tr])).values()];
     return `<div class="bt-mapw"><svg class="bt-map" viewBox="0 0 ${w * S} ${h * S}" data-b="${esc(b.id)}" role="img" aria-label="${t('Mapa de casillas')}">${cells.join('')}<g>${marks.join('')}</g></svg></div>` +
       `<div id="bt-cell" class="bt-cell mut">${t('Al tocar una casilla se ven su terreno y las unidades que hay en ella.')}</div>` +
-      `<div class="bt-leg"><span><i class="bt-dot bt-en"></i>${t('enemigo')}</span><span><i class="bt-dot bt-en bt-boss"></i>${t('jefe')}</span><span><i class="bt-dot bt-en bt-rf"></i>${t('refuerzo')}</span>` +  // i18n-ignore (class names; the labels go through t())
+      `<div class="bt-leg"><span><i class="bt-dot bt-en"></i>${t('enemigo')}</span><span><i class="bt-dot bt-en bt-boss"></i>${t('jefe')}</span><span><i class="bt-dot bt-en bt-rf"></i>${t('refuerzo')}</span>${b.e.some(u => (u.ar || []).some(a => a[0] === 'z')) ? `<span><i class="bt-sw bt-zsw"></i>${t('zona que trae refuerzos')}</span>` : ''}` +  // i18n-ignore (class names; the labels go through t())
       `${b.rnd ? `<span><i class="bt-dot bt-rn"></i>${t('enemigo aleatorio')}</span>` : ''}<span><i class="bt-dot bt-al"></i>${t('ejército propio o aliado')}</span><span><i class="bt-dot bt-ps"></i>${t('despliegue')}</span>` +  // i18n-ignore (class names; the labels go through t())
       `${b.o ? `<span><i class="bt-dot bt-ot"></i>${t('tercer bando')}</span>` : ''}</div>` +
       `<div class="bt-leg">${used.map(tr => `<span><i class="bt-sw" style="background:${esc(tr.c)}"></i>${esc(gt(tr.es))}</span>`).join('')}</div>`;
@@ -118,7 +130,7 @@
     const rows = new Map();  // identical rows merge; the count (spawn points) goes after the name
     us.forEach(u => {
       const tags = [u.boss && tag(t('jefe'), 'bt-tb'), u.obj && tag(t('objetivo'), 'bt-tb'), u.rf && tag(t('refuerzo')), u.dif === 'D' && tag(t('solo Difícil'), 'bt-td'),
-        u.dif === 'N' && tag(t('solo Normal')), u.tn && tag(t('actúa desde el turno {n}', { n: esc(u.tn) }))].filter(Boolean).join(' ');
+        u.dif === 'N' && tag(t('solo Normal')), u.tn && tag(t('actúa desde el turno {n}', { n: esc(u.tn) })), ...(u.ar || []).map(a => tag(esc(arrTx(a)), 'bt-tar'))].filter(Boolean).join(' ');
       const its = u.it.filter(([i]) => nmEs(i)).map(([i, d]) => item(i) + (d ? ' ' + tag(t('suelta'), 'bt-tdrop') : '')).join(', ');
       const sk = [...(u.sk || []).filter(nmEs).map(skill), ...(u.dsk || []).filter(nmEs).map(s => skill(s) + ` <span class="mut">(${t('extra')})</span>`)].join(', ');
       const extra = [nmEs(u.bt) && t('Batallón: {b}', { b: batallon(u.bt) }), nmEs(u.rd) && t('Montura: {m}', { m: MOUNTS[u.rd] ? L('montura', u.rd) : esc(nmId(u.rd)) }), u.bar && t('Barrera: {x}', { x: list(u.bar.map(item)) }),
