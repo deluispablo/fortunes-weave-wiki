@@ -152431,6 +152431,33 @@ window.WIKI={
      "gold": 1000
     }
    },
+   "obtain": [
+    {
+     "type": "recompensa",
+     "what": "historia de la ruta de Cai, capítulo 9 (Parte 1)",
+     "story": [
+      1,
+      1,
+      9
+     ],
+     "when": {
+      "route": 1,
+      "excluded_routes": [],
+      "start": [
+       1,
+       9
+      ],
+      "end": [
+       3,
+       99
+      ]
+     },
+     "cai_p1": "cap. 9"
+    }
+   ],
+   "cai_p1_sources": [
+    "recompensa"
+   ],
    "used_by": {
     "recruits": [],
     "barters": [],
@@ -152646,6 +152673,30 @@ window.WIKI={
      "gold": 100
     }
    },
+   "obtain": [
+    {
+     "type": "recompensa",
+     "what": "historia de la ruta de Dietrich, capítulo 2 (Parte 1)",
+     "story": [
+      2,
+      1,
+      2
+     ],
+     "when": {
+      "route": 2,
+      "excluded_routes": [],
+      "start": [
+       1,
+       2
+      ],
+      "end": [
+       3,
+       99
+      ]
+     },
+     "cai_p1": null
+    }
+   ],
    "used_by": {
     "recruits": [],
     "barters": [],
@@ -152705,6 +152756,30 @@ window.WIKI={
      "gold": 300
     }
    },
+   "obtain": [
+    {
+     "type": "recompensa",
+     "what": "historia de la ruta de Theodora, capítulo 1 (Parte 1)",
+     "story": [
+      3,
+      1,
+      1
+     ],
+     "when": {
+      "route": 3,
+      "excluded_routes": [],
+      "start": [
+       1,
+       1
+      ],
+      "end": [
+       3,
+       99
+      ]
+     },
+     "cai_p1": null
+    }
+   ],
    "used_by": {
     "recruits": [],
     "barters": [],
@@ -153057,6 +153132,30 @@ window.WIKI={
       "PID_ベルトラン",
       "PID_レダ"
      ]
+    }
+   ],
+   "obtain": [
+    {
+     "type": "recompensa",
+     "what": "historia de la ruta de Dietrich, capítulo 8 (Parte 1)",
+     "story": [
+      2,
+      1,
+      8
+     ],
+     "when": {
+      "route": 2,
+      "excluded_routes": [],
+      "start": [
+       1,
+       8
+      ],
+      "end": [
+       3,
+       99
+      ]
+     },
+     "cai_p1": null
     }
    ],
    "used_by": {
@@ -162300,6 +162399,28 @@ window.WIKI={
     }
    },
    "obtain": [
+    {
+     "type": "recompensa",
+     "what": "historia de la Parte 2, capítulo 5",
+     "story": [
+      0,
+      2,
+      5
+     ],
+     "when": {
+      "route": 0,
+      "excluded_routes": [],
+      "start": [
+       2,
+       5
+      ],
+      "end": [
+       3,
+       99
+      ]
+     },
+     "cai_p1": null
+    },
     {
      "type": "botín enemigo",
      "where": "Parte 3 cap. 6 (SC30_06)",
@@ -211430,6 +211551,30 @@ window.WIKI={
      "kind": "personal"
     }
    ],
+   "obtain": [
+    {
+     "type": "recompensa",
+     "what": "historia de la ruta de Dietrich, capítulo 4 (Parte 1)",
+     "story": [
+      2,
+      1,
+      4
+     ],
+     "when": {
+      "route": 2,
+      "excluded_routes": [],
+      "start": [
+       1,
+       4
+      ],
+      "end": [
+       3,
+       99
+      ]
+     },
+     "cai_p1": null
+    }
+   ],
    "used_by": {
     "recruits": [],
     "barters": [],
@@ -211532,6 +211677,30 @@ window.WIKI={
      "pid": "PID_レダ",
      "es": "Leda",
      "kind": "personal"
+    }
+   ],
+   "obtain": [
+    {
+     "type": "recompensa",
+     "what": "historia de la ruta de Leda, capítulo 1 (Parte 1)",
+     "story": [
+      4,
+      1,
+      1
+     ],
+     "when": {
+      "route": 4,
+      "excluded_routes": [],
+      "start": [
+       1,
+       1
+      ],
+      "end": [
+       3,
+       99
+      ]
+     },
+     "cai_p1": null
     }
    ],
    "used_by": {
@@ -230682,6 +230851,33 @@ window.WIKI={
     "hp_pct": 3
    },
    "bait_q": "cebo para caballo/pegaso (verduras)",
+   "obtain": [
+    {
+     "type": "recompensa",
+     "what": "historia de la ruta de Cai, capítulo 6 (Parte 1)",
+     "story": [
+      1,
+      1,
+      6
+     ],
+     "when": {
+      "route": 1,
+      "excluded_routes": [],
+      "start": [
+       1,
+       6
+      ],
+      "end": [
+       3,
+       99
+      ]
+     },
+     "cai_p1": "cap. 6"
+    }
+   ],
+   "cai_p1_sources": [
+    "recompensa"
+   ],
    "used_by": {
     "recruits": [],
     "barters": [],

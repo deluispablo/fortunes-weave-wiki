@@ -352,7 +352,7 @@ function teamFocus(b) {
 function teamArms(plan) {
   const by = new Map(), add = (iid, o) => { const w = ITEMS[iid]?.weapon; if (!w) return;
     const cur = by.get(iid) || { iid, type: w.type, who: [], why: o.why, where: o.where || '', spot: o.spot || null, price: o.price || 0, pay: o.pay || [], note: o.note || '', refine: null };
-    cur.who = [...new Set([...cur.who, ...(o.who || [])])]; if (!cur.note && o.note) cur.note = o.note; if (!cur.where && o.where) Object.assign(cur, { where: o.where, spot: o.spot, price: o.price || 0, why: o.why });
+    cur.who = [...new Set([...cur.who, ...(o.who || [])])]; if (o.note && (!cur.note || cur.note === 'arma eficaz')) cur.note = o.note;  // a buy note (the battle, who) says more than «arma eficaz» if (!cur.where && o.where) Object.assign(cur, { where: o.where, spot: o.spot, price: o.price || 0, why: o.why });
     by.set(iid, cur); return cur; };
   const how = k => (k === 'tienda' || k === 'ambulante' || k === 'barter' ? 'comprar' : 'conseguir');
   for (const g of plan.gear || []) {
@@ -444,6 +444,7 @@ function teamPlan(route, key, recruits, drop = [], want = recruits, picks = ctxP
     if (!b?.start) continue;
     const g = gearAll.find(x => x.pid === b.pid), s = slots[b.pid] = teamSlots(b, g, route, key, picks[b.pid]);
     if (b.weapon) b.weapons = [{ type: b.weapon, iid: s.w0 || null }];
+    b.equip = s.g ? { iid: s.g, why: s.gWhy } : null;  // the character ficha shows it with its reason
     if (g) teamGearSync(g, s, route, key);
   }
   const team = new Set(members);

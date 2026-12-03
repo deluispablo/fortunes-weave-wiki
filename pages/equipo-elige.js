@@ -114,37 +114,42 @@ const teamSpells = (pid, type, key) => { const tn = (ARMAS.find(a => a[0] === ty
   return ((((window.WIKI_EXT || {}).detalle || {}).learn || {})[pid] || []).filter(([pr, rk]) => pr === tn && RANK_N[rk] <= cap).map(x => [x[2], x[3]]); };
 /** class, weapon 1, weapon 2 and equipment of build `b` (teamBuild) at `key`, with `gear` (its teamGear row) and the hand `pick`.
     Auto, from the build: the class of its path it is in or heads for (teamSlotClass); weapon 1 of the build's weapon type, the one teamGear
-    hands out (else the strongest on hand within the chapter's rank cap, rated first on a tie); weapon 2 a backup
-    of a type the class uses: a ranged one when weapon 1 is melee, else the cheapest of the build's type; a caster build (magic) carries
-    its own spells and no physical weapon. Equipment: the accessory teamGear's rules give, else the best rated in Mejor equipamiento on
-    hand (an equipment staff for healers and casters, a shield for tanks, an accessory for the rest; never a cursed treasure).
+    hands out (else the one on hand within the chapter's rank cap: its own weapon, then a synergy weapon — teamSynRank —, then rated first);
+    weapon 2: after a synergy weapon 1, the strongest plain one of its type; else a backup of a type the class uses: a ranged one when weapon
+    1 is melee, else the cheapest of the build's type; a caster build (magic) carries its own spells and no physical weapon. Equipment: the
+    piece with the strongest reason for this unit and weapon 1 (teamEquipWhy: weight against Con, the double attack, status synergies,
+    the class rules), else none; a cursed treasure only for a status synergy.
     A pick the class or the lists do not offer is ignored. → {c, next, w0, w1, g, magic, spells, spellIds, auto: {c, w0, w1, g}, cls, ws} */
 function teamSlots(b, gear, route, key, pick = {}) {
   const pt = planPt(key), sc = teamSlotClass(b, route, key), cls = planClasses(b.pid, route, pt, sc.c);
   const c = pick.c && cls.includes(pick.c) ? pick.c : sc.c, ws = planWeapons(c), eq = new Set(planEquip());
   const pool = slotPool(route, key), cap = teamRankCap(key), p1 = CAPS[key]?.part === 1, main = armaKey(b.weapon || ''), ty = k => armaKey(ITEMS[k].weapon.type);
   const price = k => ITEMS[k].price || Math.min(...(pool[k] || []).map(x => x.price || 0)), wpn = k => ITEMS[k].weapon;  // the list price: a barter or a chest is no «cheap» weapon
-  const onHand = ws.filter(k => pool[k] && (wpn(k).rank?.[RANK_OF[ty(k)]] || 1) <= cap && !(p1 && isSilver(k)))
-    .sort((x, y) => (ty(y) === main) - (ty(x) === main) || teamTierN(x, key) - teamTierN(y, key) || (wpn(y).might || 0) - (wpn(x).might || 0) || price(x) - price(y));
+  const syn = k => teamSynRank(b.pid, k);
+  const onHand = ws.filter(k => pool[k] && syn(k) < 9 && (wpn(k).rank?.[RANK_OF[ty(k)]] || 1) <= cap && !(p1 && isSilver(k)))
+    .sort((x, y) => (ty(y) === main) - (ty(x) === main) || syn(x) - syn(y) || teamTierN(x, key) - teamTierN(y, key) || (wpn(y).might || 0) - (wpn(x).might || 0) || price(x) - price(y));
   const magic = /^magia-/.test(main) ? main : null, has = (f, ok) => Object.hasOwn(pick, f) && (pick[f] === '' || ok(pick[f]));
   const a0 = magic ? '' : (c === sc.c && gear?.now && ws.includes(gear.now.iid) ? gear.now.iid : onHand.find(k => ty(k) === main) || onHand[0] || '');
   const w0 = has('w0', k => ws.includes(k)) ? pick.w0 : a0;
   const rest = onHand.filter(k => k !== w0), byPrice = xs => [...xs].sort((x, y) => price(x) - price(y) || (wpn(y).might || 0) - (wpn(x).might || 0));
   const melee = !w0 || (wpn(w0).range?.[1] || 1) < 2;
-  const a1 = magic ? '' : (melee && byPrice(rest.filter(k => (wpn(k).range?.[1] || 1) >= 2))[0]) || byPrice(rest.filter(k => ty(k) === (w0 ? ty(w0) : main)))[0] || byPrice(rest)[0] || '';
+  // weapon 1 a synergy pick (a thrown lance, a poison bow): weapon 2 is the strongest plain one of its type, for the foes it has already statused or the close fight
+  const plain = w0 && teamSyn(b.pid, w0) && rest.find(k => ty(k) === ty(w0) && !teamSyn(b.pid, k));
+  const a1 = magic ? '' : plain || (melee && byPrice(rest.filter(k => (wpn(k).range?.[1] || 1) >= 2))[0]) || byPrice(rest.filter(k => ty(k) === (w0 ? ty(w0) : main)))[0] || byPrice(rest)[0] || '';
   const w1 = has('w1', k => ws.includes(k)) ? pick.w1 : a1;
-  const roles = b.roles || [], kind = magic || roles.includes('sanador') || roles.includes('mago') ? 'baston' : roles.includes('tanque') ? 'escudo' : 'acc';
-  const here = chapIdx(route, key), cat = slotCat(route, pt), find = ty2 => (cat[ty2] || []).find(x => x.idx >= 0 && x.idx <= here && eq.has(x.iid) && !isCursed(x.iid))?.iid;
-  const ag = gear?.acc?.iid && eq.has(gear.acc.iid) ? gear.acc.iid : find(kind) || find('acc') || '';
-  const g = has('g', k => eq.has(k)) ? pick.g : ag;
+  // equipment: only a piece with a reason for this unit with these weapons (teamEquipWhy), else none; teamGear's when it saw the same weapon 1
+  const ec = { pid: b.pid, cls: c, roles: b.roles || [], key, w0, magic, inflicts: new Set([w0, w1].map(itemInflicts).filter(Boolean)) };
+  const open = teamEquipOpen(route, key).map(x => x.iid), ranked = open.map(k => [k, teamEquipWhy(k, ec)]).filter(x => x[1]).sort((a, z) => a[1][0] - z[1][0]);
+  const same = gear && (gear.now?.iid || '') === w0 && c === sc.c && !ec.inflicts.size;
+  const ag = same ? gear.acc?.iid || '' : ranked[0]?.[0] || '';
+  const g = has('g', k => eq.has(k)) ? pick.g : ag, gWhy = g === ag ? (same ? gear.acc?.why : ranked[0]?.[1][1]) || '' : '';
   const sp = magic ? teamSpells(b.pid, magic, key) : [];
   // the other inventory slots: up to 3 more weapons on hand (a type not carried yet first) and 3 more equipment pieces open here (one per kind first)
   const spread = (xs, kindOf) => { const seen = new Set([w0, w1].filter(Boolean).map(kindOf)), a = xs.filter(k => !seen.has(kindOf(k)) && seen.add(kindOf(k)));
     return [...a, ...xs.filter(k => !a.includes(k))].slice(0, 3); };
   const moreW = magic ? [] : spread(onHand.filter(k => k !== w0 && k !== w1), ty);
-  const kinds = [kind, ...['acc', 'escudo', 'baston'].filter(x => x !== kind)], openG = kinds.flatMap(t2 => (cat[t2] || []).filter(x => x.idx >= 0 && x.idx <= here && eq.has(x.iid) && !isCursed(x.iid) && x.iid !== g).map(x => [x.iid, t2]));
-  const firstG = kinds.map(t2 => openG.find(x => x[1] === t2)?.[0]).filter(Boolean), moreG = [...new Set([...firstG, ...openG.map(x => x[0])])].slice(0, 3);
-  return { c, next: c === sc.c ? sc.next : null, w0, w1, g, magic, spells: sp.map(x => x[1]), spellIds: sp.map(x => x[0]), more: { w: moreW, g: moreG },
+  const moreG = ranked.map(x => x[0]).filter(k => k !== g).slice(0, 3);  // the same ranking: other pieces with a reason, none that only weigh
+  return { c, next: c === sc.c ? sc.next : null, w0, w1, g, gWhy, magic, spells: sp.map(x => x[1]), spellIds: sp.map(x => x[0]), more: { w: moreW, g: moreG },
     auto: { c: !(pick.c && c === pick.c), w0: !has('w0', k => ws.includes(k)), w1: !has('w1', k => ws.includes(k)), g: !has('g', k => eq.has(k)) }, cls, ws };
 }
 /** the gear row (teamGear) follows the unit's weapon 1 when it differs (a hand pick, a weapon the build names, a caster) */

@@ -10,9 +10,62 @@ const teamRankCap = key => { const c = CAPS[key]; return !c ? 5 : c.part >= 2 ? 
 const teamTierN = (iid, key) => { const r = armsTier(iid, CAPS[key]?.part || 1); return r ? ARMS_RANK[r.tier] ?? 9 : 9; };
 /** the class `b` is in at chapter `key`: the last step of its build whose exam chapter is reached */
 const teamClassAt = (b, route, key) => { const i = chapIdx(route, key); let j = b.start; (b.steps || []).forEach(s => { if (s.key && chapIdx(route, s.key) <= i) j = s.jid; }); return j; };
-/** estimated Con (Fue ÷ 5) at the chapter's lowest recommended level: base + personal growth per level (shortcut: no class modifiers) */
+/** estimated Con (Fue ÷ 5) at the chapter's lowest recommended level: base + personal growth per level, plus a personal «Con +N» (Peso pesado)
+    (shortcut: no class modifiers) */
 const teamCon = (pid, key) => { const cb = teamCombat(pid), lv = CAPS[key]?.level?.[0] || 1;
-  return Math.floor(((cb.base?.Str || 0) + (cb.growth?.Str || 0) * (lv - 1) / 100) / 5); };
+  return Math.floor(((cb.base?.Str || 0) + (cb.growth?.Str || 0) * (lv - 1) / 100) / 5) + teamWants(pid).con; };
+
+/* ---------------- synergy: what a unit's personal skills ask of its gear and what each piece gives (game text and weapon data) ---------------- */
+const STATUS = 'Veneno|Confusión|Silencio|Sueño', TEAM_WANTS = {};  // i18n-ignore — game status names, matched in Spanish item text
+/** what the unit's personal skills ask, read from their game text: throw 'lanza'|'hacha' (a bonus when throwing one: Brazo lanzador),
+    status (a bonus on a foe with a status: Despotismo), wmul (its equipment weighs ×wmul: Músculo), con (Con +N: Peso pesado) */
+const teamWants = pid => (TEAM_WANTS[pid] ??= (() => { const d = (teamCombat(pid).personal_skills || []).map(s => s.desc || '').join(' ');
+  return { throw: /al arrojar una lanza/.test(d) ? 'lanza' : /al arrojar un hacha/.test(d) ? 'hacha' : '', status: /padece un estado alterado/.test(d),
+    wmul: +(/peso del equipo de la unidad al (\d+) %/.exec(d)?.[1] || 100) / 100, con: +(/Otorga Con \+(\d+)/.exec(d)?.[1] || 0) }; })());
+/** a piece's weight on unit `pid` (Músculo: ×0.8; shortcut: rounded down, the game's rounding is not in the data) */
+const teamWt = (pid, iid) => Math.floor((ITEMS[iid]?.weapon?.weight || 0) * teamWants(pid).wmul);
+/** a thrown weapon: a lance or axe that also reaches 2 squares (the game's throwing lances, 所持スキル 投擲槍, are exactly the lances with range 1–2) */
+const itemThrow = iid => { const w = ITEMS[iid]?.weapon, ty = w && armaKey(w.type || ''); return (ty === 'lanza' || ty === 'hacha') && (w.range?.[1] || 1) >= 2 ? ty : ''; };
+/** the status a piece inflicts, from its game text («inflige Veneno», «puede infligir Confusión»; a weapon «envenenado/a» poisons through its art) */
+const itemInflicts = iid => { const e = ITEMS[iid]?.effect_es || ''; return new RegExp(`\\b(?:inflige|infligir) (${STATUS})`).exec(e)?.[1] || (/\benvenenad[oa]\b/.test(e) ? 'Veneno' : ''); };
+/** the status a piece pays off against (more damage dealt or less taken when the foe has it): Gema tóxica, Gema medicinal, Máscara demencial */
+const itemPays = iid => { const e = ITEMS[iid]?.effect_es || ''; return /enemigos envenenados|enemigo padece Veneno/.test(e) ? 'Veneno' : /enemigos confundidos/.test(e) ? 'Confusión' : ''; };
+let ITEM_OWNER = null;
+/** the unit a weapon belongs to, from its game text: «Otorga a Esmeralda…» (Grasitha, Respondedora), «…del padre de Esmeralda» (Tridente de Sinza) */
+const itemOwner = iid => { ITEM_OWNER ??= Object.fromEntries(Object.entries(CHARS).map(([p, c]) => [c.es, p]));
+  const m = /(?:Otorga a|padre de|madre de) ([A-ZÁÉÍÓÚÑ][a-záéíóúñ]+)/.exec(ITEMS[iid]?.weapon?.type ? ITEMS[iid].effect_es || '' : ''); return (m && ITEM_OWNER[m[1]]) || ''; };
+/** a weapon fits unit `pid` beyond raw power: its own weapon, a thrown one for a thrower, one that inflicts a status for a status hunter */
+const teamSyn = (pid, iid) => itemOwner(iid) === pid || (!!teamWants(pid).throw && itemThrow(iid) === teamWants(pid).throw) || (teamWants(pid).status && !!itemInflicts(iid));
+/** weapon order before power: its own weapon, then a synergy weapon (a cursed one after a clean one); a weapon of another unit or a cursed one
+    with no synergy is never handed out (→ 9) */
+const teamSynRank = (pid, iid) => { const o = itemOwner(iid); if (o && o !== pid) return 9; if (o) return 0;
+  return teamSyn(pid, iid) ? (isCursed(iid) ? 2 : 1) : isCursed(iid) ? 9 : 3; };
+/** the class does not live on dodging: a tank, an armoured class (trains Coraza) or the Cuadriguero (the game's own heavy cavalry) */
+const teamNoDodge = (cls, roles = []) => roles.includes('tanque') || (CLASSES[cls]?.skills_trainable_q?.Coraza || 0) > 0 || CLASSES[cls]?.es === 'Cuadriguero';  // i18n-ignore
+/** why equipment piece `iid` is worth carrying for a unit (c: {pid, cls, roles, key, w0, magic: the build's spell type or null, inflicts: Set}), '' when it only costs.
+    Weight adds to weapon 1's (Mejor equipamiento rules); Con / Vel bonuses and the avoid change from the item data. → [order, why] | null */
+function teamEquipWhy(iid, c) {
+  const it = ITEMS[iid], w = it?.weapon || {}, e = it?.effect_es || '', sec = it?.section || '';
+  const con = teamCon(c.pid, c.key), base = c.w0 ? teamWt(c.pid, c.w0) : 0, conB = +(/Con \+(\d+)/.exec(e)?.[1] || 0), spdB = w.stat_bonus?.Spd || 0;
+  const loss0 = Math.max(0, base - con), loss1 = Math.max(0, base + teamWt(c.pid, iid) - con - conB), dAS = spdB - (loss1 - loss0);
+  const spd = teamStat(c.pid, c.cls, c.key, 'Spd') - loss0, need = Math.ceil(teamFoe(c.key, 'Spd') + 4);
+  const dbl0 = Math.floor(spd) >= need, dbl1 = Math.floor(spd + dAS) >= need, noDodge = teamNoDodge(c.cls, c.roles);
+  const hand = ACC_RULES.find(r => r.name === it?.es && r.test(c.cls, { pid: c.pid, key: c.key, loss: loss0, roles: c.roles, magic: c.magic }));
+  if (dbl0 && !dbl1 && !/^Escudos/.test(sec)) return null;  // it would cost the double attack (a shield comes off in combat for free)
+  if (conB && loss0 > 0 && !dbl0 && dbl1) return [1, t('Con +{n}: sin el peso que le sobra llega al ataque doble', { n: conB })];
+  if (spdB && !dbl0 && dbl1) return [1, t('Vel +{n}: llega al ataque doble', { n: spdB })];
+  const pay = itemPays(iid);
+  if (pay && c.inflicts.has(pay) && dAS >= 0) return [2, t('sus armas infligen {s} y esta pieza rinde contra ese estado', { s: t(pay) })];
+  if (itemInflicts(iid) && /ataque mágico/.test(e) && c.magic && teamWants(c.pid).status && dAS >= 0) return [2, t('inflige {s} y su habilidad personal rinde más contra un enemigo con un estado alterado', { s: t(itemInflicts(iid)) })];
+  if (isCursed(iid)) return null;  // a cursed treasure only for the synergies above
+  if (hand) return [3, t(hand.why)];
+  if (conB && loss0 > 0 && noDodge) return [4, t('Con +{n}: recupera {m} de velocidad de ataque y no vive de la esquiva', { n: conB, m: Math.min(conB, loss0) })];
+  if (/ataque doble/.test(e) && dbl1 && dAS >= 0) return [5, t('ya ataca dos veces: el segundo golpe pega más')];
+  if (/^Escudos/.test(sec) && c.roles.includes('tanque')) return [6, t('tanque: más defensa; se quita en combate sin gastar turno')];
+  return null;
+}
+/** the equipment for a unit (c as teamEquipWhy) among `cands` (iids open here, best rated first): the one with the strongest reason, or none */
+const teamEquip = (c, cands) => cands.map(iid => [iid, teamEquipWhy(iid, c)]).filter(x => x[1]).sort((a, z) => a[1][0] - z[1][0])[0] || null;
 const teamLv = key => CAPS[key]?.level?.[0] || 1;
 const teamStatAt = (base, growth, flat, lv) => base + growth * (lv - 1) / 100 + flat;
 /** estimated stat `st` of the unit at the chapter's lowest recommended level in class `cls` (personal base and growth, class growth and flat modifiers) */
@@ -24,12 +77,13 @@ const teamFoe = (key, st) => {
   return pick.reduce((a, c) => a + teamStatAt(c.class_base_stats[st] || 0, c.class_base_growth?.[st] || 0, c.flat_modifiers?.[st] || 0, lv), 0) / (pick.length || 1);
 };
 /** the unit and the chapter's typical enemy for teamWeaponCmp */
-const teamFight = (pid, cls, key, con) => ({ con, spd: teamStat(pid, cls, key, 'Spd'), str: teamStat(pid, cls, key, 'Str'), foeSpd: teamFoe(key, 'Spd'), foeDef: teamFoe(key, 'Def') });
-/** weapon order for a unit (`f` from teamFight, `main` its build type). Attack speed lost = weight − Con, never negative (VA = Vel − lost).
+const teamFight = (pid, cls, key, con) => ({ pid, con, spd: teamStat(pid, cls, key, 'Spd'), str: teamStat(pid, cls, key, 'Str'), foeSpd: teamFoe(key, 'Spd'), foeDef: teamFoe(key, 'Def') });
+/** weapon order for a unit (`f` from teamFight, `main` its build type). Attack speed lost = weight − Con, never negative (VA = Vel − lost;
+    the weight as the unit carries it, teamWt: Músculo lightens it).
     First the build type; then the damage per round on the typical enemy, doubled when VA ≥ its Vel + 4, minus one point per attack speed
     lost: a weapon that loses the double attack falls behind a lighter one unless it hits more than twice as hard; then hit, id. */
 function teamWeaponCmp(f, main) {
-  const w = iid => ITEMS[iid].weapon, loss = iid => Math.max(0, w(iid).weight - f.con);
+  const w = iid => ITEMS[iid].weapon, loss = iid => Math.max(0, teamWt(f.pid, iid) - f.con);
   // estimates: only a sure double counts (the unit's Vel rounded down, the enemy's rounded up)
   const score = iid => (Math.floor(f.spd) - loss(iid) >= Math.ceil(f.foeSpd) + 4 ? 2 : 1) * Math.max(1, w(iid).might + f.str - f.foeDef) - loss(iid);
   return (a, z) => (armaKey(w(z).type) === main) - (armaKey(w(a).type) === main) || score(z) - score(a) || w(z).hit - w(a).hit || a.localeCompare(z);
@@ -46,6 +100,11 @@ function teamGearPool(route, key) {
       const first = QUEST_FIRST[o.quest]?.[route];
       if (first && chapIdx(route, first) <= idx && rewardOpen(o.when, route, first) && questAvail(o.quest, route)) put(iid, { kind: 'mision', where: QUEST[o.quest]?.es || '', quest: o.quest, once: true });
     }
+    for (const o of it.obtain || []) {  // a weapon the story hands over (Tridente de Sinza, Grasitha): from that chapter of that route on
+      if (!o.story) continue;
+      const [rn, pt, n] = o.story, at = chapIdx(route, rn ? `${route}-${pt}-${n}` : `comun-${pt}-${n}`);
+      if ((!rn || rn === ROUTE_NUM[route]) && at >= 0 && at <= idx) put(iid, { kind: 'historia', where: o.what, once: true });
+    }
     for (const o of teamOffers(iid, route, key)) if (o.type !== 'barter' || barterOk(o, route, key))
       put(iid, { kind: o.type, where: o.where, spot: o.spot || o.home, price: o.type === 'barter' ? 0 : o.price, pay: o.pay, once: false });
   }
@@ -55,11 +114,27 @@ function teamGearPool(route, key) {
   });
   return pool;
 }
+/** equipment pieces open on `route` at `key` (shields, accessories, equipment staves the player can have), the best rated in Mejor
+    equipamiento first: [{iid, src}] with src a pool source ({where, spot, price}) or the catalog's */
+function teamEquipOpen(route, key) {
+  const pool = slotPool(route, key), cat = slotCat(route, planPt(key)), here = chapIdx(route, key), eq = new Set(planEquip()), out = new Map();
+  for (const ty of GEAR_TYPES) for (const x of cat[ty] || []) if (x.idx >= 0 && x.idx <= here && eq.has(x.iid)) out.set(x.iid, pool[x.iid]?.[0] || x.src || {});
+  for (const iid of eq) if (pool[iid] && !out.has(iid)) out.set(iid, pool[iid][0]);
+  return [...out].map(([iid, src]) => ({ iid, src }));
+}
+/** the equipment teamEquip picks for unit `c` with what is open here → {iid, where, spot, price, why} | null */
+function teamEquipFor(c, route, key) {
+  const open = teamEquipOpen(route, key), hit = teamEquip(c, open.map(x => x.iid)); if (!hit) return null;
+  const src = open.find(x => x.iid === hit[0]).src || {}, o = teamOffers(hit[0], route, key)[0];
+  return { iid: hit[0], where: o?.where || src.where || '', spot: o ? o.spot || o.home : src.spot, price: o ? o.price : src.price, why: hit[1][1] };
+}
 /** equipment for the «tengo» units `have` on `route` at `key` (builds: the team builds). Per unit, in priority order:
     now: the strongest weapon of the build's main weapon type when the class at `key` can use it; otherwise of a type the class can use
     and the build's classes also use (a healer never gets a sword because Augur happens to allow one), within the chapter's rank cap,
     ranked by teamWeaponCmp (attack speed lost and the double attack on a typical enemy count); one-off pieces (chest, quest reward) go to one unit.
-    options: up to 3 other weapons sold now at a reachable place, with the price. acc: an accessory with a rule for the current class. */
+    options: up to 3 other weapons sold now at a reachable place, with the price. acc: the equipment with a reason for this unit (teamEquipFor), or none.
+    Before power: the unit's own weapon, then a weapon its personal skills reward (teamSynRank: thrown lance, a status); never another unit's
+    weapon nor a cursed one without that synergy. */
 function teamGear(route, key, have, builds) {
   const pool = teamGearPool(route, key), taken = new Set(), cap = teamRankCap(key), out = [];
   const effective = iid => Object.values(EFF_ITEMS).some(a => a.includes(iid));  // the specialised effective weapons Compras also uses
@@ -70,13 +145,13 @@ function teamGear(route, key, have, builds) {
     const build = new Set([b.start, ...(b.steps || []).map(s => s.jid)].flatMap(j => (CLASSES[j]?.weapons_usable || []).map(armaKey)));
     const caster = /^magia-/.test(main);  // spells are each unit's own: a caster build never gets a physical weapon
     const types = caster ? [] : usable.includes(main) ? [main] : usable.filter(t => build.has(t));
-    const ok = iid => { const w = ITEMS[iid]?.weapon; return w && types.includes(armaKey(w.type || '')) && (w.rank?.[RANK_OF[armaKey(w.type)]] || 1) <= cap && !(CAPS[key]?.part === 1 && isSilver(iid)); };
-    const heavy = iid => Math.max(0, ITEMS[iid].weapon.weight - con) >= 2;  // −2 attack speed or worse: a lighter option is worth showing
+    const ok = iid => { const w = ITEMS[iid]?.weapon; return w && teamSynRank(pid, iid) < 9 && types.includes(armaKey(w.type || '')) && (w.rank?.[RANK_OF[armaKey(w.type)]] || 1) <= cap && !(CAPS[key]?.part === 1 && isSilver(iid)); };
+    const heavy = iid => Math.max(0, teamWt(pid, iid) - con) >= 2;  // −2 attack speed or worse: a lighter option is worth showing
     const rank = teamWeaponCmp(teamFight(pid, cls, key, con), main);
     const own = (teamCombat(pid).start_items || []).map(n => ITEM_BY_ES[n]).filter(i => i && ok(i)).map(iid => ({ iid, src: { kind: 'inicial', where: '', once: false } }));
     const tag = (iid, s) => `${iid}|${s.kind}|${s.where}`, free = iid => s => !s.once || !taken.has(tag(iid, s));
     const cands = [...own, ...Object.entries(pool).filter(([iid]) => ok(iid)).flatMap(([iid, ss]) => { const s = ss.find(free(iid)); return s ? [{ iid, src: s }] : []; })];
-    cands.sort((x, y) => rank(x.iid, y.iid) || teamTierN(x.iid, key) - teamTierN(y.iid, key) || (x.src.price || 0) - (y.src.price || 0));  // a tie: the one Mejores armas rates
+    cands.sort((x, y) => teamSynRank(pid, x.iid) - teamSynRank(pid, y.iid) || rank(x.iid, y.iid) || teamTierN(x.iid, key) - teamTierN(y.iid, key) || (x.src.price || 0) - (y.src.price || 0));  // a tie: the one Mejores armas rates
     const best = cands[0] || null;
     if (best?.src.once) taken.add(tag(best.iid, best.src));
     const nowW = best ? ITEMS[best.iid].weapon : null;
@@ -90,9 +165,7 @@ function teamGear(route, key, have, builds) {
       const o = (pool[x.iid] || []).filter(s => (s.kind === 'tienda' || s.kind === 'ambulante') && s.price > 0 && s.spot && spotAccess(s.spot, route, key).ok).sort((a, z) => a.price - z.price)[0];
       if (o) opts.push({ iid: x.iid, where: o.where, spot: o.spot, price: o.price, effective: effective(x.iid) });
     }
-    const fight = teamFight(pid, cls, key, con), gap = nowW ? teamFoe(key, 'Spd') + 4 - (fight.spd - Math.max(0, nowW.weight - con)) : 0;
-    const accOf = r => { const iid = Object.keys(ITEMS).find(k => ITEMS[k].es === r.name), o = iid && teamOffers(iid, route, key)[0]; return o ? { iid, o, r } : null; };
-    const accHit = ACC_RULES.filter(r => r.test(cls, { pid, key, gap })).map(accOf).find(Boolean), rule = accHit?.r, accIid = accHit?.iid, accOffer = accHit?.o;
+    const acc = teamEquipFor({ pid, cls, roles: b.roles || [], key, w0: best?.iid || '', magic: caster ? main : null, inflicts: new Set([itemInflicts(best?.iid)].filter(Boolean)) }, route, key);
     // a stronger weapon of the same type that asks for more rank than the cap: an option for when the unit gets there
     const hi = Object.entries(pool).filter(([iid]) => { const w = ITEMS[iid]?.weapon, rk = w && (w.rank?.[RANK_OF[armaKey(w.type || '')]] || 1);
       return w && armaKey(w.type) === (nowW ? armaKey(nowW.type) : main) && rk > cap && rk <= 9 && (!nowW || armsScore(w) > armsScore(nowW) + 0.5) && !(CAPS[key]?.part === 1 && isSilver(iid)); })
@@ -101,8 +174,7 @@ function teamGear(route, key, have, builds) {
       return { iid: hi[0], rank: rk >= 9 ? 'A' : rk >= 7 ? 'B' : 'C', type: armaKey(w.type), where: s.where, spot: s.spot }; })() : null;
     // spells are each unit's own list (no tome is sold or found): a magic build gets no weapon to buy, never a fallback sword
     const spells = caster ? main : null;
-    out.push({ pid, cls, con, spells, higher, now: best && { iid: best.iid, ...best.src, heavy: heavy(best.iid), loss: Math.max(0, nowW.weight - con) }, options: opts,
-      acc: accOffer ? { iid: accIid, where: accOffer.where, spot: accOffer.spot || accOffer.home, price: accOffer.price, why: rule.why } : null });
+    out.push({ pid, cls, con, spells, higher, now: best && { iid: best.iid, ...best.src, heavy: heavy(best.iid), loss: Math.max(0, teamWt(pid, best.iid) - con) }, options: opts, acc });
   }
   return out.sort((a, z) => bySerial(a.pid, z.pid));
 }

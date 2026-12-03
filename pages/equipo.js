@@ -51,8 +51,9 @@
       [t('Clase objetivo'), `${cls(b.target)} <small class="mut">${esc(b.target_why)}</small>`],
       [t('Habilidades que llevar'), esc(list(b.skills.map(gt)))],
       [t('Arma principal'), list(b.weapons.map(w => `${esc(t(w.type))}: ${w.iid ? L('objeto', w.iid) : /^Magia/.test(w.type) ? t('hechizos propios') : t('sin arma en tienda en esta parte')}`))],
+      b.equip !== undefined && [t('Equipamiento'), b.equip ? `${L('objeto', b.equip.iid)}${b.equip.why ? ` <small class="mut">${esc(b.equip.why)}</small>` : ''}` : `<span class="mut">${t('ninguno: nada compensa su peso')}</span>`],
       ...stages.map(st => mountRow(b, st, mounts?.[st.kind], route, key)),
-    ]) + '</div>';
+    ].filter(Boolean)) + '</div>';
   }
   window.teamBuildHtml = buildHtml;
   /** the community build picked for `b` given the rest of the team: its name, why it fits this roster, what to raise with manuals,
@@ -144,6 +145,8 @@
     'Herrería: abre en la Parte 1 con su desbloqueo y vuelve en la Parte 3; en la Parte 2 no hay. Si el primer paso solo da Pot +1 y pide un material escaso (sin tienda y con búsqueda del 10 % o menos), conviene repararla y guardar el material.',
     'Equipamiento: para cada unidad que ya tienes, el arma más fuerte del tipo de su build si su clase de ese capítulo puede usarlo (si no, de un tipo que usen su clase y las de su build; nunca otro), sin arma si su build es de magia (los hechizos son propios de cada unidad), con lo que se consigue en ese punto: equipo inicial, recompensas de misiones de capítulos ya jugados, cofres de lugares accesibles y tiendas abiertas. Las piezas únicas (cofre, recompensa) van a una sola unidad, por prioridad. Opciones: hasta tres armas que se venden ahora en un lugar accesible, con su precio. El peso resta velocidad de ataque cuando supera la Constitución (estimada como Fue ÷ 5): se indica la cifra. Entre armas del mismo tipo gana la de más daño por ronda contra un enemigo típico del capítulo (media de su nivel de clase al nivel recomendado), el doble si se le dobla con seguridad, menos un punto por cada punto de velocidad de ataque perdido: un arma pesada que pierde el ataque doble queda detrás de una ligera salvo que pegue más del doble.',
     'Equipamiento: rango de arma máximo por capítulo (la página no conoce la competencia de cada unidad): hierro antes del capítulo 6 de la Parte 1, armas especiales hasta el final de la Parte 1 y plata desde la Parte 2. Peso: si un arma resta 2 o más de velocidad de ataque (peso − Con, con Con = Fue ÷ 5 estimada al nivel del capítulo), cuenta con 3 de Pot menos al compararla con las ligeras, para no perder el ataque doble por poco.',
+    'Equipamiento: antes que la potencia cuentan sus habilidades personales. Primero va su arma propia, la que su texto le otorga (la Grasitha y el Tridente de Sinza de Esmeralda, desde el capítulo de la historia que la entrega en su ruta), y nadie más la recibe; después, un arma que su habilidad premia: una lanza arrojadiza (alcance 1–2) con Brazo lanzador, un arma que inflige un estado alterado con Despotismo. Si el arma 1 es de sinergia, el arma 2 es la más fuerte normal de su tipo. Músculo deja el peso del equipo al 80 % y Peso pesado suma Con +5. Un tesoro maldito solo entra por una de estas sinergias.',
+    'Equipamiento (accesorio, escudo o bastón): solo una pieza con un motivo para esa unidad y su arma 1; si no hay, ninguna. Su peso se suma al del arma y nunca se lleva una que cueste el ataque doble, salvo un escudo, que se quita en combate sin gastar turno. Motivos, por orden: llegar al ataque doble con la Con o la Vel de la pieza; rendir contra el estado alterado que infligen sus armas (Gema tóxica o Gema medicinal con un arma envenenada); las reglas de clase (Escudo antimagia para las clases acorazadas, Bastón de sanación para quien cura, Bastón de hechicero para quien lanza magia negra, Anillo de gigante para el Cuadriguero mientras el peso le quite velocidad); el Anillo de gigante (Con +4, Esq −20) para quien pierde velocidad de ataque por el peso y no vive de la esquiva (tanques, clases acorazadas, Cuadriguero); un bono al segundo golpe para quien ya ataca dos veces; y un escudo para los tanques. «Más opciones» sigue el mismo orden.',
     'Reclutar pronto: fuera del grupo una unidad sube sola al 80 % de su crecimiento (con el modificador de la clase que le toca), sin azar ni montura.',
   ];
 
@@ -253,7 +256,7 @@
   }
   const SRC_KIND = { inicial: () => t('equipo inicial'), mision: s => t('misión {q}', { q: L('mision', s.quest) }), cofre: s => t('cofre en {p}', { p: L('lugar', s.spot) }),
     tienda: s => `${s.spot ? L('lugar', s.spot) : esc(dataTx(s.where))}, ${gold(s.price)}`, ambulante: s => `${s.spot ? t('mercader ambulante de {p}', { p: L('lugar', s.spot) }) : esc(dataTx(s.where))}, ${gold(s.price)}`, mano: () => t('elegida a mano'),
-    barter: s => t('trueque en {p}', { p: s.spot ? L('lugar', s.spot) : esc(dataTx(s.where)) }) };
+    barter: s => t('trueque en {p}', { p: s.spot ? L('lugar', s.spot) : esc(dataTx(s.where)) }), historia: s => esc(dataTx(s.where)) };
   /** one unit's equipment: a compact line (weapon now, where from, refining link) and the options folded */
   function gearHtml(g, forge) {
     if (!g) return '';
@@ -262,7 +265,7 @@
       (fr ? ` · <a href="#/cap?ir=eq-herreria">${t('refínala a {n}', { n: plusN(fr.to) })}</a>` : '') : g.spells ? esc(t(g.spells === 'magia-blanca' ? 'Magia blanca' : 'Magia negra')) : `<span class="mut">${t('Sin arma de su build que pueda llevar ahora con su clase.')}</span>`;
     const opts = g.options.map(o => li(`${itemIco(o.iid, 'ico')}${L('objeto', o.iid)} · ${L('lugar', o.spot, o.where.replace(/\s*\(.*\)$/, ''))}, ${gold(o.price)}`,
       [t('Pot {m}, peso {w}', { m: ITEMS[o.iid].weapon.might, w: ITEMS[o.iid].weapon.weight }), o.effective && t('arma eficaz')].filter(Boolean).join(' · ')));
-    const acc = g.acc ? li(`${L('objeto', g.acc.iid)} · ${g.acc.spot ? L('lugar', g.acc.spot, g.acc.where.replace(/\s*\(.*\)$/, '')) : esc(dataTx(g.acc.where))}${g.acc.price ? `, ${gold(g.acc.price)}` : ''}`, esc(t(g.acc.why))) : '';
+    const acc = g.acc ? li(`${L('objeto', g.acc.iid)} · ${g.acc.spot ? L('lugar', g.acc.spot, g.acc.where.replace(/\s*\(.*\)$/, '')) : esc(dataTx(g.acc.where))}${g.acc.price ? `, ${gold(g.acc.price)}` : ''}`, esc(g.acc.why)) : '';  // teamEquipFor's reason is already in the reader's language
     const hi = g.higher ? `<p class="mut">${t('Si llega a {a} {r}: {o} ({w})', { a: t(ARMAS.find(a => a[0] === g.higher.type)?.[1] || '').toLowerCase(), r: g.higher.rank, o: L('objeto', g.higher.iid),
       w: g.higher.spot ? L('lugar', g.higher.spot, dataTx(g.higher.where).replace(/\s*\(.*\)$/, '')) : esc(dataTx(g.higher.where || '')) })}</p>` : '';
     return `<div class="eq-gear"><p><b>${t('Arma')}</b> ${now}</p>${hi}` +

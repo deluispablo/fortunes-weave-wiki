@@ -277,15 +277,17 @@ const EFF_ITEMS = Object.fromEntries(Object.entries(FOE_EFF).map(([k, re]) => [k
   const w = ITEMS[id].weapon; return w && (w.equip_skills || []).some(x => re.test(x)) && (ITEMS[id].price || 0) >= 2000 && !/\+\d$/.test(ITEMS[id].es); })]));
 const MANUAL_OF = { 'Equitación': 'IID_馬術書', 'Vuelo': 'IID_飛行術書', 'Coraza': 'IID_重装術書' };
 const ROUTINE_ITEMS = ['IID_白魔術書', 'IID_黒魔術書', 'IID_上級資格手形'];
-/** accessory rules: an accessory worth it only for a class on the build */
-// i18n-ignore — name, cls: Spanish game names (lookup keys); why: shown through t(). test(jid, ctx {pid, key, gap}): gap = attack speed missing to double the typical enemy
+/** accessory rules: the hand part of the equipment choice (teamEquipWhy), for what the item data cannot say: a piece worth it for a class.
+    Speed, Con, status and double-attack reasons come from the item data in teamEquipWhy, not from here */
+// i18n-ignore — name, cls: Spanish game names (lookup keys); why: shown through t(). test(jid, ctx {pid, key, loss, roles, magic} | null): loss = attack speed weapon 1 costs; roles and magic (the build's spells) of the unit
 const ACC_USE = jid => CLASSES[jid]?.weapons_usable || [];
 const ACC_RULES = [
-  { name: 'Anillo de gigante', cls: 'Cuadriguero', test: j => CLASSES[j]?.es === 'Cuadriguero', why: 'Con +4 compensa el peso; el Cuadriguero no depende de la esquiva' },  // i18n-ignore
-  { name: 'Anillo vendaval', test: (j, c) => c && c.gap >= 1 && c.gap <= 3, why: 'Vel +3: le faltan 1–3 puntos para atacar dos veces' },  // i18n-ignore — before the shield: a double attack it unlocks beats Res +5
+  // the ring's −20 avoid (item data) does not hurt a class that does not dodge; with a ctx, only while the weapon's weight costs attack speed
+  { name: 'Anillo de gigante', cls: 'Cuadriguero', test: (j, c) => CLASSES[j]?.es === 'Cuadriguero' && (!c || c.loss > 0), why: 'Con +4 compensa el peso; el Cuadriguero no depende de la esquiva' },  // i18n-ignore
   { name: 'Escudo antimagia', test: j => (CLASSES[j]?.skills_trainable_q?.Coraza || 0) > 0, why: 'Res +5: tapa el punto débil de los acorazados' },  // i18n-ignore
-  { name: 'Bastón de sanación', test: j => ACC_USE(j).includes('Magia blanca') && !ACC_USE(j).includes('Magia negra'), why: 'Cura más con cada bastón' },  // i18n-ignore
-  { name: 'Bastón de hechicero', test: j => ACC_USE(j).includes('Magia negra'), why: 'Mag +3 para los hechizos' },  // i18n-ignore
+  // staves: with a ctx, only for a unit that heals (healer role or white-magic build) or casts (black-magic build), not any class that could
+  { name: 'Bastón de sanación', test: (j, c) => ACC_USE(j).includes('Magia blanca') && (c ? c.roles.includes('sanador') || c.magic === 'magia-blanca' : !ACC_USE(j).includes('Magia negra')), why: 'Cura más con cada bastón' },  // i18n-ignore
+  { name: 'Bastón de hechicero', test: (j, c) => ACC_USE(j).includes('Magia negra') && (!c || c.magic === 'magia-negra'), why: 'Mag +3 para los hechizos' },  // i18n-ignore
 ];
 
 /** what to buy, search and barter in chapter `key` for the team `builds` (+ the mounts plan):
