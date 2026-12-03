@@ -3,7 +3,7 @@
 'use strict';
 (() => {
   /** «Dónde se consigue» groups, in this order: [title, obtain types] */
-  const GROUPS = [['Tiendas', ['tienda', 'ambulante']], ['Trueques', ['barter']], ['Recompensas', ['recompensa']],
+  const GROUPS = [['Tiendas', ['tienda', 'ambulante']], ['Trueques', ['barter']], ['Recompensas', ['recompensa']], ['Hallazgos', ['hallazgo']],
     ['Recolección y cultivo', ['búsqueda', 'cultivo (planta rara)', 'atraer animal (estiércol)']], ['Mazmorras', ['mazmorra', 'expedición a mazmorra', 'cofre']],
     ['Cajas', ['sorteo']], ['Equipo de personajes', ['equipo']], ['Botín de enemigos', ['botín enemigo']]];
   const META = (W.classes || {}).meta || {};
@@ -151,6 +151,7 @@
       if (c.part === 1 && codes.length && !codes.includes(ROUTE_CODE[route])) return t('no está en la ruta de {r}', { r: rn });
     }
     if (x.type === 'búsqueda' && !routeOk(x.condition || [], route)) return t('no está en la ruta de {r}', { r: rn });
+    if (x.type === 'hallazgo' && x.quest && !questAvail(x.quest, route)) return t('la misión no está abierta en tu ruta');
     if (x.type === 'recompensa' && (!rewardOpen(x.when, route, key) || (x.quest && !questAvail(x.quest, route)))) return t('la misión no está abierta en tu ruta');
     const sp = x.type === 'cofre' ? x.spot : x.type === 'mazmorra' || x.type === 'cultivo (planta rara)' ? spotOfLabel(x.where) : sourceSpot(x);
     if (!spotAccess(sp, route, key).ok) return t('sin acceso en la Parte {p} de {r}', { p: c.part, r: rn });

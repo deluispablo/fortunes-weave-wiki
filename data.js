@@ -1,6 +1,6 @@
 window.WIKI={
  "meta": {
-  "built": "2026-12-02",
+  "built": "2026-12-03",
   "profiles_json": true,
   "route_codes": {
    "0": "todas",
@@ -267331,6 +267331,29 @@ window.WIKI={
    "sell": 10000,
    "effect_es": "Joyero decorado con una sirena. Perteneció al Señor de la Llama Gisco. Hay que entregarlo cuanto antes.",
    "effect_en": "A jewelry box with a mermaid on it, left behind by the Flame Lord Gisco. Deliver it when you can.",
+   "obtain": [
+    {
+     "type": "hallazgo",
+     "where": "Dagsion (Puerto)",
+     "spot": "帝都ダグシオン",
+     "quest": "SQID_焔将ギスコの財宝",
+     "when": {
+      "route": 0,
+      "excluded_routes": [],
+      "start": [
+       1,
+       12
+      ],
+      "end": [
+       1,
+       12
+      ]
+     },
+     "cai_p1": "cap. 12–12",
+     "part": 1,
+     "note": "con la misión aceptada: examinar la estatua del mercado del puerto y recoger el cofre que aparece en el puerto"
+    }
+   ],
    "needed_for": [
     {
      "type": "misión",
@@ -267357,6 +267380,9 @@ window.WIKI={
    ],
    "dont_sell_cai_p1": [
     "misión"
+   ],
+   "cai_p1_sources": [
+    "hallazgo"
    ],
    "used_by": {
     "recruits": [],
@@ -452059,6 +452085,11 @@ window.WIKI={
       "es": "Escudo de Da Mina"
      }
     ],
+    "giver_at": {
+     "spot": "帝都ダグシオン",
+     "landmark_es": "Percha del barrio de los templos",
+     "landmark_en": "Temple Row Perch"
+    },
     "reward_es": "20000 G, 100 Prestigio, Hierba del tormento, Hierba del tormento"
    },
    {
@@ -452165,6 +452196,23 @@ window.WIKI={
      {
       "id": "IID_ギスコの財宝",
       "es": "Tesoro de Gisco"
+     }
+    ],
+    "giver_at": {
+     "spot": "帝都ダグシオン",
+     "landmark_es": "Termas",
+     "landmark_en": "Thermae"
+    },
+    "examine_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "what": "estatua",
+      "area_es": "Puerto",
+      "area_en": "Port",
+      "item": {
+       "id": "IID_ギスコの財宝",
+       "es": "Tesoro de Gisco"
+      }
      }
     ],
     "reward_es": "5000 G, 80 Prestigio, Almanaque de Morfis"
@@ -531346,7 +531394,7 @@ window.WIKI={
     ],
     [
      "Cómo funciona",
-     "<p>La fecha que anuncia un Desvío es la de aceptación: hay que encontrar al cliente antes. Cada ruta lo ofrece desde el día en que su historia lo registra, y solo mientras hay tiempo libre: en la de Dietrich, Anna no aparece hasta el 29/9 (empieza su cap. 10) y la ventana de Talimun se corta entre el 19/9 y el 29/9, cuando no hay tiempo libre. La ventana de Talimun es una sola en el juego; las «dos ventanas» que dan algunas guías salen de esa pausa de Dietrich. Plazo para aceptarlo en cada ruta (entre paréntesis, el último día para combatir cuando el juego lo fija; «—» = no sale en esa ruta; en la de Theodora nada pasa del 24/10, último día de su Parte 1):</p>\n<div class=\"tw\"><table class=\"md\"><tr><th>Desvío</th><th>Cai</th><th>Dietrich</th><th>Theodora</th><th>Leda</th></tr><tr><td>Bertrand · Encuentro amistoso con el rey</td><td>17/9–25/9</td><td>solo el 17/9</td><td>17/9–25/9</td><td>—</td></tr><tr><td>Talimun · El secreto del carro desaparecido</td><td>17/9–10/10 (12/10)</td><td>17/9–10/10 (12/10), sin tiempo libre del 19/9 al 29/9</td><td>17/9–10/10 (12/10)</td><td>—</td></tr><tr><td>Solel · Secreto dorado</td><td>24/9–5/10</td><td>29/9–5/10</td><td>24/9–5/10</td><td>—</td></tr><tr><td>Orchel · El asunto pendiente de Orchel</td><td>18/10–20/10 (21/10)</td><td>18/10–25/10 (27/10)</td><td>18/10–25/10 (27/10)</td><td>18/10–25/10 (27/10)</td></tr><tr><td>Cai · La gran evasión</td><td>—</td><td>16/10–22/10</td><td>16/10–22/10</td><td>16/10–22/10</td></tr><tr><td>Dietrich · El pasado olvidado</td><td>—</td><td>—</td><td>16/10–29/10 (1/11)</td><td>16/10–29/10 (1/11)</td></tr><tr><td>Theodora · La estatua robada del guerrero</td><td>—</td><td>3/9–12/9 (15/9)</td><td>—</td><td>—</td></tr><tr><td>Leda · Una táctica de distracción</td><td>—</td><td>2/9–8/9</td><td>2/9–8/9</td><td>—</td></tr><tr><td>Anatolia · La reina del pueblo erradicado</td><td>—</td><td>5/10–14/10 (17/10)</td><td>—</td><td>5/10–14/10 (17/10)</td></tr></table></div>\n<p>Premios además del oro y el Prestigio: el de Bertrand da un Lingote de oro enorme y abre a Peppe y a Bertrand en la Parte 3; el de Talimun, la <a href=\"#/objeto/IID_清めの剣\">Espada purificadora</a> y a Ursula; el de Solel, Auricalco; el de Orchel, un Bastón de sanación, a Diego y a Orchel en la Parte 3; el de Cai, una Caja de gemas; el de Dietrich, una Salamandra; el de Theodora, una Pica; el de Leda, un Escudo de plata; y el de Anatolia, un Aturdidor eléctrico. En el de Anatolia el premio depende de cuántos ciudadanos de Kunlun mueren mientras ella sigue en pie: grande sin bajas, medio con 1 y pequeño con 2; con la 3.ª se pierde la batalla (ver <a href=\"#/guia/mecanicas-de-batalla\">Mecánicas especiales de batalla</a>). Las misiones compartidas hechas en otra ruta cuentan como hechas en las siguientes.</p>\n<p><b>Misiones propias de cada ruta.</b> Cai: Altruismo y Formación. Dietrich: los 9 Duelos de Temerario (el 5.º desbloquea Guardián y el 9.º Rastreador). Theodora: 14 envíos de suministros a Saramis (8 envíos abren Catafracto, 10 Guardián y 14 Jinete de baus). Leda: actuaciones («Baile en…») y las misiones del tabernero. En la Parte 3, las peticiones de los seis dioses desbloquean clases.</p>\n<p><b><a href=\"#/objeto/IID_カーラの聖弓\">Arco de Kalla</a>.</b> Lo da la batalla «La prueba por el Arco de Kalla» en la ruta de Leda (cap. 10<span class=\"gu-com\" title=\"Dato de la comunidad\"><span class=\"sr-only\">(dato de la comunidad)</span></span>) y, en la Parte 3, el combate del Templo de Kalla de la misión <a href=\"#/mision/SQID_カーラの依頼\">Petición de Kalla</a>. Otorga la técnica Viento celestial.</p>\n<p><b>Excluyentes y cierres.</b> «La carta oculta» y «Por el bien del Imperio» (caps. 8–9; rutas de Dietrich, Theodora y Leda, solo al repetir la ruta) se excluyen: solo se puede hacer una, y «Por el bien del Imperio» es la que da 200 de Prestigio. En una primera ruta, el cap. 5 cierra 6 misiones en la de Cai y 5 en las demás; el 6, 3 en la de Cai, 1 en las de Dietrich y Theodora y 4 en la de Leda (3 bailes); el 9, 8 (10 en la de Leda, con 2 bailes); y el 10, 5 en la de Cai, 4 en la de Dietrich, 3 en la de Theodora y 7 en la de Leda (3 bailes). Al repetir la ruta se suman las de repetición; lista por capítulo en <a href=\"#/guia/perdibles\">Perdibles</a>. Algunas se aceptan solas con la historia, como «Primer encargo» (Cai, cap. 3) o el primer baile de Leda (cap. 4).</p>\n<p><b>Encargos concretos.</b> Cada misión tiene en su ficha quién la da, el objetivo, el plazo y el premio: <a href=\"#/misiones\">Misiones y desvíos</a>.</p>"
+     "<p>La fecha que anuncia un Desvío es la de aceptación: hay que encontrar al cliente antes. Cada ruta lo ofrece desde el día en que su historia lo registra, y solo mientras hay tiempo libre: en la de Dietrich, Anna no aparece hasta el 29/9 (empieza su cap. 10) y la ventana de Talimun se corta entre el 19/9 y el 29/9, cuando no hay tiempo libre. La ventana de Talimun es una sola en el juego; las «dos ventanas» que dan algunas guías salen de esa pausa de Dietrich. Plazo para aceptarlo en cada ruta (entre paréntesis, el último día para combatir cuando el juego lo fija; «—» = no sale en esa ruta; en la de Theodora nada pasa del 24/10, último día de su Parte 1):</p>\n<div class=\"tw\"><table class=\"md\"><tr><th>Desvío</th><th>Cai</th><th>Dietrich</th><th>Theodora</th><th>Leda</th></tr><tr><td>Bertrand · Encuentro amistoso con el rey</td><td>17/9–25/9</td><td>solo el 17/9</td><td>17/9–25/9</td><td>—</td></tr><tr><td>Talimun · El secreto del carro desaparecido</td><td>17/9–10/10 (12/10)</td><td>17/9–10/10 (12/10), sin tiempo libre del 19/9 al 29/9</td><td>17/9–10/10 (12/10)</td><td>—</td></tr><tr><td>Solel · Secreto dorado</td><td>24/9–5/10</td><td>29/9–5/10</td><td>24/9–5/10</td><td>—</td></tr><tr><td>Orchel · El asunto pendiente de Orchel</td><td>18/10–20/10 (21/10)</td><td>18/10–25/10 (27/10)</td><td>18/10–25/10 (27/10)</td><td>18/10–25/10 (27/10)</td></tr><tr><td>Cai · La gran evasión</td><td>—</td><td>16/10–22/10</td><td>16/10–22/10</td><td>16/10–22/10</td></tr><tr><td>Dietrich · El pasado olvidado</td><td>—</td><td>—</td><td>16/10–29/10 (1/11)</td><td>16/10–29/10 (1/11)</td></tr><tr><td>Theodora · La estatua robada del guerrero</td><td>—</td><td>3/9–12/9 (15/9)</td><td>—</td><td>—</td></tr><tr><td>Leda · Una táctica de distracción</td><td>—</td><td>2/9–8/9</td><td>2/9–8/9</td><td>—</td></tr><tr><td>Anatolia · La reina del pueblo erradicado</td><td>—</td><td>5/10–14/10 (17/10)</td><td>—</td><td>5/10–14/10 (17/10)</td></tr></table></div>\n<p>Premios además del oro y el Prestigio: el de Bertrand da un Lingote de oro enorme y abre a Peppe y a Bertrand en la Parte 3; el de Talimun, la <a href=\"#/objeto/IID_清めの剣\">Espada purificadora</a> y a Ursula; el de Solel, Auricalco; el de Orchel, un Bastón de sanación, a Diego y a Orchel en la Parte 3; el de Cai, una Caja de gemas; el de Dietrich, una Salamandra; el de Theodora, una Pica; el de Leda, un Escudo de plata; y el de Anatolia, un Aturdidor eléctrico. En el de Anatolia el premio depende de cuántos ciudadanos de Kunlun mueren mientras ella sigue en pie: grande sin bajas, medio con 1 y pequeño con 2; con la 3.ª se pierde la batalla (ver <a href=\"#/guia/mecanicas-de-batalla\">Mecánicas especiales de batalla</a>). Las misiones compartidas hechas en otra ruta cuentan como hechas en las siguientes.</p>\n<p><b>Misiones propias de cada ruta.</b> Cai: Altruismo y Formación. Dietrich: los 9 Duelos de Temerario (el 5.º desbloquea Guardián y el 9.º Rastreador). Theodora: 14 envíos de suministros a Saramis (8 envíos abren Catafracto, 10 Guardián y 14 Jinete de baus). Leda: actuaciones («Baile en…») y las misiones del tabernero. En la Parte 3, las peticiones de los seis dioses desbloquean clases.</p>\n<p><b><a href=\"#/objeto/IID_カーラの聖弓\">Arco de Kalla</a>.</b> Lo da la batalla «La prueba por el Arco de Kalla» en la ruta de Leda (cap. 10<span class=\"gu-com\" title=\"Dato de la comunidad\"><span class=\"sr-only\">(dato de la comunidad)</span></span>) y, en la Parte 3, el combate del Templo de Kalla de la misión <a href=\"#/mision/SQID_カーラの依頼\">Petición de Kalla</a>. Otorga la técnica Viento celestial.</p>\n<p><b>Excluyentes y cierres.</b> «La carta oculta» y «Por el bien del Imperio» (caps. 8–9; rutas de Dietrich, Theodora y Leda, solo al repetir la ruta) se excluyen: solo se puede hacer una, y «Por el bien del Imperio» es la que da 200 de Prestigio. En una primera ruta, el cap. 5 cierra 6 misiones en la de Cai y 5 en las demás; el 6, 3 en la de Cai, 1 en las de Dietrich y Theodora y 4 en la de Leda (3 bailes); el 9, 8 (10 en la de Leda, con 2 bailes); y el 10, 5 en la de Cai, 4 en la de Dietrich, 3 en la de Theodora y 7 en la de Leda (3 bailes). Al repetir la ruta se suman las de repetición; lista por capítulo en <a href=\"#/guia/perdibles\">Perdibles</a>. Algunas se aceptan solas con la historia, como «Primer encargo» (Cai, cap. 3) o el primer baile de Leda (cap. 4).</p>\n<p><b><a href=\"#/mision/SQID_焔将ギスコの財宝\">Los tesoros de Gisco</a>.</b> Solo en el cap. 12, después de «Notas robadas». La da el Aficionado a los misterios, junto a las Termas de Dagsion, con esta pista: «Una colosa contempla las aguas del Baal. En la piedra a la que apunta, algo importante hallarás». Con la misión aceptada, se examina la estatua del mercado del Puerto de Dagsion y aparece en el puerto el <a href=\"#/objeto/IID_ギスコの財宝\">Tesoro de Gisco</a>, un joyero con una sirena; se entrega al Aficionado a cambio de 5.000 G, 80 de Prestigio y un Almanaque de Morfis. El joyero se recoge en una barandilla de piedra del camino secundario que sube del muelle a la escalera hacia la parte principal de la capital<span class=\"gu-com\" title=\"Dato de la comunidad\"><span class=\"sr-only\">(dato de la comunidad)</span></span>.</p>\n<p><b><a href=\"#/mision/SQID_垂涎の名品\">Armas de Da Mina</a>.</b> Caps. 10–12, después de «A la caza del porcelio» y «El ataque de las bestias aladas». El Comerciante de armas está en el Barrio templos de Dagsion, junto a la Percha. Pide 2 armas de Da Mina cualesquiera entre Espada, Hacha, Lanza, Arco, Guanteletes y Escudo, y paga 20.000 G, 100 de Prestigio y 2 Hierbas del tormento. Cada arma se compra a 4.000 G en alguna armería o tienda de objetos abierta en la ruta y se trueca en la Sociedad Mercantil Vandahl de Dagsion a partir del cap. 12; la Caja armas Da Mina también las da al azar. La ficha de la misión lista las fuentes abiertas en cada ruta.</p>\n<p><b>Encargos concretos.</b> Cada misión tiene en su ficha quién la da, el objetivo, el plazo y el premio: <a href=\"#/misiones\">Misiones y desvíos</a>.</p>"
     ],
     [
      "Consejos de min-max",

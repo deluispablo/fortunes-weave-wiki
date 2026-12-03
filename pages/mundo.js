@@ -165,7 +165,40 @@
   const buyAt = i => (ITEMS[i.id]?.obtain || []).filter(o => o.type === 'tienda').map(sourceSpot).filter((sp, k, a) => sp && SPOTS[sp] && a.indexOf(sp) === k).map(sp => {
     const o = ITEMS[i.id].obtain.find(x => x.type === 'tienda' && sourceSpot(x) === sp);
     return `${L('lugar', sp)}${o.price ? ` ${gold(o.price)}` : ''}${spotAccess(sp).ok ? '' : ` <small>(${t('cerrado en esta ruta')})</small>`}`; });
-  const deliverWhere = q => ul((q.deliver_items || []).map(i => li(itemL(i), list(buyAt(i)) || t('no se vende'))));
+  /** shops, barters and merchants of `iid` open on `route` inside the quest's Part 1 chapters (teamOffers), each with the first chapter it opens */
+  function offersIn(q, iid, route) {
+    const seen = new Map();
+    for (const c of routeChapters(route)) {
+      const n = CAPS[c.key]?.n;
+      if (c.part !== 1 || n < q.ch_from || n > q.ch_to) continue;
+      for (const o of teamOffers(iid, route, c.key)) { const k = [o.type, o.spot || o.home || o.where, (o.pay || []).map(p => p.id + p.n)].join('|'); if (!seen.has(k)) seen.set(k, { o, n }); }
+    }
+    return [...seen.values()];
+  }
+  /** one source line: barter (with its payment), wandering merchant or shop, «desde el cap. N» when it opens after the quest does */
+  function offerLine(q, { o, n }) {
+    const when = n > q.ch_from ? ` <small>(${t('desde el cap. {n}', { n })})</small>` : '';
+    if (o.type === 'barter') return armsSrcLine({ kind: 'barter', spot: o.spot, where: o.where, pay: o.pay }) + when;
+    if (o.type === 'ambulante') return t('Mercader de {x}', { x: L('lugar', o.home, dataTx(String(o.where).replace(/^mercader ambulante de /i, ''))) }) + (o.price ? ` · ${gold(o.price)}` : '') + when;
+    return armsSrcLine({ kind: 'tienda', spot: o.spot, where: o.where, price: o.price }) + when;
+  }
+  /** Da Mina weapons (any item with a box lottery): the box the item can come out of */
+  const boxesOf = i => (ITEMS[i.id]?.obtain || []).filter(o => o.type === 'sorteo' && o.group && ITEMS['IID_' + o.group]).map(o => ({ id: 'IID_' + o.group, es: ITEMS['IID_' + o.group].es, pct: o.pct }));
+  const boxSources = (q, b, route) => [...offersIn(q, b.id, route).map(x => offerLine(q, x)),
+    ...[...new Set(routeChapters(route).filter(c => c.part === 1 && CAPS[c.key].n >= q.ch_from && CAPS[c.key].n <= q.ch_to).flatMap(c => teamSearches(b.id, route, c.key)).map(x => x.spot))]
+      .map(sp => t('Búsqueda en {w}', { w: L('lugar', sp) }))];
+  const deliverWhere = q => {
+    const route = ctxGet().route, boxes = new Map();
+    const rows = (q.deliver_items || []).map(i => {
+      const bx = boxesOf(i); bx.forEach(b => boxes.set(b.id, b));
+      return li(itemL(i), list([...buyAt(i), ...offersIn(q, i.id, route).filter(x => x.o.type !== 'tienda').map(x => offerLine(q, x)), ...bx.map(b => `${itemL(b)} (${pct(b.pct)})`)]) || t('no se vende'));
+    });
+    // the boxes themselves: a box has no row of its own in the quest, so its sources go last
+    return ul([...rows, ...[...boxes.values()].map(b => li(itemL(b), list(boxSources(q, b, route)) || t('no se vende')))]);
+  };
+  const examineFor = q => (q.examine_at || []).map(x => t('{p} ({a}): examinar la estatua del mercado del puerto y recoger {o}',
+    { p: L('lugar', x.spot), a: esc(isEn() ? x.area_en : x.area_es), o: itemL(x.item) }));
+  const giverAt = q => (q.giver_at ? `${L('lugar', q.giver_at.spot)}, ${t('junto a {x}', { x: esc(isEn() ? q.giver_at.landmark_en : q.giver_at.landmark_es) })}` : '');
 
   function mision(id) {
     const q = QUEST[id];
@@ -177,12 +210,12 @@
     const variants = Object.values(QUEST).filter(x => x.id !== id && x.es === q.es && x.giver === q.giver).map(x => `${L('mision', x.id)} <small>(${esc(questRoutesEs(x))})</small>`);
     return ficha(head, [
       ['aqui', 'En esta ruta', route ? kvRows([[t('Ruta de {r}', { r: ROUTE_NAME[route] }), on(route)], [t('Solo en una nueva vuelta'), (q.nth_route || 1) >= 2 ? t('Sí') : '']]) : ''],
-      ['resumen', 'Misión', kvRows([[t('Objetivo'), esc(dt(q.goal))], [t('Encarga'), nl(q.giver)], [t('Se cobra en'), nlx(String((!/^Hub_/.test(q.cash_in || '') && q.cash_in) || q.giver || '').replace(/\s*\(Dng_[^)]*\)/, ''))], [t('Lugar'), list((q.where || []).map(nl))],
+      ['resumen', 'Misión', kvRows([[t('Objetivo'), esc(dt(q.goal))], [t('Encarga'), nl(q.giver)], [t('Dónde está quien encarga'), giverAt(q)], [t('Se cobra en'), nlx(String((!/^Hub_/.test(q.cash_in || '') && q.cash_in) || q.giver || '').replace(/\s*\(Dng_[^)]*\)/, ''))], [t('Lugar'), list((q.where || []).map(nl))],
         [t('Rutas'), esc(questRoutesEs(q))], [t('Cuándo'), esc(questWhenEs(q))],
         [t('Nueva vuelta'), (q.nth_route || 1) >= 2 ? t('Solo al repetir la ruta (nueva vuelta)') : ''],
         [t('Entregar'), list(deliver)], [t('Prestigio necesario'), q.renown_req ? String(q.renown_req) : ''],
         [t('Se desbloquea con'), list((q.flags_req || []).map(flagTx).filter(Boolean))],
-        [t('Dónde buscar'), list(searchFor(id))], [t('Dónde conseguirlos'), q.deliver_items?.length > 1 ? deliverWhere(q) : ''],
+        [t('Dónde buscar'), list([...searchFor(id), ...examineFor(q)])], [t('Dónde conseguirlos'), q.deliver_items?.length > 1 ? deliverWhere(q) : ''],
         [t('Requisitos'), (q.prereq || []).map(x => (QUEST[x] ? L('mision', x) : nl(x))).filter(Boolean).join(q.prereq_any ? ` ${t('o')} ` : ', ')],
         [t('Nivel recomendado'), q.recommended_lv != null ? String(q.recommended_lv) : ''], [t('Recompensa'), reward(q)],
         [t('Abre el paso'), list(Object.values(W.map?.checkpoints || {}).filter(g => g.cai_subquest?.id === id).map(g => L('lugar', g.spot, g.es) + ` <small>${t('(ruta de Cai)')}</small>`))],
