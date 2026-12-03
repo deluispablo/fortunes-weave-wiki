@@ -196,9 +196,14 @@
     // the boxes themselves: a box has no row of its own in the quest, so its sources go last
     return ul([...rows, ...[...boxes.values()].map(b => li(itemL(b), list(boxSources(q, b, route)) || t('no se vende')))]);
   };
-  const examineFor = q => (q.examine_at || []).map(x => t('{p} ({a}): examinar la estatua del mercado del puerto y recoger {o}',
-    { p: L('lugar', x.spot), a: esc(isEn() ? x.area_en : x.area_es), o: itemL(x.item) }));
-  const giverAt = q => (q.giver_at ? `${L('lugar', q.giver_at.spot)}, ${t('junto a {x}', { x: esc(isEn() ? q.giver_at.landmark_en : q.giver_at.landmark_es) })}` : '');
+  /** a quest place: spot link, then «junto a» its landmark or its district in brackets (game names, chapters_build quest_places) */
+  const placeTx = x => {
+    const lm = isEn() ? x.landmark_en : x.landmark_es, ar = isEn() ? x.area_en : x.area_es;
+    return L('lugar', x.spot) + (lm ? `, ${t('junto a {x}', { x: esc(lm) })}` : ar ? ` (${esc(ar)})` : '') + (x.n > 1 ? ` <small>(${t('{n} puntos', { n: x.n })})</small>` : '');
+  };
+  const examineFor = q => (q.examine_at || []).map(x => (x.what_es ? t('{p}: examinar {w} y recoger {o}', { p: placeTx(x), w: esc(isEn() ? x.what_en : x.what_es), o: itemL(x.item) })
+    : t('{p}: recoger {o}', { p: placeTx(x), o: itemL(x.item) })));
+  const giverAt = q => list((q.giver_at || []).map(placeTx));
 
   function mision(id) {
     const q = QUEST[id];
@@ -210,11 +215,12 @@
     const variants = Object.values(QUEST).filter(x => x.id !== id && x.es === q.es && x.giver === q.giver).map(x => `${L('mision', x.id)} <small>(${esc(questRoutesEs(x))})</small>`);
     return ficha(head, [
       ['aqui', 'En esta ruta', route ? kvRows([[t('Ruta de {r}', { r: ROUTE_NAME[route] }), on(route)], [t('Solo en una nueva vuelta'), (q.nth_route || 1) >= 2 ? t('Sí') : '']]) : ''],
-      ['resumen', 'Misión', kvRows([[t('Objetivo'), esc(dt(q.goal))], [t('Encarga'), nl(q.giver)], [t('Dónde está quien encarga'), giverAt(q)], [t('Se cobra en'), nlx(String((!/^Hub_/.test(q.cash_in || '') && q.cash_in) || q.giver || '').replace(/\s*\(Dng_[^)]*\)/, ''))], [t('Lugar'), list((q.where || []).map(nl))],
+      ['resumen', 'Misión', kvRows([[t('Objetivo'), esc(dt(q.goal))], [t('Descripción'), esc(isEn() ? q.detail_en || '' : q.detail_es || '')], [t('Encarga'), nl(q.giver)], [t('Dónde está quien encarga'), giverAt(q)], [t('Se cobra en'), nlx(String((!/^Hub_/.test(q.cash_in || '') && q.cash_in) || q.giver || '').replace(/\s*\(Dng_[^)]*\)/, ''))], [t('Lugar'), list((q.where || []).map(nl))],
         [t('Rutas'), esc(questRoutesEs(q))], [t('Cuándo'), esc(questWhenEs(q))],
         [t('Nueva vuelta'), (q.nth_route || 1) >= 2 ? t('Solo al repetir la ruta (nueva vuelta)') : ''],
         [t('Entregar'), list(deliver)], [t('Prestigio necesario'), q.renown_req ? String(q.renown_req) : ''],
         [t('Se desbloquea con'), list((q.flags_req || []).map(flagTx).filter(Boolean))],
+        [t('Dónde hacerlo'), list((q.act_at || []).map(placeTx))], [t('Dónde aparecen los enemigos'), list((q.foes_at || []).map(x => L('lugar', x.spot)))],
         [t('Dónde buscar'), list([...searchFor(id), ...examineFor(q)])], [t('Dónde conseguirlos'), q.deliver_items?.length > 1 ? deliverWhere(q) : ''],
         [t('Requisitos'), (q.prereq || []).map(x => (QUEST[x] ? L('mision', x) : nl(x))).filter(Boolean).join(q.prereq_any ? ` ${t('o')} ` : ', ')],
         [t('Nivel recomendado'), q.recommended_lv != null ? String(q.recommended_lv) : ''], [t('Recompensa'), reward(q)],

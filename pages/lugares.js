@@ -99,10 +99,27 @@ function searchQuests(s, d) {
       `<p><a href="#/batallones?t=pueblos&amp;w=${encodeURIComponent(id)}">${t('Probabilidad de cada batallón en este pueblo')}</a></p>`;
   }
 
+  /** what a reveal rule names: a spot, a map item, the town where a local talks (with its conditions), a quest, a paralogue, a story chapter */
+  const conds = r => (r.conds_es || []).map(c => esc(dt(c)));
+  function revWhat(r) {
+    const when = r => (r.quest && QUEST[r.quest.id] ? ` <small>(${t('misión {q}', { q: L('mision', r.quest.id) })})</small>` : '');
+    if (r.how === 'historia') {
+      const key = `${r.route || 'comun'}-${r.part}-${r.chapter}`;
+      return t('avanzar en la historia') + (r.route ? ` (${t('ruta de {r}', { r: ROUTE_NAME[r.route] })})` : '') + (CAPS[key] ? ': ' + chapLink(key) : '');
+    }
+    if (r.how === 'condición') return `${t('avanzar en la historia')} (${list(conds(r))})`;
+    if (r.how === 'desvío') return r.para && PARA[r.para.id] ? L('desvio', r.para.id) : '';
+    if (r.how === 'aceptar la misión') return r.quest && QUEST[r.quest.id] ? L('mision', r.quest.id) : '';
+    if (r.spot) return spotL(r.spot, r.spot_es) + when(r);
+    if (r.item) return itemL(r.item);
+    if (r.where) { const c = conds(r); return spotL(r.where, r.where_es) + (c.length ? ` <small>(${list(c)})</small>` : ''); }
+    return '';
+  }
+
   function whatsHere(s, id) {
     const reg = W.map?.regions?.[s.region], f = s.facilities;
-    const rev = (s.revealed_by || []).map(r => [r, r.spot ? spotL(r.spot, r.spot_es) : r.item ? itemL(r.item) : r.where ? spotL(r.where, r.where_es) : ''])
-      .filter(([, x]) => x).map(([r, x]) => esc(dt(String(r.how || '').replace(/^\p{Lu}(?!\p{Lu})/u, c => c.toLowerCase()))) + ' ' + x);  // unnamed waypoints are left out
+    const rev = (s.revealed_by || []).map(r => [r, revWhat(r)])
+      .filter(([, x]) => x).map(([r, x]) => (r.how === 'historia' || r.how === 'condición' ? '' : esc(dt(String(r.how || '').replace(/^\p{Lu}(?!\p{Lu})/u, c => c.toLowerCase()))) + ' ') + x);  // unnamed waypoints are left out
     const r = ctxRoute(), quests = ((W.chapters || {}).quests || []).filter(q => (q.where || []).includes(s.es) && questOnRoute(q, r))
       .map(q => L('mision', q.id) + (r || !q.routes || q.routes.length === 4 ? '' : ` <small>(${esc(questRoutesEs(q))})</small>`));
     return (s.desc_es ? `<p>${esc(tx(s, 'desc'))}</p>` : '') + `<p><a class="fi-btn" href="#/mapa?sel=${encodeURIComponent(id)}">${t('Ver en el mapa')}</a></p>` + kvRows([

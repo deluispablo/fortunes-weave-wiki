@@ -816,7 +816,8 @@ window.WIKI={
        "n": 1,
        "price": 2000,
        "where": [
-        "Buscar en Cavernas Esmeralda (0 %, solo la 1.ª vez, con misión activa) [cerrado en la Parte 1 de Cai]"
+        "Buscar en Cavernas Esmeralda (0 %, solo la 1.ª vez, con misión activa) [cerrado en la Parte 1 de Cai]",
+        "hallazgo: Mina de Valhalla [Cai P1 sí]"
        ],
        "quest": "SQID_オリンピア交渉3_カイ"
       }
@@ -7306,7 +7307,9 @@ window.WIKI={
        "jp": "贈り物の箱",
        "n": 1,
        "price": 2000,
-       "where": [],
+       "where": [
+        "hallazgo: Ruinas del fuerte Corroios [Cai P1 sí]"
+       ],
        "quest": "SQID_ウルタンド交渉"
       }
      ],
@@ -59773,7 +59776,8 @@ window.WIKI={
        "n": 1,
        "price": 2000,
        "where": [
-        "Buscar en Cavernas Esmeralda (0 %, solo la 1.ª vez, con misión activa) [cerrado en la Parte 1 de Cai]"
+        "Buscar en Cavernas Esmeralda (0 %, solo la 1.ª vez, con misión activa) [cerrado en la Parte 1 de Cai]",
+        "hallazgo: Mina de Valhalla [Cai P1 sí]"
        ],
        "quest": "SQID_オリンピア交渉3_カイ"
       },
@@ -59798,7 +59802,8 @@ window.WIKI={
        "n": 1,
        "price": 2000,
        "where": [
-        "Buscar en Cavernas Esmeralda (0 %, solo la 1.ª vez, con misión activa) [cerrado en la Parte 1 de Cai]"
+        "Buscar en Cavernas Esmeralda (0 %, solo la 1.ª vez, con misión activa) [cerrado en la Parte 1 de Cai]",
+        "hallazgo: Mina de Valhalla [Cai P1 sí]"
        ],
        "quest": "SQID_オリンピア交渉3"
       }
@@ -266695,6 +266700,29 @@ window.WIKI={
    "sell": 300,
    "effect_es": "Moneda acuñada en un país del sur que fue arrasado hace cientos de años. Hay que entregarla cuanto antes.",
    "effect_en": "A rare coin from a southern nation that was destroyed ages ago. You should get this to the client quickly.",
+   "obtain": [
+    {
+     "type": "hallazgo",
+     "where": "Fuerte de la Huella",
+     "spot": "巨人の足跡砦",
+     "quest": "SQID_勇者よ立ち上がれ",
+     "when": {
+      "route": 0,
+      "excluded_routes": [],
+      "start": [
+       1,
+       12
+      ],
+      "end": [
+       1,
+       12
+      ]
+     },
+     "cai_p1": "cap. 12–12",
+     "part": 1,
+     "note": "con la misión aceptada"
+    }
+   ],
    "needed_for": [
     {
      "type": "misión",
@@ -266722,6 +266750,9 @@ window.WIKI={
    "dont_sell_cai_p1": [
     "misión"
    ],
+   "cai_p1_sources": [
+    "hallazgo"
+   ],
    "used_by": {
     "recruits": [],
     "barters": [],
@@ -266741,6 +266772,29 @@ window.WIKI={
    "sell": 100,
    "effect_es": "Figura labrada en madera que representa a una diosa, de exquisita artesanía. Hay que entregarla cuanto antes.",
    "effect_en": "A wooden carving of a goddess, made by a skilled craftsman. Deliver it right away.",
+   "obtain": [
+    {
+     "type": "hallazgo",
+     "where": "Fuerte en ruinas",
+     "spot": "崩れ砦",
+     "quest": "SQID_カイ篇_思い出の宝物",
+     "when": {
+      "route": 1,
+      "excluded_routes": [],
+      "start": [
+       1,
+       5
+      ],
+      "end": [
+       1,
+       7
+      ]
+     },
+     "cai_p1": "cap. 5–7",
+     "part": 1,
+     "note": "con la misión aceptada"
+    }
+   ],
    "needed_for": [
     {
      "type": "misión",
@@ -266767,6 +266821,9 @@ window.WIKI={
    ],
    "dont_sell_cai_p1": [
     "misión"
+   ],
+   "cai_p1_sources": [
+    "hallazgo"
    ],
    "used_by": {
     "recruits": [],
@@ -266867,6 +266924,31 @@ window.WIKI={
    "sell": 1000,
    "effect_es": "Forjada para Elana de Arago, la Dama del Amanecer. Hay que entregarla cuanto antes.",
    "effect_en": "A sword forged for Elana of Arago, also known as the \"Lady of Dawn.\" Get this delivered right away.",
+   "obtain": [
+    {
+     "type": "hallazgo",
+     "where": "Caverna de Iapetus",
+     "spot": "イアベトス大洞窟",
+     "quest": "SQID_遺物の回収依頼",
+     "when": {
+      "route": 0,
+      "excluded_routes": [
+       1
+      ],
+      "start": [
+       1,
+       11
+      ],
+      "end": [
+       1,
+       12
+      ]
+     },
+     "cai_p1": null,
+     "part": 1,
+     "note": "con la misión aceptada"
+    }
+   ],
    "needed_for": [
     {
      "type": "misión",
@@ -267351,7 +267433,7 @@ window.WIKI={
      },
      "cai_p1": "cap. 12–12",
      "part": 1,
-     "note": "con la misión aceptada: examinar la estatua del mercado del puerto y recoger el cofre que aparece en el puerto"
+     "note": "con la misión aceptada: examinar la estatua y recoger lo que aparece"
     }
    ],
    "needed_for": [
@@ -267467,6 +267549,29 @@ window.WIKI={
    "sell": 10,
    "effect_es": "La perdió una chica mientras jugaba. Querrá recuperarla.",
    "effect_en": "A small hair clip dropped by someone while she was merely playing. You should return it.",
+   "obtain": [
+    {
+     "type": "hallazgo",
+     "where": "Mina de Niraga",
+     "spot": "ニグリア鉱山",
+     "quest": "SQID_カイ篇_初めての納品",
+     "when": {
+      "route": 1,
+      "excluded_routes": [],
+      "start": [
+       1,
+       3
+      ],
+      "end": [
+       1,
+       3
+      ]
+     },
+     "cai_p1": "cap. 3–3",
+     "part": 1,
+     "note": "con la misión aceptada"
+    }
+   ],
    "needed_for": [
     {
      "type": "misión",
@@ -267493,6 +267598,9 @@ window.WIKI={
    ],
    "dont_sell_cai_p1": [
     "misión"
+   ],
+   "cai_p1_sources": [
+    "hallazgo"
    ],
    "used_by": {
     "recruits": [],
@@ -267610,6 +267718,52 @@ window.WIKI={
    "sell": 3,
    "effect_es": "Mineral descubierto en el monte Ouranos. Marca la posición del sol.",
    "effect_en": "A mineral named after Mount Ouranos where it was discovered. It can determine the sun's position.",
+   "obtain": [
+    {
+     "type": "hallazgo",
+     "where": "Bosque del Puma",
+     "spot": "クーガー大森林帯",
+     "quest": "SQID_希石の採集依頼（１）",
+     "when": {
+      "route": 0,
+      "excluded_routes": [
+       1
+      ],
+      "start": [
+       1,
+       7
+      ],
+      "end": [
+       1,
+       9
+      ]
+     },
+     "cai_p1": null,
+     "part": 1,
+     "note": "con la misión aceptada"
+    },
+    {
+     "type": "hallazgo",
+     "where": "Bosque vetado",
+     "spot": "禁断の森",
+     "quest": "SQID_希石の採集依頼（１）_カイ",
+     "when": {
+      "route": 1,
+      "excluded_routes": [],
+      "start": [
+       1,
+       7
+      ],
+      "end": [
+       1,
+       9
+      ]
+     },
+     "cai_p1": "cap. 7–9",
+     "part": 1,
+     "note": "con la misión aceptada"
+    }
+   ],
    "needed_for": [
     {
      "type": "misión",
@@ -267657,6 +267811,9 @@ window.WIKI={
    ],
    "dont_sell_cai_p1": [
     "misión"
+   ],
+   "cai_p1_sources": [
+    "hallazgo"
    ],
    "used_by": {
     "recruits": [],
@@ -267800,6 +267957,28 @@ window.WIKI={
    "sell": 100,
    "effect_es": "Lo preparó la madre de Ultand para repartir entre la familia. Hay que entregárselo a Ultand.",
    "effect_en": "An item Ultand's mother prepared for her family. Return it to Ultand right away.",
+   "obtain": [
+    {
+     "type": "hallazgo",
+     "where": "Ruinas del fuerte Corroios",
+     "spot": "コロイオス砦跡",
+     "quest": "SQID_ウルタンド交渉",
+     "when": {
+      "route": 0,
+      "excluded_routes": [],
+      "start": [
+       0,
+       0
+      ],
+      "end": [
+       1,
+       12
+      ]
+     },
+     "cai_p1": "sí",
+     "note": "con la misión aceptada"
+    }
+   ],
    "needed_for": [
     {
      "type": "misión",
@@ -267826,6 +268005,9 @@ window.WIKI={
    ],
    "dont_sell_cai_p1": [
     "misión"
+   ],
+   "cai_p1_sources": [
+    "hallazgo"
    ],
    "used_by": {
     "recruits": [],
@@ -268135,6 +268317,26 @@ window.WIKI={
       "サブクエ_オリンピア交渉3_受注中"
      ],
      "cai_p1_closed": true
+    },
+    {
+     "type": "hallazgo",
+     "where": "Mina de Valhalla",
+     "spot": "ワルハラ鉱山",
+     "quest": "SQID_オリンピア交渉3_カイ",
+     "when": {
+      "route": 1,
+      "excluded_routes": [],
+      "start": [
+       0,
+       0
+      ],
+      "end": [
+       1,
+       12
+      ]
+     },
+     "cai_p1": "sí",
+     "note": "con la misión aceptada"
     }
    ],
    "needed_for": [
@@ -268184,6 +268386,9 @@ window.WIKI={
    ],
    "dont_sell_cai_p1": [
     "misión"
+   ],
+   "cai_p1_sources": [
+    "hallazgo"
    ],
    "used_by": {
     "recruits": [],
@@ -268265,6 +268470,29 @@ window.WIKI={
    "sell": 0,
    "effect_es": "Este mineral del desierto absorbe energía solar durante largos años. Llévaselo a Credna cuanto antes.",
    "effect_en": "A stone that has been absorbing the power of the sun for a long time. Return it to Credna soon.",
+   "obtain": [
+    {
+     "type": "hallazgo",
+     "where": "Esqueleto del Dragón",
+     "spot": "竜骨の森",
+     "quest": "SQID_クレールの依頼",
+     "when": {
+      "route": 0,
+      "excluded_routes": [],
+      "start": [
+       3,
+       2
+      ],
+      "end": [
+       3,
+       6
+      ]
+     },
+     "cai_p1": null,
+     "part": 3,
+     "note": "con la misión aceptada"
+    }
+   ],
    "needed_for": [
     {
      "type": "misión",
@@ -268367,6 +268595,29 @@ window.WIKI={
    "sell": 0,
    "effect_es": "Protección que perteneció al emperador Dagda, que lo perdió en combate. A Jurah le gustaría tener algo suyo.",
    "effect_en": "A protective covering that was once part of Emperor Dagda but was lost in battle. Deliver it to Jurah.",
+   "obtain": [
+    {
+     "type": "hallazgo",
+     "where": "Dagsion (Templo de Dagda)",
+     "spot": "帝都ダグシオン",
+     "quest": "SQID_ジュラの依頼",
+     "when": {
+      "route": 0,
+      "excluded_routes": [],
+      "start": [
+       3,
+       2
+      ],
+      "end": [
+       3,
+       6
+      ]
+     },
+     "cai_p1": null,
+     "part": 3,
+     "note": "con la misión aceptada"
+    }
+   ],
    "needed_for": [
     {
      "type": "misión",
@@ -384402,6 +384653,50 @@ window.WIKI={
      -86.9
     ],
     "battlefield": "EU_ダグシオン_1",
+    "revealed_by": [
+     {
+      "how": "historia",
+      "part": 0,
+      "chapter": 2,
+      "route": null
+     },
+     {
+      "how": "historia",
+      "part": 1,
+      "chapter": 3,
+      "route": "dietrich"
+     },
+     {
+      "how": "historia",
+      "part": 1,
+      "chapter": 2,
+      "route": "cai"
+     },
+     {
+      "how": "historia",
+      "part": 1,
+      "chapter": 4,
+      "route": "leda"
+     },
+     {
+      "how": "historia",
+      "part": 1,
+      "chapter": 3,
+      "route": "theodora"
+     },
+     {
+      "how": "historia",
+      "part": 2,
+      "chapter": 5,
+      "route": null
+     },
+     {
+      "how": "historia",
+      "part": 3,
+      "chapter": 1,
+      "route": null
+     }
+    ],
     "connections": [
      {
       "spot": "エンケラドゥス橋",
@@ -388311,6 +388606,9 @@ window.WIKI={
       "where_es": "Barsk",
       "conds": [
        "1部"
+      ],
+      "conds_es": [
+       "Parte 1"
       ]
      }
     ],
@@ -388865,6 +389163,9 @@ window.WIKI={
       "where_es": "Yaaman",
       "conds": [
        "1部"
+      ],
+      "conds_es": [
+       "Parte 1"
       ]
      }
     ],
@@ -389271,6 +389572,26 @@ window.WIKI={
      -143.4
     ],
     "battlefield": "EC_砂漠の道_2",
+    "revealed_by": [
+     {
+      "how": "historia",
+      "part": 0,
+      "chapter": 1,
+      "route": null
+     },
+     {
+      "how": "historia",
+      "part": 1,
+      "chapter": 9,
+      "route": "dietrich"
+     },
+     {
+      "how": "historia",
+      "part": 1,
+      "chapter": 9,
+      "route": "theodora"
+     }
+    ],
     "connections": [
      {
       "spot": "南の通路",
@@ -389387,6 +389708,9 @@ window.WIKI={
       "where_es": "Puerto de Niiza",
       "conds": [
        "1部"
+      ],
+      "conds_es": [
+       "Parte 1"
       ]
      }
     ],
@@ -390150,6 +390474,9 @@ window.WIKI={
       "where_es": "Zoste",
       "conds": [
        "1部"
+      ],
+      "conds_es": [
+       "Parte 1"
       ]
      }
     ],
@@ -390929,6 +391256,9 @@ window.WIKI={
       "where_es": "Huerta de Messalina",
       "conds": [
        "1部"
+      ],
+      "conds_es": [
+       "Parte 1"
       ]
      }
     ],
@@ -391672,6 +392002,9 @@ window.WIKI={
       "where_es": "Alecto",
       "conds": [
        "1部"
+      ],
+      "conds_es": [
+       "Parte 1"
       ]
      }
     ],
@@ -392233,6 +392566,9 @@ window.WIKI={
       "where_es": "Ciudadela de Mahón",
       "conds": [
        "1部"
+      ],
+      "conds_es": [
+       "Parte 1"
       ]
      }
     ],
@@ -392619,6 +392955,9 @@ window.WIKI={
       "where_es": "Regia",
       "conds": [
        "1部"
+      ],
+      "conds_es": [
+       "Parte 1"
       ]
      }
     ],
@@ -393766,6 +394105,9 @@ window.WIKI={
       "where_es": "Yaaman",
       "conds": [
        "1部"
+      ],
+      "conds_es": [
+       "Parte 1"
       ]
      }
     ],
@@ -394306,6 +394648,9 @@ window.WIKI={
       "where_es": "Daimōn",
       "conds": [
        "1部"
+      ],
+      "conds_es": [
+       "Parte 1"
       ]
      }
     ],
@@ -395024,6 +395369,9 @@ window.WIKI={
       "where_es": "Aguiño",
       "conds": [
        "1部"
+      ],
+      "conds_es": [
+       "Parte 1"
       ]
      }
     ],
@@ -395618,6 +395966,9 @@ window.WIKI={
       "where_es": "Osiris",
       "conds": [
        "1部"
+      ],
+      "conds_es": [
+       "Parte 1"
       ]
      }
     ],
@@ -396451,6 +396802,9 @@ window.WIKI={
       "where_es": "Puerto de Callianeira",
       "conds": [
        "1部"
+      ],
+      "conds_es": [
+       "Parte 1"
       ]
      }
     ],
@@ -397774,6 +398128,9 @@ window.WIKI={
       "where_es": "Breston",
       "conds": [
        "1部"
+      ],
+      "conds_es": [
+       "Parte 1"
       ]
      }
     ],
@@ -398062,6 +398419,10 @@ window.WIKI={
       "conds": [
        "1部",
        "!拠点_セオドラ篇1部12章_自由行動"
+      ],
+      "conds_es": [
+       "Parte 1",
+       "salvo en el tiempo libre del cap. 12 de la ruta de Theodora"
       ]
      }
     ],
@@ -398425,6 +398786,9 @@ window.WIKI={
       "where_es": "Barsk",
       "conds": [
        "1部"
+      ],
+      "conds_es": [
+       "Parte 1"
       ]
      }
     ],
@@ -400139,6 +400503,9 @@ window.WIKI={
       "where_es": "Puerto de Raivo",
       "conds": [
        "1部"
+      ],
+      "conds_es": [
+       "Parte 1"
       ]
      }
     ],
@@ -400665,6 +401032,9 @@ window.WIKI={
       "where_es": "Grand Aragon",
       "conds": [
        "1部"
+      ],
+      "conds_es": [
+       "Parte 1"
       ]
      }
     ],
@@ -402645,6 +403015,9 @@ window.WIKI={
       "where_es": "Breston",
       "conds": [
        "1部"
+      ],
+      "conds_es": [
+       "Parte 1"
       ]
      }
     ],
@@ -402854,20 +403227,11 @@ window.WIKI={
       "spot_es": "Paso de Dragdon"
      },
      {
-      "how": "hablar con un lugareño",
-      "label": "3部",
-      "line_es": null,
-      "where": null,
-      "where_es": null,
-      "conds": null
-     },
-     {
-      "how": "hablar con un lugareño",
-      "label": "4章以降",
-      "line_es": null,
-      "where": null,
-      "where_es": null,
-      "conds": null
+      "how": "condición",
+      "conds_es": [
+       "Parte 3",
+       "desde el cap. 4"
+      ]
      }
     ],
     "connections": [
@@ -406230,6 +406594,20 @@ window.WIKI={
     "reveals_on_arrival": [
      "中スポット009"
     ],
+    "revealed_by": [
+     {
+      "how": "historia",
+      "part": 0,
+      "chapter": 2,
+      "route": null
+     },
+     {
+      "how": "historia",
+      "part": 2,
+      "chapter": 4,
+      "route": null
+     }
+    ],
     "connections": [
      {
       "spot": "帝都ダグシオン",
@@ -408433,6 +408811,16 @@ window.WIKI={
       "en": "Underworld Army"
      }
     ],
+    "revealed_by": [
+     {
+      "how": "aceptar la misión",
+      "quest": {
+       "id": "SQID_ささやかな報復",
+       "es": "Entrada robada",
+       "en": "Stolen Viewership"
+      }
+     }
+    ],
     "connections": [
      {
       "spot": "沈黙の町",
@@ -408903,6 +409291,18 @@ window.WIKI={
      -113.6
     ],
     "battlefield": "EC_サバナの平原_1",
+    "revealed_by": [
+     {
+      "how": "actuar Leda en",
+      "spot": "ヤーマン村",
+      "spot_es": "Yaaman",
+      "quest": {
+       "id": "SQID_レダ篇_地方興行1",
+       "es": "Baile en Yaaman",
+       "en": "Dance for Yaaman"
+      }
+     }
+    ],
     "connections": [
      {
       "spot": "ヤーマン村",
@@ -409254,6 +409654,10 @@ window.WIKI={
       "conds": [
        "1部",
        "カイ篇"
+      ],
+      "conds_es": [
+       "Parte 1",
+       "ruta de Cai"
       ]
      }
     ],
@@ -409745,6 +410149,9 @@ window.WIKI={
       "where_es": "Aguiño",
       "conds": [
        "1部"
+      ],
+      "conds_es": [
+       "Parte 1"
       ]
      }
     ],
@@ -410045,6 +410452,10 @@ window.WIKI={
       "conds": [
        "1部",
        "カイ篇"
+      ],
+      "conds_es": [
+       "Parte 1",
+       "ruta de Cai"
       ]
      }
     ],
@@ -410191,6 +410602,9 @@ window.WIKI={
       "where_es": "Puerto de Raivo",
       "conds": [
        "1部"
+      ],
+      "conds_es": [
+       "Parte 1"
       ]
      }
     ],
@@ -410707,6 +411121,32 @@ window.WIKI={
       "id": "グラン・アラゴン商人",
       "es": "Mercantes de Grand Aragon",
       "en": "Grand Aragon Merchants"
+     }
+    ],
+    "revealed_by": [
+     {
+      "how": "aceptar la misión",
+      "quest": {
+       "id": "SQID_亡者の討伐",
+       "es": "La sombra del terror",
+       "en": "A Screeching, Strange Shadow"
+      }
+     },
+     {
+      "how": "aceptar la misión",
+      "quest": {
+       "id": "SQID_魂の結晶",
+       "es": "Cristal espiritual",
+       "en": "Primal Crystal"
+      }
+     },
+     {
+      "how": "aceptar la misión",
+      "quest": {
+       "id": "SQID_魂の結晶_ディートリヒ",
+       "es": "Cristal espiritual",
+       "en": "Primal Crystal"
+      }
      }
     ],
     "connections": [
@@ -411261,6 +411701,18 @@ window.WIKI={
      402
     ],
     "battlefield": "EC_湿地帯_2",
+    "revealed_by": [
+     {
+      "how": "actuar Leda en",
+      "spot": "海都アレクトー",
+      "spot_es": "Alecto",
+      "quest": {
+       "id": "SQID_レダ篇_地方興行8",
+       "es": "Baile en Alecto",
+       "en": "Dance for Alecto"
+      }
+     }
+    ],
     "connections": [
      {
       "spot": "アクシオン渓谷",
@@ -411621,6 +412073,14 @@ window.WIKI={
      260.1
     ],
     "battlefield": "EC_熱帯雨林_1",
+    "revealed_by": [
+     {
+      "how": "historia",
+      "part": 1,
+      "chapter": 1,
+      "route": "theodora"
+     }
+    ],
     "connections": [
      {
       "spot": "迷いの森",
@@ -412290,6 +412750,10 @@ window.WIKI={
       "conds": [
        "1部",
        "カイ篇"
+      ],
+      "conds_es": [
+       "Parte 1",
+       "ruta de Cai"
       ]
      }
     ],
@@ -412435,6 +412899,9 @@ window.WIKI={
       "where_es": "Alecto",
       "conds": [
        "1部"
+      ],
+      "conds_es": [
+       "Parte 1"
       ]
      }
     ],
@@ -413375,6 +413842,18 @@ window.WIKI={
      324.6
     ],
     "battlefield": "EC_熱帯雨林_3",
+    "revealed_by": [
+     {
+      "how": "actuar Leda en",
+      "spot": "ベネトナシュの村",
+      "spot_es": "Benetnasch",
+      "quest": {
+       "id": "SQID_レダ篇_地方興行19",
+       "es": "Baile en Benetnasch",
+       "en": "Dance for Benetnasch"
+      }
+     }
+    ],
     "connections": [
      {
       "spot": "ザンジバル要塞",
@@ -413720,6 +414199,16 @@ window.WIKI={
      -13.6
     ],
     "battlefield": "EC_湖畔_2",
+    "revealed_by": [
+     {
+      "how": "desvío",
+      "para": {
+       "id": "SSID_セオドラ外伝",
+       "es": "La estatua robada del guerrero",
+       "en": "Missing Brave-Warrior Statue"
+      }
+     }
+    ],
     "connections": [
      {
       "spot": "ガラマンテス塩湖",
@@ -414294,6 +414783,18 @@ window.WIKI={
       "en": "Underworld Army"
      }
     ],
+    "revealed_by": [
+     {
+      "how": "actuar Leda en",
+      "spot": "デモニクの村",
+      "spot_es": "Daimōn",
+      "quest": {
+       "id": "SQID_レダ篇_地方興行3",
+       "es": "Baile en Daimōn",
+       "en": "Dance for Daimōn"
+      }
+     }
+    ],
     "connections": [
      {
       "spot": "デモニクの村",
@@ -414421,6 +414922,9 @@ window.WIKI={
       "where_es": "Twalinn",
       "conds": [
        "1部"
+      ],
+      "conds_es": [
+       "Parte 1"
       ]
      }
     ],
@@ -416290,6 +416794,18 @@ window.WIKI={
      94.6
     ],
     "battlefield": "EC_湿地帯_2",
+    "revealed_by": [
+     {
+      "how": "actuar Leda en",
+      "spot": "ウィリー村",
+      "spot_es": "Whill",
+      "quest": {
+       "id": "SQID_レダ篇_地方興行15",
+       "es": "Baile en Whill",
+       "en": "Dance for Whill"
+      }
+     }
+    ],
     "connections": [
      {
       "spot": "ネメアー大洞窟",
@@ -416686,6 +417202,16 @@ window.WIKI={
       "en": "Underworld Army"
      }
     ],
+    "revealed_by": [
+     {
+      "how": "aceptar la misión",
+      "quest": {
+       "id": "SQID_オリンピア交渉3",
+       "es": "Petición de Olympia: Corazón cerúleo",
+       "en": "Olympia's Request: Azure Heart"
+      }
+     }
+    ],
     "connections": [
      {
       "spot": "リース北関",
@@ -416820,6 +417346,18 @@ window.WIKI={
      163.8
     ],
     "battlefield": "EC_湿地帯_3",
+    "revealed_by": [
+     {
+      "how": "actuar Leda en",
+      "spot": "王都ブレストン",
+      "spot_es": "Breston",
+      "quest": {
+       "id": "SQID_レダ篇_地方興行14",
+       "es": "Baile en Breston",
+       "en": "Dance for Breston"
+      }
+     }
+    ],
     "connections": [
      {
       "spot": "巨人の丘",
@@ -417041,6 +417579,18 @@ window.WIKI={
      135.5
     ],
     "battlefield": "EC_湖畔_3",
+    "revealed_by": [
+     {
+      "how": "actuar Leda en",
+      "spot": "城塞都市モンス",
+      "spot_es": "Mons",
+      "quest": {
+       "id": "SQID_レダ篇_地方興行7",
+       "es": "Baile en Mons",
+       "en": "Dance for Mons"
+      }
+     }
+    ],
     "connections": [
      {
       "spot": "城塞都市モンス",
@@ -417516,6 +418066,9 @@ window.WIKI={
       "where_es": "Mons",
       "conds": [
        "1部"
+      ],
+      "conds_es": [
+       "Parte 1"
       ]
      }
     ],
@@ -418250,6 +418803,18 @@ window.WIKI={
      -0.4
     ],
     "battlefield": "EC_サバナの平原_2",
+    "revealed_by": [
+     {
+      "how": "actuar Leda en",
+      "spot": "カリアネイラの港",
+      "spot_es": "Puerto de Callianeira",
+      "quest": {
+       "id": "SQID_レダ篇_地方興行4",
+       "es": "Baile en el Puerto de Callianeira",
+       "en": "Dance for Callianeira Port"
+      }
+     }
+    ],
     "connections": [
      {
       "spot": "日見峠",
@@ -419039,6 +419604,9 @@ window.WIKI={
       "where_es": "Regia",
       "conds": [
        "1部"
+      ],
+      "conds_es": [
+       "Parte 1"
       ]
      }
     ],
@@ -420185,6 +420753,9 @@ window.WIKI={
       "where_es": "Orens",
       "conds": [
        "1部"
+      ],
+      "conds_es": [
+       "Parte 1"
       ]
      }
     ],
@@ -420719,6 +421290,9 @@ window.WIKI={
       "where_es": "Orens",
       "conds": [
        "1部"
+      ],
+      "conds_es": [
+       "Parte 1"
       ]
      }
     ],
@@ -420854,6 +421428,10 @@ window.WIKI={
       "conds": [
        "1部",
        "カイ篇"
+      ],
+      "conds_es": [
+       "Parte 1",
+       "ruta de Cai"
       ]
      }
     ],
@@ -422133,6 +422711,9 @@ window.WIKI={
       "where_es": "Grand Aragon",
       "conds": [
        "1部"
+      ],
+      "conds_es": [
+       "Parte 1"
       ]
      }
     ],
@@ -422242,6 +422823,18 @@ window.WIKI={
       "id": "冥界海獣団",
       "es": "Huestes del inframundo",
       "en": "Underworld Army"
+     }
+    ],
+    "revealed_by": [
+     {
+      "how": "actuar Leda en",
+      "spot": "ニーザの港",
+      "spot_es": "Puerto de Niiza",
+      "quest": {
+       "id": "SQID_レダ篇_地方興行17",
+       "es": "Baile en el Puerto de Niiza",
+       "en": "Dance for Niiza Port"
+      }
      }
     ],
     "connections": [
@@ -423214,6 +423807,18 @@ window.WIKI={
       "en": "Underworld Army"
      }
     ],
+    "revealed_by": [
+     {
+      "how": "actuar Leda en",
+      "spot": "マオン城郭",
+      "spot_es": "Ciudadela de Mahón",
+      "quest": {
+       "id": "SQID_レダ篇_地方興行12",
+       "es": "Baile en la Ciudadela de Mahón",
+       "en": "Dance for Mahón Castle Town"
+      }
+     }
+    ],
     "connections": [
      {
       "spot": "オシリスの祭壇",
@@ -423423,6 +424028,18 @@ window.WIKI={
      -218
     ],
     "battlefield": "EC_砂漠の道_3",
+    "revealed_by": [
+     {
+      "how": "actuar Leda en",
+      "spot": "オシリスの村",
+      "spot_es": "Osiris",
+      "quest": {
+       "id": "SQID_レダ篇_地方興行16",
+       "es": "Baile en Osiris",
+       "en": "Dance for Osiris"
+      }
+     }
+    ],
     "connections": [
      {
       "spot": "白鴉の台",
@@ -423575,6 +424192,9 @@ window.WIKI={
       "where_es": "Ciudadela de Mahón",
       "conds": [
        "1部"
+      ],
+      "conds_es": [
+       "Parte 1"
       ]
      }
     ],
@@ -423890,6 +424510,9 @@ window.WIKI={
       "where_es": "Osiris",
       "conds": [
        "1部"
+      ],
+      "conds_es": [
+       "Parte 1"
       ]
      }
     ],
@@ -424990,6 +425613,9 @@ window.WIKI={
       "where_es": "Puerto de Pandora",
       "conds": [
        "1部"
+      ],
+      "conds_es": [
+       "Parte 1"
       ]
      }
     ],
@@ -425244,6 +425870,10 @@ window.WIKI={
       "conds": [
        "1部",
        "カイ篇"
+      ],
+      "conds_es": [
+       "Parte 1",
+       "ruta de Cai"
       ]
      }
     ],
@@ -426385,6 +427015,18 @@ window.WIKI={
      -318.9
     ],
     "battlefield": "EC_湖畔_1",
+    "revealed_by": [
+     {
+      "how": "actuar Leda en",
+      "spot": "パンドラの港町",
+      "spot_es": "Puerto de Pandora",
+      "quest": {
+       "id": "SQID_レダ篇_地方興行11",
+       "es": "Baile en el Puerto de Pandora",
+       "en": "Dance for the Port of Pandora"
+      }
+     }
+    ],
     "connections": [
      {
       "spot": "ゼートス大滝",
@@ -428285,6 +428927,9 @@ window.WIKI={
       "where_es": "Oasis de Baina",
       "conds": [
        "1部"
+      ],
+      "conds_es": [
+       "Parte 1"
       ]
      }
     ],
@@ -428647,6 +429292,18 @@ window.WIKI={
      -114.9
     ],
     "battlefield": "EC_岩石砂漠_2",
+    "revealed_by": [
+     {
+      "how": "actuar Leda en",
+      "spot": "トバリンの村",
+      "spot_es": "Twalinn",
+      "quest": {
+       "id": "SQID_レダ篇_地方興行13",
+       "es": "Baile en Twalinn",
+       "en": "Dance for Twalinn"
+      }
+     }
+    ],
     "connections": [
      {
       "spot": "トバリンの村",
@@ -429207,6 +429864,9 @@ window.WIKI={
       "conds": [
        "1部",
        "!拠点_AnP1C9_行動制限"
+      ],
+      "conds_es": [
+       "Parte 1"
       ]
      }
     ],
@@ -429872,6 +430532,9 @@ window.WIKI={
       "where_es": "Benetnasch",
       "conds": [
        "1部"
+      ],
+      "conds_es": [
+       "Parte 1"
       ]
      }
     ],
@@ -431043,6 +431706,14 @@ window.WIKI={
     "reveals_on_arrival_limited": [
      "リル海分岐54"
     ],
+    "revealed_by": [
+     {
+      "how": "historia",
+      "part": 1,
+      "chapter": 8,
+      "route": "dietrich"
+     }
+    ],
     "connections": [
      {
       "spot": "アイフ海峡",
@@ -432042,6 +432713,20 @@ window.WIKI={
     "reveals_on_dungeon_clear": [
      "分岐点373"
     ],
+    "revealed_by": [
+     {
+      "how": "historia",
+      "part": 1,
+      "chapter": 9,
+      "route": "dietrich"
+     },
+     {
+      "how": "historia",
+      "part": 1,
+      "chapter": 9,
+      "route": "theodora"
+     }
+    ],
     "connections": [
      {
       "spot": "コンロンの里",
@@ -432123,6 +432808,14 @@ window.WIKI={
     ],
     "reveals_on_dungeon_clear": [
      "白鴉の台"
+    ],
+    "revealed_by": [
+     {
+      "how": "historia",
+      "part": 1,
+      "chapter": 9,
+      "route": "theodora"
+     }
     ],
     "connections": [
      {
@@ -432490,6 +433183,9 @@ window.WIKI={
       "where_es": "Puerto de Callianeira",
       "conds": [
        "1部"
+      ],
+      "conds_es": [
+       "Parte 1"
       ]
      }
     ],
@@ -432593,6 +433289,10 @@ window.WIKI={
       "conds": [
        "1部",
        "!拠点_セオドラ篇1部12章_自由行動"
+      ],
+      "conds_es": [
+       "Parte 1",
+       "salvo en el tiempo libre del cap. 12 de la ruta de Theodora"
       ]
      }
     ],
@@ -432656,6 +433356,9 @@ window.WIKI={
       "where_es": "Puerto de Pandora",
       "conds": [
        "1部"
+      ],
+      "conds_es": [
+       "Parte 1"
       ]
      }
     ],
@@ -432716,6 +433419,9 @@ window.WIKI={
       "where_es": "Whill",
       "conds": [
        "1部"
+      ],
+      "conds_es": [
+       "Parte 1"
       ]
      }
     ],
@@ -432918,6 +433624,9 @@ window.WIKI={
       "where_es": "Kira",
       "conds": [
        "1部"
+      ],
+      "conds_es": [
+       "Parte 1"
       ]
      }
     ],
@@ -433100,6 +433809,9 @@ window.WIKI={
       "where_es": "Daimōn",
       "conds": [
        "1部"
+      ],
+      "conds_es": [
+       "Parte 1"
       ]
      }
     ],
@@ -433544,6 +434256,9 @@ window.WIKI={
       "where_es": "Oasis de Baina",
       "conds": [
        "1部"
+      ],
+      "conds_es": [
+       "Parte 1"
       ]
      }
     ],
@@ -433616,6 +434331,9 @@ window.WIKI={
       "where_es": "Puerto de Niiza",
       "conds": [
        "1部"
+      ],
+      "conds_es": [
+       "Parte 1"
       ]
      }
     ],
@@ -433700,6 +434418,14 @@ window.WIKI={
     "en": "Zenzele's Paradise",
     "kind_es": "ciudad",
     "kind": "town",
+    "revealed_by": [
+     {
+      "how": "historia",
+      "part": 1,
+      "chapter": 9,
+      "route": "cai"
+     }
+    ],
     "cai_p1_access": {
      "reachable": false
     }
@@ -433711,6 +434437,14 @@ window.WIKI={
     "en": "Obelisk Chamber",
     "kind_es": "ciudad",
     "kind": "town",
+    "revealed_by": [
+     {
+      "how": "historia",
+      "part": 0,
+      "chapter": 3,
+      "route": null
+     }
+    ],
     "cai_p1_access": {
      "reachable": false
     }
@@ -433722,6 +434456,14 @@ window.WIKI={
     "en": "Base of Operations",
     "kind_es": "ciudad",
     "kind": "town",
+    "revealed_by": [
+     {
+      "how": "historia",
+      "part": 2,
+      "chapter": 2,
+      "route": null
+     }
+    ],
     "cai_p1_access": {
      "reachable": false
     }
@@ -433733,6 +434475,14 @@ window.WIKI={
     "en": "Dagsion",
     "kind_es": "ciudad",
     "kind": "town",
+    "revealed_by": [
+     {
+      "how": "historia",
+      "part": 2,
+      "chapter": 5,
+      "route": null
+     }
+    ],
     "cai_p1_access": {
      "reachable": false
     }
@@ -433766,6 +434516,14 @@ window.WIKI={
     "en": "Kassite",
     "kind_es": "ciudad",
     "kind": "town",
+    "revealed_by": [
+     {
+      "how": "historia",
+      "part": 1,
+      "chapter": 1,
+      "route": "leda"
+     }
+    ],
     "cai_p1_access": {
      "reachable": false
     }
@@ -448197,6 +448955,15 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "act_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "landmark_es": "Bazar",
+      "landmark_en": "Item Shop"
+     }
+    ],
+    "detail_es": "Tanto si acabas de llegar a la capital como si ya estás planeando tu siguiente aventura, ¡el Bazar es una visita ineludible! ¡Ahora mismo obsequiamos a todos los visitantes con un regalo!",
+    "detail_en": "Whether they're new to the capital or planning their next big adventure, everyone should visit their local Item Shop at least once! And right now, we're giving every visitor a special gift! So come one, come all!",
     "reward_es": "0 G, 0 Prestigio, Poción"
    },
    {
@@ -448241,6 +449008,16 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "act_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "landmark_es": "Armería",
+      "landmark_en": "Armory",
+      "n": 2
+     }
+    ],
+    "detail_es": "Las armas de nuestro negocio son tan afiladas como equilibradas. ¡Ven a comprobarlo con tus propios ojos! ¡Te dejaremos probar nuestros artículos hasta que encuentres el mejor para ti!",
+    "detail_en": "At our armory, we guarantee blades that are as sharp as they are balanced! But don't just take our word for it! Stop by and our expert artisans will let you swing blades around until we find the perfect one for you!",
     "reward_es": "0 G, 0 Prestigio, Espada de madera"
    },
    {
@@ -448285,6 +449062,20 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "act_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "landmark_es": "Posada de la zona central",
+      "landmark_en": "City Inn"
+     },
+     {
+      "spot": "帝都ダグシオン",
+      "landmark_es": "Posada de la Zona baja",
+      "landmark_en": "Lowtown Inn"
+     }
+    ],
+    "detail_es": "¿Sientes que te caes del cansancio? ¡Estupendo! ¡Antes de desfallecer, visita nuestra posada, donde tenemos las camas más cómodas y comida deliciosa! ¡Si es tu primera vez, te damos un regalo gratis!",
+    "detail_en": "Feet tired? Head weary? Perfect! Don't collapse from exhaustion—visit our inn where we specialize in warm beds and delicious meals! We're giving all first-time visitors a free gift, so please come on by!",
     "reward_es": "0 G, 10 Prestigio, Carne de jabalí"
    },
    {
@@ -448326,6 +449117,40 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "act_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Templo de Aurora",
+      "area_en": "Aurora's Temple"
+     },
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Templo de Jurah",
+      "area_en": "Jurah's Temple"
+     },
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Templo de Mars",
+      "area_en": "Mars's Temple"
+     },
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Templo de Smyrnos",
+      "area_en": "Smyrnos's Temple"
+     },
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Templo de Kalla",
+      "area_en": "Kalla's Temple"
+     },
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Templo de Credna",
+      "area_en": "Credna's Temple"
+     }
+    ],
+    "detail_es": "Toda persona devota ha de visitar los templos de la zona alta de Dagsion. En cada uno se venera a un dios distinto, pero cualquiera de ellos es un lugar apropiado si buscas un lugar tranquilo donde rezar.",
+    "detail_en": "While in Dagsion, it would be impious not to visit the temples in hightown. Each is home to one of Dagda's gods, and it does not matter which you visit—you will find a peaceful place to worship.",
     "reward_es": "0 G, 10 Prestigio, Ginji"
    },
    {
@@ -448370,6 +449195,15 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "act_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "landmark_es": "Herrería",
+      "landmark_en": "Blacksmith"
+     }
+    ],
+    "detail_es": "Cuenta conmigo para reparar tus armas rotas y alargar su vida útil, o bien para refinarlas. Pásate por la Herrería y comprobarás que es posible sacarle más partido a tu equipo.",
+    "detail_en": "I offer services to repair your broken weapons, increasing their time of usefulness, or to refine them, making them stronger. Drop by the Blacksmith and see how I can improve your weapons.",
     "reward_es": "0 G, 10 Prestigio, Piedra de refinado"
    },
    {
@@ -448414,6 +449248,15 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "act_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "landmark_es": "Teatro",
+      "landmark_en": "Theater"
+     }
+    ],
+    "detail_es": "¡Drama, comedia, acción! Todo esto y más ofrece el Teatro. Nuestras producciones incluyen clásicos y novedades de todos lares. ¡Si vienes a visitarnos con alguna amistad, te llevarás un regalo!",
+    "detail_en": "Drama! Comedy! Action! The Theater offers it all! Come see productions of plays both classic and new, from lands near and far! Visit today with a friend and receive a commemorative gift!",
     "reward_es": "0 G, 10 Prestigio, Hojaldres"
    },
    {
@@ -448458,6 +449301,15 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "act_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "landmark_es": "Termas",
+      "landmark_en": "Thermae"
+     }
+    ],
+    "detail_es": "¿Verdad que los habitantes de Dagsion lucen siempre frescos y relajados? El motivo es simple: ¡son fieles clientes de nuestras Termas! ¿No te convence? ¡Pues que sepas que damos un regalo en la primera visita!",
+    "detail_en": "How do the lavish ladies and gents of Dagda always look so rested and at ease? Welcome to the salutary wonders of the Thermae! We're giving away gifts to first-time visitors, so come experience it for yourself!",
     "reward_es": "0 G, 10 Prestigio, Ghosh joven"
    },
    {
@@ -448503,6 +449355,15 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "act_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "landmark_es": "Mercado de la zona central",
+      "landmark_en": "Midtown Marketplace"
+     }
+    ],
+    "detail_es": "¿Quieres tener un detalle con alguien especial? ¡Nada une más que un bonito obsequio! Situado cerca de la Armería y el Bazar, en nuestro puesto hallarás el regalo ideal para cualquier ocasión. ¡Ven a comprar!",
+    "detail_en": "Trying to get closer to that special someone? Nothing builds connection more than a heartfelt gift! Located next to the Item Shop and Armory, I sell gifts of all kinds for all occasions! Come see for yourself!",
     "reward_es": "0 G, 10 Prestigio, Ghosh sureño"
    },
    {
@@ -448543,6 +449404,26 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "landmark_es": "Mercado de la zona central",
+      "landmark_en": "Midtown Marketplace"
+     },
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Puerto",
+      "area_en": "Port"
+     }
+    ],
+    "act_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "n": 2
+     }
+    ],
+    "detail_es": "¡Cada noche aparece un monstruo que asalta las tiendas! Luego desaparece por un callejón de la zona central. Tengo un premio para quien lo liquide, pero solo lo entregaré de día. De noche me escondo...",
+    "detail_en": "A monster is appearing at night and attacking shops! They say it disappears into the city streets. Will you defeat it? You'll be rewarded! I'm holed up at home at night, so come see me during the day.",
     "reward_es": "1500 G, 100 Prestigio"
    },
    {
@@ -448601,6 +449482,8 @@ window.WIKI={
       "es": "Ginji inusual"
      }
     ],
+    "detail_es": "Hay una fruta que siempre he querido probar: el Ginji inusual. Poca gente ha oído hablar de él, porque el árbol apenas da frutos y es muy difícil de conseguir, pero se rumorea que sabe de maravilla...",
+    "detail_en": "There's a food I've always wanted to eat... It's called Rare Ginji. Heard of it? I guess it bears fruit pretty rarely, so it's super hard to come by, but it's supposed to taste amazing.",
     "reward_es": "reclutamiento"
    },
    {
@@ -448649,6 +449532,17 @@ window.WIKI={
       "es": "Paquete de regalos"
      }
     ],
+    "examine_at": [
+     {
+      "spot": "コロイオス砦跡",
+      "item": {
+       "id": "IID_贈り物の箱",
+       "es": "Paquete de regalos"
+      }
+     }
+    ],
+    "detail_es": "Mi madre envió un paquete con regalos para la familia, pero unos bandidos lo han robado y, al parecer, lo tienen escondido en las ruinas de un fuerte. ¿Podríais encontrarlo?",
+    "detail_en": "My mother sent a package of gifts to our family, but it was stolen by thieves who have stashed it in the ruins of a fort. Do you think you could find it for me?",
     "reward_es": "reclutamiento"
    },
    {
@@ -448689,6 +449583,8 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "detail_es": "Mi aldea queda junto al Cabo Damasen, donde vive una colonia de bestias marinas bastante agresivas. Ningún vecino se atreve a acercarse, así que les vendría bien que alguien se ocupara de las bestias.",
+    "detail_en": "Right near my hometown, you'll find Cape Damasen, where there's a colony of aggressive sea beasts. Nobody from my village will go near the place, so you'd be doing them a favor if you finished 'em off.",
     "reward_es": "reclutamiento"
    },
    {
@@ -448744,6 +449640,8 @@ window.WIKI={
       "es": "Poema transcrito"
      }
     ],
+    "detail_es": "Dicen que en cierto lugar erigieron un monumento en honor a un poeta legendario al que admiro. Me encantaría que alguien lo buscase y transcribiese los versos de su pluma que grabaron en la placa.",
+    "detail_en": "There is a legendary poet I admire, who's said to have a monument dedicated to him at a certain location. I'd like you to find it and transcribe the poem inscribed thereupon.",
     "reward_es": "reclutamiento"
    },
    {
@@ -448802,6 +449700,8 @@ window.WIKI={
       "es": "Rocío candente"
      }
     ],
+    "detail_es": "Pocas cosas me relajan tanto como una buena taza de té. Si me queréis en vuestras filas, ¡traedme las mejores hojas que encontréis de la variedad conocida como rocío candente!",
+    "detail_en": "I take great pleasure in a soothing cup of tea. Should you wish to win my heart, you must bring me the finest tea—a rare brew known as scarlet firedrops!",
     "reward_es": "reclutamiento"
    },
    {
@@ -448859,6 +449759,8 @@ window.WIKI={
       "es": "Rosa áurea"
      }
     ],
+    "detail_es": "Las flores más sobresalientes suelen crecer en climas áridos y destilan un aura de solemnidad casi divina. Traedme la Rosa áurea, una flor resistente que crece en las llanuras azotadas por el viento.",
+    "detail_en": "At times, a flower that blooms in harsh environments blossoms even more beautifully, such that it exudes an aura of divinity. Bring me the Aurum Rose, which survives even upon windswept plains.",
     "reward_es": "reclutamiento"
    },
    {
@@ -448916,6 +449818,17 @@ window.WIKI={
       "es": "Corazón cerúleo"
      }
     ],
+    "examine_at": [
+     {
+      "spot": "ワルハラ鉱山",
+      "item": {
+       "id": "IID_碧き心臓",
+       "es": "Corazón cerúleo"
+      }
+     }
+    ],
+    "detail_es": "Lo que deseo ahora es un Corazón cerúleo, un mineral azul como el mar y claro como el cielo. Hay que recorrer un buen trecho para conseguirlo, pero merece la pena por ganarse mis afectos, ¿no?",
+    "detail_en": "Bring me an \"Azure Heart\"—a crystal as blue as the sea and clear as the sky. It is some distance away, but I'm sure you'll agree it's worth it for yours truly. Please and thank you, dear!",
     "reward_es": "reclutamiento"
    },
    {
@@ -448956,6 +449869,8 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "detail_es": "Solo me plantearé unirme a quien derrame la sangre de los Destripadores de Bale, una panda de bárbaros indeseables que ronda por la Llanura de Dada, al sur de la capital.",
+    "detail_en": "The Bale Lacerators are a brutal bunch situated in the Dada Plains south of the capital. Go and bleed 'em for me. Then I'll think about joining you.",
     "reward_es": "reclutamiento"
    },
    {
@@ -448995,6 +449910,8 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "detail_es": "Quien quiera que me una a su grupito tiene que pedirlo apestando al inmundo olor de la muerte. Los siguientes indeseables a los que quiero ver caer son los miembros de la Brigada Dunanzo.",
+    "detail_en": "You want me around, you've got to have the stench of death on you. Go fight Corpse-Gaol Dunanzo and maybe I'll join your little crew.",
     "reward_es": "reclutamiento"
    },
    {
@@ -449034,6 +449951,8 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "detail_es": "Acabad con los Errantes del Inframundo y me uniré por fin a vuestro grupo. Los encontraréis en la peña de los Susurros, pero yo ni me plantearía atacarlos. Al menos, no si queréis seguir con vida...",
+    "detail_en": "Go and defeat the Underworld Wanderers at Whispering Rock. If you want me to join you, then get going. But I wouldn't. Not if you like drawing breath.",
     "reward_es": "reclutamiento"
    },
    {
@@ -449074,6 +449993,8 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "detail_es": "Mi padre quiere saber qué tal le va a la nueva sucursal de Vandahl. ¡Toca un poco de espionaje corporativo! Necesito que alguien los observe en el Puerto de Callianeira y elabore un informe.",
+    "detail_en": "My father's been pretty concerned about Vandahl Trading's new branch, which means it's time for some sneaky spying! Could you gather some info about it at Callianeira Port and report to him?",
     "reward_es": "reclutamiento"
    },
    {
@@ -449111,6 +450032,8 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "detail_es": "Me he enterado de que un arma que forjé para que la gente de una aldea se defendiera ha caído en manos del líder de una banda de ladrones. Ojalá alguien le dé su merecido y entierre la espada.",
+    "detail_en": "I heard that a thief leader who ravaged a village is wielding a sword I once forged for its defense. I'd be grateful if you could defeat those rogues and then bury that weapon where you find them.",
     "reward_es": "reclutamiento"
    },
    {
@@ -449148,6 +450071,13 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン"
+     }
+    ],
+    "detail_es": "Esos bandidos tienen que pagar por lo que le hicieron a mi padre, pero yo no puedo darles su merecido... ¿Que quieres ayudar? Pues buena suerte... porque creo que la vas a necesitar.",
+    "detail_en": "I want those thieves that attacked my dad gone, but I'm not strong enough to take them on... You say you want to help? Well, good luck. To be honest, you don't look strong enough to handle them either.",
     "reward_es": "550 G, 130 Prestigio"
    },
    {
@@ -449193,6 +450123,17 @@ window.WIKI={
       "es": "Horquilla del pelo"
      }
     ],
+    "examine_at": [
+     {
+      "spot": "ニグリア鉱山",
+      "item": {
+       "id": "IID_少女の髪留め",
+       "es": "Horquilla del pelo"
+      }
+     }
+    ],
+    "detail_es": "Estaba jugando en la Mina de Niraga y se me cayó mi horquilla favorita cerca de la salida, pero hay un montón de bandoleros por allí y me da miedo ir a buscarla. Ojalá alguien me ayudara...",
+    "detail_en": "I was playing in Niraga Mine, and accidentally lost my favorite hair clip near the exit. Now there's thieves hanging around the mine, so I can't go find my clip. I wish someone could help find it for me...",
     "reward_es": "550 G, 100 Prestigio"
    },
    {
@@ -449230,6 +450171,15 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "landmark_es": "Mercado de la zona central",
+      "landmark_en": "Midtown Marketplace"
+     }
+    ],
+    "detail_es": "Desde el Altiplano de Magnus se ven unas hermosas puestas de sol, pero últimamente la zona está llena de fieras peligrosas. Si alguien fuera capaz de espantar a las bestias...",
+    "detail_en": "The sunsets from the Magnus Plateau are beautiful, but aggressive animals have been running rampant there recently. Can't enjoy the sunsets until they're gone. I wonder if someone would chase them away...",
     "reward_es": "550 G, 130 Prestigio"
    },
    {
@@ -449267,6 +450217,22 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "landmark_es": "Tablón de la zona central",
+      "landmark_en": "City Streets Bulletin Board"
+     }
+    ],
+    "act_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "landmark_es": "Mercado de la zona central",
+      "landmark_en": "Midtown Marketplace"
+     }
+    ],
+    "detail_es": "Mi nieta salió a jugar por ahí... y ¡hace ya rato que tenía que haber vuelto! Por favor, ayúdame. ¿Serías tan amable de buscarla y traerla de vuelta a casa?",
+    "detail_en": "My granddaughter's run off somewhere, but she's been gone for so long I'm beginning to worry! Please, if you find her, could you send her back to me?",
     "reward_es": "1500 G, 100 Prestigio"
    },
    {
@@ -449304,6 +450270,15 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Establo",
+      "area_en": "Stables"
+     }
+    ],
+    "detail_es": "El dueño de la Casa abandonada del lago, que está en la zona sur del lago Baal, la ha sacado a subasta. Pero se ha convertido en la guarida de fieras salvajes. ¿Te importaría deshacerte de ellas?",
+    "detail_en": "The owner of the Forsaken Lakehouse on the south side of Lake Baal wants to put it up for auction. However, it has now become a home for wild beasts. Can someone get rid of them?",
     "reward_es": "1500 G, 130 Prestigio"
    },
    {
@@ -449341,6 +450316,25 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Zona central",
+      "area_en": "City Streets"
+     }
+    ],
+    "act_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Zona central",
+      "area_en": "City Streets"
+     },
+     {
+      "spot": "帝都ダグシオン"
+     }
+    ],
+    "detail_es": "Necesito que les des un mensaje a las otras dos mujeres con escoba que encontrarás por Dagsion. Diles solo esto: «Objetivo cumplido». Dudo que estén ni en la zona alta ni en la zona baja de la ciudad.",
+    "detail_en": "There's two other women with brooms somewhere in Dagsion. Could you find them and tell them \"the goal has been achieved\"? Oh! If it helps, they shouldn't be in hightown or lowtown! Thanks a bunch!",
     "reward_es": "2000 G, 180 Prestigio"
    },
    {
@@ -449386,6 +450380,24 @@ window.WIKI={
       "es": "Talla de Jurah"
      }
     ],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Zona baja",
+      "area_en": "Lowtown"
+     }
+    ],
+    "examine_at": [
+     {
+      "spot": "崩れ砦",
+      "item": {
+       "id": "IID_木彫りのジュラ像",
+       "es": "Talla de Jurah"
+      }
+     }
+    ],
+    "detail_es": "Cuando era soldado en el fuerte del norte tallaba una figurita de madera entre misiones. La dejé escondida en un hueco de los muros de piedra que rodean el fuerte. ¿Podrías ir a ver si sigue ahí?",
+    "detail_en": "When I served as a soldier at the fort to the north, I'd whittle a wooden doll between missions. I ended up stashing it in a gap of stone in the walls around the fort. Hmm... Could you see if it's still there?",
     "reward_es": "2000 G, 100 Prestigio"
    },
    {
@@ -449423,6 +450435,15 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Establo",
+      "area_en": "Stables"
+     }
+    ],
+    "detail_es": "¿Sabes esas aves enormes que corren rapidísimo y son capaces de saltar muros enormes? ¡Se llaman Ornius! Pues necesito hacerme con un par... ¿Tú podrías conseguírmelos? ¡Te lo compensaré!",
+    "detail_en": "You know those birds, the big ones that can run fast and jump over walls? That's an Ornius! I really need to get hold of two. Think you can catch me a pair? I'll give you a reward if you do!",
     "reward_es": "2000 G, 200 Prestigio"
    },
    {
@@ -449479,6 +450500,15 @@ window.WIKI={
       "es": "Meliágrida"
      }
     ],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Zona central",
+      "area_en": "City Streets"
+     }
+    ],
+    "detail_es": "¡Necesito ayuda! El barco que traía vituallas para la casa de invitados de Saramis se ha hundido. ¿Puedes traerme 30 ingredientes? Necesito Bayas de café, Zang y Meliágrida. No importa cuántos de cada uno.",
+    "detail_en": "A ship carrying produce for the Saramis guesthouse has sunk and I need help. Can you bring me a total of 30 ingredients? Specifically Coffee Berries, Zang, and Pongo? Any amount of each is fine.",
     "reward_es": "2500 G, 200 Prestigio"
    },
    {
@@ -449516,6 +450546,22 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "landmark_es": "Templo de Dagda",
+      "landmark_en": "Dagda's Temple"
+     }
+    ],
+    "act_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Zona central",
+      "area_en": "City Streets"
+     }
+    ],
+    "detail_es": "Una de las gatas que cuidábamos en mi templo ha desaparecido. Debe de haber salido danzando por el barrio de los templos y habrá acabado en los alrededores del Coliseo. ¡Encuéntrala, por favor!",
+    "detail_en": "One of the cats we look after at our temple has gone missing. It surely went down Temple Row and is now wandering the area near the arena. Please find it!",
     "reward_es": "2500 G, 130 Prestigio"
    },
    {
@@ -449559,6 +450605,15 @@ window.WIKI={
       "es": "Linaria"
      }
     ],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Zona central",
+      "area_en": "City Streets"
+     }
+    ],
+    "detail_es": "El cumpleaños de mi difunta esposa se acerca, y me gustaría llevarle a la tumba un ramo de sus flores preferidas. Tú pareces un zagal espabilado, así que... ¡consígueme unas cuantas!",
+    "detail_en": "My wife's birthday is coming up and I'd like to get her a bouquet of her favorite flowers. You seem to have the energy for it! Could you do an old man a favor and collect some for me?",
     "reward_es": "2500 G, 130 Prestigio"
    },
    {
@@ -449604,6 +450659,15 @@ window.WIKI={
       "es": "Colas de diablo"
      }
     ],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Zona central",
+      "area_en": "City Streets"
+     }
+    ],
+    "detail_es": "¡La Llanura de Klytius está infestada de diablos de las arenas! ¡La población está en peligro! Yo no puedo hacer nada porque me dan miedo los bichos. Acaba con ellos y recoge sus colas, por favor.",
+    "detail_en": "An infestation of Sandbaels on the Klytius plains has put people in danger! I'd do something, but I'm too creeped out by bugs. Please exterminate the icky things and collect the Sandbael Tails for me?",
     "reward_es": "2500 G, 100 Prestigio"
    },
    {
@@ -449641,6 +450705,22 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Zona baja",
+      "area_en": "Lowtown"
+     }
+    ],
+    "act_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "landmark_es": "Posada de la zona central",
+      "landmark_en": "City Inn"
+     }
+    ],
+    "detail_es": "¡Ay, Alexandra es maravillosa! Quedé prendado de ella a primera vista. Por favor, entrégale esta carta en la que le declaro mis sentimientos. ¡Sueño con que llegue a leerla!",
+    "detail_en": "Ah, that wonderful Alexandra! I fell in love with her at first sight. Please deliver my love letter. This is the dream of a lifetime!",
     "reward_es": "3000 G, 130 Prestigio"
    },
    {
@@ -449686,6 +450766,13 @@ window.WIKI={
       "es": "Gobio de Lir"
      }
     ],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン"
+     }
+    ],
+    "detail_es": "Mi madre está enferma, por eso quiero prepararle su plato favorito. Pero, como lleva pescado, prefiero no tener que atraparlo yo, porque me da un asco... ¿Podrías hacerlo tú, porfa?",
+    "detail_en": "My mom's too sick to get out of bed, and I wanna make her favorite seafood dish to help her feel better, but touching fresh fish really grosses me out. Can you help me?",
     "reward_es": "3000 G, 180 Prestigio"
    },
    {
@@ -449723,6 +450810,15 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "landmark_es": "Tablón de la zona central",
+      "landmark_en": "City Streets Bulletin Board"
+     }
+    ],
+    "detail_es": "Unos desgraciados han bloqueado el camino que conduce a la Fortaleza de Hugo. Necesito pasar por ahí, así que agradecería muchísimo que alguien ahuyentara a esa panda.",
+    "detail_en": "There's some nasty people blocking the road at Hugo Stronghold. I wish someone would chase them away. I need to get through!",
     "reward_es": "3000 G, 100 Prestigio"
    },
    {
@@ -449768,6 +450864,13 @@ window.WIKI={
       "es": "Eje personalizado"
      }
     ],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン"
+     }
+    ],
+    "detail_es": "¡Ay! ¡Mi Carruaje está destrozado! El eje que necesito para arreglarlo solo se fabrica en Megaira. Eh, chico, ¿podrías comprarme uno? ¡Te daré una licencia para Carruajes si lo haces!",
+    "detail_en": "Ahh, my carriage is ruined! Only the craftsmen in Megaira will have the axle I need to get it going again. Hey, boy, could you buy one for me? As a thank-you, I'll give you access to using Carriages!",
     "reward_es": "5000 G, 130 Prestigio"
    },
    {
@@ -449805,6 +450908,15 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "landmark_es": "Tablón de la zona central",
+      "landmark_en": "City Streets Bulletin Board"
+     }
+    ],
+    "detail_es": "Había venido aquí desde Idyia por negocios, pero ahora no puedo volver. El camino está plagado de bestias. ¿Puedes encargarte de esas fieras horribles, por favor?",
+    "detail_en": "I came from Idyia on business, but now that I want to head home, there's wild beasts blocking the road. Could you please help me by getting rid of those terrible beasts?",
     "reward_es": "4000 G, 100 Prestigio"
    },
    {
@@ -449861,6 +450973,15 @@ window.WIKI={
       "es": "Usama"
      }
     ],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "landmark_es": "Termas",
+      "landmark_en": "Thermae"
+     }
+    ],
+    "detail_es": "La casa de invitados de Arago me ha encargado verduras, ¡pero las que les llevaba se han echado a perder! ¿Puedes traerme 30 ingredientes en total? Necesito Melara, Shaktoh y Usama.",
+    "detail_en": "The Arago guesthouse needs vegetables, but my stock is damaged! Can you bring me replacement ingredients? I need Melara, Shaktoh, and Usamos. Any amount of each is fine, as long as it's 30 in total.",
     "reward_es": "2500 G, 200 Prestigio"
    },
    {
@@ -449898,6 +451019,15 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Barrio templos (parte alta)",
+      "area_en": "Upper Temple Row"
+     }
+    ],
+    "detail_es": "Las hordas de muertos vivientes del humedal de Mulciber no paran de crecer... Deben de albergar un rencor infinito hacia nuestro mundo. Ojalá alguien les proporcione a sus almas el descanso que merecen.",
+    "detail_en": "The amount of risen dead in the Mulciber Marshlands has been increasing recently... They must be harboring some deep grudge against this world. If only someone would lay those souls to rest...",
     "reward_es": "7000 G, 130 Prestigio"
    },
    {
@@ -449935,6 +451065,22 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Zona de ocio",
+      "area_en": "Entertainment District"
+     }
+    ],
+    "act_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Puerto",
+      "area_en": "Port"
+     }
+    ],
+    "detail_es": "¡Mi señor ha desaparecido! No creo que esté fuera de Dagsion, ¡pero ya lo he buscado en la zona alta! Tiene que haberse perdido en alguna parte de la zona baja. Si lo encuentras, me harías un gran favor.",
+    "detail_en": "My master is missing! I don't think he's left Dagsion, but I've already looked all over hightown for him! He must be somewhere in the lower levels. Please help me find him!",
     "reward_es": "4000 G, 130 Prestigio"
    },
    {
@@ -449972,6 +451118,20 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "landmark_es": "Taberna",
+      "landmark_en": "Tavern"
+     }
+    ],
+    "act_at": [
+     {
+      "spot": "帝都ダグシオン"
+     }
+    ],
+    "detail_es": "¡He oído que hay un tipo que lleva siglos encerrado debajo del coliseo! De ser cierto, ¡me encantaría saber qué aspecto tiene! Ya me contarás si alguna vez te topas con él...",
+    "detail_en": "I heard a rumor that some guy's been locked up beneath the arena for, like, hundreds of years! If it's true, I NEED to know what he looks like! If you ever meet him, let me know, would ya?",
     "reward_es": "5000 G, 100 Prestigio"
    },
    {
@@ -450028,6 +451188,13 @@ window.WIKI={
       "es": "Jin ba jiao"
      }
     ],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン"
+     }
+    ],
+    "detail_es": "Una plaga de ratas ha arruinado las verduras que llevé a la mazmorra del coliseo. ¿Me consigues un total de 30 ingredientes? Necesito Cocominj, Manja oda y Jin ba jiao. No importa cuántos de cada.",
+    "detail_en": "The vegetables in the arena basement have been chewed on by rats and covered in feces. Can you get me a total of 30 ingredients? I need Cocominj, oda monja, and Jin Ba Jiao. Any amount of each is fine.",
     "reward_es": "2500 G, 200 Prestigio"
    },
    {
@@ -450065,6 +451232,15 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Barrio templos (parte alta)",
+      "area_en": "Upper Temple Row"
+     }
+    ],
+    "detail_es": "Alguien tiene que acabar con los ladrones que se han apostado en las Llanuras de Bran, en Idyia. Igual bajan la guardia con vosotros, que sois unos críos, pero, si la cosa se pone peliaguda, ¡huid!",
+    "detail_en": "I need someone to deal with the rampaging thieves on the Bran plains in Idyia. They might let their guard down if they're up against children. But if it looks dangerous, don't be a hero. Run!",
     "reward_es": "5000 G, 130 Prestigio"
    },
    {
@@ -450104,6 +451280,15 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Establo",
+      "area_en": "Stables"
+     }
+    ],
+    "detail_es": "Vine a la capital con la idea de comprar un Pegaso para tenerlo de montura, ¡pero por lo visto aquí no los venden! ¿Me harías el favor de conseguirme uno salvaje? ¡Te pagaré muy bien!",
+    "detail_en": "I came all the way to the imperial capital thinking a Pegasus would make a pretty cool steed! But just my luck—pegasi aren't even sold here! If you can get me a wild pegasus, I'll reward you, no problem!",
     "reward_es": "4000 G, 130 Prestigio"
    },
    {
@@ -450141,6 +451326,15 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Zona central",
+      "area_en": "City Streets"
+     }
+    ],
+    "detail_es": "¿Has oído hablar de la Peña del Patíbulo? ¡Hay soldados que dicen haber visto una sombra enorme custodiándola! Está lejos como para comprobarlo yo mismo, pero me pregunto si los rumores son ciertos.",
+    "detail_en": "Ever heard of Headsman's Rock? Soldiers passing through say there's an enormous shadow guarding the place! It's way too far away for me to see for myself, but I wonder if the rumor's true.",
     "reward_es": "7000 G, 130 Prestigio"
    },
    {
@@ -450178,6 +451372,22 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "landmark_es": "Coliseo",
+      "landmark_en": "Arena"
+     }
+    ],
+    "act_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Barrio templos (parte alta)",
+      "area_en": "Upper Temple Row"
+     }
+    ],
+    "detail_es": "¡Si hay alguien a quien admire, es a Dietrich! Verlo luchar me llena de emoción... Tanto que he compuesto un poema para él. ¿Puedes entregárselo? Suele estar cerca del Templo de Mars.",
+    "detail_en": "The one I truly admire is Dietrich! Seeing him fight sends chills down my spine, and I was moved to compose a poem for him. Can you give it to him? I often see him by Mars's temple.",
     "reward_es": "7000 G, 130 Prestigio"
    },
    {
@@ -450223,6 +451433,8 @@ window.WIKI={
       "es": "Angélica"
      }
     ],
+    "detail_es": "¿Te importaría traerme flores silvestres? Ya te digo yo dónde crecen. De camino puede que te topes con algún animal salvaje, así que ve con cuidado. ¡Si te devoran, ya no podré enseñarte nada más!",
+    "detail_en": "I'd appreciate it if you'd pick a certain flower for me. I'll tell you where it blooms, but watch out for wild animals along the way. If they eat you, that'll be the end of your lessons!",
     "reward_es": "8000 G + clase Caladrio (Prestigio 7)"
    },
    {
@@ -450260,6 +451472,8 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "detail_es": "Si derrotas a los soldados de Fortuna en su templo, podrás presentarte a un examen de aptitud para obtener una nueva clase. ¡Ánimo, Cai, sé que lo conseguirás! Que tengas suerte, cariño.",
+    "detail_en": "If you go to the main hall of Fortuna's temple and defeat the Temple Soldiers there, you'll be eligible to take a Certification Exam for a new class. Oh, Cai, I'm sure you can do it! Good luck!",
     "reward_es": "8000 G + clase Jinete de baus (Prestigio 8)"
    },
    {
@@ -450297,6 +451511,8 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "detail_es": "Te sorprendería la cantidad de rumores que nos llegan al coliseo. Dicen que unos ladrones se han asentado en las Ruinas del fuerte Galen. Derrótalos a modo de entrenamiento y te recompensaré.",
+    "detail_en": "You'd be surprised how many rumors reach the arena. I hear thieves are making a base out of the Galen Fort Ruins—they might make good training opponents. Go defeat them, and I'll reward you.",
     "reward_es": "Licencia avanzada + clase Trovador (Prestigio 10)"
    },
    {
@@ -450345,6 +451561,13 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン"
+     }
+    ],
+    "detail_es": "Unos bandidos se han hecho fuertes en las ruinas del fuerte Granada, y no me permiten recorrer el camino que conduce a mi ciudad natal. Tengo que llevarle una medicina a mi madre. ¡Que alguien me ayude!",
+    "detail_en": "On the road to my hometown, a group of thieves have made camp at the Granada Fort Ruins. With them around, I'll never be able to get this medicine to my mom... Please, somebody, do something!",
     "reward_es": "600 G, 30 Prestigio, Lucio del Baal, Lucio del Baal, Lucio del Baal"
    },
    {
@@ -450394,6 +451617,15 @@ window.WIKI={
       "es": "Piedra de refinado"
      }
     ],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "landmark_es": "Armería",
+      "landmark_en": "Armory"
+     }
+    ],
+    "detail_es": "¿Tienes alguna Piedra de refinado? ¡Sirven para refinar o reparar armas! Como no mantenga las mías a punto, no podré trabajar. Me estaba planteando ir a la Mina de Niraga, a ver si encuentro alguna...",
+    "detail_en": "You got any Smithing Stones? They can be used to refine or repair weapons! If I don't keep my weapons in shape, I'll be useless. Maybe I oughta go to Niraga Mine and dig some up?",
     "reward_es": "600 G, 30 Prestigio"
    },
    {
@@ -450440,6 +451672,13 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン"
+     }
+    ],
+    "detail_es": "¿Os habéis enterado? Una manada de lobos está aterrorizando a la gente en el Cañón de Valeri. Los llaman «los Ocho Colmillos». Si queréis demostrar vuestra fuerza, probad contra ellos.",
+    "detail_en": "You must have heard, haven't you? There's a pack of wolves in the Valeri Gorge, southeast of the capital. The people are scared and have even started calling them the \"Eight Fangs.\" If you're strong, prove it.",
     "reward_es": "600 G, 30 Prestigio, Carne de yarco, Carne de yarco"
    },
    {
@@ -450485,6 +451724,22 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "landmark_es": "Coliseo",
+      "landmark_en": "Arena"
+     }
+    ],
+    "act_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "landmark_es": "Posada de la zona central",
+      "landmark_en": "City Inn"
+     }
+    ],
+    "detail_es": "Quiero comprarle un regalo de cumpleaños a mi novio, que está en la entrada de la posada, pero no sé qué cosas le gustan. ¿Podrías indagar un poco al respecto?",
+    "detail_en": "I want to buy the man by the inn a birthday present, but I'm not sure what kinds of things he likes. Could you ask him for me?",
     "reward_es": "600 G, 30 Prestigio, Adorno ecuestre"
    },
    {
@@ -450529,6 +451784,15 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Barrio templos (parte baja)",
+      "area_en": "Lower Temple Row"
+     }
+    ],
+    "detail_es": "Un grupo de hechiceros, el Sello Secreto de Sithya, ha tomado el Fuerte del Ocaso. Creen que los sacrificios potencian su magia, y han empezado a robar ganado. ¡Que alguien les pare los pies!",
+    "detail_en": "Sithya's Secret Seal, a group of spellcasters holed up in Sunset Fortress, think ritual sacrifice increases their magic powers. Now livestock has started going missing! Someone needs to run them spellcasters off!",
     "reward_es": "1000 G, 50 Prestigio, Manual de magia negra"
    },
    {
@@ -450575,6 +451839,15 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Zona central",
+      "area_en": "City Streets"
+     }
+    ],
+    "detail_es": "¿Habéis oído hablar de las Hachas de Behelda? No dejan de asaltar carros con mercancía de Vandahl. ¡Alguien tiene que detenerlos! Vosotros parecéis fuertes; ¡acabad con ellos!",
+    "detail_en": "You've heard of the Behelda Axes, haven't you? Well, they've been attacking Vandahl Trading wagons. But it has to stop! You seem strong, so please, put an end to every last one of them!",
     "reward_es": "1000 G, 50 Prestigio, Mijo desértico, Patata shem"
    },
    {
@@ -450627,6 +451900,15 @@ window.WIKI={
       "es": "Yaamantemo"
      }
     ],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Zona central",
+      "area_en": "City Streets"
+     }
+    ],
+    "detail_es": "El gladiador que me gusta va a competir pronto, y me gustaría animarlo lanzando pétalos de su flor favorita, el Yaamantemo, durante el combate. ¿Os importaría traerme algún ejemplar?",
+    "detail_en": "The gladiator I'm here to see will be competing soon, and I'd like to throw petals of his favorite flower during the match! He likes Yaamanthemums. If you have any, do you mind sharing?",
     "reward_es": "800 G, 50 Prestigio, Piedra de cadenas"
    },
    {
@@ -450679,6 +451961,15 @@ window.WIKI={
       "es": "Enrietto"
      }
     ],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "landmark_es": "Mercado de la zona central",
+      "landmark_en": "Midtown Marketplace"
+     }
+    ],
+    "detail_es": "Mi señor me ha pedido una nuez Enrietto, un fruto famoso por su aporte energético. Si me lo consigues, te lo agradeceré mucho. Busca en el Jardín del Sol.",
+    "detail_en": "My master is trying to get a hold of Enrietto nuts. They're supposed to help with energy, so they say. If you could grab some for me, I'd appreciate it. Might want to start your search in the Sunlit Garden.",
     "reward_es": "2000 G, 50 Prestigio, Té de Fódlan"
    },
    {
@@ -450737,6 +452028,15 @@ window.WIKI={
       "es": "Tierra de Megrez"
      }
     ],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Puerto",
+      "area_en": "Port"
+     }
+    ],
+    "detail_es": "Las Ruinas de Megrez fueron otrora una tierra fecunda, pero una plaga la asoló y sus habitantes la abandonaron. Quiero saber si vuelve a ser fértil. ¿Podrías traerme una muestra del terreno?",
+    "detail_en": "The Ruins of Megrez are an abandoned town where the crops became diseased and died. I'd like to know if the area might be habitable by humans again. Please go to the site and bring back a soil sample?",
     "reward_es": "2000 G, 50 Prestigio"
    },
    {
@@ -450789,6 +452089,15 @@ window.WIKI={
       "es": "Jyoppa"
      }
     ],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Zona baja",
+      "area_en": "Lowtown"
+     }
+    ],
+    "detail_es": "En la capital encuentras cosas deliciosas, pero echo de menos el sabor de la comida casera... ¡sobre todo de las Jyoppas! Son frutas que solo se venden en mi pueblo, Aguiño. ¿Tú podrías traerme alguna?",
+    "detail_en": "There are many delicious things in the capital, but sometimes I really miss the taste of home. Especially the Jyoppa! It's a fruit that can only be bought in my hometown, Aguiño. Would love some if you have it.",
     "reward_es": "2000 G, 50 Prestigio, Bulbos encurtidos"
    },
    {
@@ -450833,6 +452142,15 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "landmark_es": "Termas",
+      "landmark_en": "Thermae"
+     }
+    ],
+    "detail_es": "El Túmulo de los guerreros es un lugar terrorífico... Hace poco, el Templo envió soldados para investigar el avistamiento de un monstruo, pero no han vuelto. Si lo localizas y lo eliminas, se te recompensará.",
+    "detail_en": "Fallen General's Barrows is an unholy land. Temple soldiers sent to investigate monster sightings never returned. Look into it, and eliminate any trouble you find. You'll be well compensated for the effort.",
     "reward_es": "1000 G, 80 Prestigio, Acero tamahagane"
    },
    {
@@ -450885,6 +452203,15 @@ window.WIKI={
       "es": "Espada asesina"
      }
     ],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "landmark_es": "Armería",
+      "landmark_en": "Armory"
+     }
+    ],
+    "detail_es": "Busco un tipo de arma conocida como espada asesina. Si visitas Regia y te topas con alguna, ¿te importaría traérmela? La necesitaré para la batalla que me aguarda...",
+    "detail_en": "I seek a renowned blade known as a killing edge. If your adventures take you to Regia, would you be willing to get one of these blades for me? With it, I may just prevail in the battle that awaits me.",
     "reward_es": "4000 G, 30 Prestigio, Hacha de hierro"
    },
    {
@@ -450925,6 +452252,15 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Zona central",
+      "area_en": "City Streets"
+     }
+    ],
+    "detail_es": "Te he visto combatir y cometes errores de novato. Si tienes valor, los Aceros Infalibles nos batiremos en duelo contigo y, si ganamos, te sustituiremos en los Juegos. ¡Te esperamos en el Paso de Sonai!",
+    "detail_en": "You are sloppy amateurs! Prove your worth! Fight us! If you lose, we take your spot in the Heroic Games! We await you at Sonai Pass. Come face us if you are not a coward!",
     "reward_es": "1000 G, 50 Prestigio"
    },
    {
@@ -450975,6 +452311,15 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "landmark_es": "Sociedad Mercantil Vandahl",
+      "landmark_en": "Vandahl Trading Co."
+     }
+    ],
+    "detail_es": "Un par de bestias gigantescas merodean por los alrededores del Paso de la Luna, atacando a viajeros y mercaderes. Hasta han herido a mis amigos... ¡Que alguien acabe con ellas, por favor!",
+    "detail_en": "There's a pair of huge beasts lurkin' around Moonwatch Pass, attacking travelers and merchants. If there's anyone around who can do something, please, exterminate them and avenge my friends!",
     "reward_es": "1500 G, 80 Prestigio, Nuez cadam, Nuez cadam, Dátil, Dátil"
    },
    {
@@ -451015,6 +452360,13 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン"
+     }
+    ],
+    "detail_es": "El Cubil de los insectos está plagado de Porcelios. Cuando aparecen en tropel, mal asunto. Querría mandar un equipo de exterminio, pero estoy sin voluntarios. Toda ayuda es bienvenida.",
+    "detail_en": "Bugs' Burrow is full of blight lice. One of them isn't scary, but it's a bad time once they start to swarm. I'd like to send an extermination team. But I'm all out of volunteers. I'd take help from anyone.",
     "reward_es": "2500 G, 50 Prestigio"
    },
    {
@@ -451067,6 +452419,15 @@ window.WIKI={
       "es": "Arcón de brujo"
      }
     ],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Zona central",
+      "area_en": "City Streets"
+     }
+    ],
+    "detail_es": "Unos har halis me han robado la valiosa mercancía que transportaba, un arcón de brujo. Los muy ladrones merodean por el Altar secreto... ¿Crees que podrías recuperar el arcón?",
+    "detail_en": "The skilled Har Hali stole some valuable goods I was transporting—a set of spellcaster's relics. The thieves are out at the Secret Altar. Can you go and get my wares back?",
     "reward_es": "1500 G, 80 Prestigio, Manual magia blanca"
    },
    {
@@ -451109,6 +452470,15 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Zona central",
+      "area_en": "City Streets"
+     }
+    ],
+    "detail_es": "Eh, tu cara me suena. ¡Ah, claro, de los Juegos Heroicos! La otra vez nos pillaste desprevenidos, pero eso no volverá a ocurrir. Te concedemos la revancha en el Cabo Damasen.",
+    "detail_en": "You! Heroic Games amateur! We let our guard down before, but this time will be different! We grant you the honor of fighting us once more. We await you at Cape Damasen!",
     "reward_es": "2000 G, 50 Prestigio"
    },
    {
@@ -451161,6 +452531,15 @@ window.WIKI={
       "es": "Rahlan"
      }
     ],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Barrio templos (parte alta)",
+      "area_en": "Upper Temple Row"
+     }
+    ],
+    "detail_es": "Me gustaría hacer una ofrenda en el templo, quizá algún pescado digno del paladar de los dioses. Creo que un Rahlan sería perfecto. Abundan en el Puerto de Pandora; ¿podrías conseguirme uno?",
+    "detail_en": "I would like to give a special fish to the temple as an offering. I think a Rahlan would suffice. I hear they can be found in the Port of Pandora. Could you please procure one for me?",
     "reward_es": "6000 G, 50 Prestigio, Seda negra oriental"
    },
    {
@@ -451209,6 +452588,15 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Zona baja",
+      "area_en": "Lowtown"
+     }
+    ],
+    "detail_es": "¡Mis amigos cazadores han desaparecido en el Bosque del Fauno! Dicen que allí habitan unos hechiceros que se dedican a secuestrar a la gente... ¿Podrías buscarlos y liberar a los rehenes?",
+    "detail_en": "My fellow hunters entered Faun's Forest and haven't been seen since! I heard there's spellcasters who live there. Word is that they kidnap people! Can you please find them and rescue everyone?",
     "reward_es": "4000 G, 50 Prestigio, Melara, Melara, Melara"
    },
    {
@@ -451259,6 +452647,15 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Zona baja",
+      "area_en": "Lowtown"
+     }
+    ],
+    "detail_es": "¡Unos pajarracos gigantes han atacado a los niños! No exagero si te digo que parecían elefantes alados, de lo enormes que eran... Fue cerca del Lago Brontes. ¡Por favor, tienes que acabar con ellos!",
+    "detail_en": "The children were attacked by huge birds! They were as big as an elephant! They attacked us near Lake Brontes. Someone get rid of them! Please!",
     "reward_es": "3000 G, 80 Prestigio, Patata shem, Patata shem, Rojizna, Rojizna"
    },
    {
@@ -451303,6 +452700,15 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Barrio templos (parte baja)",
+      "area_en": "Lower Temple Row"
+     }
+    ],
+    "detail_es": "Los antiguos habitantes del foso de Krove se han convertido en esqueletos que deambulan por la zona. Acaba con ellos y libera así sus almas.",
+    "detail_en": "In Krove Ditch, the former inhabitants have turned into walking skeletons. Free them. Slay every last one of them.",
     "reward_es": "2000 G, 50 Prestigio, Elixir"
    },
    {
@@ -451351,6 +452757,15 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Zona central",
+      "area_en": "City Streets"
+     }
+    ],
+    "detail_es": "¡Oye, tú! Nos has ganado en un par de ocasiones, sí, pero ¡esta vez estamos preparados! Te esperamos en el Monte Ouranos. ¡Ven si te atreves!",
+    "detail_en": "You! Competitor of the Heroic Games! You defeated us handily in our previous duels, but this time we are prepared! Meet us upon Mount Ouranos, where our rivalry will be brought to an end!",
     "reward_es": "3000 G, 80 Prestigio, Cuarzolito, Cuarzolito"
    },
    {
@@ -451395,6 +452810,15 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Templo de Credna",
+      "area_en": "Credna's Temple"
+     }
+    ],
+    "detail_es": "¿Has visto alguna vez un Gólem? Son como estatuas gigantes, pero capaces de moverse, y varios de ellos han provocado estragos en las Ruinas de Kurdelind. Detenlos antes de que causen más problemas.",
+    "detail_en": "You ever seen a Golem? They're like giant, moving statues. Word is that there are some rampaging in the Kurdelind Ruins. The ruins could collapse if they keep at it! Could you put a stop to them?",
     "reward_es": "2000 G, 80 Prestigio, Ocealito"
    },
    {
@@ -451457,6 +452881,13 @@ window.WIKI={
       "es": "Cristal de Aegina"
      }
     ],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン"
+     }
+    ],
+    "detail_es": "Siempre le regalo una joya a mi esposa en nuestro aniversario de boda, pero esta vez quiero algo especial. Un Cristal de Aegina sería perfecto... Se hallan en la Caverna del Piroxeno. ¿Me traes uno?",
+    "detail_en": "I always gift a jewel for our wedding anniversary, but I want to give something special. A beautiful Aegina crystal would be perfect. They can be found in Pyroxene Cave. Can you get one?",
     "reward_es": "3000 G, 80 Prestigio, Rocío protector"
    },
    {
@@ -451509,6 +452940,24 @@ window.WIKI={
       "es": "Moneda de Djilu"
      }
     ],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Zona central",
+      "area_en": "City Streets"
+     }
+    ],
+    "examine_at": [
+     {
+      "spot": "巨人の足跡砦",
+      "item": {
+       "id": "IID_ジール硬貨",
+       "es": "Moneda de Djilu"
+      }
+     }
+    ],
+    "detail_es": "Sigo la pista del propietario de una Moneda de Djilu, pero han perdido su rastro cerca del fuerte de la Huella. Me pregunto si la moneda estará allí... ¿Tú podrías ir a buscarla y traérmela?",
+    "detail_en": "I've been searching for the owner of the Djilu coin, but they went missing around Giant's-Print Fort. Could the coin still be there? If it is, could you get it for me?",
     "reward_es": "2000 G, 80 Prestigio, Caja armas de lujo"
    },
    {
@@ -451553,6 +453002,15 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Zona central",
+      "area_en": "City Streets"
+     }
+    ],
+    "detail_es": "Anoto mis cálculos astrales, con la ubicación de cada estrella, en una libreta. Pero unos gañanes que dicen que los astros son una abominación me la han robado. Por favor, recuperadla.",
+    "detail_en": "My astronomical observations, detailing locations of every star in the sky, have been stolen. The thieves responsible fear the stars and say the night sky is an abomination. Please, recover my observation records.",
     "reward_es": "3000 G, 50 Prestigio, Manual magia blanca"
    },
    {
@@ -451601,6 +453059,25 @@ window.WIKI={
       "es": "Entomosfera"
      }
     ],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "landmark_es": "Mercado de la zona central",
+      "landmark_en": "Midtown Marketplace"
+     }
+    ],
+    "foes_at": [
+     {
+      "spot": "ヴァレリ峡谷",
+      "es": "Cañón de Valeri"
+     },
+     {
+      "spot": "陽だまり峠",
+      "es": "Paso Afortunado"
+     }
+    ],
+    "detail_es": "¿Te suena un invertebrado que se llama Porcelio? Da bastante asco, pero produce unas piedras muy hermosas: las Entomosferas. Si das con alguna de esas piedras, me buscas. Te lo compensaré.",
+    "detail_en": "Are you familiar with the common Blight Louse? They're creepy insects that produce beautiful stones in their guts called Insect Pearls. If you ever find any, let me know. I'd pay a high price for them.",
     "reward_es": "5000 G, 30 Prestigio"
    },
    {
@@ -451647,6 +453124,15 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Zona central",
+      "area_en": "City Streets"
+     }
+    ],
+    "detail_es": "Vine para ver los Juegos Heroicos, pero esos matones que andan por la plaza me robaron el dinero de la entrada. Si me ayudas, te daré una recompensa.",
+    "detail_en": "I came to watch the Heroic Games, but those Rogues hanging around the square stole my admission fee. Could you help me out here? I'll pay you for your trouble.",
     "reward_es": "1000 G, 30 Prestigio, Poción"
    },
    {
@@ -451693,6 +453179,19 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン"
+     }
+    ],
+    "act_at": [
+     {
+      "spot": "異教徒の洞窟",
+      "n": 3
+     }
+    ],
+    "detail_es": "Envié una expedición a las ruinas de la Cueva de la Hereje, pero no he vuelto a saber nada más de ellos y me preocupa. ¿Te importaría ir a comprobar si están bien?",
+    "detail_en": "I've dispatched an expedition to the ruins in Heretics' Cave. But I've lost contact with them and am beginning to worry. Could I ask you to check on their safety?",
     "reward_es": "0 G, 30 Prestigio, Doblón de la suerte"
    },
    {
@@ -451752,6 +453251,25 @@ window.WIKI={
       "es": "Entomosfera grande"
      }
     ],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "landmark_es": "Mercado de la zona central",
+      "landmark_en": "Midtown Marketplace"
+     }
+    ],
+    "foes_at": [
+     {
+      "spot": "暁平原",
+      "es": "Planicie del Amanecer"
+     },
+     {
+      "spot": "女神の門",
+      "es": "Portal de la Diosa"
+     }
+    ],
+    "detail_es": "Una de mis clientas me ha pedido más Entomosferas y, a ser posible, de mayor tamaño. De modo que, si encuentras más, tráemelas. Te pagaré un suculento precio por cada una.",
+    "detail_en": "My noble client wants more Insect Pearls. Ideally, some larger samples. I hope you can find more. If you do, please bring them to me. I'll buy any you find for quite a high price.",
     "reward_es": "8000 G, 30 Prestigio, Unifruto, Unifruto, Meliágrida, Meliágrida"
    },
    {
@@ -451806,6 +453324,15 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Puerto",
+      "area_en": "Port"
+     }
+    ],
+    "detail_es": "Los ladrones saquean sin parar mi aldea, Aguiño. Hemos llegado a un punto insostenible... Los vecinos hemos hecho acopio de monedas para pagarte por tus servicios. ¡Líbranos de esos indeseables!",
+    "detail_en": "Our village is constantly raided by thieves. If this continues... I'm at my wit's end! This can't go on! We have reward money if you can drive them away. Please! Save our village!",
     "reward_es": "2000 G, 30 Prestigio, Jyoppa, Jyoppa, Jyoppa, Jyoppa, Jyoppa"
    },
    {
@@ -451858,6 +453385,25 @@ window.WIKI={
       "es": "Ouranolito"
      }
     ],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Zona baja",
+      "area_en": "Lowtown"
+     }
+    ],
+    "examine_at": [
+     {
+      "spot": "禁断の森",
+      "item": {
+       "id": "IID_ウラノタイト",
+       "es": "Ouranolito"
+      },
+      "n": 3
+     }
+    ],
+    "detail_es": "Estoy llevando a cabo un experimento para el que necesito un tipo concreto de piedra llamado Ouranolito. Si no es mucho pedir, ¿podrías traerme alguna muestra?",
+    "detail_en": "I'm currently working on a research experiment, but I need a rare stone. It's called Ouranotite. If you have time, could you please gather some for me?",
     "reward_es": "0 G, 80 Prestigio, Arco tempestad"
    },
    {
@@ -451939,6 +453485,13 @@ window.WIKI={
       "es": "Garo rancio"
      }
     ],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン"
+     }
+    ],
+    "detail_es": "M-me he quedado sin ga... garo. Así no puedo dar un paso más... ¡Te lo ruego! Tráeme un poco cuanto antes...",
+    "detail_en": "I've run out of ga...garum. Without it, I...I...can't take another step... Hurry! Bring some to me...",
     "reward_es": "8000 G, 100 Prestigio, Brebaje"
    },
    {
@@ -452002,6 +453555,29 @@ window.WIKI={
       "es": "Entomosfera grande"
      }
     ],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "landmark_es": "Mercado de la zona central",
+      "landmark_en": "Midtown Marketplace"
+     }
+    ],
+    "foes_at": [
+     {
+      "spot": "ゼートス大滝",
+      "es": "Gran cascada de Zethus"
+     },
+     {
+      "spot": "トリトパテル大回廊",
+      "es": "Desfiladero de Tritopater"
+     },
+     {
+      "spot": "ラ・マンチャ砦跡",
+      "es": "Fuerte de La Mancha"
+     }
+    ],
+    "detail_es": "Cierta clienta muy importante para mí está disgustada y la única forma de salir del embrollo es entregarle una gran cantidad de Entomosferas. ¿Crees que podrías conseguírmelas?",
+    "detail_en": "One of my more important clients is displeased and, to make amends, I must deliver a huge quantity of Insect Pearls. I trust you can source them for me?",
     "reward_es": "10000 G, 50 Prestigio, Voltiolito, Voltiolito"
    },
    {
@@ -452085,11 +453661,15 @@ window.WIKI={
       "es": "Escudo de Da Mina"
      }
     ],
-    "giver_at": {
-     "spot": "帝都ダグシオン",
-     "landmark_es": "Percha del barrio de los templos",
-     "landmark_en": "Temple Row Perch"
-    },
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "landmark_es": "Percha del barrio de los templos",
+      "landmark_en": "Temple Row Perch"
+     }
+    ],
+    "detail_es": "Un cliente me ha pedido que consiga varias armas de Da Mina, pero son tan escasas que solo he podido hacerme con un puñado. ¿Me echarías una mano? Estoy dispuesto a pagar el doble de su precio normal.",
+    "detail_en": "A client has tasked me with procuring a collection of Da Mina weapons. But with their rarity, I haven't been able to collect as many as I hoped. Deliver them to me and I'll pay double the market price.",
     "reward_es": "20000 G, 100 Prestigio, Hierba del tormento, Hierba del tormento"
    },
    {
@@ -452144,6 +453724,15 @@ window.WIKI={
       "es": "Llave león alado"
      }
     ],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Zona de ocio",
+      "area_en": "Entertainment District"
+     }
+    ],
+    "detail_es": "¡Un ricachón al que no conozco de nada ha comprado mi casa! Si encuentro la llave, podré probar que es mía. Con eso bastaría, ¿verdad? Por favor, ayúdame a buscarla.",
+    "detail_en": "My house was bought by some rich person I've never met before! I need proof I'm telling the truth to get it back though. I think if I can find the key, that will be enough, won't it? Can you help me find it?",
     "reward_es": "0 G, 100 Prestigio, Rocío de la paz"
    },
    {
@@ -452198,23 +453787,28 @@ window.WIKI={
       "es": "Tesoro de Gisco"
      }
     ],
-    "giver_at": {
-     "spot": "帝都ダグシオン",
-     "landmark_es": "Termas",
-     "landmark_en": "Thermae"
-    },
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "landmark_es": "Termas",
+      "landmark_en": "Thermae"
+     }
+    ],
     "examine_at": [
      {
       "spot": "帝都ダグシオン",
-      "what": "estatua",
       "area_es": "Puerto",
       "area_en": "Port",
       "item": {
        "id": "IID_ギスコの財宝",
        "es": "Tesoro de Gisco"
-      }
+      },
+      "what_es": "la estatua",
+      "what_en": "the statue"
      }
     ],
+    "detail_es": "Gisco dejó acertijos como este que revelaban el paradero de tesoros ocultos: «Una colosa contempla las aguas del Baal. En la piedra a la que apunta, algo importante hallarás». ¿Crees que puedes resolverlo?",
+    "detail_en": "Gisco left a riddle revealing the location of his hidden treasure. \"A colossus gazes upon Baal's waters. On the stone where she points, something worthy of note.\" If you solve it, could I see the treasure?",
     "reward_es": "5000 G, 80 Prestigio, Almanaque de Morfis"
    },
    {
@@ -452262,6 +453856,20 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Zona de ocio",
+      "area_en": "Entertainment District"
+     }
+    ],
+    "act_at": [
+     {
+      "spot": "リベイラ村"
+     }
+    ],
+    "detail_es": "He pensado que debería vender la casa y empezar una vida nueva en otro lugar. Pero quiero que la compre una persona maja. ¡Si conoces a alguien que encaje con la descripción, dímelo!",
+    "detail_en": "I'm starting to think maybe I should sell the house and start a life somewhere brand new. But I want someone nice to live there. If you meet anybody you think might be a good fit, please let me know!",
     "reward_es": "1000 G, 50 Prestigio, Caramelos cristalinos"
    },
    {
@@ -452316,6 +453924,15 @@ window.WIKI={
       "es": "Tablilla arcaica"
      }
     ],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Zona comercial",
+      "area_en": "Shopping Arcade"
+     }
+    ],
+    "detail_es": "Hace poco descubrí una antigua tablilla que nos habría ayudado a despejar incógnitas sobre la historia de Iskandariya, pero me la robaron. Por favor, encuentra la Tablilla arcaica y tráemela.",
+    "detail_en": "I recently recovered an ancient tablet that could lead to unprecedented revelations about Iskandariyan history! But...unfortunately it was stolen. Please, find the Ancient Tablet and bring it to me.",
     "reward_es": "500 G, 30 Prestigio, Poción"
    },
    {
@@ -452381,6 +453998,15 @@ window.WIKI={
       "es": "Cristal espiritual"
      }
     ],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Zona central",
+      "area_en": "City Streets"
+     }
+    ],
+    "detail_es": "Para profundizar en nuestra investigación sobre la flamma, precisamos un Cristal espiritual. ¿Sería posible que me lo consiguieras?",
+    "detail_en": "Our organization's research requires a sample of a Soul Crystal in order for our efforts to move forward. If you happen to find one, would you bring it to me?",
     "reward_es": "0 G, 30 Prestigio, Bastón monacal"
    },
    {
@@ -452435,6 +454061,15 @@ window.WIKI={
       "es": "Carne de gusano"
      }
     ],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "landmark_es": "Sociedad Mercantil Vandahl",
+      "landmark_en": "Vandahl Trading Co."
+     }
+    ],
+    "detail_es": "Echo de menos el sabor de la carne de gusano de mi tierra... ¡Lo que daría por volver a disfrutarlo! Tú no tendrás un cacho por ahí, ¿verdad?",
+    "detail_en": "I miss the taste of Sandworm Meat from back home. I want to enjoy that taste again. If you have any, could you share some with me?",
     "reward_es": "3000 G, 80 Prestigio, Heliolito, Heliolito"
    },
    {
@@ -452548,6 +454183,15 @@ window.WIKI={
       "es": "Efigie de Fortuna"
      }
     ],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Barrio templos (parte baja)",
+      "area_en": "Lower Temple Row"
+     }
+    ],
+    "detail_es": "Creemos que las cuatro esculturas de las diosas, el legado del legendario Shandor, están en cierto «templo» al este, un «paso» al norte, una «pradera» al oeste y un «lago» al sur. Encuéntralas, por favor.",
+    "detail_en": "We think the four goddess statues by the legendary Shandor are in the \"temple\" to the east, the \"pass\" to the north, the \"grassland\" to the west, and the \"lake\" to the south. If you find them, bring them to me.",
     "reward_es": "5000 G, 100 Prestigio, Manual de equitación, Manual de corazas, Manual de vuelo"
    },
    {
@@ -452594,6 +454238,20 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Zona baja",
+      "area_en": "Lowtown"
+     }
+    ],
+    "act_at": [
+     {
+      "spot": "フィーナの漁村"
+     }
+    ],
+    "detail_es": "Gaston, uno de mis parroquianos habituales, me tiene un poco preocupada. Hace tiempo que no se le ve el pelo por la taberna. ¿Te importaría ir a ver si está bien?",
+    "detail_en": "We have a regular at the tavern named Gaston who suddenly stopped coming. I'm a little worried... Would you go to his home and check on him?",
     "reward_es": "0 G, 50 Prestigio, Ghosh carmesí"
    },
    {
@@ -452642,6 +454300,32 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Zona central",
+      "area_en": "City Streets"
+     }
+    ],
+    "act_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Zona de ocio",
+      "area_en": "Entertainment District"
+     },
+     {
+      "spot": "帝都ダグシオン",
+      "landmark_es": "Termas",
+      "landmark_en": "Thermae"
+     },
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Barrio templos (parte alta)",
+      "area_en": "Upper Temple Row"
+     }
+    ],
+    "detail_es": "Últimamente, el divino soberano se ausenta sin decírselo a nadie. No sé adónde va. ¿Crees que podrías ayudarme a resolver el misterio? Seguro que alguien lo habrá visto...",
+    "detail_en": "The Divine Sovereign occasionally slips out of the temple without anyone noticing. I have no idea where he goes. Do you think you could find out? I'm sure someone has seen him.",
     "reward_es": "0 G, 120 Prestigio, Dibujo floral, Dulces saramitas"
    },
    {
@@ -452687,6 +454371,8 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "detail_es": "Quiero hacerte entrega de algo: un arma que me llevé al abandonar cierta organización. Sus miembros me pisan los talones, y creo que, si se la queda un joven prometedor como tú, estará en buenas manos.",
+    "detail_en": "I'd like you to hold on to something—a weapon I took when I left a certain organization. There are pursuers closing in on me, and as a promising up-and-comer, you seem like a good person to leave it with.",
     "reward_es": "0 G, 0 Prestigio, Prototipo VII, Agarthanio"
    },
    {
@@ -452732,6 +454418,40 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "act_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Templo de Aurora",
+      "area_en": "Aurora's Temple"
+     },
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Templo de Jurah",
+      "area_en": "Jurah's Temple"
+     },
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Templo de Mars",
+      "area_en": "Mars's Temple"
+     },
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Templo de Smyrnos",
+      "area_en": "Smyrnos's Temple"
+     },
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Templo de Kalla",
+      "area_en": "Kalla's Temple"
+     },
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Templo de Credna",
+      "area_en": "Credna's Temple"
+     }
+    ],
+    "detail_es": "Toda persona devota ha de visitar los templos de la zona alta de Dagsion. En cada uno se venera a un dios distinto, pero cualquiera de ellos es un lugar apropiado si buscas un lugar tranquilo donde rezar.",
+    "detail_en": "While in Dagsion, it would be impious not to visit the temples in hightown. Each is home to one of Dagda's gods, and it does not matter which you visit—you will find a peaceful place to worship.",
     "reward_es": "0 G, 10 Prestigio, Ginji"
    },
    {
@@ -452773,6 +454493,15 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "act_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "landmark_es": "Mercado de la zona central",
+      "landmark_en": "Midtown Marketplace"
+     }
+    ],
+    "detail_es": "¿Quieres tener un detalle con alguien especial? ¡Nada une más que un bonito obsequio! Situado cerca de la Armería y el Bazar, en nuestro puesto hallarás el regalo ideal para cualquier ocasión. ¡Ven a comprar!",
+    "detail_en": "Trying to get closer to that special someone? Nothing builds connection more than a heartfelt gift! Located next to the Item Shop and Armory, I sell gifts of all kinds for all occasions! Come see for yourself!",
     "reward_es": "0 G, 10 Prestigio, Ghosh sureño"
    },
    {
@@ -452824,6 +454553,8 @@ window.WIKI={
       "es": "Broche violeta"
      }
     ],
+    "detail_es": "¡Qué rabia! Un rufián me ha robado el broche... Era un recuerdo de mi hermana pequeña. Ahora no puedo abandonar la ciudad, así que necesito que alguien me ayude.",
+    "detail_en": "It is a shameful thing. Some good-for-nothing thief stole an irreplaceable keepsake of my little sister. I cannot leave this city right now. Might I ask you to take it back in my stead?",
     "reward_es": "3000 G, 100 Prestigio"
    },
    {
@@ -452873,6 +454604,8 @@ window.WIKI={
       "es": "Colorete"
      }
     ],
+    "detail_es": "Me agenciaré un poco de maquillaje, me acicalaré como está mandado y, en menos que canta un gallo... ¡mi pichurri caerá rendido a mis pies! Pero no sé dónde comprarlo. Mmm... Pichurri, ¿se te ocurre a ti?",
+    "detail_en": "I'll get some nice makeup, enhance my style, and before you know it, Sweetie will fall head over heels! Where do I get some, though? I wonder... Sweetie, do you know?",
     "reward_es": "0 G, 10 Prestigio, Amuleto marítimo"
    },
    {
@@ -452910,6 +454643,32 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Barrio templos (parte baja)",
+      "area_en": "Lower Temple Row"
+     }
+    ],
+    "act_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "n": 2
+     },
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Barrio templos (parte alta)",
+      "area_en": "Upper Temple Row",
+      "n": 4
+     },
+     {
+      "spot": "帝都ダグシオン",
+      "landmark_es": "Templo de Dagda",
+      "landmark_en": "Dagda's Temple"
+     }
+    ],
+    "detail_es": "Hay algo acerca de lo sucedido con el padre Mahdel que me da mala espina... Necesito más información. Ven a verme cuando hayas hecho las pesquisas pertinentes.",
+    "detail_en": "Something about Father Mahdel bothers me, and I'd like your help gathering intel. Once you have gone around the city and gathered enough information, come find me.",
     "reward_es": "0 G, 30 Prestigio"
    },
    {
@@ -452949,6 +454708,15 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Barrio templos (parte baja)",
+      "area_en": "Lower Temple Row"
+     }
+    ],
+    "detail_es": "Un grupo de gigantes del inframundo nos atacó mientras escoltábamos a cierta persona desde Ribeira hasta Dagsion. Sabemos luchar, ¡pero necesitamos refuerzos con urgencia para ganar!",
+    "detail_en": "While escorting a certain someone from Ribeira to Dagsion, we were attacked by underworld giants. We are fighting well, but lack the numbers to win. Please hurry our way. We need reinforcements!",
     "reward_es": "3000 G, 100 Prestigio"
    },
    {
@@ -452992,6 +454760,15 @@ window.WIKI={
       "es": "Materiales de obra"
      }
     ],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "landmark_es": "Coliseo",
+      "landmark_en": "Arena"
+     }
+    ],
+    "detail_es": "Providencia... Si reconstruimos el coliseo dagdano, tal vez logremos devolverle la esperanza a la gente. El problema es que nos faltan recursos... ¿Podríais conseguir Materiales de obra, por favor?",
+    "detail_en": "Promised One... If we can rebuild the Dagdan arena, we may be able to sway the hearts of the people toward hope. But we're in need of supplies. Could I ask you to gather Building Materials?",
     "reward_es": "3000 G, 100 Prestigio"
    },
    {
@@ -453037,6 +454814,15 @@ window.WIKI={
       "es": "Materiales de obra"
      }
     ],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "landmark_es": "Coliseo",
+      "landmark_en": "Arena"
+     }
+    ],
+    "detail_es": "¡Mirad! ¡La reconstrucción va viento en popa! Pero necesitamos pertrecharnos más para mejorar el campo de entrenamiento. Por favor, Providencia, ¿podríais conseguir más Materiales de obra?",
+    "detail_en": "Take a look! The arena's reconstruction is coming along quite well! But to improve the training grounds, we'll need more supplies. Promised One. Could I ask you to gather more Building Materials?",
     "reward_es": "30000 G, 100 Prestigio"
    },
    {
@@ -453080,6 +454866,15 @@ window.WIKI={
       "es": "Materiales de obra"
      }
     ],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "landmark_es": "Posada de la zona central",
+      "landmark_en": "City Inn"
+     }
+    ],
+    "detail_es": "La cocina de la posada ha quedado destruida, así que ahora mismo no podemos servir comida. Si pudiéramos conseguir los materiales necesarios, la repararíamos sin falta.",
+    "detail_en": "Sorry, the inn's kitchen has been destroyed, so we aren't serving food at the moment. If we could only get our hands on the materials to fix it... If you have any, we'd put them to good use here.",
     "reward_es": "2000 G, 100 Prestigio"
    },
    {
@@ -453125,6 +454920,15 @@ window.WIKI={
       "es": "Materiales de obra"
      }
     ],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "landmark_es": "Posada de la zona central",
+      "landmark_en": "City Inn"
+     }
+    ],
+    "detail_es": "Si dispusiéramos de nuevos materiales para hacer otros arreglos en la cocina, podríamos preparar comida aún más rica. Sé que atravesamos tiempos difíciles, pero... ¿sería posible?",
+    "detail_en": "If we had more materials, we could make more repairs to the kitchen and make our food even tastier. I know it's selfish to ask in times like this, but could you share a few more supplies with us?",
     "reward_es": "5000 G, 100 Prestigio"
    },
    {
@@ -453168,6 +454972,13 @@ window.WIKI={
       "es": "Materiales de obra"
      }
     ],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン"
+     }
+    ],
+    "detail_es": "Aunque los fieles siguen acudiendo a los templos, andamos escasos de materiales para los rituales sagrados. ¿Podríais donarnos algunos, por favor?",
+    "detail_en": "While worshippers continue to flock to the temples, we're still short on materials for the prayer rituals. Could I possibly ask you to donate some?",
     "reward_es": "10000 G, 100 Prestigio"
    },
    {
@@ -453219,6 +455030,24 @@ window.WIKI={
       "es": "Escudo divino"
      }
     ],
+    "giver_at": [
+     {
+      "spot": "ジュラ神殿"
+     }
+    ],
+    "examine_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Templo de Dagda",
+      "area_en": "Dagda's Temple",
+      "item": {
+       "id": "IID_ダグザの神盾",
+       "es": "Escudo divino"
+      }
+     }
+    ],
+    "detail_es": "Me gustaría conservar un recuerdo de Dagda, mi difunto marido. Con cualquier cosa que le perteneciera me conformaría. Te sugiero buscar en uno de los lugares donde luchó en vida.",
+    "detail_en": "I'd like to have any keepsake from Dagda the Great... even a part of his body would do. You may find something near where he fought while alive.",
     "reward_es": "10000 G, 100 Prestigio"
    },
    {
@@ -453270,6 +455099,13 @@ window.WIKI={
       "es": "Yelmo dorado"
      }
     ],
+    "giver_at": [
+     {
+      "spot": "マーズ神殿"
+     }
+    ],
+    "detail_es": "¿Puedes recuperar mi Yelmo dorado? Los ladrones aprovecharon mi ausencia para robarlo. Para mí supone una humillación haberlo perdido y que continúe en manos de semejantes rufianes.",
+    "detail_en": "Would you get back my stolen Golden Helm? It happened while I was away, but still, I can't stand the indignity of losing it to some bandit.",
     "reward_es": "10000 G, 100 Prestigio"
    },
    {
@@ -453313,6 +455149,24 @@ window.WIKI={
     ],
     "battalions": [],
     "mounts": [],
+    "giver_at": [
+     {
+      "spot": "ジュラ神殿"
+     },
+     {
+      "spot": "スミルノス神殿"
+     }
+    ],
+    "act_at": [
+     {
+      "spot": "ジュラ神殿"
+     },
+     {
+      "spot": "イアベトス大洞窟"
+     }
+    ],
+    "detail_es": "Me gustaría que apagaras las llamas que bloquean la entrada a la Caverna de Iapetus. Debería bastar con que lances el hechizo Fimbulvetr nocturno sobre ellas.",
+    "detail_en": "I'd like you to put out the flames in the Iapetus Cavern. If you cast the Fimbulvetr Night spell on them, that should do the trick.",
     "reward_es": "10000 G, 100 Prestigio"
    },
    {
@@ -453364,6 +455218,22 @@ window.WIKI={
       "es": "Heliolito desértico"
      }
     ],
+    "giver_at": [
+     {
+      "spot": "クレール神殿"
+     }
+    ],
+    "examine_at": [
+     {
+      "spot": "竜骨の森",
+      "item": {
+       "id": "IID_砂漠の太陽石",
+       "es": "Heliolito desértico"
+      }
+     }
+    ],
+    "detail_es": "¿Podrías conseguirme heliolitos desérticos? Hace ya mucho tiempo encontré algunos por el Esqueleto del Dragón, en el desierto de Chronos. Te recomiendo buscar allí, si eres capaz de llegar.",
+    "detail_en": "Please gather Desert Sunstone for me. I found some in the Dragonbone Tangle long ago, within the Chronos Desert. I suspect that you can still gather more there—if you're able to make it to that location.",
     "reward_es": "10000 G, 100 Prestigio"
    },
    {
@@ -453425,6 +455295,13 @@ window.WIKI={
       "es": "Rama de sándalo"
      }
     ],
+    "giver_at": [
+     {
+      "spot": "カーラ神殿"
+     }
+    ],
+    "detail_es": "Para fabricar amuletos que repelen el mal, mi templo necesita una madera con una fragancia que los muertos vivientes detestan. Es difícil de conseguir, pero, por favor, busca sándalo.",
+    "detail_en": "To craft evil-repelling amulets, my temple needs a special wood with a fragrance the risen dead find repulsive. It's difficult to come by, but if you could, please find some sandalwood.",
     "reward_es": "10000 G, 100 Prestigio"
    },
    {
@@ -453476,6 +455353,8 @@ window.WIKI={
       "es": "Angélica"
      }
     ],
+    "detail_es": "Necesito que me consigas los ingredientes necesarios para elaborar medicinas. Quizá resulte complicado hacerse con algunos, debido a la escasez, pero confío en tus habilidades.",
+    "detail_en": "I need your help to obtain the ingredients necessary to make medicine. There are shortages everywhere, and it may be difficult to obtain some of them, so I would greatly appreciate your help.",
     "reward_es": "10000 G, 100 Prestigio"
    },
    {
@@ -453535,6 +455414,8 @@ window.WIKI={
       "es": "Poema transcrito"
      }
     ],
+    "detail_es": "Dicen que en cierto lugar erigieron un monumento en honor a un poeta legendario al que admiro. Me encantaría que alguien lo buscase y transcribiese los versos de su pluma que grabaron en la placa.",
+    "detail_en": "There is a legendary poet I admire, who's said to have a monument dedicated to him at a certain location. I'd like you to find it and transcribe the poem inscribed thereupon.",
     "reward_es": "reclutamiento"
    },
    {
@@ -453586,6 +455467,8 @@ window.WIKI={
       "es": "Rosa áurea"
      }
     ],
+    "detail_es": "Las flores más sobresalientes suelen crecer en climas áridos y destilan un aura de solemnidad casi divina. Traedme la Rosa áurea, una flor resistente que crece en las tórridas arenas del desierto.",
+    "detail_en": "At times, a flower that blooms in harsh environments blossoms even more beautifully, such that it exudes an aura of divinity. Bring me the Aurum Rose, which survives even in the scorching desert sands.",
     "reward_es": "reclutamiento"
    },
    {
@@ -453647,6 +455530,8 @@ window.WIKI={
       "es": "Corazón cerúleo"
      }
     ],
+    "detail_es": "Lo que deseo ahora es un Corazón cerúleo, un mineral azul como el mar y claro como el cielo. Hay que recorrer un buen trecho para conseguirlo, pero merece la pena por ganarse mis afectos, ¿no?",
+    "detail_en": "Bring me an \"Azure Heart\"—a crystal as blue as the sea and clear as the sky. It is some distance away, but I'm sure you'll agree it's worth it for yours truly. Please and thank you, dear!",
     "reward_es": "reclutamiento"
    },
    {
@@ -453690,6 +455575,8 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "detail_es": "Quien quiera que me una a su grupito tiene que pedirlo apestando al inmundo olor de la muerte. Los siguientes indeseables a los que quiero ver caer son los miembros de la Brigada Dunanzo.",
+    "detail_en": "You want me around, you've got to have the stench of death on you. Go fight Corpse-Gaol Dunanzo and maybe I'll join your little crew.",
     "reward_es": "reclutamiento"
    },
    {
@@ -453733,6 +455620,8 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "detail_es": "Acabad con los Errantes del Inframundo y me uniré por fin a vuestro grupo. Los encontraréis en la peña de los Susurros, pero yo ni me plantearía atacarlos. Al menos, no si queréis seguir con vida...",
+    "detail_en": "Go and defeat the Underworld Wanderers at Whispering Rock. If you want me to join you, then get going. But I wouldn't. Not if you like drawing breath.",
     "reward_es": "reclutamiento"
    },
    {
@@ -453774,6 +455663,8 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "detail_es": "Me he enterado de que un arma que forjé para que la gente de una aldea se defendiera ha caído en manos del líder de una banda de ladrones. Ojalá alguien le dé su merecido y entierre la espada.",
+    "detail_en": "I heard that a thief leader who ravaged a village is wielding a sword I once forged for its defense. I'd be grateful if you could defeat those rogues and then bury that weapon where you find them.",
     "reward_es": "reclutamiento"
    },
    {
@@ -453814,6 +455705,8 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "detail_es": "Sssangre... ¡Qué ansia de sangre! Cómo mana, deliciosa, de las cabezasss que cerceno. ¡Beberla es lo que me da fuerzas! ¡Y sssaborearé la tuya! ¡Vamos!",
+    "detail_en": "Blood...how I crave it! Sweet blood, pulsing from the foes whose heads I sssplit, is the most delicious. It is my strength! And I will taste yoursss! Let us duel!",
     "reward_es": "5000 G, 150 Prestigio"
    },
    {
@@ -453856,6 +455749,13 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "act_at": [
+     {
+      "spot": "ルベスの森"
+     }
+    ],
+    "detail_es": "No hay nada más cruel que morir de hambruna. Toda mi familia corrió ese destino, así que inventé una técnica para derribar aves y comérmelas. Pero son rápidas... Veamos si tú eres más veloz que ellas.",
+    "detail_en": "Nothing is crueler than starvation. Took my whole family, it did. So I devised a technique to drop birds right out of the sky, so I could eat 'em. They're fast. Faster than men. Let's see how fast you are.",
     "reward_es": "6000 G, 150 Prestigio"
    },
    {
@@ -453898,6 +455798,13 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "act_at": [
+     {
+      "spot": "コロイオス砦跡"
+     }
+    ],
+    "detail_es": "Me gano la vida cumpliendo misiones de las que nadie quiere encargarse, pero voy a luchar contigo solo por ponerme a prueba. «Sepente golpea primero y dos veces, pero a él nadie le toca». Eso dicen de mí.",
+    "detail_en": "I usually eke out a living doing other people's dirty work. But today I'm challenging you just because I want to test my mettle. Sepente strikes twice, but is never struck—that's what they say about me.",
     "reward_es": "7500 G, 150 Prestigio"
    },
    {
@@ -453940,6 +455847,13 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "act_at": [
+     {
+      "spot": "ハイン砦"
+     }
+    ],
+    "detail_es": "¡No hay nada que me haga sentir más vivo que abatir a un enemigo descomunal! He perfeccionado mis dotes de esgrima para convertirme en un maestro matagigantes. ¡Enfréntate a mí y te lo demostraré!",
+    "detail_en": "Fighting is life...and the greater the foe, the greater the life! I have honed my sword skill to master the art of fighting giants. Face me and I will show you!",
     "reward_es": "9000 G, 150 Prestigio"
    },
    {
@@ -453988,6 +455902,13 @@ window.WIKI={
     ],
     "battalions": [],
     "mounts": [],
+    "act_at": [
+     {
+      "spot": "ディオネ砦"
+     }
+    ],
+    "detail_es": "Una armadura recia, una lanza afilada y pura suerte. Gracias a esas tres cosas, he salido victoriosa en campos de batalla del mundo entero. Ya estoy harta de enfrentarme a debiluchos. ¡A ver qué sabes hacer!",
+    "detail_en": "Sturdy armor, a well-honed spear, and luck. These three things have served me as I stride across the world's battlefields. Yet I tire of fighting the weak... Indulge me!",
     "reward_es": "10000 G, 150 Prestigio"
    },
    {
@@ -454030,6 +455951,13 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "act_at": [
+     {
+      "spot": "封呪の祭壇"
+     }
+    ],
+    "detail_es": "Dicen que los mirmidones son los guerreros más aptos por sus golpes críticos. ¡Bah! Ya no vivimos en la era de las leyendas. En la actualidad, es mucho más efectivo luchar a caballo. ¡Te lo demostraré!",
+    "detail_en": "Some say the critical strikes of myrmidons make them the truest of warriors. Bah! This is no longer the era of legends. Cavalry is far superior in our modern age. Allow me to demonstrate!",
     "reward_es": "10000 G, 150 Prestigio"
    },
    {
@@ -454072,6 +456000,13 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "act_at": [
+     {
+      "spot": "アディティの洞窟"
+     }
+    ],
+    "detail_es": "La belleza de la batalla está en su simpleza. Al final, todo se reduce a que tu oponente falle su tiro y tú aciertes el tuyo. Mi flecha te atravesará la frente desde más allá del horizonte... Así de simple.",
+    "detail_en": "The simplicity of battle is its beauty. In its essence, you need only your shot to hit, and your opponent's to miss. Mine will pierce your brow from beyond the horizon. Accept my simple, beautiful challenge.",
     "reward_es": "10000 G, 150 Prestigio"
    },
    {
@@ -454114,6 +456049,13 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "act_at": [
+     {
+      "spot": "ネメアー大洞窟"
+     }
+    ],
+    "detail_es": "Detesto a los demonios y la magia. Estaría a su merced en batalla si no fuera por mis puños, con los que imparto justicia y purifico todo mal. Ven, deja que purgue tus impurezas.",
+    "detail_en": "Fiends. I detest them. Magic too. Those who are driven to battle are in their thrall. My fists are righteous purifiers of the world. Come and let me purify you too.",
     "reward_es": "11000 G, 150 Prestigio"
    },
    {
@@ -454162,6 +456104,13 @@ window.WIKI={
     ],
     "battalions": [],
     "mounts": [],
+    "act_at": [
+     {
+      "spot": "イアベトス大洞窟"
+     }
+    ],
+    "detail_es": "Mi deseo es matar a un dios. Por muy longevos que sean, sus vidas se pueden segar igualmente. Creo que mi técnica de esgrima destruiría hasta sus almas. ¿Te parece si la ponemos a prueba... contigo?",
+    "detail_en": "I yearn to slay a god. They live long, but still—it is just a life, and can be cut short. I believe my blade technique would scatter their souls. Yours too, just as easily. Shall we test it?",
     "reward_es": "12000 G, 150 Prestigio"
    },
    {
@@ -454205,6 +456154,8 @@ window.WIKI={
       "es": "Flor tetra"
      }
     ],
+    "detail_es": "No nos resulta fácil prepararnos contra los mosanos en vuestra ausencia, majestad. ¿Podríais recolectar flores tetras? Creo que crecen en Amalthea. Son para los niños, en cuyas espaldas recae el peso del futuro.",
+    "detail_en": "We do what we can to brace for the Mosa threat in Your Majesty's absence. Might I ask you to gather Caltrop Flowers for the children who will shoulder the future? If memory serves, they grow in Amalthea.",
     "reward_es": "5500 G, 100 Prestigio"
    },
    {
@@ -454248,6 +456199,8 @@ window.WIKI={
       "es": "Trucha blanca"
      }
     ],
+    "detail_es": "¡Necesitamos ayuda, majestad! ¿Seríais tan amable de enviarnos truchas blancas para ponerlas en conserva? Son peces comunes en Saramis, pero unas bestias marinas están atacando a los pescadores.",
+    "detail_en": "Your Majesty, it's an emergency! Could you please send us White Trout to use as preserved food? Yes, it is a common fish here in Saramis, but sea beasts have lately been capsizing our fishing boats.",
     "reward_es": "5500 G, 300 Prestigio"
    },
    {
@@ -454291,6 +456244,8 @@ window.WIKI={
       "es": "Acero tamahagane"
      }
     ],
+    "detail_es": "Majestad, nuestras patrullas fronterizas necesitan abastecerse de acero tamahagane. Dicen que se puede extraer de las cuevas de Amalthea. Os agradeceríamos mucho que nos enviaseis un poco.",
+    "detail_en": "Your Majesty, our border patrols suffer from a lack of Black-Sand Steel. I have heard it can be mined in Amalthean caves and hoped you might be able to send some our way. Thank you for considering us.",
     "reward_es": "5500 G, 320 Prestigio"
    },
    {
@@ -454334,6 +456289,8 @@ window.WIKI={
       "es": "Melara"
      }
     ],
+    "detail_es": "El otro día, un tipo se desmayó en Megaira por comer demasiadas melaras. El doctor dijo que era una reacción a las propiedades únicas de este hongo. Si me enviáis algunas, tal vez pueda inventar un arma.",
+    "detail_en": "The other day, someone in Megaira ate Melara and fainted. The doctor said it was due to Melara's unique properties. I wondered if we could somehow weaponize this. Could Your Majesty send us some?",
     "reward_es": "5500 G, 320 Prestigio"
    },
    {
@@ -454377,6 +456334,8 @@ window.WIKI={
       "es": "Trifruto"
      }
     ],
+    "detail_es": "Soy el oficial que gestiona las raciones de comida de las tropas y me he dado cuenta de que se animan mucho cuando incluimos trifrutos. ¿Podríais enviarnos unos cuantos? Crecen en Amalthea.",
+    "detail_en": "I'm a provisions officer who packs meals for the soldiers, and I've found including Thry Fruit in our rations helps with morale. I hear it can be harvested in Amalthea, so can you procure some for us?",
     "reward_es": "5500 G, 320 Prestigio"
    },
    {
@@ -454420,6 +456379,8 @@ window.WIKI={
       "es": "Bonito carnoso"
      }
     ],
+    "detail_es": "Nuestros soldados han capturado a un espía mosano. ¿Podríais enviarnos unos bonitos carnosos para recompensar la buena labor de las tropas? Seguro que les encantará tal muestra de agradecimiento.",
+    "detail_en": "Your Majesty, the other day our soldiers captured a Mosa spy. Could you send us some Carna Bonito as a reward for the sharp-eyed soldiers? They'd be delighted to receive such recognition from our queen.",
     "reward_es": "5500 G, 320 Prestigio"
    },
    {
@@ -454463,6 +456424,8 @@ window.WIKI={
       "es": "Pez acero"
      }
     ],
+    "detail_es": "Qué gran honor es ponerme en contacto con vos, majestad. Si no es mucha molestia, os agradecería que enviarais peces acero para los soldados. Habitan al sur del mar de Danann, cerca de Megaira.",
+    "detail_en": "It's an honor to have our words conveyed directly to Your Majesty. If it isn't much trouble, I'd appreciate you sending Steelfish to the front lines. They're native to the southern Danann Sea, near Megaira.",
     "reward_es": "5500 G, 320 Prestigio"
    },
    {
@@ -454506,6 +456469,8 @@ window.WIKI={
       "es": "Locha del Ladon"
      }
     ],
+    "detail_es": "Quiero vender lochas del Ladon y, con los beneficios, comprar armas de calidad para los soldados que me salvaron la vida. Me vendría bien vuestra ayuda para conseguirlo, majestad.",
+    "detail_en": "I want to dry Ladon loaches, sell them, and use the funds to buy high-quality weapons for the soldiers who saved my life. Can you help me make this happen, Your Majesty?",
     "reward_es": "5500 G, 320 Prestigio"
    },
    {
@@ -454549,6 +456514,8 @@ window.WIKI={
       "es": "Rocarraíz"
      }
     ],
+    "detail_es": "¡No puedo creer que le esté pidiendo algo a la mismísima reina! El escuadrón de mi hermana adora una verdura llamada rocarraíz. Quiero darles una alegría antes de que luchen contra los mosanos.",
+    "detail_en": "It's like a dream to convey my wish directly to you, my queen! Are you aware of vegetables called Roca? My little sister's squad loves them, so I want to treat them before they head out to fight the Mosa.",
     "reward_es": "5500 G, 320 Prestigio"
    },
    {
@@ -454592,6 +456559,8 @@ window.WIKI={
       "es": "Sollo del Kothar"
      }
     ],
+    "detail_es": "Dirijo una cantina en la capital y me gustaría deleitar a mis clientes habituales con sollos del Kothar. Si no es mucha molestia, ¿os importaría conseguirme unos cuantos?",
+    "detail_en": "I operate a cafeteria in the royal capital. I'd like to serve some Kothar gar for the benefit of our daily patrons. Sorry to trouble you, but is this something you could help with?",
     "reward_es": "5500 G, 350 Prestigio"
    },
    {
@@ -454635,6 +456604,8 @@ window.WIKI={
       "es": "Mijo desértico"
      }
     ],
+    "detail_es": "Hola, reina Theodora. Mi papá se ha ido a protegernos de los mosanos... ¡Qué miedo dan! A él le encanta comer mijo desértico. ¡Si yo le enviase un montón, se pondría contentísimo!",
+    "detail_en": "Hi, Queen Theodora. My daddy is away keeping me and everyone safe from the scary Mosa. He likes to eat Desert Millet. Can you give me lots to feed him with? Thank you.",
     "reward_es": "5500 G, 350 Prestigio"
    },
    {
@@ -454678,6 +456649,8 @@ window.WIKI={
       "es": "Toxolito"
      }
     ],
+    "detail_es": "Reina de Saramis, solicito vuestra ayuda como jefe de uno de los pueblos del bosque. Hemos diseñado un arma venenosa, pero necesitamos Toxolitos para producirla. Solo así podremos defender nuestro hogar.",
+    "detail_en": "Queen of Saramis, I have a request as chief of one of the forest peoples. We designed a weapon around Venomstone, but we need more in order for it to see wider use. Might you help us protect our forests?",
     "reward_es": "5500 G, 350 Prestigio"
    },
    {
@@ -454721,6 +456694,8 @@ window.WIKI={
       "es": "Piraña de Lir"
      }
     ],
+    "detail_es": "¡Qué petición más curiosa! Los herreros de la capital solicitan que les enviéis pirañas de Lir, y dicen que no les importa que no sean frescas. Me pregunto qué se traerán entre manos... ¿Les ayudaréis?",
+    "detail_en": "I received a strange request from blacksmiths in the royal capital. They asked you to gather Lir fish, but stated that freshness is no object. I know not their intentions for the fish, but can you come to our aid?",
     "reward_es": "5500 G, 350 Prestigio"
    },
    {
@@ -454764,6 +456739,8 @@ window.WIKI={
       "es": "Ocealito"
      }
     ],
+    "detail_es": "¿Habéis oído hablar sobre los ocealitos, majestad? Los marineros saramitas creen que contienen el poder de los mares en su interior. Si me enviáis algunos, los engarzaré en las armas de los soldados.",
+    "detail_en": "Queen Theodora, do you know of Sea-Star Stones? The seafarers of Saramis believe they contain the sea's power. I want to decorate weapons with them to encourage the soldiers. Please send me all you can!",
     "reward_es": "5500 G, 350 Prestigio"
    },
    {
@@ -454801,6 +456778,8 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "detail_es": "¡Hace siglos que nuestros cazadores no atrapan nada! Vamos a recuperar nuestra antigua tradición de celebrar un festival y rogar por la abundancia. Necesitamos una bailarina para animar el ambiente.",
+    "detail_en": "The local hunters can't catch anything! We want to revive an old tradition—putting on a festival to pray for abundance. Would someone send a dancer to enliven the proceedings?",
     "reward_es": "0 G, 200 Prestigio"
    },
    {
@@ -454838,6 +456817,8 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "detail_es": "Gracias a los milicianos que patrullan nuestras calles, vivimos tan seguros que hasta el rácano del alcalde nos ha cedido fondos para hacerles un homenaje. Buscamos una bailarina para la ocasión.",
+    "detail_en": "Thanks to the citizen militia, our village is the picture of tranquility! Our mayor—usually a stingy man—gave us money to celebrate them. So we'd like a dancer to come perform for us.",
     "reward_es": "0 G, 180 Prestigio"
    },
    {
@@ -454875,6 +456856,8 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "detail_es": "Me gustaría celebrar por todo lo alto el nacimiento de mi preciosa nieta. No puedo permitirme pagar mucho, pero me encantaría que una bailarina viniera y nos animara con sus danzas.",
+    "detail_en": "I'm an elderly person living in this village, and I want to celebrate the recent birth of my beautiful granddaughter. I can't pay much, but would you send a dancer for me?",
     "reward_es": "0 G, 200 Prestigio"
    },
    {
@@ -454912,6 +456895,8 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "detail_es": "Los piratas no dan tregua a los mercaderes que navegamos por los mares orientales como yo, así que he decidido crear un navío mercante acorazado y quiero inaugurarlo con un espectáculo de danza.",
+    "detail_en": "I'm a merchant who sails Dagda's eastern seas, and in response to the pirates plaguing us, I decided to create an armored merchant vessel. Would someone dance to a heroic melody for the launching ceremony?",
     "reward_es": "0 G, 200 Prestigio"
    },
    {
@@ -454949,6 +456934,8 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "detail_es": "Los peregrinos que viajan al templo de Aurora pasan por nuestra aldea. El camino es peligroso, así que quiero honrarlos con una oración y una danza por su valentía, pero necesitamos una bailarina.",
+    "detail_en": "Pilgrims to Aurora's temple stop by our village. I so admire their devotion in spite of the dangerous journey, and to honor that, I'd like to bless them with a dance and a prayer. Please send us a dancer.",
     "reward_es": "0 G, 180 Prestigio"
    },
    {
@@ -454986,6 +456973,8 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "detail_es": "¿No serás tú la hermosa bailarina de la que tanto se habla en la capital últimamente? ¿Te importaría venir a actuar para nosotros? ¡Nos ha picado la curiosidad y queremos verte en vivo!",
+    "detail_en": "Rumor is there's a lovely dancer making a name for herself in the imperial capital. That's you, isn't it? Would you consider coming here to perform for us? It would be a delight!",
     "reward_es": "0 G, 180 Prestigio"
    },
    {
@@ -455023,6 +457012,8 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "detail_es": "Mi aldea se especializa en la producción de sal, y un cliente importante va a visitarnos para negociar un contrato. Necesito a alguien que baile de fábula para garantizar que la reunión sea todo un éxito.",
+    "detail_en": "My hamlet specializes in producing salt, and I have an important client coming to discuss a contract. I need someone to perform a beautiful dance to make sure the deal goes through. Please and thank you!",
     "reward_es": "0 G, 180 Prestigio"
    },
    {
@@ -455060,6 +457051,8 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "detail_es": "El capitán de la guardia se va a retirar y nos gustaría despedirnos de él con un banquete de lujo. Lamento la urgencia de la petición, pero... ¡por favor, sería un gran honor que vinieras a bailar para él!",
+    "detail_en": "Pardon my urgency, but the captain of the guard is retiring, and we'd like to send him off with a fabulous banquet. Please come if you can!",
     "reward_es": "0 G, 200 Prestigio"
    },
    {
@@ -455097,6 +457090,8 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "detail_es": "Un espléndido tratante del puerto va a celebrar un festín para no desperdiciar sus excedentes de comida y bebida y, por supuesto, no quiere que falte una bailarina que entretenga al personal.",
+    "detail_en": "A trader at the port overstocked on food and drink. He doesn't want it to go bad, so the generous fellow is throwing a banquet. Can't have a banquet without a dance, right? Come on, we're waiting!",
     "reward_es": "0 G, 200 Prestigio"
    },
    {
@@ -455134,6 +457129,8 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "detail_es": "En este local nos aseguramos de que toda la gente que visita Barsk coma y duerma bien, pero ahora nos gustaría ofrecer también espectáculos como parte del servicio. ¡Queremos que la taberna esté a rebosar!",
+    "detail_en": "Here at Barsk Post Town, we strive to give every traveler a good meal and a warm bed. And now, we'd like to add a dancer to our accommodations. Give us a dance to draw a crowd!",
     "reward_es": "0 G, 200 Prestigio"
    },
    {
@@ -455171,6 +457168,8 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "detail_es": "Antiguamente, nuestro pueblo siempre estaba hasta los topes de forasteros. Ahora solo vienen jabalíes de las arenas, que destrozan las cosechas. Por favor, anima Orens con tu cautivadora danza.",
+    "detail_en": "Used to be a time when our town was bustling—we had travelers here every day. Now our only visitors are sand boars laying waste to our fields... Please, bring some life to the town with your flashy dancing.",
     "reward_es": "0 G, 150 Prestigio"
    },
    {
@@ -455208,6 +457207,8 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "detail_es": "Nuestro puerto comercia con Fódlan, lo que nos reporta pingües beneficios. Dicen que allí valoran el arte, y yo quiero convertir este lugar en una meca de las artes escénicas. ¿Qué tal si bailas para nosotros?",
+    "detail_en": "Our port town does thriving trade with Fódlan. I hear there's wonderful art there, and I'd like to bring the winds of art to our town as well. Would you dance here to inspire us all?",
     "reward_es": "0 G, 150 Prestigio"
    },
    {
@@ -455245,6 +457246,8 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "detail_es": "No me gusta nada el ambiente tan frío que tenemos aquí. ¡Nadie socializa, son unos muermos! Necesitamos algo que nos una y nos anime, así que celebraré un banquete. Pero nos falta una bailarina...",
+    "detail_en": "We've got a lot of aloof people here—they all stick to themselves and don't socialize. It feels like there's a lack of—how to put it—unity? I want to hold a banquet to bring us all together, and I need a dancer!",
     "reward_es": "0 G, 150 Prestigio"
    },
    {
@@ -455282,6 +457285,8 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "detail_es": "Twalinn es una aldea apartada, pero aun así recibimos visitantes que vienen a probar nuestra gastronomía desde todas las regiones. Si te atreves a cruzar el desierto, ¿te importaría venir a bailar?",
+    "detail_en": "Twalinn is a remote village, but travelers come from far and wide for our local specialties. If you don't mind the desert crossing, would you come and dance for all of our visitors?",
     "reward_es": "0 G, 200 Prestigio"
    },
    {
@@ -455319,6 +457324,8 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "detail_es": "Los mejores guerreros del país se citan en el coliseo de nuestra capital para demostrar su valía y labrarse un nombre. Son valientes pero conflictivos, así que... ¿te importaría amansarlos un poco con tu danza?",
+    "detail_en": "The mightiest warriors from across the country gather in our capital to advance their careers or to prove themselves in our arena. They're brave—but combative. Would you calm them with a dance?",
     "reward_es": "0 G, 200 Prestigio"
    },
    {
@@ -455356,6 +457363,8 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "detail_es": "Cuando una bestia ataca mi aldea, no me queda otra que matarla para proteger a mi gente, aunque las vidas que he segado también merecen un homenaje. ¿Podrías bailar junto al monumento a su memoria?",
+    "detail_en": "Any beast that attacks my village, I kill. I have to, to protect the people—but I still wanted to find a way to honor the lives I've taken. The memorial is scant more than a pile of stones, but would you dance at it?",
     "reward_es": "0 G, 200 Prestigio"
    },
    {
@@ -455393,6 +457402,8 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "detail_es": "El pozo que cavaron mis ancestros se ha secado... Según cierto vidente, si una hermosa bailarina de la capital actúa aquí, el agua brotará de nuevo. ¡Por favor, tienes que venir a ayudarnos!",
+    "detail_en": "The well my ancestors dug has dried up... A guy who tells fortunes said that water will spring up if a beautiful dancer from the capital performs here. Can I ask you to come?",
     "reward_es": "0 G, 200 Prestigio"
    },
    {
@@ -455430,6 +457441,8 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "detail_es": "Un cliente importante de Brigid, socio mío, viene de visita. Le ofreceremos la mejor comida y bebida posible, pero las bailarinas de aquí no son nada del otro mundo. ¿Podría ayudarnos una de la capital?",
+    "detail_en": "I'm hosting my trading partner, an important client from Brigid. We have the best in food and drink, but...the dancers here aren't exactly world-class. Is there one in the capital who can help me?",
     "reward_es": "0 G, 200 Prestigio"
    },
    {
@@ -455467,6 +457480,8 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "detail_es": "Vivimos en un pueblo muy humilde, ¡pero al menos tenemos una hermosa vista del océano! Vamos a celebrar una fiesta para agradecérselo al dios del mar. ¿Podrías ayudarnos con una danza?",
+    "detail_en": "Our village doesn't have much, but we do have a beautiful view of the ocean! We'd like to throw a festival to thank the god of the sea. Could you come and perform a dance for us?",
     "reward_es": "0 G, 180 Prestigio"
    },
    {
@@ -455507,6 +457522,8 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "detail_es": "¡La bailarina que contratamos para actuar hoy se ha lesionado! Buscamos una experimentada y de suficiente calidad para remplazarla. ¡No podemos quedarnos con el escenario vacío!",
+    "detail_en": "The dancer we hired to perform is injured! Are there any skilled dancers out there who can fill in for her? I would love to find someone to get on stage.",
     "reward_es": "0 G, 200 Prestigio"
    },
    {
@@ -455557,6 +457574,8 @@ window.WIKI={
       "es": "Sacarila"
      }
     ],
+    "detail_es": "Tu actuación me ha inspirado para seguir al pie del cañón con la taberna. Quiero que la gente de la zona baja disfrute de bebidas nuevas. ¿Podrías traerme los ingredientes y bailar en la fiesta que organizaré?",
+    "detail_en": "You've inspired me to put more work into my tavern—I'd like to sell new drinks for folks from lowtown. Would you bring the ingredients? I'll have a launch party, and you can dance there!",
     "reward_es": "0 G, 150 Prestigio"
    },
    {
@@ -455607,6 +457626,8 @@ window.WIKI={
       "es": "Pimientina"
      }
     ],
+    "detail_es": "¡Gracias a las nuevas bebidas y a tus actuaciones, la taberna va viento en popa! Ahora quiero preparar bebidas nuevas para atraer a los capitanes de los navíos mercantes. ¿Podrías traerme los ingredientes?",
+    "detail_en": "Between the new drinks and your dancing, this place is doing great! Now, I want to make some beverages that appeal to the merchant captains who come through town. Would you find the ingredients?",
     "reward_es": "0 G, 180 Prestigio"
    },
    {
@@ -455657,6 +457678,8 @@ window.WIKI={
       "es": "Agrarica"
      }
     ],
+    "detail_es": "Nuestra selección de bebidas y tus bailes atraen mucha clientela, y ahora me propongo captar la atención de la clase media con alguna novedad. ¿Podrías traerme ingredientes y bailar después?",
+    "detail_en": "With the expanded menu and you drawing in so many guests, I've got loads of new customers. Now I want to invite some notable middle-class people. Would you give me the ingredients, and a dance?",
     "reward_es": "0 G, 200 Prestigio"
    },
    {
@@ -455718,6 +457741,8 @@ window.WIKI={
       "es": "Calicanto"
      }
     ],
+    "detail_es": "¡Hasta en la zona alta han oído hablar de ti y de nuestras bebidas! Ahora, nobleza y burguesía también quieren visitar la taberna... ¡Hay que preparar nuevas bebidas para sorprenderlos!",
+    "detail_en": "Word about you—and our drinks!—has spread even to hightown. Now, the wealthy and the nobles want to come and enjoy the tavern. We've got to make something that satisfies their palates!",
     "reward_es": "0 G, 200 Prestigio"
    },
    {
@@ -455761,6 +457786,8 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "detail_es": "A la gente de las aldeas les vendría bien algo que les levantase la moral para sobrellevar mejor las tareas de reconstrucción. ¿Te importaría visitarlos y bailar para ellos?",
+    "detail_en": "I'd like for you to visit some villages and use your dancing to inspire them... Make their lives a little easier. Please visit them all after they've been rebuilt.",
     "reward_es": "0 G, 50 Prestigio"
    },
    {
@@ -455806,6 +457833,8 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "detail_es": "¿Te importaría bailar en cuatro ciudades de los países vasallos una vez que concluyan las labores de reconstrucción? Sé que quedan muy lejos, pero la gente necesita algo que les levante el ánimo.",
+    "detail_en": "It's a bit of a trek, but would you head out to cities in the vassal countries to invigorate people with a dance? There are four places I want you to visit once they've been rebuilt.",
     "reward_es": "0 G, 50 Prestigio"
    },
    {
@@ -455863,6 +457892,15 @@ window.WIKI={
       "es": "Hingosha"
      }
     ],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Taberna",
+      "area_en": "Tavern"
+     }
+    ],
+    "detail_es": "Tengo el collar que necesitas para ser mi sucesora, pero unos canallas me atacaron y lo dañaron. ¿Podrías traerme los materiales que necesito para repararlo?",
+    "detail_en": "I possess the necklace you'll need to become my successor, but some ruffians attacked me and damaged it. Would you bring me the materials I need for a repair?",
     "reward_es": "0 G, 0 Prestigio, Collar de baile"
    },
    {
@@ -455908,6 +457946,15 @@ window.WIKI={
       "es": "Piedra de refinado"
      }
     ],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "landmark_es": "Tablón de la zona alta",
+      "landmark_en": "Hightown Bulletin Board"
+     }
+    ],
+    "detail_es": "¿Tienes alguna Piedra de refinado? ¡Sirven para refinar o reparar armas! Como no mantenga las mías a punto, no podré trabajar. Me estaba planteando ir a la Mina de Niraga, a ver si encuentro alguna...",
+    "detail_en": "You got any Smithing Stones? They can be used to refine or repair weapons! If I don't keep my weapons in shape, I'll be useless. Maybe I oughta go to Niraga Mine and dig some up?",
     "reward_es": "600 G, 30 Prestigio"
    },
    {
@@ -455949,6 +457996,22 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "landmark_es": "Coliseo",
+      "landmark_en": "Arena"
+     }
+    ],
+    "act_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "landmark_es": "Posada de la zona central",
+      "landmark_en": "City Inn"
+     }
+    ],
+    "detail_es": "Quiero comprarle un regalo de cumpleaños a mi novio, que está en la entrada de la posada, pero no sé qué cosas le gustan. ¿Podrías indagar un poco al respecto?",
+    "detail_en": "I want to buy the man by the inn a birthday present, but I'm not sure what kinds of things he likes. Could you ask him for me?",
     "reward_es": "600 G, 30 Prestigio, Adorno ecuestre"
    },
    {
@@ -456005,6 +458068,25 @@ window.WIKI={
       "es": "Ouranolito"
      }
     ],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Zona baja",
+      "area_en": "Lowtown"
+     }
+    ],
+    "examine_at": [
+     {
+      "spot": "クーガー大森林帯",
+      "item": {
+       "id": "IID_ウラノタイト",
+       "es": "Ouranolito"
+      },
+      "n": 3
+     }
+    ],
+    "detail_es": "Estoy llevando a cabo un experimento para el que necesito un tipo concreto de piedra llamado Ouranolito. Si no es mucho pedir, ¿podrías traerme alguna muestra?",
+    "detail_en": "I'm currently working on a research experiment, but I need a rare stone. It's called Ouranotite. If you have time, could you please gather some for me?",
     "reward_es": "0 G, 80 Prestigio, Arco tempestad"
    },
    {
@@ -456066,6 +458148,15 @@ window.WIKI={
       "es": "Cristal espiritual"
      }
     ],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Zona central",
+      "area_en": "City Streets"
+     }
+    ],
+    "detail_es": "Para profundizar en nuestra investigación sobre la flamma, precisamos un Cristal espiritual. ¿Sería posible que me lo consiguieras?",
+    "detail_en": "Our organization's research requires a sample of a Soul Crystal in order for our efforts to move forward. If you happen to find one, would you bring it to me?",
     "reward_es": "0 G, 30 Prestigio, Bastón monacal"
    },
    {
@@ -456117,6 +458208,15 @@ window.WIKI={
       "es": "Carta lacrada"
      }
     ],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Puerto",
+      "area_en": "Port"
+     }
+    ],
+    "detail_es": "Existe una carta que se envió desde otro territorio. El mensajero que la portaba fue asesinado, mas tuvo la astucia de esconderla antes de morir. Encuentra la carta y tráemela... pero no se te ocurra abrirla.",
+    "detail_en": "There is a secret letter from a certain country, and its previous courier was killed, however, he was able to hide it before his death. I charge you with this, traveler... Find it and bring it here to me.",
     "reward_es": "1000 G, 30 Prestigio"
    },
    {
@@ -456172,6 +458272,15 @@ window.WIKI={
       "es": "Carta lacrada"
      }
     ],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Barrio templos (parte baja)",
+      "area_en": "Lower Temple Row"
+     }
+    ],
+    "detail_es": "Quizá puedas ayudarme. Ando a la caza de una facción secreta que opera en Dagda. Si alguien te pide que encuentres un objeto sospechoso, te ruego que me lo entregues a mí.",
+    "detail_en": "Perhaps you can help. See, I'm pursuing a suspicious group here in Dagda. If someone ever asks you to deliver anything out of the ordinary, would you bring it to me instead?",
     "reward_es": "0 G, 200 Prestigio, Licencia intermedia"
    },
    {
@@ -456216,6 +458325,15 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Puerto",
+      "area_en": "Port"
+     }
+    ],
+    "detail_es": "Necesito a alguien para un encargo sencillo: encontrar y matar a Inno. Eres libre de rechazar la oferta, pero ambos sabemos que eso no va a ocurrir.",
+    "detail_en": "It's a simple request—kill someone named Inno at the place I point you to. Don't want to? Then forget I said anything. But we both know you'll do it.",
     "reward_es": "5000 G, 30 Prestigio"
    },
    {
@@ -456274,6 +458392,15 @@ window.WIKI={
       "es": "Vial de flamma"
      }
     ],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Barrio templos (parte baja)",
+      "area_en": "Lower Temple Row"
+     }
+    ],
+    "detail_es": "¿Has oído hablar de la flamma? Su consumo se ha disparado en la capital por culpa de unos traficantes que se ocultan en el Paso de Merak. Necesito que me ayudes a incautar su alijo.",
+    "detail_en": "Have you heard of flamma? Apparently its number of users is on the rise. We know that the source is a group hiding at Merak Pass, but I'll need your help to take them down and seize their product.",
     "reward_es": "3000 G, 30 Prestigio, Acero wootz, Acero wootz"
    },
    {
@@ -456330,6 +458457,24 @@ window.WIKI={
       "es": "Espada histórica"
      }
     ],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Puerto",
+      "area_en": "Port"
+     }
+    ],
+    "examine_at": [
+     {
+      "spot": "イアベトス大洞窟",
+      "item": {
+       "id": "IID_公女の宝剣",
+       "es": "Espada histórica"
+      }
+     }
+    ],
+    "detail_es": "Hace tiempo robaron algo muy valioso de... bueno, el lugar es lo de menos. Busco a alguien competente que vaya a la Caverna de Iapetus, al noroeste de Arago, y me lo traiga. Ofrezco una gran recompensa.",
+    "detail_en": "A while back something was stolen from... It's not important. I'm looking for someone to get it back. The Iapetus Cavern, northwest of Arago. There's a reward, including extra if you keep quiet.",
     "reward_es": "0 G, 0 Prestigio, Insignia incandescente"
    },
    {
@@ -456385,6 +458530,15 @@ window.WIKI={
       "es": "Hakuren"
      }
     ],
+    "giver_at": [
+     {
+      "spot": "帝都ダグシオン",
+      "area_es": "Barrio templos (parte alta)",
+      "area_en": "Upper Temple Row"
+     }
+    ],
+    "detail_es": "¿Podríais traernos algo de comida? Es para mis elefantes de guerra. Quiero darles Hakuren, una planta que solo crece en sitios concretos. He visto algunas cerca de una hilera de tres rocas.",
+    "detail_en": "Can you find some food for my War Elephants? I want to feed them a vegetable called Hakuren, but it grows in rare locations. I think I once picked some in a place with three rocks in a row...",
     "reward_es": "10000 G, 50 Prestigio"
    },
    {
@@ -456430,6 +458584,8 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "detail_es": "Quiero hacerte entrega de algo: un arma que me llevé al abandonar cierta organización. Sus miembros me pisan los talones, y creo que, como espadachín de renombre, contigo estará entre buenas manos.",
+    "detail_en": "I'd like you to hold on to something—a weapon I took when I left a certain organization. There are pursuers closing in on me, and as a renowned swordsman, you seem like a good person to leave it with.",
     "reward_es": "0 G, 0 Prestigio, Prototipo I, Agarthanio"
    },
    {
@@ -456475,6 +458631,8 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "detail_es": "Quiero hacerte entrega de algo: un arma que me llevé al abandonar cierta organización. Sus miembros me pisan los talones, y creo que, como respetada monarca, contigo estará en buenas manos.",
+    "detail_en": "I'd like you to hold on to something—a weapon I took when I left a certain organization. There are pursuers closing in on me, and as a respected monarch, you seem like a good person to leave it with.",
     "reward_es": "0 G, 0 Prestigio, Prototipo XI, Agarthanio"
    },
    {
@@ -456520,6 +458678,8 @@ window.WIKI={
     "class_unlock": [],
     "battalions": [],
     "mounts": [],
+    "detail_es": "Quiero hacerte entrega de algo: un arma que me llevé al abandonar cierta organización. Sus miembros me pisan los talones, y creo que, dada tu enorme reputación, contigo estará en buenas manos.",
+    "detail_en": "I'd like you to hold on to something—a weapon I took when I left a certain organization. There are pursuers closing in on me, and with your daunting reputation, you seem like a good person to leave it with.",
     "reward_es": "0 G, 0 Prestigio, Prototipo V, Agarthanio"
    }
   ],

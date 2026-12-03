@@ -6,7 +6,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["mapa_rutas"]={
     "kind": "ciudad",
     "region": "R_アマルテア",
     "cai_p1": true,
-    "hidden_until": null,
+    "hidden_until": [
+     "historia cap. 0-2",
+     "historia cap. 1-3",
+     "historia cap. 1-2",
+     "historia cap. 1-4",
+     "historia cap. 1-3",
+     "historia cap. 2-5",
+     "historia cap. 3-1"
+    ],
     "map_item": null,
     "search": null,
     "farm": null,
@@ -85,7 +93,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["mapa_rutas"]={
     "kind": "ciudad",
     "region": "R_ニュシアデス",
     "cai_p1": false,
-    "hidden_until": null,
+    "hidden_until": [
+     "historia cap. 0-1",
+     "historia cap. 1-9",
+     "historia cap. 1-9"
+    ],
     "map_item": null,
     "search": {
      "first_time_conds": [],
@@ -918,8 +930,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["mapa_rutas"]={
     "cai_p1": true,
     "hidden_until": [
      "Buscar en Paso de Dragdon",
-     "hablar con un lugareño ",
-     "hablar con un lugareño "
+     "condición Parte 3, desde el cap. 4"
     ],
     "map_item": null,
     "search": null,
@@ -1755,7 +1766,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["mapa_rutas"]={
     "kind": "campo",
     "region": "R_アマルテア",
     "cai_p1": true,
-    "hidden_until": null,
+    "hidden_until": [
+     "historia cap. 0-2",
+     "historia cap. 2-4"
+    ],
     "map_item": null,
     "search": {
      "first_time_conds": [],
@@ -2695,7 +2709,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["mapa_rutas"]={
     "kind": "tierra de cultivo",
     "region": "R_アマルテア",
     "cai_p1": true,
-    "hidden_until": null,
+    "hidden_until": [
+     "aceptar la misión Entrada robada"
+    ],
     "map_item": null,
     "search": {
      "first_time_conds": [],
@@ -2894,7 +2910,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["mapa_rutas"]={
     "kind": "campo",
     "region": "R_アマルテア",
     "cai_p1": true,
-    "hidden_until": null,
+    "hidden_until": [
+     "actuar Leda en Yaaman"
+    ],
     "map_item": null,
     "search": {
      "first_time_conds": [],
@@ -3771,7 +3789,11 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["mapa_rutas"]={
     "kind": "campo",
     "region": "R_メリアス",
     "cai_p1": true,
-    "hidden_until": null,
+    "hidden_until": [
+     "aceptar la misión La sombra del terror",
+     "aceptar la misión Cristal espiritual",
+     "aceptar la misión Cristal espiritual"
+    ],
     "map_item": null,
     "search": {
      "first_time_conds": [
@@ -4061,7 +4083,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["mapa_rutas"]={
     "kind": "campo",
     "region": "R_サヴェロン",
     "cai_p1": true,
-    "hidden_until": null,
+    "hidden_until": [
+     "actuar Leda en Alecto"
+    ],
     "map_item": null,
     "search": {
      "first_time_conds": [],
@@ -4256,6 +4280,21 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["mapa_rutas"]={
      "pasar el puesto Fortaleza de Kyklops"
     ],
     "map_item": "Mapa de Saveilon",
+    "search": null,
+    "farm": null,
+    "lure": null,
+    "reveals_on_arrival": null,
+    "reveals_on_search": null
+   },
+   "トロイアの祠": {
+    "es": "Santuario de Troy",
+    "kind": "lugar emblemático",
+    "region": "R_サヴェロン",
+    "cai_p1": true,
+    "hidden_until": [
+     "historia cap. 1-1"
+    ],
+    "map_item": null,
     "search": null,
     "farm": null,
     "lure": null,
@@ -5039,7 +5078,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["mapa_rutas"]={
     "kind": "campo",
     "region": "R_オーマ",
     "cai_p1": true,
-    "hidden_until": null,
+    "hidden_until": [
+     "actuar Leda en Benetnasch"
+    ],
     "map_item": null,
     "search": {
      "first_time_conds": [],
@@ -5193,7 +5234,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["mapa_rutas"]={
     "kind": "campo",
     "region": "R_ランバス",
     "cai_p1": false,
-    "hidden_until": null,
+    "hidden_until": [
+     "desvío La estatua robada del guerrero"
+    ],
     "map_item": null,
     "search": {
      "first_time_conds": [],
@@ -5466,7 +5509,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["mapa_rutas"]={
     "kind": "campo",
     "region": "R_ランバス",
     "cai_p1": false,
-    "hidden_until": null,
+    "hidden_until": [
+     "actuar Leda en Daimōn"
+    ],
     "map_item": null,
     "search": {
      "first_time_conds": [],
@@ -6446,7 +6491,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["mapa_rutas"]={
     "kind": "campo",
     "region": "R_バシテア",
     "cai_p1": false,
-    "hidden_until": null,
+    "hidden_until": [
+     "actuar Leda en Whill"
+    ],
     "map_item": null,
     "search": {
      "first_time_conds": [],
@@ -6647,7 +6694,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["mapa_rutas"]={
     "kind": "campo",
     "region": "R_バシテア",
     "cai_p1": false,
-    "hidden_until": null,
+    "hidden_until": [
+     "aceptar la misión Petición de Olympia: Corazón cerúleo"
+    ],
     "map_item": null,
     "search": {
      "first_time_conds": [
@@ -6738,7 +6787,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["mapa_rutas"]={
     "kind": "campo",
     "region": "R_バシテア",
     "cai_p1": false,
-    "hidden_until": null,
+    "hidden_until": [
+     "actuar Leda en Breston"
+    ],
     "map_item": null,
     "search": {
      "first_time_conds": [],
@@ -6882,7 +6933,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["mapa_rutas"]={
     "kind": "campo",
     "region": "R_ブラクシテア",
     "cai_p1": false,
-    "hidden_until": null,
+    "hidden_until": [
+     "actuar Leda en Mons"
+    ],
     "map_item": null,
     "search": {
      "first_time_conds": [],
@@ -7453,7 +7506,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["mapa_rutas"]={
     "kind": "campo",
     "region": "R_エレクトラ",
     "cai_p1": true,
-    "hidden_until": null,
+    "hidden_until": [
+     "actuar Leda en Puerto de Callianeira"
+    ],
     "map_item": null,
     "search": {
      "first_time_conds": [],
@@ -9438,7 +9493,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["mapa_rutas"]={
     "kind": "campo",
     "region": "R_タレイア",
     "cai_p1": false,
-    "hidden_until": null,
+    "hidden_until": [
+     "actuar Leda en Puerto de Niiza"
+    ],
     "map_item": null,
     "search": {
      "first_time_conds": [],
@@ -9838,7 +9895,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["mapa_rutas"]={
     "kind": "campo",
     "region": "R_ソリダス",
     "cai_p1": false,
-    "hidden_until": null,
+    "hidden_until": [
+     "actuar Leda en Ciudadela de Mahón"
+    ],
     "map_item": null,
     "search": {
      "first_time_conds": [],
@@ -9941,7 +10000,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["mapa_rutas"]={
     "kind": "campo",
     "region": "R_ソリダス",
     "cai_p1": false,
-    "hidden_until": null,
+    "hidden_until": [
+     "actuar Leda en Osiris"
+    ],
     "map_item": null,
     "search": {
      "first_time_conds": [],
@@ -11486,7 +11547,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["mapa_rutas"]={
     "kind": "campo",
     "region": "R_カスタリア",
     "cai_p1": true,
-    "hidden_until": null,
+    "hidden_until": [
+     "actuar Leda en Puerto de Pandora"
+    ],
     "map_item": null,
     "search": {
      "first_time_conds": [],
@@ -12495,7 +12558,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["mapa_rutas"]={
     "kind": "campo",
     "region": "R_ニュシアデス",
     "cai_p1": false,
-    "hidden_until": null,
+    "hidden_until": [
+     "actuar Leda en Twalinn"
+    ],
     "map_item": null,
     "search": {
      "first_time_conds": [],
@@ -13766,7 +13831,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["mapa_rutas"]={
     "kind": "campo",
     "region": "R_リル海",
     "cai_p1": false,
-    "hidden_until": null,
+    "hidden_until": [
+     "historia cap. 1-8"
+    ],
     "map_item": null,
     "search": {
      "first_time_conds": [],
@@ -14213,7 +14280,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["mapa_rutas"]={
     "kind": "mazmorra",
     "region": "R_ニュシアデス",
     "cai_p1": false,
-    "hidden_until": null,
+    "hidden_until": [
+     "historia cap. 1-9",
+     "historia cap. 1-9"
+    ],
     "map_item": null,
     "search": null,
     "farm": null,
@@ -14241,7 +14311,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["mapa_rutas"]={
     "kind": "mazmorra",
     "region": "R_ニュシアデス",
     "cai_p1": false,
-    "hidden_until": null,
+    "hidden_until": [
+     "historia cap. 1-9"
+    ],
     "map_item": null,
     "search": null,
     "farm": null,
@@ -19751,7 +19823,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["mapa_rutas"]={
     "kind": "ciudad",
     "region": null,
     "cai_p1": false,
-    "hidden_until": null,
+    "hidden_until": [
+     "historia cap. 1-9"
+    ],
     "map_item": null,
     "search": null,
     "farm": null,
@@ -19764,7 +19838,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["mapa_rutas"]={
     "kind": "ciudad",
     "region": null,
     "cai_p1": false,
-    "hidden_until": null,
+    "hidden_until": [
+     "historia cap. 0-3"
+    ],
     "map_item": null,
     "search": null,
     "farm": null,
@@ -19777,7 +19853,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["mapa_rutas"]={
     "kind": "ciudad",
     "region": null,
     "cai_p1": false,
-    "hidden_until": null,
+    "hidden_until": [
+     "historia cap. 2-2"
+    ],
     "map_item": null,
     "search": null,
     "farm": null,
@@ -19842,7 +19920,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["mapa_rutas"]={
     "kind": "ciudad",
     "region": null,
     "cai_p1": false,
-    "hidden_until": null,
+    "hidden_until": [
+     "historia cap. 2-5"
+    ],
     "map_item": null,
     "search": null,
     "farm": null,
@@ -19894,7 +19974,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["mapa_rutas"]={
     "kind": "ciudad",
     "region": null,
     "cai_p1": false,
-    "hidden_until": null,
+    "hidden_until": [
+     "historia cap. 2-1"
+    ],
     "map_item": null,
     "search": null,
     "farm": null,
@@ -19920,7 +20002,9 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["mapa_rutas"]={
     "kind": "ciudad",
     "region": null,
     "cai_p1": false,
-    "hidden_until": null,
+    "hidden_until": [
+     "historia cap. 1-1"
+    ],
     "map_item": null,
     "search": null,
     "farm": null,
@@ -56664,15 +56748,6 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["mapa_rutas"]={
      "extra_windows": null
     },
     "away_groups": {
-     "PID_ディートリヒ": [
-      [
-       "1449-02-20",
-       "1449-02-28",
-       [
-        "行方不明"
-       ]
-      ]
-     ],
      "PID_アナトリア": [
       [
        "1449-02-20",
@@ -56701,6 +56776,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["mapa_rutas"]={
       ]
      ],
      "PID_クレオブロス": [
+      [
+       "1449-02-20",
+       "1449-02-28",
+       [
+        "行方不明"
+       ]
+      ]
+     ],
+     "PID_ディートリヒ": [
       [
        "1449-02-20",
        "1449-02-28",
@@ -60053,15 +60137,6 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["mapa_rutas"]={
      "extra_windows": null
     },
     "away_groups": {
-     "PID_ディートリヒ": [
-      [
-       "1449-03-01",
-       "1449-03-07",
-       [
-        "行方不明"
-       ]
-      ]
-     ],
      "PID_アナトリア": [
       [
        "1449-03-01",
@@ -60072,6 +60147,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["mapa_rutas"]={
       ]
      ],
      "PID_クレオブロス": [
+      [
+       "1449-03-01",
+       "1449-03-07",
+       [
+        "行方不明"
+       ]
+      ]
+     ],
+     "PID_ディートリヒ": [
       [
        "1449-03-01",
        "1449-03-07",
@@ -145967,15 +146051,6 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["mapa_rutas"]={
      "extra_windows": null
     },
     "away_groups": {
-     "PID_ディートリヒ": [
-      [
-       "1449-03-01",
-       "1449-03-07",
-       [
-        "行方不明"
-       ]
-      ]
-     ],
      "PID_アナトリア": [
       [
        "1449-03-01",
@@ -145986,6 +146061,15 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["mapa_rutas"]={
       ]
      ],
      "PID_クレオブロス": [
+      [
+       "1449-03-01",
+       "1449-03-07",
+       [
+        "行方不明"
+       ]
+      ]
+     ],
+     "PID_ディートリヒ": [
       [
        "1449-03-01",
        "1449-03-07",
@@ -171768,20 +171852,6 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["mapa_rutas"]={
      "extra_windows": null
     },
     "away_groups": {
-     "PID_ディートリヒ": [
-      [
-       "1449-09-17",
-       "1449-09-22",
-       [
-        "マーズ神殿",
-        "トバリンの村",
-        "フェザーン関",
-        "コンロンの里",
-        "トバリンの村",
-        "マーズ神殿"
-       ]
-      ]
-     ],
      "PID_アナトリア": [
       [
        "1449-09-17",
@@ -171806,6 +171876,20 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["mapa_rutas"]={
        [
         "行方不明",
         "リベイラ村"
+       ]
+      ]
+     ],
+     "PID_ディートリヒ": [
+      [
+       "1449-09-17",
+       "1449-09-22",
+       [
+        "マーズ神殿",
+        "トバリンの村",
+        "フェザーン関",
+        "コンロンの里",
+        "トバリンの村",
+        "マーズ神殿"
        ]
       ]
      ],
