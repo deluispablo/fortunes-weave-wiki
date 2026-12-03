@@ -35,8 +35,9 @@ function gearCatalog(route, part) {
     const where = s => (!s ? '' : s.kind ? armsSrcLine(s) : esc(LANG === 'en' ? s.en : s.es));
     const row = x => { const it = ITEMS[x.iid], en = LANG === 'en';
       const tags = [...x.marks.map(m => MARK[m]()), t('Peso {w}', { w: x.w })].map(s => `<span class="mm-tag">${esc(s)}</span>`).join('');
-      return `<details class="aw-u"><summary>${itemIco(x.iid, 'ico')}<span class="aw-n">${esc(nm(it))}</span><span class="mm-tag">${x.tier}</span>${armsCurseTag(x.iid)}<span class="aw-w">${when(x)}</span></summary><div class="aw-b">` +
+      return `<details class="aw-u"><summary>${itemIco(x.iid, 'ico')}<span class="aw-n">${esc(nm(it))}</span>${effIcons(x.iid, { size: 'inline' })}<span class="mm-tag">${x.tier}</span>${armsCurseTag(x.iid)}<span class="aw-w">${when(x)}</span></summary><div class="aw-b">` +
         `<p>${tags}</p><p>${esc(en ? x.why_en : x.why)}</p>` + (x.src ? `<p>${where(x.src)}</p>` : '') +
+        (it.weapon?.effective ? `<p>${t('Eficaz contra')}: ${effIcons(x.iid)}</p>` : '') +
         `<p class="mut">${esc((en ? it.effect_en : it.effect_es) || '')} · ${L('objeto', x.iid, t('Ficha'))}</p>` +
         (x.web ? `<p class="mut">${esc(en ? x.web.en : x.web.es)}</p>` : '') + '</div></details>'; };
     const types = Object.keys(cat).filter(ty => !tipo || ty === tipo);

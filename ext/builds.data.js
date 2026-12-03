@@ -165,8 +165,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
       "lacks_role": "tanque"
      }
     ],
-    "why": "Soldado acorazado (Def +25, maestra Contra mayor) y Hoplita (Def +30, Fue +15). Cinco fuentes coinciden. Su punto débil es Res 20: el Canto de frescor de Leda (+7 Res) lo tapa.",
-    "why_en": "Armored Soldier (Def +25, mastery Greater Counter) and Hoplite (Def +30, Str +15). Five sources agree. His weak spot is Res 20: Leda's Song of Icewater (+7 Res) covers it.",
+    "why": "Soldado acorazado (Def +25, maestra Contra mayor) y Hoplita (Def +30, Fue +15). Cinco fuentes coinciden. Su punto débil es crec. Res 20 %: el Canto de frescor de Leda (+7 Res) lo tapa.",
+    "why_en": "Armored Soldier (Def +25, mastery Greater Counter) and Hoplite (Def +30, Str +15). Five sources agree. His weak spot is Res growth 20%: Leda's Song of Icewater (+7 Res) covers it.",
     "fits": "Si falta el tanque físico del equipo o hay muchos enemigos con lanza y hacha.",
     "fits_en": "If the team lacks a physical tank or the map has many lance and axe enemies.",
     "routes": [
@@ -218,8 +218,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "tanque"
     ],
     "when": [],
-    "why": "Soldado acorazado (Def +25, Contra mayor) y Hoplita (Def +30). Deber protector deja el daño recibido al 90 %. Res 20: un escudo de Res o curas cerca.",
-    "why_en": "Armored Knight (Def +25, Great Counter) and Dreadnought (Def +30). His personal skill cuts damage taken to 90 %. Res 20: a Res shield or healers nearby.",
+    "why": "Soldado acorazado (Def +25, Contra mayor) y Hoplita (Def +30). Deber protector deja el daño recibido al 90 %. crec. Res 20 %: un escudo de Res o curas cerca.",
+    "why_en": "Armored Knight (Def +25, Great Counter) and Dreadnought (Def +30). His personal skill cuts damage taken to 90 %. Res growth 20%: a Res shield or healers nearby.",
     "fits": "Si faltan acorazados: esta ruta tiene pocos.",
     "fits_en": "If you lack armored units: this route has few.",
     "routes": [
@@ -248,8 +248,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
       "lacks_role": "tanque"
      }
     ],
-    "why": "Deber protector reduce el daño recibido al 90 % y Hoplita da Def +30. Su Res 20 es el punto débil. Aquí sobra: Theodora y Tobias ya son tanques.",
-    "why_en": "Guardian's Duty cuts damage taken to 90 % and Dreadnought gives Def +30. His Res 20 is the weak spot. Here he is redundant: Theodora and Tobias already tank.",
+    "why": "Deber protector reduce el daño recibido al 90 % y Hoplita da Def +30. Su crec. Res 20 % es el punto débil. Aquí sobra: Theodora y Tobias ya son tanques.",
+    "why_en": "Guardian's Duty cuts damage taken to 90 % and Dreadnought gives Def +30. His Res growth 20% is the weak spot. Here he is redundant: Theodora and Tobias already tank.",
     "fits": "Solo si falta tanque.",
     "fits_en": "Only if you lack a tank.",
     "routes": [
@@ -273,8 +273,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "tanque"
     ],
     "when": [],
-    "why": "Hoplita y Caballero bastión (Bloqueo) con Armadura móvil+ (6 de Mov). Cinco fuentes coinciden; lanza antes que hacha. Res 20: Bendición de Aurora o escudo de Res.",
-    "why_en": "Dreadnought into Castle Knight (Intercept) with the armor movement skill (Mov 6). Five sources agree; lance before axe. Res 20: Aurora's blessing or a Res shield.",
+    "why": "Hoplita y Caballero bastión (Bloqueo) con Armadura móvil+ (6 de Mov). Cinco fuentes coinciden; lanza antes que hacha. crec. Res 20 %: Bendición de Aurora o escudo de Res.",
+    "why_en": "Dreadnought into Castle Knight (Intercept) with the armor movement skill (Mov 6). Five sources agree; lance before axe. Res growth 20%: Aurora's blessing or a Res shield.",
     "fits": "Casi siempre como muro del equipo.",
     "fits_en": "Almost always as the team's wall.",
     "parts": [
@@ -300,12 +300,12 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
     "why_en": "Charioteer is mounted and its hidden growth rises with level.",
     "fits": "Si ya hay quien tanquee.",
     "fits_en": "If someone else already tanks.",
+    "routes": [
+     "leda"
+    ],
     "parts": [
      0,
      1
-    ],
-    "routes": [
-     "leda"
     ]
    }
   ],
@@ -727,6 +727,33 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
     ]
    },
    {
+    "id": "caladrio",
+    "name": "Caladrio con Magonius",
+    "name_en": "Caladrius with a Magonius",
+    "path": [
+     "Augur",
+     "Chamán",
+     "Caladrio"
+    ],
+    "weapon": "Magia negra",
+    "roles": [
+     "mago",
+     "montado"
+    ],
+    "when": [],
+    "why": "Con Magonius crece Mag 75; con Magonius negro, Mag 70 y Vel 55. Supera a Vate en PV, Vel y Def (40 frente a 20).",
+    "why_en": "With a Magonius she grows Mag 75; with a black Magonius, Mag 70 and Spd 55. She beats Sage in HP, Spd and Def (40 against 20).",
+    "fits": "Si Cai y Ultand no se llevan ya los Magonius.",
+    "fits_en": "If Cai and Ultand do not already take the Magonius.",
+    "routes": [
+     "cai"
+    ],
+    "parts": [
+     0,
+     1
+    ]
+   },
+   {
     "id": "obispa",
     "name": "Obispa con Nosferatu",
     "name_en": "Nosferatu bishop",
@@ -954,33 +981,6 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      2,
      3
     ]
-   },
-   {
-    "id": "caladrio",
-    "name": "Caladrio con Magonius",
-    "name_en": "Caladrius with a Magonius",
-    "path": [
-     "Augur",
-     "Chamán",
-     "Caladrio"
-    ],
-    "weapon": "Magia negra",
-    "roles": [
-     "mago",
-     "montado"
-    ],
-    "when": [],
-    "why": "Con Magonius crece Mag 75; con Magonius negro, Mag 70 y Vel 55. Supera a Vate en PV, Vel y Def (40 frente a 20).",
-    "why_en": "With a Magonius she grows Mag 75; with a black Magonius, Mag 70 and Spd 55. She beats Sage in HP, Spd and Def (40 against 20).",
-    "fits": "Si Cai y Ultand no se llevan ya los Magonius.",
-    "fits_en": "If Cai and Ultand do not already take the Magonius.",
-    "routes": [
-     "cai"
-    ],
-    "parts": [
-     0,
-     1
-    ]
    }
   ],
   "PID_シロッコ": [
@@ -1160,8 +1160,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "golpe"
     ],
     "when": [],
-    "why": "Fue 40 y Mag 40: con la magia ya cubierta, Mirmidón y Shido con Espada trueno.",
-    "why_en": "Str 40 and Mag 40: with magic already covered, Myrmidon and Shido with a Levin Sword.",
+    "why": "crec. Fue 40 % y crec. Mag 40 %: con la magia ya cubierta, Mirmidón y Shido con Espada trueno.",
+    "why_en": "Str growth 40% and Mag growth 40%: with magic already covered, Myrmidon and Shido with a Levin Sword.",
     "fits": "Si ya tienes dos magos o piensas fusionarlo en la Parte 3.",
     "fits_en": "If you already have two mages or plan to fuse him in Part 3.",
     "routes": [
@@ -1382,8 +1382,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "esquiva"
     ],
     "when": [],
-    "why": "Vel 55 y Viento huracanado (Gol +20 si dobla por 3 o más) con espadas ligeras o Espada de levin. Llega con prestigio 10 y poco autonivel.",
-    "why_en": "Spd 55 and her personal (Hit +20 when her attack speed lead is 3+) with light swords or a Levin Sword. She arrives at renown 10 with little autolevel.",
+    "why": "crec. Vel 55 % y Viento huracanado (Gol +20 si dobla por 3 o más) con espadas ligeras o Espada de levin. Llega con prestigio 10 y poco autonivel.",
+    "why_en": "Spd growth 55% and her personal (Hit +20 when her attack speed lead is 3+) with light swords or a Levin Sword. She arrives at renown 10 with little autolevel.",
     "fits": "Si falta pegadora rápida al final de la Parte 1.",
     "fits_en": "If you lack a fast hitter late in Part 1.",
     "routes": [
@@ -1413,8 +1413,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
       "lacks_role": "arquero"
      }
     ],
-    "why": "Vel 55: Pícaro y Rastreador (Vel +15 cada una) la hacen doblar siempre, y Viento huracanado da Gol +20 si su VA supera en 3 la del enemigo. Rastreador añade el arco que le falta a la ruta.",
-    "why_en": "Spd 55: Rogue and Ranger (Spd +15 each) make her double every time, and her personal skill gives Hit +20 when her AS beats the enemy's by 3. Ranger adds the bow the route lacks.",
+    "why": "crec. Vel 55 %: Pícaro y Rastreador (Vel +15 cada una) la hacen doblar siempre, y Viento huracanado da Gol +20 si su VA supera en 3 la del enemigo. Rastreador añade el arco que le falta a la ruta.",
+    "why_en": "Spd growth 55%: Rogue and Ranger (Spd +15 each) make her double every time, and her personal skill gives Hit +20 when her AS beats the enemy's by 3. Ranger adds the bow the route lacks.",
     "fits": "Si falta arquero o un segundo velocista. Solo pide apoyo 1.",
     "fits_en": "If you lack an archer or a second speedster. Only needs support 1.",
     "routes": [
@@ -1442,8 +1442,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
       "lacks_role": "volador"
      }
     ],
-    "why": "Vuela hasta los magos con Res 35.",
-    "why_en": "Flies to the mages with Res 35.",
+    "why": "Vuela hasta los magos con crec. Res 35 %.",
+    "why_en": "Flies to the mages with Res growth 35%.",
     "fits": "Si falta volador.",
     "fits_en": "If you lack a flier.",
     "routes": [
@@ -1499,8 +1499,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
       "lacks_role": "sanador"
      }
     ],
-    "why": "Ala Celeste con Espada trueno hasta el cap. 9 (sin batallón mientras vuela) y luego Guardián para curar con Física. Su Vel 55 activa Viento huracanado (+20 Gol). Su Fue ronda 18.",
-    "why_en": "Wing Soldier with a Levin Sword until ch. 9 (no battalion while flying), then Guardian to heal with Physic. Her Spd 55 triggers Punishing Squall (+20 hit). Her Str is around 18.",
+    "why": "Ala Celeste con Espada trueno hasta el cap. 9 (sin batallón mientras vuela) y luego Guardián para curar con Física. Su crec. Vel 55 % activa Viento huracanado (+20 Gol). Su Fue ronda 18.",
+    "why_en": "Wing Soldier with a Levin Sword until ch. 9 (no battalion while flying), then Guardian to heal with Physic. Her Spd growth 55% triggers Punishing Squall (+20 hit). Her Str is around 18.",
     "fits": "Si quieres una segunda curandera con alcance.",
     "fits_en": "If you want a second ranged healer.",
     "routes": [
@@ -1581,8 +1581,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
       "lacks_role": "volador"
      }
     ],
-    "why": "Su personal da Gol +20 con VA +3 y Ata +3 con VA +5: con Vel 55 encaja con Reflejos relámpago. Espada purificadora y Espada trueno.",
-    "why_en": "Her personal gives Hit +20 with AS +3 and Atk +3 with AS +5: with Spd 55 she suits Lightning Reflexes. Cleansing Blade and Levin Sword.",
+    "why": "Su personal da Gol +20 con VA +3 y Ata +3 con VA +5: con crec. Vel 55 % encaja con Reflejos relámpago. Espada purificadora y Espada trueno.",
+    "why_en": "Her personal gives Hit +20 with AS +3 and Atk +3 with AS +5: with Spd growth 55% she suits Lightning Reflexes. Cleansing Blade and Levin Sword.",
     "fits": "Si falta un volador que pegue.",
     "fits_en": "If you lack a flier who hits.",
     "parts": [
@@ -1695,8 +1695,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
       "lacks_role": "tanque"
      }
     ],
-    "why": "El tanque físico de la ruta: Brazo lanzador (Gol +10, Ata +2 al lanzar lanzas; +20/+4 a nv 35) y Músculo (peso al 80 %) con jabalinas desde la armadura. Siete fuentes la recomiendan y tiene apoyo 1/2/3 con Cai. Dale Agua pura antes de los magos (Res 25).",
-    "why_en": "The route's physical tank: Throwing Arm (Hit +10, Atk +2 with thrown lances; +20/+4 at lv 35) and Muscle (weight ×0.8) with javelins from armor. Seven sources recommend her and she has support 1/2/3 with Cai. Give her Pure Water before facing mages (Res 25).",
+    "why": "El tanque físico de la ruta: Brazo lanzador (Gol +10, Ata +2 al lanzar lanzas; +20/+4 a nv 35) y Músculo (peso al 80 %) con jabalinas desde la armadura. Siete fuentes la recomiendan y tiene apoyo 1/2/3 con Cai. Dale Agua pura antes de los magos (crec. Res 25 %).",
+    "why_en": "The route's physical tank: Throwing Arm (Hit +10, Atk +2 with thrown lances; +20/+4 at lv 35) and Muscle (weight ×0.8) with javelins from armor. Seven sources recommend her and she has support 1/2/3 with Cai. Give her Pure Water before facing mages (Res growth 25%).",
     "fits": "Si falta tanque, que en Cai es lo normal.",
     "fits_en": "If you lack a tank, which is normal on Cai's route.",
     "routes": [
@@ -1743,8 +1743,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
    },
    {
     "id": "bardada",
-    "name": "Jinete bardado con Rocinante",
-    "name_en": "Bardinger with Rocinante",
+    "name": "Jinete bardado",
+    "name_en": "Bardinger",
     "path": [
      "Soldado",
      "Jinete ligero",
@@ -1755,15 +1755,38 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "montado",
      "tanque"
     ],
-    "when": [
-     {
-      "has": "PID_イオ"
-     }
+    "when": [],
+    "why": "Montada en una clase de caballo, un caballo con crecimiento en Vel y Res tapa sus puntos bajos. Rocinán es la montura personal de Io y no se cuenta como cedible: va con el mejor caballo que se puede capturar.",
+    "why_en": "On a horse class, a horse with Spd and Res growth patches her weak points. Rocinan is Io's personal mount and is not counted as transferable: she rides the best horse that can be caught.",
+    "fits": "Si falta un tanque montado.",
+    "fits_en": "If you lack a mounted tank.",
+    "routes": [
+     "cai"
     ],
-    "why": "Rocinante, el caballo de Io, da +30 % de crecimiento repartido en PV, Hab, Vel, Def y Res: montado en una clase de caballo, tapa su Vel y Res bajas.",
-    "why_en": "Rocinante, Io's horse, adds +30 % growth spread over HP, Dex, Spd, Def and Res: on a horse class it patches her low Spd and Res.",
-    "fits": "Si Io está en el ejército y le cedes su caballo.",
-    "fits_en": "If Io is in the army and lends her his horse.",
+    "parts": [
+     0,
+     1
+    ]
+   },
+   {
+    "id": "ornius",
+    "name": "Jinete de baus con Meganius",
+    "name_en": "Dragoon with a Meganius",
+    "path": [
+     "Jinete de ornius",
+     "Jinete de ornius acorazado",
+     "Jinete de baus"
+    ],
+    "weapon": "Lanza",
+    "roles": [
+     "montado",
+     "golpe"
+    ],
+    "when": [],
+    "why": "Arregla su crec. Vel 35 %: Jinete de ornius con Ornius salvaje crece Vel 55; Jinete de ornius acorazado con Meganius, Def 70 como la Hoplita; Jinete de baus con Bau salvaje, PV 70, Fue 70 y Vel 45.",
+    "why_en": "Fixes her Spd growth 35%: Ornius Rider with a Wild Ornius grows Spd 55; Armored Ornius with a Meganius, Def 70 like a Hoplite; Dragoon with a Wild Bau, HP 70, Str 70 and Spd 45.",
+    "fits": "Si otra unidad hace de tanque.",
+    "fits_en": "If another unit is the tank.",
     "routes": [
      "cai"
     ],
@@ -1786,8 +1809,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "tanque"
     ],
     "when": [],
-    "why": "Soldado acorazado (Def +25, Contra mayor) y Hoplita (Def +30, Fue +15). Brazo lanzador da Gol +10 y Ata +2 al arrojar lanzas (+20/+4 a nv 35) y Músculo baja el peso al 80 %: contraataca a 1-2 casillas. Su Res 25 es el punto débil.",
-    "why_en": "Armored Knight (Def +25, Great Counter) and Dreadnought (Def +30, Str +15). Her thrown-lance skill gives Hit +10 and Atk +2 (+20/+4 at lv 35) and her Muscle skill cuts weight to 80 %: she counters at 1-2 range. Res 25 is her weak spot.",
+    "why": "Soldado acorazado (Def +25, Contra mayor) y Hoplita (Def +30, Fue +15). Brazo lanzador da Gol +10 y Ata +2 al arrojar lanzas (+20/+4 a nv 35) y Músculo baja el peso al 80 %: contraataca a 1-2 casillas. Su crec. Res 25 % es el punto débil.",
+    "why_en": "Armored Knight (Def +25, Great Counter) and Dreadnought (Def +30, Str +15). Her thrown-lance skill gives Hit +10 and Atk +2 (+20/+4 at lv 35) and her Muscle skill cuts weight to 80 %: she counters at 1-2 range. Res growth 25% is her weak spot.",
     "fits": "Si es el tanque central del equipo (lo normal).",
     "fits_en": "If she is the team's main tank (the usual case).",
     "routes": [
@@ -1817,8 +1840,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
       "lacks_role": "sanador"
      }
     ],
-    "why": "Guardián (Res +15, Def +10, Fue +10) tapa su Res baja y le da magia blanca (Sanar, Ángeles) aunque su Mag sea 20. Se abre con la misión «Duelo de Temerario: Il-Lara», que esta ruta sí tiene.",
-    "why_en": "Guardian (Res +15, Def +10, Str +10) covers her low Res and gives her white magic (Physic, Seraphim) even with Mag 20. Unlocked by the quest «Daredevil Duel: Il-Lara», available on this route.",
+    "why": "Guardián (Res +15, Def +10, Fue +10) tapa su Res baja y le da magia blanca (Sanar, Ángeles) aunque su crecimiento de Mag sea del 20 %. Se abre con la misión «Duelo de Temerario: Il-Lara», que esta ruta sí tiene.",
+    "why_en": "Guardian (Res +15, Def +10, Str +10) covers her low Res and gives her white magic (Physic, Seraphim) even with Mag growth 20%. Unlocked by the quest «Daredevil Duel: Il-Lara», available on this route.",
     "fits": "Si el mapa trae muchos magos o falta curación.",
     "fits_en": "If the map brings many mages or you lack healing.",
     "routes": [
@@ -1844,8 +1867,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "montado"
     ],
     "when": [],
-    "why": "Jinete ligero y Jinete bardado (Res +10, Fue +10, maestra Égida contra la magia) le dan movimiento y algo de precisión, que con Hab 35 y Vel 35 le falta.",
-    "why_en": "Light Cavalry and Bardinger (Res +10, Str +10, mastery Aegis against magic) give her movement and some accuracy, which she lacks with Dex 35 and Spd 35.",
+    "why": "Jinete ligero y Jinete bardado (Res +10, Fue +10, maestra Égida contra la magia) le dan movimiento y algo de precisión, que con crec. Hab 35 % y crec. Vel 35 % le falta.",
+    "why_en": "Light Cavalry and Bardinger (Res +10, Str +10, mastery Aegis against magic) give her movement and some accuracy, which she lacks with Dex growth 35% and Spd growth 35%.",
     "fits": "Si quieres un tanque móvil y hay muchos magos enemigos.",
     "fits_en": "If you want a mobile tank and there are many enemy mages.",
     "routes": [
@@ -1931,8 +1954,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "montado"
     ],
     "when": [],
-    "why": "Jinete de baus (Res +10 de clase, maestra Asedio) tapa su Res 25 y lanza jabalinas desde el aire. Solo tras el 14.º envío (cap. 11). Va montado: en esta ruta los montados no pueden llevar batallón.",
-    "why_en": "Dragoon (class Res +10, mastery Besieger) covers her Res 25 and throws javelins from the air. Only after the 14th delivery (ch. 11). Mounted: in this route mounted units cannot take a battalion.",
+    "why": "Jinete de baus (Res +10 de clase, maestra Asedio) tapa su crec. Res 25 % y lanza jabalinas desde el aire. Solo tras el 14.º envío (cap. 11). Va montado: en esta ruta los montados no pueden llevar batallón.",
+    "why_en": "Dragoon (class Res +10, mastery Besieger) covers her Res growth 25% and throws javelins from the air. Only after the 14th delivery (ch. 11). Mounted: in this route mounted units cannot take a battalion.",
     "fits": "Si ya hiciste los 14 envíos y quieres un tanque que vuele.",
     "fits_en": "If you made the 14 deliveries and want a flying tank.",
     "routes": [
@@ -1956,8 +1979,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "tanque"
     ],
     "when": [],
-    "why": "Su personal da Gol +20 y Ata +4 al arrojar lanzas (nivel 35): la mejor con Doble lanzamiento y jabalinas desde Caballero bastión (Bloqueo). Res 25: tápala con la Bendición de Aurora.",
-    "why_en": "Her personal gives Hit +20 and Atk +4 when throwing lances (level 35): the best user of double throws and javelins from Castle Knight (Intercept). Res 25: cover it with Aurora's blessing.",
+    "why": "Su personal da Gol +20 y Ata +4 al arrojar lanzas (nivel 35): la mejor con Doble lanzamiento y jabalinas desde Caballero bastión (Bloqueo). crec. Res 25 %: tápala con la Bendición de Aurora.",
+    "why_en": "Her personal gives Hit +20 and Atk +4 when throwing lances (level 35): the best user of double throws and javelins from Castle Knight (Intercept). Res growth 25%: cover it with Aurora's blessing.",
     "fits": "Si hay pocos pesados en el equipo.",
     "fits_en": "If the team has few heavy units.",
     "parts": [
@@ -2014,33 +2037,6 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
     "parts": [
      2,
      3
-    ]
-   },
-   {
-    "id": "ornius",
-    "name": "Jinete de baus con Meganius",
-    "name_en": "Dragoon with a Meganius",
-    "path": [
-     "Jinete de ornius",
-     "Jin. ornius acorazado",
-     "Jinete de baus"
-    ],
-    "weapon": "Lanza",
-    "roles": [
-     "montado",
-     "golpe"
-    ],
-    "when": [],
-    "why": "Arregla su Vel 35: Jinete de ornius con Ornius salvaje crece Vel 55; Jin. ornius acorazado con Meganius, Def 70 como la Hoplita; Jinete de baus con Bau salvaje, PV 70, Fue 70 y Vel 45.",
-    "why_en": "Fixes her Spd 35: Ornius Rider with a Wild Ornius grows Spd 55; Armored Ornius with a Meganius, Def 70 like a Hoplite; Dragoon with a Wild Bau, HP 70, Str 70 and Spd 45.",
-    "fits": "Si otra unidad hace de tanque.",
-    "fits_en": "If another unit is the tank.",
-    "routes": [
-     "cai"
-    ],
-    "parts": [
-     0,
-     1
     ]
    }
   ],
@@ -2147,8 +2143,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
       "has": "PID_エスメラルダ"
      }
     ],
-    "why": "Dobla casi siempre (Vel 50) y Temperamento le da +10 a +20 de golpe, esquiva o crítico al azar. Mirmidón deja Técnica devastadora (+6 en crítico). Siete fuentes lo ponen en S o A alto y cuesta solo apoyo 1 y prestigio 2.",
-    "why_en": "He doubles almost always (Spd 50) and Temper gives a random +10 to +20 hit, avoid or crit. Myrmidon leaves Devastating Technique (+6 on a crit). Seven sources rate him S or high A, and he costs only support 1 and renown 2.",
+    "why": "Dobla casi siempre (crec. Vel 50 %) y Temperamento le da +10 a +20 de golpe, esquiva o crítico al azar. Mirmidón deja Técnica devastadora (+6 en crítico). Siete fuentes lo ponen en S o A alto y cuesta solo apoyo 1 y prestigio 2.",
+    "why_en": "He doubles almost always (Spd growth 50%) and Temper gives a random +10 to +20 hit, avoid or crit. Myrmidon leaves Devastating Technique (+6 on a crit). Seven sources rate him S or high A, and he costs only support 1 and renown 2.",
     "fits": "Casi siempre; sobre todo si Esmeralda ya hace de tanque.",
     "fits_en": "Almost always; especially if Esmeralda already tanks.",
     "routes": [
@@ -2177,10 +2173,37 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
       "lacks_role": "tanque"
      }
     ],
-    "why": "Cai no tiene un tanque propio como Leda con Buccar: Soldado acorazado y Hoplita (Def +30) convierten a Guzran en muro que sigue matando con lanza. Su Res 20 sigue siendo el punto débil.",
-    "why_en": "Cai has no built-in tank like Leda's Buccar: Armored Knight and Dreadnought (Def +30) turn Guzran into a wall that still kills with lances. His Res 20 stays the weak spot.",
+    "why": "Cai no tiene un tanque propio como Leda con Buccar: Soldado acorazado y Hoplita (Def +30) convierten a Guzran en muro que sigue matando con lanza. Su crec. Res 20 % sigue siendo el punto débil.",
+    "why_en": "Cai has no built-in tank like Leda's Buccar: Armored Knight and Dreadnought (Def +30) turn Guzran into a wall that still kills with lances. His Res growth 20% stays the weak spot.",
     "fits": "Si no hay nadie con Def alta (sin Esmeralda, Goliath ni Majide).",
     "fits_en": "If nobody has high Def (no Esmeralda, Goliath or Majide).",
+    "routes": [
+     "cai"
+    ],
+    "parts": [
+     0,
+     1
+    ]
+   },
+   {
+    "id": "bardado",
+    "name": "Jinete bardado con Caballo de Ferganá",
+    "name_en": "Bardinger with a Ferghana Horse",
+    "path": [
+     "Gladiador",
+     "Jinete ligero",
+     "Jinete bardado"
+    ],
+    "weapon": "Espada",
+    "roles": [
+     "montado",
+     "golpe"
+    ],
+    "when": [],
+    "why": "Con espada, la línea del caballo es la suya: Jinete ligero pide Espada C y Jinete bardado Espada B. Con Caballo de Ferganá crece 25 puntos más que de Shido: Fue 60, Def 50 y Res 30 a cambio de 15 de Vel (50).",
+    "why_en": "With swords the horse line suits him: Cavalier needs Sword C and Bardinger Sword B. With a Ferghana Horse he grows 25 points more than as a Swordmaster: Str 60, Def 50 and Res 30 for 15 less Spd (50).",
+    "fits": "Si prefieres un delantero que aguante a uno que esquive.",
+    "fits_en": "If you prefer a front-liner who tanks over one who dodges.",
     "routes": [
      "cai"
     ],
@@ -2204,8 +2227,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "esquiva"
     ],
     "when": [],
-    "why": "Temperamento da Gol, Esq o Crí +10 en cada combate (+15 a nv 20, +20 a nv 35). Mirmidón y Shido dejan Técnica devastadora y Siempre alerta. Su Res 20 lo hace caer ante magos.",
-    "why_en": "His personal skill gives Hit, Avo or Crit +10 each fight (+15 at lv 20, +20 at lv 35). Myrmidon and Shido leave Ravaging Arts and Ever Vigilant. His Res 20 makes him fall to mages.",
+    "why": "Temperamento da Gol, Esq o Crí +10 en cada combate (+15 a nv 20, +20 a nv 35). Mirmidón y Shido dejan Técnica devastadora y Siempre alerta. Su crec. Res 20 % lo hace caer ante magos.",
+    "why_en": "His personal skill gives Hit, Avo or Crit +10 each fight (+15 at lv 20, +20 at lv 35). Myrmidon and Shido leave Ravaging Arts and Ever Vigilant. His Res growth 20% makes him fall to mages.",
     "fits": "Casi siempre como segundo espadachín.",
     "fits_en": "Almost always as the second swordsman.",
     "routes": [
@@ -2292,8 +2315,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "esquiva"
     ],
     "when": [],
-    "why": "Temperamento le da +10 a +20 de Gol, Esq o Crí en cada combate y Vel 50 para doblar. Aquí cuesta prestigio 8, por eso baja en la lista, pero sigue rindiendo tarde.",
-    "why_en": "Hot-Headed gives +10 to +20 hit, avoid or crit each fight, and Spd 50 to double. Here he costs renown 8, which lowers his rank, but he still performs late.",
+    "why": "Temperamento le da +10 a +20 de Gol, Esq o Crí en cada combate y crec. Vel 50 % para doblar. Aquí cuesta prestigio 8, por eso baja en la lista, pero sigue rindiendo tarde.",
+    "why_en": "Hot-Headed gives +10 to +20 hit, avoid or crit each fight, and Spd growth 50% to double. Here he costs renown 8, which lowers his rank, but he still performs late.",
     "fits": "Si otro pegador (Tobias, Lysander) salió flojo.",
     "fits_en": "If another hitter (Tobias, Lysander) turned out weak.",
     "routes": [
@@ -2398,8 +2421,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
       "lacks_role": "tanque"
      }
     ],
-    "why": "En el equipo de Cai del final va de Caballero bastión (Bloqueo) junto a Centurio. Res 20: no esquiva la magia.",
-    "why_en": "In Cai's end-game squad he plays Castle Knight (Intercept) next to Centurio. Res 20: magic hurts him.",
+    "why": "En el equipo de Cai del final va de Caballero bastión (Bloqueo) junto a Centurio. crec. Res 20 %: no esquiva la magia.",
+    "why_en": "In Cai's end-game squad he plays Castle Knight (Intercept) next to Centurio. Res growth 20%: magic hurts him.",
     "fits": "Si falta tanque.",
     "fits_en": "If you lack a tank.",
     "parts": [
@@ -2429,40 +2452,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      2,
      3
     ]
-   },
-   {
-    "id": "bardado",
-    "name": "Jinete bardado con Caballo de Ferganá",
-    "name_en": "Bardinger with a Ferghana Horse",
-    "path": [
-     "Gladiador",
-     "Jinete ligero",
-     "Jinete bardado"
-    ],
-    "weapon": "Espada",
-    "roles": [
-     "montado",
-     "golpe"
-    ],
-    "when": [],
-    "why": "Con espada, la línea del caballo es la suya: Jinete ligero pide Espada C y Jinete bardado Espada B. Con Caballo de Ferganá crece 25 puntos más que de Shido: Fue 60, Def 50 y Res 30 a cambio de 15 de Vel (50).",
-    "why_en": "With swords the horse line suits him: Cavalier needs Sword C and Bardinger Sword B. With a Ferghana Horse he grows 25 points more than as a Swordmaster: Str 60, Def 50 and Res 30 for 15 less Spd (50).",
-    "fits": "Si prefieres un delantero que aguante a uno que esquive.",
-    "fits_en": "If you prefer a front-liner who tanks over one who dodges.",
-    "routes": [
-     "cai"
-    ],
-    "parts": [
-     0,
-     1
-    ]
    }
   ],
   "PID_イオ": [
    {
     "id": "cuadriguero",
-    "name": "Cuadriguero con Rocinante",
-    "name_en": "Charioteer with Rocinante",
+    "name": "Cuadriguero con Rocinán",
+    "name_en": "Charioteer with Rocinan",
     "path": [
      "Soldado",
      "Cuadriguero",
@@ -2478,8 +2474,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
       "lacks_role": "arquero"
      }
     ],
-    "why": "Entra con su caballo Rocinante. Cuadriguero pide Arco C y Equitación D: entrena el arco en la Plaza de armas. Muro móvil con Def alta.",
-    "why_en": "He joins with his horse Rocinante. Charioteer needs Bow C and Riding D: train the bow at the drill ground. A mobile wall with high Def.",
+    "why": "Entra con su caballo Rocinán. Cuadriguero pide Arco C y Equitación D: entrena el arco en la Plaza de armas. Muro móvil con Def alta.",
+    "why_en": "He joins with his horse Rocinan. Charioteer needs Bow C and Riding D: train the bow at the drill ground. A mobile wall with high Def.",
     "fits": "Si falta arquero o caballería y ya tienes Prestigio 4.",
     "fits_en": "If you lack an archer or cavalry and have Renown 4.",
     "routes": [
@@ -2519,8 +2515,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
    },
    {
     "id": "cuadriguero",
-    "name": "Cuadriguero con Rocinante",
-    "name_en": "Charioteer with Rocinante",
+    "name": "Cuadriguero con Rocinán",
+    "name_en": "Charioteer with Rocinan",
     "path": [
      "Soldado",
      "Cuadriguero"
@@ -2531,8 +2527,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "montado"
     ],
     "when": [],
-    "why": "Rocinante es suyo (V5 doblado por Cuadriguero: Def +20, PV, Hab y Vel +10) y Nunca sin corcel le da Esq +30 al atacar primero montado.",
-    "why_en": "Rocinante is his own (bond 5 doubled by Charioteer: Def +20, HP, Dex and Spd +10) and his personal gives Avo +30 when attacking first while mounted.",
+    "why": "Rocinán es suyo (V5 doblado por Cuadriguero: Def +20, PV, Hab y Vel +10) y Nunca sin corcel le da Esq +30 al atacar primero montado.",
+    "why_en": "Rocinan is his own (bond 5 doubled by Charioteer: Def +20, HP, Dex and Spd +10) and his personal gives Avo +30 when attacking first while mounted.",
     "fits": "Si te sobra prestigio 10 y quieres otro jinete.",
     "fits_en": "If you have renown 10 to spare and want another rider.",
     "routes": [
@@ -2616,8 +2612,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "montado"
     ],
     "when": [],
-    "why": "Llega con su caballo Rocinán (Def +2 y más) y Embestida montada (+10 Gol). Catafracto (8 envíos) lo vuelve un muro montado; también puede pasar por Cuadriguero con arco antes. Va montado: en esta ruta los montados no pueden llevar batallón. Prestigio 10: es el último recluta.",
-    "why_en": "He comes with his horse Rocinan (Def +2 and more) and Mounted Push (+10 hit). Cataphract (8 deliveries) makes him a mounted wall; he can also go through Charioteer with bows first. Mounted: in this route mounted units cannot take a battalion. Renown 10: he is the last recruit.",
+    "why": "Llega con su caballo Rocinán (Def +2 y más) y Embestida montada (+10 Gol). Catafracto, que se abre con 8 envíos de suministros, lo vuelve un muro montado; también puede pasar por Cuadriguero con arco antes. Va montado: en esta ruta los montados no pueden llevar batallón. Prestigio 10: es el último recluta.",
+    "why_en": "He comes with his horse Rocinan (Def +2 and more) and Mounted Push (+10 hit). Cataphract, unlocked by 8 supply deliveries, makes him a mounted wall; he can also go through Charioteer with bows first. Mounted: in this route mounted units cannot take a battalion. Renown 10: he is the last recruit.",
     "fits": "Si falta un tanque montado.",
     "fits_en": "If you lack a mounted tank.",
     "routes": [
@@ -2657,8 +2653,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
    },
    {
     "id": "p3-jinetepesado",
-    "name": "Jinete pesado con Rocinante",
-    "name_en": "Great Knight with Rocinante",
+    "name": "Jinete pesado con Rocinán",
+    "name_en": "Great Knight with Rocinan",
     "path": [
      "Catafracto",
      "Jinete pesado"
@@ -2669,8 +2665,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "montado"
     ],
     "when": [],
-    "why": "Con Rocinante llega a Def 60 y PV 65; Jinete pesado (petición de Credna) deja Escudo intrépido (mitad de daño al 50 %).",
-    "why_en": "With Rocinante he reaches Def 60 and HP 65; Great Knight (Credna's request) leaves Fierce Shield (half damage at 50 %).",
+    "why": "Con Rocinán llega a Def 60 y PV 65; Jinete pesado (petición de Credna) deja Escudo intrépido (mitad de daño al 50 %).",
+    "why_en": "With Rocinan he reaches Def 60 and HP 65; Great Knight (Credna's request) leaves Fierce Shield (half damage at 50 %).",
     "fits": "Si quieres un tanque montado. Su caballo vale más que él.",
     "fits_en": "If you want a mounted tank. His horse is worth more than he is.",
     "parts": [
@@ -2811,8 +2807,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
       "lacks_role": "arquero"
      }
     ],
-    "why": "Pícaro (Hab +10, Vel +15) arregla su Hab 35 sin perder Fue y entrena el arco que pide Jinete arquero (Arco B y Equitación D). Sigue pegando con espada a corta distancia.",
-    "why_en": "Rogue (Dex +10, Spd +15) fixes her Dex 35 without losing Str and trains the bow Forest Knight needs (Bow B and Riding D). She still hits with swords up close.",
+    "why": "Pícaro (Hab +10, Vel +15) arregla su crec. Hab 35 % sin perder Fue y entrena el arco que pide Jinete arquero (Arco B y Equitación D). Sigue pegando con espada a corta distancia.",
+    "why_en": "Rogue (Dex +10, Spd +15) fixes her Dex growth 35% without losing Str and trains the bow Forest Knight needs (Bow B and Riding D). She still hits with swords up close.",
     "fits": "Si falta arquero o caballería.",
     "fits_en": "If you lack an archer or cavalry.",
     "routes": [
@@ -2893,8 +2889,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "golpe"
     ],
     "when": [],
-    "why": "Guerrero (PV 70, Fue 65) con espada: el hacha falla por su Hab 35. Cuesta 3000 G y prestigio 8.",
-    "why_en": "Warrior (HP 70, Str 65) with swords: axes miss with her Dex 35. Costs 3000 G and renown 8.",
+    "why": "Guerrero (PV 70, Fue 65) con espada: el hacha falla por su crec. Hab 35 %. Cuesta 3000 G y prestigio 8.",
+    "why_en": "Warrior (HP 70, Str 65) with swords: axes miss with her Dex growth 35%. Costs 3000 G and renown 8.",
     "fits": "Si faltan frontales.",
     "fits_en": "If you lack front-liners.",
     "routes": [
@@ -3027,8 +3023,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "golpe"
     ],
     "when": [],
-    "why": "Cubre el papel de Forajido que le falta a Cai (Fue 50). Por los pelos le deja sobrevivir a un golpe letal con probabilidad igual a su Suerte (50).",
-    "why_en": "Fills the Brigand role Cai lacks (Str 50). Close Call lets him survive a lethal hit with a chance equal to his Luck (50).",
+    "why": "Cubre el papel de Forajido que le falta a Cai (crec. Fue 50 %). Por los pelos le deja sobrevivir a un golpe letal con probabilidad igual a su Suerte (50).",
+    "why_en": "Fills the Brigand role Cai lacks (Str growth 50%). Close Call lets him survive a lethal hit with a chance equal to his Luck (50).",
     "fits": "Si quieres otro físico resistente.",
     "fits_en": "If you want another sturdy physical unit.",
     "routes": [
@@ -3057,8 +3053,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
       "lacks_role": "tanque"
      }
     ],
-    "why": "Soldado acorazado y Hoplita para aguantar con Def 40 y Suerte 50.",
-    "why_en": "Armored Knight and Dreadnought to hold the line with Def 40 and Luck 50.",
+    "why": "Soldado acorazado y Hoplita para aguantar con crec. Def 40 % y Suerte 50.",
+    "why_en": "Armored Knight and Dreadnought to hold the line with Def growth 40% and Luck 50.",
     "fits": "Si falta tanque.",
     "fits_en": "If you lack a tank.",
     "routes": [
@@ -3272,8 +3268,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "arquero"
     ],
     "when": [],
-    "why": "Despotismo suma +3 ataque y +10 crítico contra enemigos con estado alterado: con Arco venenoso lo activa él mismo. Vel 55 y Fue 40 con poca inversión.",
-    "why_en": "Despotism adds +3 attack and +10 crit against enemies with a status ailment: a Poison Bow triggers it himself. Spd 55 and Str 40 with little investment.",
+    "why": "Despotismo suma +3 ataque y +10 crítico contra enemigos con estado alterado: con Arco envenenado lo activa él mismo. crec. Vel 55 % y crec. Fue 40 % con poca inversión.",
+    "why_en": "Despotism adds +3 attack and +10 crit against enemies with a status ailment: a Poison Bow triggers it himself. Spd growth 55% and Str growth 40% with little investment.",
     "fits": "Si llevas venenos o alguien que cause estados.",
     "fits_en": "If you bring poison or someone who inflicts ailments.",
     "routes": [
@@ -3298,8 +3294,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "arquero"
     ],
     "when": [],
-    "why": "Arquero (Crescendo) y Tirador (Hab +20, Puntería). Fue 40 y Vel 55 son raras en un arquero. Despotismo da Ata +3 y Crí +10 si el enemigo tiene un estado alterado: dale armas con veneno.",
-    "why_en": "Archer (Crescendo) and Sniper (Dex +20, Marksmanship). Str 40 and Spd 55 are rare for an archer. His personal skill gives Atk +3 and Crit +10 against enemies with a status ailment: give him poison weapons.",
+    "why": "Arquero (Crescendo) y Tirador (Hab +20, Puntería). crec. Fue 40 % y crec. Vel 55 % son raras en un arquero. Despotismo da Ata +3 y Crí +10 si el enemigo tiene un estado alterado: dale armas con veneno.",
+    "why_en": "Archer (Crescendo) and Sniper (Dex +20, Marksmanship). Str growth 40% and Spd growth 55% are rare for an archer. His personal skill gives Atk +3 and Crit +10 against enemies with a status ailment: give him poison weapons.",
     "fits": "Casi siempre: es el único arquero barato de la ruta (apoyo 1, prestigio 4).",
     "fits_en": "Almost always: the route's only cheap archer (support 1, renown 4).",
     "routes": [
@@ -3414,8 +3410,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
     ],
     "why": "Rastreador (Contratiro) y Buscasombras (Filo sombrío). Su personal da Ata +3 y Crí +10 contra enemigos con estado alterado: arco con veneno.",
     "why_en": "Ranger (Countershot) into Shadow Seeker (Dropshadow Blade). His personal gives Atk +3 and Crit +10 against enemies with a status ailment: poison bow.",
-    "fits": "Si el equipo pone estados (Fabio, venenos). Res 15: cuidado con los magos.",
-    "fits_en": "If the team inflicts ailments (Fabio, poison). Res 15: beware of mages.",
+    "fits": "Si el equipo pone estados (Fabio, venenos). crec. Res 15 %: cuidado con los magos.",
+    "fits_en": "If the team inflicts ailments (Fabio, poison). Res growth 15%: beware of mages.",
     "parts": [
      2,
      3
@@ -3496,8 +3492,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
       "lacks_role": "arquero"
      }
     ],
-    "why": "Fue 50 y Arquera consumada (+3 Fue con arco): la arquera de más Fue. Tirador da Hab +20 para su Hab 40. Llega tarde (cap. 7, 6000 G).",
-    "why_en": "Str 50 and Skilled Archer (+3 Str with bows): the archer with the most Str. Sniper gives Dex +20 for her Dex 40. She comes late (ch. 7, 6000 G).",
+    "why": "crec. Fue 50 % y Arquera consumada (+3 Fue con arco): la arquera de más Fue. Tirador da Hab +20 para su crec. Hab 40 %. Llega tarde (cap. 7, 6000 G).",
+    "why_en": "Str growth 50% and Skilled Archer (+3 Str with bows): the archer with the most Str. Sniper gives Dex +20 for her Dex growth 40%. She comes late (ch. 7, 6000 G).",
     "fits": "Si falta arquero.",
     "fits_en": "If you lack an archer.",
     "routes": [
@@ -3522,8 +3518,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "arquero"
     ],
     "when": [],
-    "why": "Fue 50, la más alta de las arqueras, y Arquera consumada suma Fue +3 con arco. Arquero y Tirador le dan la Hab y la Vel que le faltan. Perforación suma Ata y Crí en técnicas de arco.",
-    "why_en": "Str 50, the highest among archers, and her personal skill adds Str +3 with bows. Archer and Sniper give the Dex and Spd she lacks. Another skill adds Atk and Crit on bow arts.",
+    "why": "crec. Fue 50 %, la más alta de las arqueras, y Arquera consumada suma Fue +3 con arco. Arquero y Tirador le dan la Hab y la Vel que le faltan. Perforación suma Ata y Crí en técnicas de arco.",
+    "why_en": "Str growth 50%, the highest among archers, and her personal skill adds Str +3 with bows. Archer and Sniper give the Dex and Spd she lacks. Another skill adds Atk and Crit on bow arts.",
     "fits": "Si falta arquero: esta ruta no trae ninguno.",
     "fits_en": "If you lack an archer: this route has none at the start.",
     "routes": [
@@ -3695,6 +3691,37 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
     ]
    },
    {
+    "id": "trovadora",
+    "name": "Trovadora con Monoceronte",
+    "name_en": "Troubadour with a Monoceros",
+    "path": [
+     "Augur",
+     "Sacerdote",
+     "Trovador"
+    ],
+    "weapon": "Magia blanca",
+    "roles": [
+     "sanador",
+     "montado"
+    ],
+    "when": [
+     {
+      "has": "PID_ティアラ"
+     }
+    ],
+    "why": "Trovador con Monoceronte crece Mag 60, Res 65 y Def 30, frente a Def 15 de Obispo, y mueve 6.",
+    "why_en": "Troubadour with a Monoceros grows Mag 60, Res 65 and Def 30, against a Bishop's Def 15, and moves 6.",
+    "fits": "Si Tialla también cura.",
+    "fits_en": "If Tialla also heals.",
+    "routes": [
+     "cai"
+    ],
+    "parts": [
+     0,
+     1
+    ]
+   },
+   {
     "id": "sanadora",
     "name": "Curandera a distancia",
     "name_en": "Ranged healer",
@@ -3798,37 +3825,6 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      2,
      3
     ]
-   },
-   {
-    "id": "trovadora",
-    "name": "Trovadora con Monoceronte",
-    "name_en": "Troubadour with a Monoceros",
-    "path": [
-     "Augur",
-     "Sacerdote",
-     "Trovador"
-    ],
-    "weapon": "Magia blanca",
-    "roles": [
-     "sanador",
-     "montado"
-    ],
-    "when": [
-     {
-      "has": "PID_ティアラ"
-     }
-    ],
-    "why": "Trovador con Monoceronte crece Mag 60, Res 65 y Def 30, frente a Def 15 de Obispo, y mueve 6.",
-    "why_en": "Troubadour with a Monoceros grows Mag 60, Res 65 and Def 30, against a Bishop's Def 15, and moves 6.",
-    "fits": "Si Tialla también cura.",
-    "fits_en": "If Tialla also heals.",
-    "routes": [
-     "cai"
-    ],
-    "parts": [
-     0,
-     1
-    ]
    }
   ],
   "PID_フィアナ": [
@@ -3907,8 +3903,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
       "lacks_role": "sanador"
      }
     ],
-    "why": "Mag 55 y Res 45; Don de la luz cura sin gastar usos (probabilidad = Suerte 25).",
-    "why_en": "Mag 55 and Res 45; her personal heals without spending uses (chance = Luck 25).",
+    "why": "crec. Mag 55 % y crec. Res 45 %; Don de la luz cura sin gastar usos (probabilidad = Suerte 25).",
+    "why_en": "Mag growth 55% and Res growth 45%; her personal heals without spending uses (chance = Luck 25).",
     "fits": "Si necesitas otra curandera o maga.",
     "fits_en": "If you need another healer or mage.",
     "routes": [
@@ -3933,8 +3929,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "mago"
     ],
     "when": [],
-    "why": "Mag 55, la más alta. Chamán (Mag +15) y Vate, con Ángeles contra no muertos. Def 20.",
-    "why_en": "Mag 55, the highest. Shaman (Mag +15) and Ovate, with Seraphim against undead. Def 20.",
+    "why": "crec. Mag 55 %, la más alta. Chamán (Mag +15) y Vate, con Ángeles contra no muertos. crec. Def 20 %.",
+    "why_en": "Mag growth 55%, the highest. Shaman (Mag +15) and Ovate, with Seraphim against undead. Def growth 20%.",
     "fits": "Si falta un segundo mago.",
     "fits_en": "If you lack a second mage.",
     "routes": [
@@ -4113,6 +4109,33 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
     ]
    },
    {
+    "id": "caladrio",
+    "name": "Caladrio con Magonius negro",
+    "name_en": "Caladrius with a black Magonius",
+    "path": [
+     "Augur",
+     "Chamán",
+     "Caladrio"
+    ],
+    "weapon": "Magia negra",
+    "roles": [
+     "mago",
+     "montado"
+    ],
+    "when": [],
+    "why": "Con Magonius negro crece Mag 65 y Vel 60, y Def 30 en vez de 10 de Vate.",
+    "why_en": "With a black Magonius she grows Mag 65 and Spd 60, and Def 30 instead of a Sage's 10.",
+    "fits": "Si te falta un mago montado.",
+    "fits_en": "If you lack a mounted mage.",
+    "routes": [
+     "cai"
+    ],
+    "parts": [
+     0,
+     1
+    ]
+   },
+   {
     "id": "vate",
     "name": "Mago de apoyo",
     "name_en": "Support mage",
@@ -4126,8 +4149,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "mago"
     ],
     "when": [],
-    "why": "Chamán y Vate (Mag +20). Dirección escénica puede dar Evit +10 a los aliados a 2 casillas, con probabilidad ligada a su Car; a nv 20 añade Gol +10 y a nv 35 Crí +10. Def 20: cuidado con voladores y jinetes. Cuesta 8000 G.",
-    "why_en": "Shaman and Ovate (Mag +20). His personal skill can give allies within 2 tiles Ddg +10, with a chance based on their Cha; at lv 20 it adds Hit +10 and at lv 35 Crit +10. Def 20: beware of fliers and riders. Costs 8000 G.",
+    "why": "Chamán y Vate (Mag +20). Dirección escénica puede dar Evit +10 a los aliados a 2 casillas, con probabilidad ligada a su Car; a nv 20 añade Gol +10 y a nv 35 Crí +10. crec. Def 20 %: cuidado con voladores y jinetes. Cuesta 8000 G.",
+    "why_en": "Shaman and Ovate (Mag +20). His personal skill can give allies within 2 tiles Ddg +10, with a chance based on their Cha; at lv 20 it adds Hit +10 and at lv 35 Crit +10. Def growth 20%: beware of fliers and riders. Costs 8000 G.",
     "fits": "Si juntas un bloque compacto de aliados con Car alta (Dietrich tiene Car 60). Si no, sobra.",
     "fits_en": "If you keep a tight block of high-Cha allies (Dietrich has Cha 60). Otherwise skip him.",
     "routes": [
@@ -4152,8 +4175,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "mago"
     ],
     "when": [],
-    "why": "Dirección escénica da +10 Esq a aliados a 2 casillas con probabilidad igual a la mitad de su Car (+10 Gol a nv 20, +10 Crí a nv 35): rinde más junto a Theodora, Ultand o Alexandra (Car 50). Frágil (Def 20): un batallón que inmovilice protege. Cuesta 8000 G.",
-    "why_en": "Stage Directions gives allies within 2 tiles +10 avoid with a chance equal to half their Cha (+10 hit at lv 20, +10 crit at lv 35): best next to Theodora, Ultand or Alexandra (Cha 50). Fragile (Def 20): an immobilizing battalion protects her. Costs 8000 G.",
+    "why": "Dirección escénica da +10 Esq a aliados a 2 casillas con probabilidad igual a la mitad de su Car (+10 Gol a nv 20, +10 Crí a nv 35): rinde más junto a Theodora, Ultand o Alexandra (Car 50). Frágil (crec. Def 20 %): un batallón que inmovilice protege. Cuesta 8000 G.",
+    "why_en": "Stage Directions gives allies within 2 tiles +10 avoid with a chance equal to half their Cha (+10 hit at lv 20, +10 crit at lv 35): best next to Theodora, Ultand or Alexandra (Cha 50). Fragile (Def growth 20%): an immobilizing battalion protects her. Costs 8000 G.",
     "fits": "Si hay 8000 G y unidades de Car alto.",
     "fits_en": "If you have 8000 G and high-Cha units.",
     "routes": [
@@ -4184,40 +4207,13 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
       "has": "PID_オリンピア"
      }
     ],
-    "why": "Vate (Velocidad contenida) y Druida (Resistencia contenida, Mag +30) con Trueno y Thoron. Su personal de nivel 35 da Gol y Crí +10 a los de al lado. Def 20: que no reciba golpes.",
-    "why_en": "Ovate (Bind Speed) into Druid (Bind Resistance, Mag +30) with Thunder and Thoron. His level-35 personal gives adjacent allies Hit and Crit +10. Def 20: keep him out of reach.",
+    "why": "Vate (Velocidad contenida) y Druida (Resistencia contenida, Mag +30) con Trueno y Thoron. Su personal de nivel 35 da Gol y Crí +10 a los de al lado. crec. Def 20 %: que no reciba golpes.",
+    "why_en": "Ovate (Bind Speed) into Druid (Bind Resistance, Mag +30) with Thunder and Thoron. His level-35 personal gives adjacent allies Hit and Crit +10. Def growth 20%: keep him out of reach.",
     "fits": "Equipo de críticos con Dietrich u Olympia.",
     "fits_en": "Crit team with Dietrich or Olympia.",
     "parts": [
      2,
      3
-    ]
-   },
-   {
-    "id": "caladrio",
-    "name": "Caladrio con Magonius negro",
-    "name_en": "Caladrius with a black Magonius",
-    "path": [
-     "Augur",
-     "Chamán",
-     "Caladrio"
-    ],
-    "weapon": "Magia negra",
-    "roles": [
-     "mago",
-     "montado"
-    ],
-    "when": [],
-    "why": "Con Magonius negro crece Mag 65 y Vel 60, y Def 30 en vez de 10 de Vate.",
-    "why_en": "With a black Magonius she grows Mag 65 and Spd 60, and Def 30 instead of a Sage's 10.",
-    "fits": "Si te falta un mago montado.",
-    "fits_en": "If you lack a mounted mage.",
-    "routes": [
-     "cai"
-    ],
-    "parts": [
-     0,
-     1
     ]
    },
    {
@@ -4281,7 +4277,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
     "name_en": "Axe Dragoon",
     "path": [
      "Gladiador",
-     "Jin. ornius acorazado",
+     "Jinete de ornius acorazado",
      "Jinete de baus"
     ],
     "weapon": "Hacha",
@@ -4289,8 +4285,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "volador"
     ],
     "when": [],
-    "why": "Hab 60 y +10 de golpe con hacha tapan la imprecisión del hacha; montado arregla su Vel 35.",
-    "why_en": "Dex 60 and +10 hit with axes fix the axe's inaccuracy; riding fixes his Spd 35.",
+    "why": "crec. Hab 60 % y +10 de golpe con hacha tapan la imprecisión del hacha; montado arregla su crec. Vel 35 %.",
+    "why_en": "Dex 60 and +10 hit with axes fix the axe's inaccuracy; riding fixes his Spd growth 35%.",
     "fits": "Solo si te faltan físicos.",
     "fits_en": "Only if you lack physical units.",
     "routes": [
@@ -4315,8 +4311,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "golpe"
     ],
     "when": [],
-    "why": "Hab 60 y Hacha afilada (Gol +10 con hacha), pero Fue 30.",
-    "why_en": "Dex 60 and Hit +10 with axes, but Str 30.",
+    "why": "crec. Hab 60 % y Hacha afilada (Gol +10 con hacha), pero crec. Fue 30 %.",
+    "why_en": "Dex growth 60% and Hit +10 with axes, but Str growth 30%.",
     "fits": "Solo si te faltan físicos.",
     "fits_en": "Only if you lack physical units.",
     "routes": [
@@ -4341,8 +4337,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "golpe"
     ],
     "when": [],
-    "why": "Hacha afilada (+10 Gol) y Golpe bajo (+20 Gol, +3 ataque contra enemigos a la mitad de PV). Hab 60 buena y Fue 30 floja: Forajido la arregla. Cuesta apoyo 1, prestigio 4 y 10 G si regateas.",
-    "why_en": "Hatchet Man (+10 hit) and Vulgar Conduct (+20 hit, +3 attack against enemies at half HP). Good Dex 60 and weak Str 30: Brigand fixes it. Costs support 1, renown 4 and 10 G if you haggle.",
+    "why": "Hacha afilada (+10 Gol) y Golpe bajo (+20 Gol, +3 ataque contra enemigos a la mitad de PV). crec. Hab 60 % buena y crec. Fue 30 % floja: Forajido la arregla. Cuesta apoyo 1, prestigio 4 y 10 G si regateas.",
+    "why_en": "Hatchet Man (+10 hit) and Vulgar Conduct (+20 hit, +3 attack against enemies at half HP). Good Dex growth 60% and weak Str growth 30%: Brigand fixes it. Costs support 1, renown 4 and 10 G if you haggle.",
     "fits": "Si te falta un pegador barato pronto.",
     "fits_en": "If you need a cheap early hitter.",
     "routes": [
@@ -4397,8 +4393,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "golpe"
     ],
     "when": [],
-    "why": "Técnica entrenada y Golpe maestro; Hab 60 pero Fue 30, así que el hacha no le sienta bien.",
-    "why_en": "Practiced Art and War Master's Strike; Dex 60 but Str 30, so the axe does not suit him well.",
+    "why": "Técnica entrenada y Golpe maestro; crec. Hab 60 % pero crec. Fue 30 %, así que el hacha no le sienta bien.",
+    "why_en": "Practiced Art and War Master's Strike; Dex growth 60% but Str growth 30%, so the axe does not suit him well.",
     "fits": "Solo de relleno.",
     "fits_en": "Only as filler.",
     "parts": [
@@ -4673,8 +4669,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "golpe"
     ],
     "when": [],
-    "why": "Vel 55. Inalterable da Esq +10 con media vida o más. Su Fue 35 limita el daño.",
-    "why_en": "Spd 55. Her personal skill gives Avo +10 at half HP or more. Her Str 35 limits damage.",
+    "why": "crec. Vel 55 %. Inalterable da Esq +10 con media vida o más. Su crec. Fue 35 % limita el daño.",
+    "why_en": "Spd growth 55%. Her personal skill gives Avo +10 at half HP or more. Her Str growth 35% limits damage.",
     "fits": "Si necesitas esquiva barata.",
     "fits_en": "If you need cheap evasion.",
     "routes": [
@@ -4704,8 +4700,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
       "lacks_role": "volador"
      }
     ],
-    "why": "Inalterable (+10 Esq con más de la mitad de PV) y En plena forma (+3 ataque a PV completos) con Vel 55. Va montado: en esta ruta los montados no pueden llevar batallón. Cuesta prestigio 5: llega pronto.",
-    "why_en": "Steadfast (+10 avoid above half HP) and Peak Form (+3 attack at full HP) with Spd 55. Mounted: in this route mounted units cannot take a battalion. She costs renown 5: she comes early.",
+    "why": "Inalterable (+10 Esq con más de la mitad de PV) y En plena forma (+3 ataque a PV completos) con crec. Vel 55 %. Va montado: en esta ruta los montados no pueden llevar batallón. Cuesta prestigio 5: llega pronto.",
+    "why_en": "Steadfast (+10 avoid above half HP) and Peak Form (+3 attack at full HP) with Spd growth 55%. Mounted: in this route mounted units cannot take a battalion. She costs renown 5: she comes early.",
     "fits": "Si falta volador al principio.",
     "fits_en": "If you lack an early flier.",
     "routes": [
@@ -4960,8 +4956,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "golpe"
     ],
     "when": [],
-    "why": "Caladrio solo existe en esta ruta y usa lanza, espada y magia negra; Cai tiene Fue 45 y Mag 40, y sus Llamas del inframundo escalan con Mag. Con Magonius negro llega a Mag 60 y Vel 65 de crecimiento. Chamán entrena la Magia negra B que pide Caladrio; luego pega con lanza o Espada de levin.",
-    "why_en": "Caladrius exists only on this route and uses lances, swords and black magic; Cai has Str 45 and Mag 40, and his Netherworld Flames scale with Mag. With a black Magonius he reaches Mag 60 and Spd 65 growth. Shaman trains the Black Magic B that Caladrius needs; then he hits with lances or a Levin Sword.",
+    "why": "Caladrio solo existe en esta ruta y usa lanza, espada y magia negra; Cai tiene crec. Fue 45 % y crec. Mag 40 %, y sus Llamas del inframundo escalan con Mag. Con Magonius negro llega a Mag 60 y Vel 65 de crecimiento. Chamán entrena la Magia negra B que pide Caladrio; luego pega con lanza o Espada de levin.",
+    "why_en": "Caladrius exists only on this route and uses lances, swords and black magic; Cai has Str growth 45% and Mag growth 40%, and his Netherworld Flames scale with Mag. With a black Magonius he reaches Mag 60 and Spd 65 growth. Shaman trains the Black Magic B that Caladrius needs; then he hits with lances or a Levin Sword.",
     "fits": "Casi siempre: es el señor y el mejor limpiador de áreas de la ruta. A nivel 35, Guardián de la llama deja al equipo recibir la mitad de daño dentro del fuego.",
     "fits_en": "Almost always: he is the lord and the route's best area clearer. At level 35 his flame skill halves the damage allies take inside the fire.",
     "routes": [
@@ -5009,7 +5005,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
     "name_en": "Offensive Dragoon",
     "path": [
      "Jinete de ornius",
-     "Jin. ornius acorazado",
+     "Jinete de ornius acorazado",
      "Jinete de baus"
     ],
     "weapon": "Lanza",
@@ -5072,8 +5068,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
     "when": [],
     "why": "La recluta más barata (apoyo 1, prestigio 4) y de las más fuertes: Lucidez guerrera suma Esq +3 tras cada combate y la IA le pega igual, así que hace de cebo. Púgil da Def +10 y Vel +10; los guanteletes arrojadizos alcanzan a los magos. Guerrero es su techo en la Parte 1.",
     "why_en": "The cheapest recruit (support 1, renown 4) and one of the strongest: her evasion skill adds Avo +3 after each fight while the AI keeps attacking her, so she works as bait. Pugilist gives Def +10 and Spd +10; thrown gauntlets reach mages. Warrior is her Part 1 ceiling.",
-    "fits": "Casi siempre, pero lejos de los magos: Res 20.",
-    "fits_en": "Almost always, but away from mages: Res 20.",
+    "fits": "Casi siempre, pero lejos de los magos: crec. Res 20 %.",
+    "fits_en": "Almost always, but away from mages: Res growth 20%.",
     "routes": [
      "cai"
     ],
@@ -5099,8 +5095,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
     "when": [],
     "why": "Lucidez guerrera le da Esq +3 tras cada combate y Meditación puede sumar +10. Púgil (Vel +10, maestra Ataque y retirada) y Guerrero (PV +20, Fue +20). Una parada en Pícaro sin subir deja Desde las sombras. Si se recluta con el equipo a nv 20 o más, trae la Garra derecha de Ursa.",
     "why_en": "Her personal skill gives Avo +3 after each fight and can add +10 more. Pugilist (Spd +10, mastery Attack, Get Back) and Warrior (HP +20, Str +20). A stop at Rogue without levelling leaves In Shadow. Recruited with the team at lv 20+, she brings Ursa's Right Claw.",
-    "fits": "Casi siempre: es la recluta barata y temprana que más fuentes ponen arriba. No la expongas a magos (Res 20).",
-    "fits_en": "Almost always: the cheap early recruit most sources rate highest. Keep her away from mages (Res 20).",
+    "fits": "Casi siempre: es la recluta barata y temprana que más fuentes ponen arriba. No la expongas a magos (crec. Res 20 %).",
+    "fits_en": "Almost always: the cheap early recruit most sources rate highest. Keep her away from mages (Res growth 20%).",
     "routes": [
      "dietrich"
     ],
@@ -5154,8 +5150,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
     "when": [],
     "why": "Lucidez guerrera suma +3 Esq tras cada combate, y Púgil añade esquiva con las técnicas de puños. En Guerrero queda PV 70 y Fue 65 de crecimiento. Es el único tanque de esquiva del equipo y cuesta apoyo 1, prestigio 3. Pasar por Pícaro da En la sombra (+10 Esq tras matar).",
     "why_en": "Warrior's Clarity adds +3 avoid after each fight, and Pugilist adds avoid with fist arts. As a Warrior she has HP 70 and Str 65 growths. She is the team's only dodge tank and costs support 1, renown 3. A detour through Rogue gives +10 avoid after a kill.",
-    "fits": "Casi siempre; ojo con los magos, su Res es 20.",
-    "fits_en": "Almost always; watch out for mages, her Res is 20.",
+    "fits": "Casi siempre; ojo con los magos, su crecimiento de Res es del 20 %.",
+    "fits_en": "Almost always; watch out for mages, her Res growth is 20%.",
     "routes": [
      "theodora"
     ],
@@ -5233,8 +5229,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "esquiva"
     ],
     "when": [],
-    "why": "Lucidez guerrera da Esq +3 tras cada combate y Meditación puede sumar +10: aguanta como cebo. Púgil da Def +10 y Vel +10; Guerrero (Fue +20) es su techo en la Parte 1. Res 20: lejos de los magos.",
-    "why_en": "Warrior Clarity gives Avo +3 after each combat and Meditation can add +10: she holds as bait. Brawler gives Def +10 and Spd +10; Warrior (Str +20) is her Part 1 ceiling. Res 20: keep her away from mages.",
+    "why": "Lucidez guerrera da Esq +3 tras cada combate y Meditación puede sumar +10: aguanta como cebo. Púgil da Def +10 y Vel +10; Guerrero (Fue +20) es su techo en la Parte 1. crec. Res 20 %: lejos de los magos.",
+    "why_en": "Warrior Clarity gives Avo +3 after each combat and Meditation can add +10: she holds as bait. Brawler gives Def +10 and Spd +10; Warrior (Str +20) is her Part 1 ceiling. Res growth 20%: keep her away from mages.",
     "fits": "Si falta frente físico; Mu ya ocupa los guanteletes.",
     "fits_en": "If you lack a physical frontliner; Mu already uses gauntlets.",
     "routes": [
@@ -5261,8 +5257,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "montado"
     ],
     "when": [],
-    "why": "Fue 50, Vel 55 y Sabiduría har hali (+3 ataque e Impacto certero con armas eficaces): mata voladores y jinetes. Montado aprovecha los caballos que solo Cai cría pronto. Dos fuentes lo ponen en S. Cristal: Def 20, Res 15.",
-    "why_en": "Str 50, Spd 55 and a personal that adds +3 attack and hit with effective weapons: he kills fliers and riders. Mounted, he uses the horses only Cai raises early. Two sources rate him S. Glass: Def 20, Res 15.",
+    "why": "crec. Fue 50 %, crec. Vel 55 % y Sabiduría har hali (+3 ataque e Impacto certero con armas eficaces): mata voladores y jinetes. Montado aprovecha los caballos que solo Cai cría pronto. Dos fuentes lo ponen en S. Cristal: crec. Def 20 %, crec. Res 15 %.",
+    "why_en": "Str growth 50%, Spd growth 55% and a personal that adds +3 attack and hit with effective weapons: he kills fliers and riders. Mounted, he uses the horses only Cai raises early. Two sources rate him S. Glass: Def growth 20%, Res growth 15%.",
     "fits": "Casi siempre; clave en el capítulo 9 (3 Rucs).",
     "fits_en": "Almost always; key in chapter 9 (3 Rucs).",
     "routes": [
@@ -5286,8 +5282,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "arquero"
     ],
     "when": [],
-    "why": "Tirador da Hab +20 y su maestra Puntería suma Gol +15 con arco: compensa su Hab 45 frente a Peter.",
-    "why_en": "Sniper gives Dex +20 and its mastery adds Hit +15 with bows: it makes up for his Dex 45 next to Peter.",
+    "why": "Tirador da Hab +20 y su maestra Puntería suma Gol +15 con arco: compensa su crec. Hab 45 % frente a Peter.",
+    "why_en": "Sniper gives Dex +20 and its mastery adds Hit +15 with bows: it makes up for his Dex growth 45% next to Peter.",
     "fits": "Si no consigues un buen caballo o prefieres que no se exponga.",
     "fits_en": "If you lack a good horse or want him less exposed.",
     "routes": [
@@ -5313,8 +5309,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "golpe"
     ],
     "when": [],
-    "why": "Fue 50 y Vel 55. Sabiduría har hali da Ata +3 con daño eficaz: arco contra voladores. Rastreador (Contratiro) tras la misión de Oko.",
-    "why_en": "Str 50 and Spd 55. His personal skill gives Atk +3 with effective damage: bows against fliers. Ranger (Countershot) after the Oko quest.",
+    "why": "crec. Fue 50 % y crec. Vel 55 %. Sabiduría har hali da Ata +3 con daño eficaz: arco contra voladores. Rastreador (Contratiro) tras la misión de Oko.",
+    "why_en": "Str growth 50% and Spd growth 55%. His personal skill gives Atk +3 with effective damage: bows against fliers. Ranger (Countershot) after the Oko quest.",
     "fits": "Si falta arquero o antiaéreo. Llega tarde (prestigio 9).",
     "fits_en": "If you lack an archer or anti-air. He comes late (renown 9).",
     "routes": [
@@ -5430,8 +5426,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
       "has": "PID_グザラン"
      }
     ],
-    "why": "Pícaro, Rastreador y Buscasombras: Vel 80 efectiva y Fue 55. Def 20: que no reciba muchos golpes.",
-    "why_en": "Thief, Ranger and Shadow Seeker: effective Spd 80 and Str 55. Def 20: keep him from taking many hits.",
+    "why": "Pícaro, Rastreador y Buscasombras: Vel 80 efectiva y Fue 55. crec. Def 20 %: que no reciba muchos golpes.",
+    "why_en": "Thief, Ranger and Shadow Seeker: effective Spd 80 and Str 55. Def growth 20%: keep him from taking many hits.",
     "fits": "Si faltan arqueros que peguen; con Talimun o Guzran, ellos se quedan La Calamidad.",
     "fits_en": "If you lack hard-hitting archers; with Talimun or Guzran, they take The Calamity.",
     "parts": [
@@ -5567,8 +5563,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "arquero"
     ],
     "when": [],
-    "why": "Puntería certera le da Alc +1 en técnicas de arco y Hab 60 le asegura el acierto. Arquero (Crescendo) y Tirador (Hab +20, Puntería).",
-    "why_en": "His personal skill gives Rng +1 on bow arts and Dex 60 keeps him accurate. Archer (Crescendo) and Sniper (Dex +20, Marksmanship).",
+    "why": "Puntería certera le da Alc +1 en técnicas de arco y crec. Hab 60 % le asegura el acierto. Arquero (Crescendo) y Tirador (Hab +20, Puntería).",
+    "why_en": "His personal skill gives Rng +1 on bow arts and Dex growth 60% keeps him accurate. Archer (Crescendo) and Sniper (Dex +20, Marksmanship).",
     "fits": "Si falta arquero; con las técnicas de arco de Dietrich es el mejor.",
     "fits_en": "If you lack an archer; with Dietrich's bow arts he is the best.",
     "routes": [
@@ -5653,8 +5649,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
       "lacks_role": "arquero"
      }
     ],
-    "why": "Tirador (Puntería), Maestro arquero (Caza aérea, Gol +50 contra voladores) y Crescendo; Hab 60. Arco largo y artes de alcance +1 para no recibir contraataque.",
-    "why_en": "Sniper (Marksmanship), Bow Adept (Sky Hunter, Hit +50 vs fliers) and Crescendo; Dex 60. Longbow and +1 range arts to avoid counters.",
+    "why": "Tirador (Puntería), Maestro arquero (Caza aérea, Gol +50 contra voladores) y Crescendo; crec. Hab 60 %. Arco largo y artes de alcance +1 para no recibir contraataque.",
+    "why_en": "Sniper (Marksmanship), Bow Adept (Sky Hunter, Hit +50 vs fliers) and Crescendo; Dex growth 60%. Longbow and +1 range arts to avoid counters.",
     "fits": "Si falta quien derribe voladores (en Difícil hacen falta ~190 de golpe).",
     "fits_en": "If you lack someone to down fliers (Hard needs ~190 hit).",
     "parts": [
@@ -5724,8 +5720,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "arquero"
     ],
     "when": [],
-    "why": "Hab 60; Puntería certera da +1 de alcance a las técnicas de arco y Antierrores Gol +10/+20. Arquero deja Crescendo y Tirador da Hab +20 y Puntería.",
-    "why_en": "Dex 60; Sure Aim gives +1 range to bow arts and No Misses Hit +10/+20. Archer leaves Crescendo and Sniper gives Dex +20 and Deadeye.",
+    "why": "crec. Hab 60 %; Puntería certera da +1 de alcance a las técnicas de arco y Antierrores Gol +10/+20. Arquero deja Crescendo y Tirador da Hab +20 y Puntería.",
+    "why_en": "Dex growth 60%; Sure Aim gives +1 range to bow arts and No Misses Hit +10/+20. Archer leaves Crescendo and Sniper gives Dex +20 and Deadeye.",
     "fits": "Solo si falta arquero: llega con prestigio 10 y Leda ya tira con arco.",
     "fits_en": "Only if you lack an archer: he needs renown 10 and Leda already shoots.",
     "routes": [
@@ -5740,7 +5736,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
   "PID_アレキサンドラ": [
    {
     "id": "alaceleste",
-    "name": "Ala Celeste con Bucéfalo",
+    "name": "Ala Celeste con Bucephalus",
     "name_en": "Wing Soldier with Bucephalus",
     "path": [
      "Jinete de ornius",
@@ -5751,7 +5747,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "volador"
     ],
     "when": [],
-    "why": "Bucéfalo es suyo en cualquier ruta (V5: Vel +15, Res +10) y Cai sube el vínculo rápido. Alas protectoras (Res +3) y Dama argéntea (+5 golpe y esquiva por aliado adyacente) la hacen cazadora de magos. Se queda en Ala Celeste: la avanzada de pegaso es de la Parte 3.",
+    "why": "Bucephalus es suyo en cualquier ruta (V5: Vel +15, Res +10) y Cai sube el vínculo rápido. Alas protectoras (Res +3) y Dama argéntea (+5 golpe y esquiva por aliado adyacente) la hacen cazadora de magos. Se queda en Ala Celeste: la avanzada de pegaso es de la Parte 3.",
     "why_en": "Bucephalus is hers on every route (bond 5: Spd +15, Res +10) and Cai raises the bond fast. Protective Wings (Res +3) and her personal (+5 hit and avoid per adjacent ally) make her a mage hunter. She stays a Wing Soldier: the pegasus advanced class is Part 3.",
     "fits": "Si hay magos enemigos y falta volador; tiene apoyo 1/2/3 con Cai.",
     "fits_en": "If there are enemy mages and you lack a flier; she has support 1/2/3 with Cai.",
@@ -5777,7 +5773,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "volador"
     ],
     "when": [],
-    "why": "Más Fue que en Ala Celeste, pero pierde el bono de Bucéfalo (el pegaso no cuenta en un bau).",
+    "why": "Más Fue que en Ala Celeste, pero pierde el bono de Bucephalus (el pegaso no cuenta en un bau).",
     "why_en": "More Str than as a Wing Soldier, but she loses Bucephalus's bonus (the pegasus does not count on a bau).",
     "fits": "Si su Fue baja no mata y prefieres daño a esquiva.",
     "fits_en": "If her low Str does not kill and you prefer damage to avoid.",
@@ -5806,8 +5802,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
       "lacks_role": "volador"
      }
     ],
-    "why": "Trae su propia montura. Res 40 y Vel 55 para cazar magos; Dama argéntea da Gol y Esq +5 por aliado adyacente.",
-    "why_en": "She brings her own mount. Res 40 and Spd 55 to hunt mages; her personal skill gives Hit and Avo +5 per adjacent ally.",
+    "why": "Trae su propia montura. crec. Res 40 % y crec. Vel 55 % para cazar magos; Dama argéntea da Gol y Esq +5 por aliado adyacente.",
+    "why_en": "She brings her own mount. Res growth 40% and Spd growth 55% to hunt mages; her personal skill gives Hit and Avo +5 per adjacent ally.",
     "fits": "Si faltan voladores; Mikaela y Esmeralda lo cubren mejor.",
     "fits_en": "If you lack fliers; Mikaela and Esmeralda do it better.",
     "routes": [
@@ -5836,7 +5832,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
       "lacks_role": "volador"
      }
     ],
-    "why": "Llega de Ala Celeste con su pegaso Bucéfalo, que solo vale en clases de pegaso: no la pases a Jinete de baus. Dama argéntea da +5 Gol y Esq por aliado adyacente. Con Espada trueno caza magos. Va montado: en esta ruta los montados no pueden llevar batallón. Cuesta apoyo 1, prestigio 6.",
+    "why": "Llega de Ala Celeste con su pegaso Bucephalus, que solo vale en clases de pegaso: no la pases a Jinete de baus. Dama argéntea da +5 Gol y Esq por aliado adyacente. Con Espada trueno caza magos. Va montado: en esta ruta los montados no pueden llevar batallón. Cuesta apoyo 1, prestigio 6.",
     "why_en": "She joins as a Wing Soldier with her pegasus, which only works in pegasus classes: do not promote her to Dragoon. Silver Maiden gives +5 hit and avoid per adjacent ally. With a Levin Sword she hunts mages. Mounted: in this route mounted units cannot take a battalion. She costs support 1, renown 6.",
     "fits": "Si falta volador o hay muchos magos y curanderos enemigos; cuidado con los arqueros.",
     "fits_en": "If you lack a flier or face many enemy mages and healers; beware of archers.",
@@ -5862,7 +5858,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "esquiva"
     ],
     "when": [],
-    "why": "Jinete celeste (Esq +7 en vuelo, Vel ~75 al final) con Espada trueno y Espada purificadora. Su personal da Gol y Esq +5 por aliado adyacente. Jinete de baus le quita el pegaso Bucéfalo.",
+    "why": "Jinete celeste (Esq +7 en vuelo, Vel ~75 al final) con Espada trueno y Espada purificadora. Su personal da Gol y Esq +5 por aliado adyacente. Jinete de baus le quita el pegaso Bucephalus.",
     "why_en": "Celestial Trooper (Avoid +7 in flight, Spd ~75 by the end) with Levin Sword and Cleansing Blade. Her personal gives Hit and Avoid +5 per adjacent ally. Dragoon takes away her pegasus Bucephalus.",
     "fits": "Casi siempre como voladora del equipo.",
     "fits_en": "Almost always as the team's flier.",
@@ -5888,8 +5884,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
       "lacks_role": "volador"
      }
     ],
-    "why": "Trae su propia montura. Res 40 y Vel 55 para cazar magos; Dama argéntea da Gol y Esq +5 por aliado adyacente. Se queda en Ala Celeste: Jinete de baus no se abre en esta ruta.",
-    "why_en": "Brings her own mount. Res 40 and Spd 55 to hunt mages; Silver Lady gives Hit and Avo +5 per adjacent ally. She stays a Wing Soldier: Bau Rider doesn't open on this route.",
+    "why": "Trae su propia montura. crec. Res 40 % y crec. Vel 55 % para cazar magos; Dama argéntea da Gol y Esq +5 por aliado adyacente. Se queda en Ala Celeste: Jinete de baus no se abre en esta ruta.",
+    "why_en": "Brings her own mount. Res growth 40% and Spd growth 55% to hunt mages; Silver Lady gives Hit and Avo +5 per adjacent ally. She stays a Wing Soldier: Bau Rider doesn't open on this route.",
     "fits": "Si falta volador; llega en el cap. 7 con prestigio 10.",
     "fits_en": "If you lack a flier; she arrives in ch. 7 and needs renown 10.",
     "routes": [
@@ -6445,8 +6441,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
       "lacks_role": "volador"
      }
     ],
-    "why": "Voz de los espíritus da Gol y Esq +10 cuando el enemigo usa magia, y a nv 35 lo comparte en 2 casillas. Res 45: tanque mágico volador.",
-    "why_en": "Her personal gives Hit and Avo +10 when the enemy uses magic, shared within 2 tiles at lv 35. Res 45: a flying magic tank.",
+    "why": "Voz de los espíritus da Gol y Esq +10 cuando el enemigo usa magia, y a nv 35 lo comparte en 2 casillas. crec. Res 45 %: tanque mágico volador.",
+    "why_en": "Her personal gives Hit and Avo +10 when the enemy uses magic, shared within 2 tiles at lv 35. Res growth 45%: a flying magic tank.",
     "fits": "Si falta volador y hay muchos magos (caps. 10-11).",
     "fits_en": "If you lack a flier and face many mages (ch. 10-11).",
     "routes": [
@@ -6555,8 +6551,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "mago"
     ],
     "when": [],
-    "why": "Chamán y Vate aprovechan su Mag 35 y Res 45.",
-    "why_en": "Shaman and Ovate use her Mag 35 and Res 45.",
+    "why": "Chamán y Vate aprovechan su crec. Mag 35 % y crec. Res 45 %.",
+    "why_en": "Shaman and Ovate use her Mag growth 35% and Res growth 45%.",
     "fits": "Si ya hay tanques y quieres otro mago.",
     "fits_en": "If you already have tanks and want another mage.",
     "routes": [
@@ -6670,8 +6666,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "esquiva"
     ],
     "when": [],
-    "why": "Su punto débil es la Vel 35: Pícaro y Shido le dan 50 % de crecimiento de Vel y Shido +7 fijo.",
-    "why_en": "Her weak point is Spd 35: Rogue and Shido give 50 % Spd growth and Shido +7 flat.",
+    "why": "Su punto débil es la crec. Vel 35 %: Pícaro y Shido le dan 50 % de crecimiento de Vel y Shido +7 fijo.",
+    "why_en": "Her weak point is Spd growth 35%: Rogue and Shido give 50 % Spd growth and Shido +7 flat.",
     "fits": "Si falta un frontal rápido y ya hay curandera.",
     "fits_en": "If you lack a fast front-liner and already have a healer.",
     "routes": [
@@ -6746,8 +6742,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "tanque"
     ],
     "when": [],
-    "why": "Jinete bardado sube Res +10 (55 con su Res 45) y deja Égida. Voz de los espíritus da Gol y Esq +10 contra magia, y Guía espiritual lo pasa a los de al lado (radio 2 a nv 35). Va con el caballo de la clase.",
-    "why_en": "Barded Rider gives Res +10 (55 with her Res 45) and leaves Aegis. Voice of the Spirits gives Hit and Avo +10 against magic, and Spirit Guide passes it to adjacent allies (radius 2 at lv 35). She rides the class horse.",
+    "why": "Jinete bardado sube Res +10 (55 con su crec. Res 45 %) y deja Égida. Voz de los espíritus da Gol y Esq +10 contra magia, y Guía espiritual lo pasa a los de al lado (radio 2 a nv 35). Va con el caballo de la clase.",
+    "why_en": "Barded Rider gives Res +10 (55 with her Res growth 45%) and leaves Aegis. Voice of the Spirits gives Hit and Avo +10 against magic, and Spirit Guide passes it to adjacent allies (radius 2 at lv 35). She rides the class horse.",
     "fits": "En mapas con magos enemigos, al lado de Mu o Buccar.",
     "fits_en": "On maps with enemy mages, next to Mu or Buccar.",
     "routes": [
@@ -6776,8 +6772,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
       "lacks_role": "tanque"
      }
     ],
-    "why": "Guardián no se abre en esta ruta. Hoplita (Def +30) con su Res 45 la deja de muro contra físicos y magos.",
-    "why_en": "Sentinel doesn't open on this route. Hoplite (Def +30) with her Res 45 makes her a wall against both physical and magic attackers.",
+    "why": "Guardián no se abre en esta ruta. Hoplita (Def +30) con su crec. Res 45 % la deja de muro contra físicos y magos.",
+    "why_en": "Sentinel doesn't open on this route. Hoplite (Def +30) with her Res growth 45% makes her a wall against both physical and magic attackers.",
     "fits": "Si falta tanque.",
     "fits_en": "If you lack a tank.",
     "routes": [
@@ -6817,6 +6813,33 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
     ]
    },
    {
+    "id": "bardado",
+    "name": "Jinete bardado",
+    "name_en": "Bardinger",
+    "path": [
+     "Gladiador",
+     "Jinete ligero",
+     "Jinete bardado"
+    ],
+    "weapon": "Espada",
+    "roles": [
+     "montado",
+     "golpe"
+    ],
+    "when": [],
+    "why": "Con Caballo de Ferganá crece Fue 60, Hab 55 y Def 50: 25 puntos más que de Shido, perdiendo Vel (45).",
+    "why_en": "With a Ferghana Horse he grows Str 60, Dex 55 and Def 50: 25 points more than as a Swordmaster, losing Spd (45).",
+    "fits": "Si Guzran ya es el Shido del equipo.",
+    "fits_en": "If Guzran is already the team's Swordmaster.",
+    "routes": [
+     "cai"
+    ],
+    "parts": [
+     0,
+     1
+    ]
+   },
+   {
     "id": "shido",
     "name": "Shido",
     "name_en": "Shido",
@@ -6830,8 +6853,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "golpe"
     ],
     "when": [],
-    "why": "Fue 45 y Hab 50. Primer impacto puede dar Ata +3 si ataca primero. Pícaro y Shido.",
-    "why_en": "Str 45 and Dex 50. His personal skill can give Atk +3 when attacking first. Rogue and Shido.",
+    "why": "crec. Fue 45 % y crec. Hab 50 %. Primer impacto puede dar Ata +3 si ataca primero. Pícaro y Shido.",
+    "why_en": "Str growth 45% and Dex growth 50%. His personal skill can give Atk +3 when attacking first. Rogue and Shido.",
     "fits": "Si lo reclutas a tiempo (prestigio 10).",
     "fits_en": "If you recruit him in time (renown 10).",
     "routes": [
@@ -6971,33 +6994,6 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
     ]
    },
    {
-    "id": "bardado",
-    "name": "Jinete bardado",
-    "name_en": "Bardinger",
-    "path": [
-     "Gladiador",
-     "Jinete ligero",
-     "Jinete bardado"
-    ],
-    "weapon": "Espada",
-    "roles": [
-     "montado",
-     "golpe"
-    ],
-    "when": [],
-    "why": "Con Caballo de Ferganá crece Fue 60, Hab 55 y Def 50: 25 puntos más que de Shido, perdiendo Vel (45).",
-    "why_en": "With a Ferghana Horse he grows Str 60, Dex 55 and Def 50: 25 points more than as a Swordmaster, losing Spd (45).",
-    "fits": "Si Guzran ya es el Shido del equipo.",
-    "fits_en": "If Guzran is already the team's Swordmaster.",
-    "routes": [
-     "cai"
-    ],
-    "parts": [
-     0,
-     1
-    ]
-   },
-   {
     "id": "shido-leda",
     "name": "Shido de Primer impacto",
     "name_en": "First Strike swordmaster",
@@ -7038,7 +7034,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
     "name_en": "Flanking Dragoon",
     "path": [
      "Soldado",
-     "Jin. ornius acorazado",
+     "Jinete de ornius acorazado",
      "Jinete de baus"
     ],
     "weapon": "Lanza",
@@ -7060,12 +7056,38 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
     ]
    },
    {
+    "id": "ornius",
+    "name": "Jinete de baus con ornius veloz",
+    "name_en": "Dragoon with a fast ornius",
+    "path": [
+     "Jinete de ornius",
+     "Jinete de ornius acorazado",
+     "Jinete de baus"
+    ],
+    "weapon": "Lanza",
+    "roles": [
+     "golpe"
+    ],
+    "when": [],
+    "why": "Jinete de ornius con Ornius salvaje desde que se une: Vel 60 y Hab 60 de crecimiento, frente a Vel 35 de Soldado. Jinete de ornius acorazado mantiene ese ornius; en Jinete de baus cambia a Bau salvaje (Fue 60, Def 50), alimentado de antemano.",
+    "why_en": "Ornius Rider with a Wild Ornius from the day he joins: Spd 60 and Dex 60 growth, against Spd 35 as a Soldier. Armored Ornius keeps that ornius; as a Dragoon he switches to a Wild Bau (Str 60, Def 50), fed beforehand.",
+    "fits": "Casi siempre en un equipo montado.",
+    "fits_en": "Almost always in a mounted team.",
+    "routes": [
+     "cai"
+    ],
+    "parts": [
+     0,
+     1
+    ]
+   },
+   {
     "id": "baus",
     "name": "Jinete de baus",
     "name_en": "Dragoon",
     "path": [
      "Jinete de ornius",
-     "Jin. ornius acorazado",
+     "Jinete de ornius acorazado",
      "Jinete de baus"
     ],
     "weapon": "Lanza",
@@ -7109,32 +7131,6 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
     "parts": [
      2,
      3
-    ]
-   },
-   {
-    "id": "ornius",
-    "name": "Jinete de baus con ornius veloz",
-    "name_en": "Dragoon with a fast ornius",
-    "path": [
-     "Jinete de ornius",
-     "Jin. ornius acorazado",
-     "Jinete de baus"
-    ],
-    "weapon": "Lanza",
-    "roles": [
-     "golpe"
-    ],
-    "when": [],
-    "why": "Jinete de ornius con Ornius salvaje desde que se une: Vel 60 y Hab 60 de crecimiento, frente a Vel 35 de Soldado. Jin. ornius acorazado mantiene ese ornius; en Jinete de baus cambia a Bau salvaje (Fue 60, Def 50), alimentado de antemano.",
-    "why_en": "Ornius Rider with a Wild Ornius from the day he joins: Spd 60 and Dex 60 growth, against Spd 35 as a Soldier. Armored Ornius keeps that ornius; as a Dragoon he switches to a Wild Bau (Str 60, Def 50), fed beforehand.",
-    "fits": "Casi siempre en un equipo montado.",
-    "fits_en": "Almost always in a mounted team.",
-    "routes": [
-     "cai"
-    ],
-    "parts": [
-     0,
-     1
     ]
    },
    {
@@ -7321,8 +7317,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "sanador"
     ],
     "when": [],
-    "why": "Docto (Mag +20, Res +25; Óbice de la magia) sigue a Obispo en el árbol de clases. Con su PV 50 aguanta más que otros sanadores y Monje hereje puede devolverle toda la vida al derrotar.",
-    "why_en": "Sage (Mag +20, Res +25; Magic Barrier) follows Bishop in the class tree. With his HP 50 he outlasts other healers and Heretic Monk can restore all his HP on a kill.",
+    "why": "Docto (Mag +20, Res +25; Óbice de la magia) sigue a Obispo en el árbol de clases. Con su crec. PV 50 % aguanta más que otros sanadores y Monje hereje puede devolverle toda la vida al derrotar.",
+    "why_en": "Sage (Mag +20, Res +25; Magic Barrier) follows Bishop in the class tree. With his HP growth 50% he outlasts other healers and Heretic Monk can restore all his HP on a kill.",
     "fits": "Sanador de reserva con PV altos.",
     "fits_en": "Backup healer with high HP.",
     "parts": [
@@ -7344,8 +7340,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "golpe"
     ],
     "when": [],
-    "why": "Monje soldado (petición de Aurora) da PV +15 y Vel +15: con su PV 50 cura y pega con puños. Golpe y cura le deja usar magia de apoyo tras el combate y Monje hereje puede devolverle toda la vida al derrotar.",
-    "why_en": "War Monk (Aurora's request) gives HP +15 and Spd +15: with his HP 50 he heals and punches. Strike and Heal lets him cast support magic after combat and Heretic Monk can restore all his HP on a kill.",
+    "why": "Monje soldado (petición de Aurora) da PV +15 y Vel +15: con su crec. PV 50 % cura y pega con puños. Golpe y cura le deja usar magia de apoyo tras el combate y Monje hereje puede devolverle toda la vida al derrotar.",
+    "why_en": "War Monk (Aurora's request) gives HP +15 and Spd +15: with his HP growth 50% he heals and punches. Strike and Heal lets him cast support magic after combat and Heretic Monk can restore all his HP on a kill.",
     "fits": "Sanador de reserva con PV altos.",
     "fits_en": "Backup healer with high HP.",
     "parts": [
@@ -7399,8 +7395,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "tanque"
     ],
     "when": [],
-    "why": "Arrinconamiento quita Mov −3 a los enemigos de al lado (−5 a nv 35), también a jefes. Hoplita (Def +30, Fue +15). Peso pesado le impide montar o volar. Nunca dobla (Vel 15): escudo y accesorios ligeros, y Crescendo (parada en Arquero) para su Hab 30.",
-    "why_en": "His personal skill gives adjacent enemies Mov −3 (−5 at lv 35), bosses included. Dreadnought (Def +30, Str +15). Heavyweight bars him from mounts and fliers. He never doubles (Spd 15): a shield and light accessories, and Crescendo (stop at Archer) for his Dex 30.",
+    "why": "Arrinconamiento quita Mov −3 a los enemigos de al lado (−5 a nv 35), también a jefes. Hoplita (Def +30, Fue +15). Peso pesado le impide montar o volar. Nunca dobla (crec. Vel 15 %): escudo y accesorios ligeros, y Crescendo (parada en Arquero) para su crec. Hab 30 %.",
+    "why_en": "His personal skill gives adjacent enemies Mov −3 (−5 at lv 35), bosses included. Dreadnought (Def +30, Str +15). Heavyweight bars him from mounts and fliers. He never doubles (Spd growth 15%): a shield and light accessories, and Crescendo (stop at Archer) for his Dex growth 30%.",
     "fits": "Si falta tanque físico. Con Esmeralda y Buccar ya en el equipo sobra.",
     "fits_en": "If you lack a physical tank. With Esmeralda and Buccar already in, he is redundant.",
     "routes": [
@@ -7425,8 +7421,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "tanque"
     ],
     "when": [],
-    "why": "Fue 60, PV 55, Def 50; Arrinconamiento quita 3 Mov (5 a nv 35) a los enemigos de al lado. No puede montar. Su Res 20 cae ante la magia.",
-    "why_en": "Str 60, HP 55, Def 50; Pin Down takes 3 Mov (5 at lv 35) from adjacent enemies. He cannot ride. His Res 20 falls to magic.",
+    "why": "crec. Fue 60 %, crec. PV 55 %, crec. Def 50 %; Arrinconamiento quita 3 Mov (5 a nv 35) a los enemigos de al lado. No puede montar. Su crec. Res 20 % cae ante la magia.",
+    "why_en": "Str growth 60%, HP growth 55%, Def growth 50%; Pin Down takes 3 Mov (5 at lv 35) from adjacent enemies. He cannot ride. His Res growth 20% falls to magic.",
     "fits": "Si hay una puerta o un jefe que bloquear.",
     "fits_en": "If there is a choke point or boss to pin.",
     "routes": [
@@ -7452,8 +7448,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
     "when": [],
     "why": "Hoplita (Contra precisa) y Caballero bastión (Bloqueo, −5 de daño). Cerrar filas (−2 Mov) y su personal de nivel 35 (−5 Mov) quitan 7 de movimiento a un jefe. Lanza mejor que hacha. La Eternidad le daría más daño, pero suele ir a Bertrand.",
     "why_en": "Dreadnought (Focused Counter) into Castle Knight (Intercept, −5 damage). A formation skill (−2 Mov) and his level-35 personal (−5 Mov) take 7 movement off a boss. Lance over axe. The Eternal would add damage, but it usually goes to Bertrand.",
-    "fits": "Si falta quien bloquee un pasillo o un jefe lento. Con Vel 15 nunca dobla.",
-    "fits_en": "If you need someone to block a corridor or a slow boss. With Spd 15 he never doubles.",
+    "fits": "Si falta quien bloquee un pasillo o un jefe lento. Con crec. Vel 15 % nunca dobla.",
+    "fits_en": "If you need someone to block a corridor or a slow boss. With Spd growth 15% he never doubles.",
     "parts": [
      2,
      3
@@ -7477,8 +7473,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
       "lacks_role": "tanque"
      }
     ],
-    "why": "PV 55, Fue 60 y Def 50; Peso pesado le impide montar. Hoplita (Fue +15, Def +30) con hacha. Arrinconamiento quita Mov −3 a los enemigos de al lado (−5 a nv 35).",
-    "why_en": "HP 55, Str 60 and Def 50; Heavyweight stops him from riding. Hoplite (Str +15, Def +30) with an axe. Corner gives adjacent enemies Mov −3 (−5 at lv 35).",
+    "why": "crec. PV 55 %, crec. Fue 60 % y crec. Def 50 %; Peso pesado le impide montar. Hoplita (Fue +15, Def +30) con hacha. Arrinconamiento quita Mov −3 a los enemigos de al lado (−5 a nv 35).",
+    "why_en": "HP growth 55%, Str growth 60% and Def growth 50%; Heavyweight stops him from riding. Hoplite (Str +15, Def +30) with an axe. Corner gives adjacent enemies Mov −3 (−5 at lv 35).",
     "fits": "Si falta tanque; llega con prestigio 10.",
     "fits_en": "If you lack a tank; he needs renown 10.",
     "routes": [
@@ -7509,8 +7505,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
       "lacks_role": "tanque"
      }
     ],
-    "why": "El primer tanque que llega (cap. 3, apoyo 2): PV 65, el crecimiento más alto del juego, y +3 Fue con hacha. El martillo rompe acorazados. Res 10: lejos de magos.",
-    "why_en": "The first tank to arrive (ch. 3, support 2): HP 65, the highest growth in the game, and +3 Str with axes. The hammer breaks armor. Res 10: keep him away from mages.",
+    "why": "El primer tanque que llega (cap. 3, apoyo 2): PV 65, el crecimiento más alto del juego, y +3 Fue con hacha. El martillo rompe acorazados. crec. Res 10 %: lejos de magos.",
+    "why_en": "The first tank to arrive (ch. 3, support 2): HP 65, the highest growth in the game, and +3 Str with axes. The hammer breaks armor. Res growth 10%: keep him away from mages.",
     "fits": "Si falta tanque y Esmeralda aún no ha llegado.",
     "fits_en": "If you lack a tank and Esmeralda has not arrived yet.",
     "routes": [
@@ -7535,8 +7531,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "tanque"
     ],
     "when": [],
-    "why": "PV 65. Hacha indómita da Fue +3 con hacha. Res 10.",
-    "why_en": "HP 65. His personal skill gives Str +3 with axes. Res 10.",
+    "why": "crec. PV 65 %. Hacha indómita da Fue +3 con hacha. crec. Res 10 %.",
+    "why_en": "HP growth 65%. His personal skill gives Str +3 with axes. Res growth 10%.",
     "fits": "Solo si faltan tanques: es de las peores inversiones del roster.",
     "fits_en": "Only if you lack tanks: one of the worst investments on the roster.",
     "routes": [
@@ -7587,8 +7583,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "tanque"
     ],
     "when": [],
-    "why": "Hacha indómita (+3 Fue con hacha) y PV 65; su Res 10 es muy baja. Prescindible.",
-    "why_en": "Hellbent Axe (+3 Str with axes) and HP 65; his Res 10 is very low. Expendable.",
+    "why": "Hacha indómita (+3 Fue con hacha) y crec. PV 65 %; su crec. Res 10 % es muy baja. Prescindible.",
+    "why_en": "Hellbent Axe (+3 Str with axes) and HP growth 65%; his Res growth 10% is very low. Expendable.",
     "fits": "Solo si sobra un puesto.",
     "fits_en": "Only if you have a spare slot.",
     "routes": [
@@ -7639,8 +7635,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
       "lacks_role": "tanque"
      }
     ],
-    "why": "PV 65 de crecimiento y Hacha indómita (Fue +3 con hacha). Hoplita (Def +30). Res 10: lejos de los magos.",
-    "why_en": "HP growth 65 and Indomitable Axe (Str +3 with axes). Hoplite (Def +30). Res 10: keep him away from mages.",
+    "why": "PV 65 de crecimiento y Hacha indómita (Fue +3 con hacha). Hoplita (Def +30). crec. Res 10 %: lejos de los magos.",
+    "why_en": "HP growth 65 and Indomitable Axe (Str +3 with axes). Hoplite (Def +30). Res growth 10%: keep him away from mages.",
     "fits": "Solo si falta tanque: Buccar lo cubre mejor.",
     "fits_en": "Only if you lack a tank: Buccar covers it better.",
     "routes": [
@@ -7802,8 +7798,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
       "lacks_role": "arquero"
      }
     ],
-    "why": "Sobre seguro da Gol +10 si no pueden contraatacarle y Ventaja +3/+5 de ataque con 100 % de acierto. Hab 55.",
-    "why_en": "Her personals give Hit +10 when she cannot be countered and +3/+5 attack at 100 % hit. Dex 55.",
+    "why": "Sobre seguro da Gol +10 si no pueden contraatacarle y Ventaja +3/+5 de ataque con 100 % de acierto. crec. Hab 55 %.",
+    "why_en": "Her personals give Hit +10 when she cannot be countered and +3/+5 attack at 100 % hit. Dex growth 55%.",
     "fits": "Si falta un tercer arquero.",
     "fits_en": "If you need a third archer.",
     "routes": [
@@ -7828,8 +7824,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "arquero"
     ],
     "when": [],
-    "why": "Hab 55 y Sue 50 le dan 100 % de acierto, que activa Ventaja (Ata +3). Unos niveles de Forajido sin subir mucho arreglan su Fue.",
-    "why_en": "Dex 55 and Lck 50 give her 100 % hit, which triggers her Atk +3 skill. A few Brigand levels fix her Str.",
+    "why": "crec. Hab 55 % y crec. Sue 50 % le dan 100 % de acierto, que activa Ventaja (Ata +3). Unos niveles de Forajido sin subir mucho arreglan su Fue.",
+    "why_en": "Dex growth 55% and Lck growth 50% give her 100 % hit, which triggers her Atk +3 skill. A few Brigand levels fix her Str.",
     "fits": "Si falta arquero; pega menos que Inyoni.",
     "fits_en": "If you lack an archer; hits less than Inyoni.",
     "routes": [
@@ -7884,8 +7880,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
       "lacks_role": "arquero"
      }
     ],
-    "why": "Arquero da Crescendo (+3 Gol por baja) y Tirador Hab +20. Sobre seguro (+10 Gol si no pueden contraatacar) y Ventaja (+3/+5 ataque con 100 % de acierto) premian su Hab 55. Su táctica da +10 Gol a aliados cercanos. Lleva batallón.",
-    "why_en": "Archer gives Crescendo (+3 hit per kill) and Sniper Dex +20. Safety First (+10 hit if they cannot counter) and Upper Hand (+3/+5 attack at 100 % hit) reward her Dex 55. Her tactic gives nearby allies +10 hit. She takes a battalion.",
+    "why": "Arquero da Crescendo (+3 Gol por baja) y Tirador Hab +20. Sobre seguro (+10 Gol si no pueden contraatacar) y Ventaja (+3/+5 ataque con 100 % de acierto) premian su crec. Hab 55 %. Su táctica da +10 Gol a aliados cercanos. Lleva batallón.",
+    "why_en": "Archer gives Crescendo (+3 hit per kill) and Sniper Dex +20. Safety First (+10 hit if they cannot counter) and Upper Hand (+3/+5 attack at 100 % hit) reward her Dex growth 55%. Her tactic gives nearby allies +10 hit. She takes a battalion.",
     "fits": "Si falta arquero y su Fue sube bien.",
     "fits_en": "If you lack an archer and her Str grows well.",
     "routes": [
@@ -8169,8 +8165,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
       "lacks": "PID_ヌッツォ"
      }
     ],
-    "why": "Adaptabilidad (+2 golpe tras cada combate, hasta +30) apila con Crescendo de Arquero. Hab 60. Pide 10 Dátiles.",
-    "why_en": "Her personal (+2 hit after each fight, up to +30) stacks with Archer's Crescendo. Dex 60. Needs 10 Dates.",
+    "why": "Adaptabilidad (+2 golpe tras cada combate, hasta +30) apila con Crescendo de Arquero. crec. Hab 60 %. Pide 10 Dátiles.",
+    "why_en": "Her personal (+2 hit after each fight, up to +30) stacks with Archer's Crescendo. Dex growth 60%. Needs 10 Dates.",
     "fits": "Si quieres una segunda arquera y no está Nuzzuo.",
     "fits_en": "If you want a second archer and Nuzzuo is out.",
     "routes": [
@@ -8195,8 +8191,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "arquero"
     ],
     "when": [],
-    "why": "Hab 60 y Adaptabilidad (Gol +2 tras cada combate, hasta +30). Arquero (Crescendo) y Tirador (Puntería). Tiene apoyo con Dietrich.",
-    "why_en": "Dex 60 and her personal skill (Hit +2 after each fight, up to +30). Archer (Crescendo) and Sniper (Marksmanship). She has a support with Dietrich.",
+    "why": "crec. Hab 60 % y Adaptabilidad (Gol +2 tras cada combate, hasta +30). Arquero (Crescendo) y Tirador (Puntería). Tiene apoyo con Dietrich.",
+    "why_en": "Dex growth 60% and her personal skill (Hit +2 after each fight, up to +30). Archer (Crescendo) and Sniper (Marksmanship). She has a support with Dietrich.",
     "fits": "Si falta arquero.",
     "fits_en": "If you lack an archer.",
     "routes": [
@@ -8221,8 +8217,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "golpe"
     ],
     "when": [],
-    "why": "Forajido y Guerrero (Fue +20). Su Hab 60 y Adaptabilidad compensan las técnicas de hacha de poco acierto: mata jefes.",
-    "why_en": "Brigand and Warrior (Str +20). Her Dex 60 and Hit build-up make up for low-hit axe arts: a boss killer.",
+    "why": "Forajido y Guerrero (Fue +20). Su crec. Hab 60 % y Adaptabilidad compensan las técnicas de hacha de poco acierto: mata jefes.",
+    "why_en": "Brigand and Warrior (Str +20). Her Dex growth 60% and Hit build-up make up for low-hit axe arts: a boss killer.",
     "fits": "Si faltan golpes pesados.",
     "fits_en": "If you lack heavy hitters.",
     "routes": [
@@ -8279,8 +8275,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
       "lacks_role": "arquero"
      }
     ],
-    "why": "Adaptabilidad (+2 Gol tras cada combate, hasta +30) se acumula con Crescendo; Detener avance quita 2-3 Vel al enemigo. Hab 60. Va montado: en esta ruta los montados no pueden llevar batallón.",
-    "why_en": "Adaptability (+2 hit after each fight, up to +30) stacks with Crescendo; Halt Advance takes 2-3 Spd from the enemy. Dex 60. Mounted: in this route mounted units cannot take a battalion.",
+    "why": "Adaptabilidad (+2 Gol tras cada combate, hasta +30) se acumula con Crescendo; Detener avance quita 2-3 Vel al enemigo. crec. Hab 60 %. Va montado: en esta ruta los montados no pueden llevar batallón.",
+    "why_en": "Adaptability (+2 hit after each fight, up to +30) stacks with Crescendo; Halt Advance takes 2-3 Spd from the enemy. Dex growth 60%. Mounted: in this route mounted units cannot take a battalion.",
     "fits": "Si falta arquero.",
     "fits_en": "If you lack an archer.",
     "routes": [
@@ -8335,8 +8331,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
       "lacks_role": "arquero"
      }
     ],
-    "why": "Hab 60 y su personal sube Gol +2 tras cada combate (máximo +30): el Caballero arco ideal (Cruz del cazador). Pasa por Arquero (clase puente) para Crescendo; Caballo negro o Ferganá en la ruta de Cai.",
-    "why_en": "Dex 60 and his personal adds Hit +2 after each fight (up to +30): the ideal Bow Knight (Hunter's Cross). Go through Archer (bridge class) for Crescendo; a black horse or Ferghana on Cai's route.",
+    "why": "crec. Hab 60 % y su personal sube Gol +2 tras cada combate (máximo +30): el Caballero arco ideal (Cruz del cazador). Pasa por Arquero (clase puente) para Crescendo; Caballo negro o Ferganá en la ruta de Cai.",
+    "why_en": "Dex growth 60% and his personal adds Hit +2 after each fight (up to +30): the ideal Bow Knight (Hunter's Cross). Go through Archer (bridge class) for Crescendo; a black horse or Ferghana on Cai's route.",
     "fits": "Si hay voladores enemigos y falta arquero móvil.",
     "fits_en": "If there are enemy fliers and you lack a mobile archer.",
     "parts": [
@@ -8358,8 +8354,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "arquero"
     ],
     "when": [],
-    "why": "Hab 60 y Adaptabilidad (Gol +2 tras cada combate, hasta +30). Arquero deja Crescendo y Tirador da Hab +20 y Puntería (Gol +15 con arco).",
-    "why_en": "Dex 60 and Adaptability (Hit +2 after each combat, up to +30). Archer leaves Crescendo and Sniper gives Dex +20 and Deadeye (Hit +15 with bows).",
+    "why": "crec. Hab 60 % y Adaptabilidad (Gol +2 tras cada combate, hasta +30). Arquero deja Crescendo y Tirador da Hab +20 y Puntería (Gol +15 con arco).",
+    "why_en": "Dex growth 60% and Adaptability (Hit +2 after each combat, up to +30). Archer leaves Crescendo and Sniper gives Dex +20 and Deadeye (Hit +15 with bows).",
     "fits": "Si falta un arquero; compite con Peter y Lilian.",
     "fits_en": "If you lack an archer; she competes with Peter and Lilian.",
     "routes": [
@@ -8386,8 +8382,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "golpe"
     ],
     "when": [],
-    "why": "Vel 60; su mayor valor es la Espada de levin que trae.",
-    "why_en": "Spd 60; his main value is the Levin Sword he brings.",
+    "why": "crec. Vel 60 %; su mayor valor es la Espada de levin que trae.",
+    "why_en": "Spd growth 60%; his main value is the Levin Sword he brings.",
     "fits": "Solo si te falta un físico rápido al final.",
     "fits_en": "Only if you lack a fast physical unit late.",
     "routes": [
@@ -8499,8 +8495,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "esquiva"
     ],
     "when": [],
-    "why": "Vel 60: Mirmidón, Shido y Espadachín (Fobos).",
-    "why_en": "Spd 60: Myrmidon, Shido and Swordmaster (Astra).",
+    "why": "crec. Vel 60 %: Mirmidón, Shido y Espadachín (Fobos).",
+    "why_en": "Spd growth 60%: Myrmidon, Shido and Swordmaster (Astra).",
     "fits": "Si hay un hueco de espada.",
     "fits_en": "If there is a sword slot open.",
     "parts": [
@@ -8556,8 +8552,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
       "lacks_role": "arquero"
      }
     ],
-    "why": "Se une ya de Rastreador (Hab, Vel y Sue +15; maestra Contratiro contra arqueros), clase que esta ruta no abre para nadie más. Hab 60 y Sin piedad (+5 golpe y crítico en el segundo golpe; +10 a nv 35) premian doblar con arco o espada.",
-    "why_en": "He joins as a Ranger (Dex, Spd and Lck +15; mastery Counterfire against archers), a class this route opens for nobody else. Dex 60 and his personal (+5 hit and crit on the second hit; +10 at lv 35) reward doubling with bow or sword.",
+    "why": "Se une ya de Rastreador (Hab, Vel y Sue +15; maestra Contratiro contra arqueros), clase que esta ruta no abre para nadie más. crec. Hab 60 % y Sin piedad (+5 golpe y crítico en el segundo golpe; +10 a nv 35) premian doblar con arco o espada.",
+    "why_en": "He joins as a Ranger (Dex, Spd and Lck +15; mastery Counterfire against archers), a class this route opens for nobody else. Dex growth 60% and his personal (+5 hit and crit on the second hit; +10 at lv 35) reward doubling with bow or sword.",
     "fits": "Solo si llega a tiempo (caps. 10-11) y falta arquero.",
     "fits_en": "Only if he arrives in time (ch. 10-11) and you lack an archer.",
     "routes": [
@@ -8582,8 +8578,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "arquero"
     ],
     "when": [],
-    "why": "Hab 60. Sin piedad da Gol +5 y Crí +5 en el segundo golpe al doblar. Pícaro y Rastreador.",
-    "why_en": "Dex 60. His personal skill gives Hit +5 and Crit +5 on the second hit when doubling. Rogue and Ranger.",
+    "why": "crec. Hab 60 %. Sin piedad da Gol +5 y Crí +5 en el segundo golpe al doblar. Pícaro y Rastreador.",
+    "why_en": "Dex growth 60%. His personal skill gives Hit +5 and Crit +5 on the second hit when doubling. Rogue and Ranger.",
     "fits": "Si no hay mejor arquero; llega tarde.",
     "fits_en": "If there is no better archer; he comes late.",
     "routes": [
@@ -8608,8 +8604,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "arquero"
     ],
     "when": [],
-    "why": "Se une ya de Rastreador, con Hab 60 y Vel 45. Sin piedad suma +5 Gol y Crí al doblar, y Guardaespaldas da un 5 % de evitar el doble a los de al lado. Llega gratis tras el desvío de Orchel y llena el 9.º puesto del cap. 12.",
-    "why_en": "He joins already a Ranger, with Dex 60 and Spd 45. Rejection adds +5 hit and crit when doubling, and Bodyguard gives adjacent allies a 5 % chance to avoid being doubled. He comes free after Orchel's detour and fills the 9th slot in ch. 12.",
+    "why": "Se une ya de Rastreador, con crec. Hab 60 % y crec. Vel 45 %. Sin piedad suma +5 Gol y Crí al doblar, y Guardaespaldas da un 5 % de evitar el doble a los de al lado. Llega gratis tras el desvío de Orchel y llena el 9.º puesto del cap. 12.",
+    "why_en": "He joins already a Ranger, with Dex growth 60% and Spd growth 45%. Rejection adds +5 hit and crit when doubling, and Bodyguard gives adjacent allies a 5 % chance to avoid being doubled. He comes free after Orchel's detour and fills the 9th slot in ch. 12.",
     "fits": "Si te sobra un puesto en el cap. 12.",
     "fits_en": "If you have a spare slot in ch. 12.",
     "routes": [
@@ -8633,8 +8629,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "arquero"
     ],
     "when": [],
-    "why": "Hab 60. Rastreador (Contratiro) y Buscasombras; su personal da Gol y Crí +10 en el segundo golpe.",
-    "why_en": "Dex 60. Ranger (Countershot) into Shadow Seeker; his personal gives Hit and Crit +10 on the second hit.",
+    "why": "crec. Hab 60 %. Rastreador (Contratiro) y Buscasombras; su personal da Gol y Crí +10 en el segundo golpe.",
+    "why_en": "Dex growth 60%. Ranger (Countershot) into Shadow Seeker; his personal gives Hit and Crit +10 on the second hit.",
     "fits": "Solo de relleno.",
     "fits_en": "Only as filler.",
     "parts": [
@@ -8659,8 +8655,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
       "lacks_role": "arquero"
      }
     ],
-    "why": "Se une en el cap. 11 ya de Rastreador (Hab, Vel y Sue +15; Contratiro). Hab 60; Sin piedad suma Gol y Crí +5/+10 en el segundo golpe al doblar, y Guardaespaldas puede evitar que doblen a los de al lado.",
-    "why_en": "Joins in ch. 11 already as a Ranger (Dex, Spd and Lck +15; Countershot). Dex 60; Merciless adds Hit and Crit +5/+10 on his second hit, and Bodyguard can stop foes doubling adjacent allies.",
+    "why": "Se une en el cap. 11 ya de Rastreador (Hab, Vel y Sue +15; Contratiro). crec. Hab 60 %; Sin piedad suma Gol y Crí +5/+10 en el segundo golpe al doblar, y Guardaespaldas puede evitar que doblen a los de al lado.",
+    "why_en": "Joins in ch. 11 already as a Ranger (Dex, Spd and Lck +15; Countershot). Dex growth 60%; Merciless adds Hit and Crit +5/+10 on his second hit, and Bodyguard can stop foes doubling adjacent allies.",
     "fits": "Solo si llega a tiempo y falta arquero.",
     "fits_en": "Only if he arrives in time and you lack an archer.",
     "routes": [
@@ -8768,8 +8764,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "montado"
     ],
     "when": [],
-    "why": "Jinete bardado da PV, Fue, Res y Car +10, y su maestra Égida reduce el daño mágico: tapa su Res 25. Ataque veloz (+15 Esq si ataca él) y Aceleración (+2 Vel por baja, hasta +10) lo hacen tanque de esquiva. Va montado: en esta ruta los montados no pueden llevar batallón.",
-    "why_en": "Bardinger gives HP, Str, Res and Cha +10, and its mastery Aegis cuts magic damage: it covers his Res 25. Racing Attack (+15 avoid when he attacks) and Accelerate (+2 Spd per kill, up to +10) make him a dodge tank. Mounted: in this route mounted units cannot take a battalion.",
+    "why": "Jinete bardado da PV, Fue, Res y Car +10, y su maestra Égida reduce el daño mágico: tapa su crec. Res 25 %. Ataque veloz (+15 Esq si ataca él) y Aceleración (+2 Vel por baja, hasta +10) lo hacen tanque de esquiva. Va montado: en esta ruta los montados no pueden llevar batallón.",
+    "why_en": "Bardinger gives HP, Str, Res and Cha +10, and its mastery Aegis cuts magic damage: it covers his Res growth 25%. Racing Attack (+15 avoid when he attacks) and Accelerate (+2 Spd per kill, up to +10) make him a dodge tank. Mounted: in this route mounted units cannot take a battalion.",
     "fits": "Si falta caballería rápida y no te importa perder el batallón.",
     "fits_en": "If you lack fast cavalry and do not mind losing the battalion.",
     "routes": [
@@ -8786,7 +8782,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
     "name_en": "Attacking Dragoon",
     "path": [
      "Jinete de ornius",
-     "Jin. ornius acorazado",
+     "Jinete de ornius acorazado",
      "Jinete de baus"
     ],
     "weapon": "Lanza",
@@ -8872,7 +8868,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
     "name_en": "Bau Lord",
     "path": [
      "Jinete de ornius",
-     "Jin. ornius acorazado",
+     "Jinete de ornius acorazado",
      "Jinete de baus",
      "Paladín bau"
     ],
@@ -8908,14 +8904,14 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
     "why_en": "Pugilist then Warrior with gauntlets: two hits per attack with his Spd.",
     "fits": "Si prefieres daño a pie en lugar de caballería.",
     "fits_en": "If you want foot damage instead of cavalry.",
-    "parts": [
-     0,
-     1
-    ],
     "routes": [
      "cai",
      "dietrich",
      "theodora"
+    ],
+    "parts": [
+     0,
+     1
     ],
     "debate": {
      "es": "Unos lo ven de los mejores con puños; otros lo dejan en caballería y bajo en el tier.",
@@ -8937,8 +8933,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "golpe"
     ],
     "when": [],
-    "why": "Ataque veloz da Esq +15 si ataca primero y Aceleración Vel +1 por derrota. Vel 50. Jinete ligero (Refuerzo vital) y Jinete bardado (Égida).",
-    "why_en": "Swift Attack gives Avo +15 when he attacks first and Acceleration Spd +1 per kill. Spd 50. Cavalier (Vital Boost) and Barded Rider (Aegis).",
+    "why": "Ataque veloz da Esq +15 si ataca primero y Aceleración Vel +1 por derrota. crec. Vel 50 %. Jinete ligero (Refuerzo vital) y Jinete bardado (Égida).",
+    "why_en": "Swift Attack gives Avo +15 when he attacks first and Acceleration Spd +1 per kill. Spd growth 50%. Cavalier (Vital Boost) and Barded Rider (Aegis).",
     "fits": "Si quieres otro jinete.",
     "fits_en": "If you want another rider.",
     "routes": [
@@ -8969,8 +8965,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
       "lacks_role": "arquero"
      }
     ],
-    "why": "Hab 50 y Vel 50 para Arquero y Tirador. Llega con prestigio 10.",
-    "why_en": "Dex 50 and Spd 50 for Archer and Sniper. She arrives at renown 10.",
+    "why": "crec. Hab 50 % y crec. Vel 50 % para Arquero y Tirador. Llega con prestigio 10.",
+    "why_en": "Dex growth 50% and Spd growth 50% for Archer and Sniper. She arrives at renown 10.",
     "fits": "Solo si falta arquero al final.",
     "fits_en": "Only if you lack an archer late.",
     "routes": [
@@ -9051,8 +9047,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "golpe"
     ],
     "when": [],
-    "why": "Se une ya de Rastreadora (Vel 50, Hab 50). Con espadas gemelas activa varias veces Astucia (×1,3/×1,5 de daño con probabilidad Sue/2). Gestión de recursos le da el carro a 2 casillas. Llega tarde (prestigio 9, cap. 11); Crescendo le arregla el Gol.",
-    "why_en": "She joins already a Ranger (Spd 50, Dex 50). With twin swords she triggers Seize the Chance several times (×1.3/×1.5 damage at Lck/2 chance). Management Skills gives cart access within 2 tiles. She arrives late (renown 9, ch. 11); Crescendo fixes her hit.",
+    "why": "Se une ya de Rastreadora (crec. Vel 50 %, crec. Hab 50 %). Con espadas gemelas activa varias veces Astucia (×1,3/×1,5 de daño con probabilidad Sue/2). Gestión de recursos le da el carro a 2 casillas. Llega tarde (prestigio 9, cap. 11); Crescendo le arregla el Gol.",
+    "why_en": "She joins already a Ranger (Spd growth 50%, Dex growth 50%). With twin swords she triggers Seize the Chance several times (×1.3/×1.5 damage at Lck/2 chance). Management Skills gives cart access within 2 tiles. She arrives late (renown 9, ch. 11); Crescendo fixes her hit.",
     "fits": "Como pegadora secundaria en el cap. 12, o para cambiar objetos en pleno mapa.",
     "fits_en": "As a secondary hitter in ch. 12, or to swap items mid-map.",
     "routes": [
@@ -9155,8 +9151,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "esquiva"
     ],
     "when": [],
-    "why": "Vel 55, Halcón (VA +3) y Percepción (Esq +10/+20 al doblar).",
-    "why_en": "Spd 55 and personals that add attack speed +3 and Avo +10/+20 when doubling.",
+    "why": "crec. Vel 55 %, Halcón (VA +3) y Percepción (Esq +10/+20 al doblar).",
+    "why_en": "Spd growth 55% and personals that add attack speed +3 and Avo +10/+20 when doubling.",
     "fits": "Solo si Guzran no está.",
     "fits_en": "Only if Guzran is out.",
     "routes": [
@@ -9182,8 +9178,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "esquiva"
     ],
     "when": [],
-    "why": "Vel 55. Halcón da VA +3 si ataca primero. Pícaro primero, luego Shido; Crescendo (parada en Arquero) por su poco acierto.",
-    "why_en": "Spd 55. Her personal skill gives AS +3 when attacking first. Rogue first, then Shido; Crescendo (stop at Archer) for her low hit.",
+    "why": "crec. Vel 55 %. Halcón da VA +3 si ataca primero. Pícaro primero, luego Shido; Crescendo (parada en Arquero) por su poco acierto.",
+    "why_en": "Spd growth 55%. Her personal skill gives AS +3 when attacking first. Rogue first, then Shido; Crescendo (stop at Archer) for her low hit.",
     "fits": "Si necesitas otra velocista; llega tarde.",
     "fits_en": "If you need another speedster; she comes late.",
     "routes": [
@@ -9209,8 +9205,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "esquiva"
     ],
     "when": [],
-    "why": "Vel 55 con Halcón (+3 Vel al atacar) y Percepción (+10/+20 Esq al doblar); Forajido arregla su Fue (unos 18).",
-    "why_en": "Spd 55 with Falcon (+3 Spd when attacking) and Perception (+10/+20 avoid when doubling); Brigand fixes her Str (around 18).",
+    "why": "crec. Vel 55 % con Halcón (+3 Vel al atacar) y Percepción (+10/+20 Esq al doblar); Forajido arregla su Fue (unos 18).",
+    "why_en": "Spd growth 55% with Falcon (+3 Spd when attacking) and Perception (+10/+20 avoid when doubling); Brigand fixes her Str (around 18).",
     "fits": "Si falta un tanque de esquiva.",
     "fits_en": "If you lack a dodge tank.",
     "routes": [
@@ -9309,8 +9305,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "esquiva"
     ],
     "when": [],
-    "why": "Vel 55; Halcón (VA +3 al atacar primero) y Percepción (Esq +10/+20 si dobla). Mirmidón deja Técnica devastadora y Shido sube Vel +15 (Siempre alerta).",
-    "why_en": "Spd 55; Hawk (AS +3 when attacking first) and Perception (Avo +10/+20 when she doubles). Myrmidon leaves Devastating Technique and Swordmaster adds Spd +15 (Ever Vigilant).",
+    "why": "crec. Vel 55 %; Halcón (VA +3 al atacar primero) y Percepción (Esq +10/+20 si dobla). Mirmidón deja Técnica devastadora y Shido sube Vel +15 (Siempre alerta).",
+    "why_en": "Spd growth 55%; Hawk (AS +3 when attacking first) and Perception (Avo +10/+20 when she doubles). Myrmidon leaves Devastating Technique and Swordmaster adds Spd +15 (Ever Vigilant).",
     "fits": "Equipo de críticos; en esta ruta llega pronto (cap. 4).",
     "fits_en": "Crit team; on this route she arrives early (ch. 4).",
     "routes": [
@@ -9336,8 +9332,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "volador"
     ],
     "when": [],
-    "why": "Llega ya de Pícaro, así que no puede pasar a Cuadriguero; Jinete de baus con montura le da la Fue que le falta (Fue 30, Vel 60).",
-    "why_en": "He joins as a Rogue, so he cannot become a Charioteer; Dragoon with a mount gives him the Str he lacks (Str 30, Spd 60).",
+    "why": "Llega ya de Pícaro, así que no puede pasar a Cuadriguero; Jinete de baus con montura le da la Fue que le falta (crec. Fue 30 %, crec. Vel 60 %).",
+    "why_en": "He joins as a Rogue, so he cannot become a Charioteer; Dragoon with a mount gives him the Str he lacks (Str growth 30%, Spd growth 60%).",
     "fits": "Casi nunca: es la unidad peor valorada del roster.",
     "fits_en": "Rarely: he is the lowest-rated unit in the roster.",
     "routes": [
@@ -9363,8 +9359,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "montado"
     ],
     "when": [],
-    "why": "Vel 60 pero Fue 30. Arquero y Jinete arquero.",
-    "why_en": "Spd 60 but Str 30. Archer and Forest Knight.",
+    "why": "crec. Vel 60 % pero crec. Fue 30 %. Arquero y Jinete arquero.",
+    "why_en": "Spd growth 60% but Str growth 30%. Archer and Forest Knight.",
     "fits": "Casi nunca: la mayoría lo pone el último.",
     "fits_en": "Rarely: most rate him last.",
     "routes": [
@@ -9441,8 +9437,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "montado"
     ],
     "when": [],
-    "why": "Arquero, Jinete arquero y Caballero arco (petición de Kalla, Cruz del cazador); Vel 60.",
-    "why_en": "Archer, Forest Knight and Bow Knight (Kalla's request, Hunter's Cross); Spd 60.",
+    "why": "Arquero, Jinete arquero y Caballero arco (petición de Kalla, Cruz del cazador); crec. Vel 60 %.",
+    "why_en": "Archer, Forest Knight and Bow Knight (Kalla's request, Hunter's Cross); Spd growth 60%.",
     "fits": "Si falta arquero.",
     "fits_en": "If you lack an archer.",
     "parts": [
@@ -9525,8 +9521,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "esquiva"
     ],
     "when": [],
-    "why": "Shido deja Siempre alerta (cura al matar con crítico), Espadachín deja Fobos (5 golpes) y La Hoja suma Crí +10 con espada y Agudeza bendita (Vel +10). Con Hab 60 y Sue 50 ronda el 40-55 % de crítico. Pasa antes por Mirmidón por Técnica devastadora.",
-    "why_en": "Shido leaves Ever Vigilant (heals on a critical kill), Swordmaster leaves Astra (5 hits) and The Blade adds Crit +10 with swords and Divine Insight (Spd +10). With Dex 60 and Lck 50 he sits around 40-55 % crit. Go through Myrmidon first for Ravaging Arts.",
+    "why": "Shido deja Siempre alerta (cura al matar con crítico), Espadachín deja Fobos (5 golpes) y La Hoja suma Crí +10 con espada y Agudeza bendita (Vel +10). Con crec. Hab 60 % y crec. Sue 50 % ronda el 40-55 % de crítico. Pasa antes por Mirmidón por Técnica devastadora.",
+    "why_en": "Shido leaves Ever Vigilant (heals on a critical kill), Swordmaster leaves Astra (5 hits) and The Blade adds Crit +10 with swords and Divine Insight (Spd +10). With Dex growth 60% and Lck growth 50% he sits around 40-55 % crit. Go through Myrmidon first for Ravaging Arts.",
     "fits": "Casi siempre: seis fuentes le dan La Hoja. Lleva Espada purificadora contra la Protección del inframundo.",
     "fits_en": "Almost always: six sources give him The Blade. Carry a Cleansing Blade against the underworld protection.",
     "parts": [
@@ -9656,8 +9652,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "mago"
     ],
     "when": [],
-    "why": "Se une en el cap. 11 ya de Vate (Mag +20 y Hab +15 sobre su Mag 50). Llamado oscuro quita Evit −5 a los enemigos de al lado (radio 2 a nv 20, 3 a nv 35): más golpes y críticos para quien pegue a su lado.",
-    "why_en": "Joins in ch. 11 already as an Ovate (Mag +20 and Dex +15 on top of his Mag 50). Dark Calling gives adjacent enemies Avo −5 (radius 2 at lv 20, 3 at lv 35): more hits and crits for whoever fights next to him.",
+    "why": "Se une en el cap. 11 ya de Vate (Mag +20 y Hab +15 sobre su crec. Mag 50 %). Llamado oscuro quita Evit −5 a los enemigos de al lado (radio 2 a nv 20, 3 a nv 35): más golpes y críticos para quien pegue a su lado.",
+    "why_en": "Joins in ch. 11 already as an Ovate (Mag +20 and Dex +15 on top of his Mag growth 50%). Dark Calling gives adjacent enemies Avo −5 (radius 2 at lv 20, 3 at lv 35): more hits and crits for whoever fights next to him.",
     "fits": "Si llega a tiempo y falta daño mágico; con Sirocco y Olympia ya hay dos magos.",
     "fits_en": "If he arrives in time and you lack magic damage; Sirocco and Olympia are already two mages.",
     "routes": [
@@ -9989,8 +9985,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "montado"
     ],
     "when": [],
-    "why": "Catafracto es la clase que solo esta ruta abre (8 envíos de suministros, hacia el cap. 8): le deja PV 70, Fue 75 y Def 55 de crecimiento, y su maestra Pavés corta el daño físico. Va montado: en esta ruta los montados no pueden llevar batallón. Su Hab 30 falla golpes: Escudo de Hexlock para la Res.",
-    "why_en": "Cataphract is the class only this route opens (8 supply deliveries, around ch. 8): it gives HP 70, Str 75 and Def 55 growths, and its mastery Pavise cuts physical damage. Mounted: in this route mounted units cannot take a battalion. His Dex 30 misses: a Hexlock shield for Res.",
+    "why": "Catafracto es la clase que solo esta ruta abre (8 envíos de suministros, hacia el cap. 8): le deja PV 70, Fue 75 y Def 55 de crecimiento, y su maestra Pavés corta el daño físico. Va montado: en esta ruta los montados no pueden llevar batallón. Su crec. Hab 30 % falla golpes: Escudo de Hexlock para la Res.",
+    "why_en": "Cataphract is the class only this route opens (8 supply deliveries, around ch. 8): it gives HP 70, Str 75 and Def 55 growths, and its mastery Pavise cuts physical damage. Mounted: in this route mounted units cannot take a battalion. His Dex growth 30% misses: a Hexlock shield for Res.",
     "fits": "Si has hecho 8 envíos y quieres un tanque móvil que pegue fuerte.",
     "fits_en": "If you made 8 deliveries and want a mobile tank that hits hard.",
     "routes": [
@@ -10019,8 +10015,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
       "has": "PID_ボナパルテ"
      }
     ],
-    "why": "Forajido y Guerrero (Fue 80 de crecimiento) para Técnica potente (+3 ataque) y Órdago (×1,3 al 30 %). Su Hab 30 y Vel 25 fallan golpes: Bonaventure al lado le da Hab +3 y un 30 % de Gol +10/+20, así no hace falta parchearlo. Lleva batallón de curación para curarse delante.",
-    "why_en": "Brigand and Warrior (Str 80 growth) for Power Arts (+3 attack) and All-Out Attack (×1.3 at 30 %). His Dex 30 and Spd 25 miss: Bonaventure next to him gives Dex +3 and a 30 % chance of Hit +10/+20, so no patching needed. Give him a healing battalion to self-heal up front.",
+    "why": "Forajido y Guerrero (Fue 80 de crecimiento) para Técnica potente (+3 ataque) y Órdago (×1,3 al 30 %). Su crec. Hab 30 % y crec. Vel 25 % fallan golpes: Bonaventure al lado le da Hab +3 y un 30 % de Gol +10/+20, así no hace falta parchearlo. Lleva batallón de curación para curarse delante.",
+    "why_en": "Brigand and Warrior (Str 80 growth) for Power Arts (+3 attack) and All-Out Attack (×1.3 at 30 %). His Dex growth 30% and Spd growth 25% miss: Bonaventure next to him gives Dex +3 and a 30 % chance of Hit +10/+20, so no patching needed. Give him a healing battalion to self-heal up front.",
     "fits": "Con Bonaventure adyacente: es la versión del equipo de seis fijos.",
     "fits_en": "With Bonaventure adjacent: the version used in the core six team.",
     "routes": [
@@ -10077,8 +10073,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
       "lacks": "PID_ボナパルテ"
      }
     ],
-    "why": "Arquero le da Crescendo (+3 Gol por baja, hasta +30) para su Hab 30; con su Fue 60 y Técnica potente las técnicas de arco de varios golpes pegan mucho. Va montado: en esta ruta los montados no pueden llevar batallón.",
-    "why_en": "Archer gives him Crescendo (+3 Hit per kill, up to +30) for his Dex 30; with Str 60 and Power Arts, multi-hit bow arts hit hard. Mounted: in this route mounted units cannot take a battalion.",
+    "why": "Arquero le da Crescendo (+3 Gol por baja, hasta +30) para su crec. Hab 30 %; con su crec. Fue 60 % y Técnica potente las técnicas de arco de varios golpes pegan mucho. Va montado: en esta ruta los montados no pueden llevar batallón.",
+    "why_en": "Archer gives him Crescendo (+3 Hit per kill, up to +30) for his Dex growth 30%; with Str growth 60% and Power Arts, multi-hit bow arts hit hard. Mounted: in this route mounted units cannot take a battalion.",
     "fits": "Si Bonaventure no va a su lado y la hacha falla demasiado.",
     "fits_en": "If Bonaventure is not beside him and axes miss too often.",
     "routes": [
@@ -10112,8 +10108,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
       "has": "PID_ムウ"
      }
     ],
-    "why": "Fue 60, la más alta del juego. Forajido, Guerrero (Técnica entrenada) y Batallador (Golpe maestro) con Martillo contra blindados. Su Hab 30 falla: Crescendo y el personal de Bonaventure (+20 Gol al 30 %) lo compensan.",
-    "why_en": "Str 60, the highest in the game. Brigand, Warrior (Practiced Art) and Battlemaster (War Master's Strike) with a Hammer against armor. His Dex 30 misses: Crescendo and Bonaventure's personal (+20 Hit at 30 %) make up for it.",
+    "why": "crec. Fue 60 %, la más alta del juego. Forajido, Guerrero (Técnica entrenada) y Batallador (Golpe maestro) con Martillo contra blindados. Su crec. Hab 30 % falla: Crescendo y el personal de Bonaventure (+20 Gol al 30 %) lo compensan.",
+    "why_en": "Str growth 60%, the highest in the game. Brigand, Warrior (Practiced Art) and Battlemaster (War Master's Strike) with a Hammer against armor. His Dex growth 30% misses: Crescendo and Bonaventure's personal (+20 Hit at 30 %) make up for it.",
     "fits": "Casi siempre como pegador; con Bertrand o Mu, ellos se quedan La Eternidad.",
     "fits_en": "Almost always as a hitter; with Bertrand or Mu, they take The Eternal.",
     "parts": [
@@ -10564,8 +10560,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
       "has": "PID_シロッコ"
      }
     ],
-    "why": "Fue 60, Def 60 y Res 60 de crecimiento: con La Mano Divina pega con puños sin dejar la magia blanca. No tiene aptitud en guanteletes, así que subirlos a S es lo más caro, y con Hab 20 y Vel 10 falla y no dobla.",
-    "why_en": "Str 60, Def 60 and Res 60 growths: as the God Hand she punches without giving up white magic. She has no gauntlet talent, so raising them to S is the costly part, and with Dex 20 and Spd 10 she misses and does not double.",
+    "why": "Fue 60, Def 60 y Res 60 de crecimiento: con La Mano Divina pega con puños sin dejar la magia blanca. No tiene aptitud en guanteletes, así que subirlos a S es lo más caro, y con crec. Hab 20 % y Vel 10 % falla y no dobla.",
+    "why_en": "Str 60, Def 60 and Res 60 growths: as the God Hand she punches without giving up white magic. She has no gauntlet talent, so raising them to S is the costly part, and with Dex growth 20% and Spd growth 10% she misses and does not double.",
     "fits": "Si Sirocco u Olympia llevan La Encarnación y Troy no está.",
     "fits_en": "If Sirocco or Olympia takes the Avatar and Troy is absent.",
     "parts": [
@@ -10637,10 +10633,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "tanque"
     ],
     "when": [],
-    "why": "Fue 60 y Hab 60: el único pesado que acierta. Caballero bastión (Bloqueo) con el arte Tempestad (+20 Gol, +12 de poder).",
-    "why_en": "Str 60 and Dex 60: the only heavy unit who hits reliably. Castle Knight (Intercept) with a +20 Hit, +12 might lance art.",
-    "fits": "Si falta un tanque físico con acierto. Vel 25: los magos lo doblan.",
-    "fits_en": "If you lack an accurate physical tank. Spd 25: mages double him.",
+    "why": "crec. Fue 60 % y crec. Hab 60 %: el único pesado que acierta. Caballero bastión (Bloqueo) con el arte Tempestad (+20 Gol, +12 de poder).",
+    "why_en": "Str growth 60% and Dex growth 60%: the only heavy unit who hits reliably. Castle Knight (Intercept) with a +20 Hit, +12 might lance art.",
+    "fits": "Si falta un tanque físico con acierto. crec. Vel 25 %: los magos lo doblan.",
+    "fits_en": "If you lack an accurate physical tank. Spd growth 25%: mages double him.",
     "parts": [
      2,
      3
@@ -10668,59 +10664,6 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      2,
      3
     ]
-   }
-  ],
-  "PID_トロイア": [
-   {
-    "id": "p3-monje",
-    "name": "Monje soldado antiaérea",
-    "name_en": "Anti-air war monk",
-    "path": [
-     "Monje soldado"
-    ],
-    "weapon": "Guanteletes",
-    "roles": [
-     "golpe",
-     "esquiva",
-     "sanador"
-    ],
-    "when": [],
-    "why": "Entra de Monje soldado con Puños y Magia blanca altos. Zerberus con Arma modificada es eficaz contra voladores (muy eficaz a nv 60) y Yun Shou da Gol +10 con guanteletes. Golpe y cura le deja usar magia de apoyo tras el combate. Nunca va montada.",
-    "why_en": "Joins as a War Monk with high Gauntlets and White magic. Zerberus with Modified Weapon is effective against fliers (very effective at lv 60) and Yun Shou gives Hit +10 with gauntlets. Strike and Heal lets her cast support magic after combat. She never rides.",
-    "fits": "Contra voladores, si La Mano Divina va a otra unidad.",
-    "fits_en": "Against fliers, if the God Hand goes to another unit.",
-    "parts": [
-     2,
-     3
-    ]
-   },
-   {
-    "id": "p3-manodivina",
-    "name": "La Mano Divina antiaérea",
-    "name_en": "Anti-air God Hand",
-    "path": [
-     "Monje soldado",
-     "La Mano Divina"
-    ],
-    "weapon": "Guanteletes",
-    "roles": [
-     "golpe",
-     "esquiva",
-     "sanador"
-    ],
-    "when": [],
-    "why": "La Mano Divina pide Guanteletes S y Magia blanca C: Troy entra con las dos muy altas y aptitud en ambas, así que es quien menos cuesta. Crecimiento en la clase 55/55/55/45/65/35/40/45/40; Atuendo bendito (Res +10) se queda al dominarla.",
-    "why_en": "The God Hand needs Gauntlets S and White magic C: Troy joins with both very high and has a talent in each, so she is the cheapest candidate. Growths in the class 55/55/55/45/65/35/40/45/40; Divine Garb (Res +10) stays once mastered.",
-    "fits": "Casi siempre: es la candidata natural.",
-    "fits_en": "Almost always: she is the natural candidate.",
-    "parts": [
-     2,
-     3
-    ],
-    "debate": {
-     "es": "La Mano Divina es para una sola unidad: Troy, Mu u Orchel.",
-     "en": "The God Hand goes to one unit only: Troy, Mu or Orchel."
-    }
    }
   ],
   "PID_イシュマール": [
@@ -10794,8 +10737,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      "tanque"
     ],
     "when": [],
-    "why": "Entra en la sección 6 de Guardián y su clase por defecto sube a Centinela (Def +10, Res +15). Def 50 y Alma de plata (Def +1 por combate, hasta +10). Res 15: lejos de los magos.",
-    "why_en": "Joins in section 6 as a Sentinel and his default class rises to Holy Lancer (Def +10, Res +15). Def 50 and Silver Soul (Def +1 per combat, up to +10). Res 15: keep him away from mages.",
+    "why": "Entra en la sección 6 de Guardián y su clase por defecto sube a Centinela (Def +10, Res +15). crec. Def 50 % y Alma de plata (Def +1 por combate, hasta +10). Res 15: lejos de los magos.",
+    "why_en": "Joins in section 6 as a Sentinel and his default class rises to Holy Lancer (Def +10, Res +15). Def growth 50% and Silver Soul (Def +1 per combat, up to +10). Res 15: keep him away from mages.",
     "fits": "Solo para cubrir puestos del mapa final.",
     "fits_en": "Only to fill slots on the final map.",
     "parts": [
@@ -10826,10 +10769,65 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
      3
     ]
    }
+  ],
+  "PID_トロイア": [
+   {
+    "id": "p3-monje",
+    "name": "Monje soldado antiaérea",
+    "name_en": "Anti-air war monk",
+    "path": [
+     "Monje soldado"
+    ],
+    "weapon": "Guanteletes",
+    "roles": [
+     "golpe",
+     "esquiva",
+     "sanador"
+    ],
+    "when": [],
+    "why": "Entra de Monje soldado con Puños y Magia blanca altos. Zerberus con Arma modificada es eficaz contra voladores (muy eficaz a nv 60) y Yun Shou da Gol +10 con guanteletes. Golpe y cura le deja usar magia de apoyo tras el combate. Nunca va montada.",
+    "why_en": "Joins as a War Monk with high Gauntlets and White magic. Zerberus with Modified Weapon is effective against fliers (very effective at lv 60) and Yun Shou gives Hit +10 with gauntlets. Strike and Heal lets her cast support magic after combat. She never rides.",
+    "fits": "Contra voladores, si La Mano Divina va a otra unidad.",
+    "fits_en": "Against fliers, if the God Hand goes to another unit.",
+    "parts": [
+     2,
+     3
+    ]
+   },
+   {
+    "id": "p3-manodivina",
+    "name": "La Mano Divina antiaérea",
+    "name_en": "Anti-air God Hand",
+    "path": [
+     "Monje soldado",
+     "La Mano Divina"
+    ],
+    "weapon": "Guanteletes",
+    "roles": [
+     "golpe",
+     "esquiva",
+     "sanador"
+    ],
+    "when": [],
+    "why": "La Mano Divina pide Guanteletes S y Magia blanca C: Troy entra con las dos muy altas y aptitud en ambas, así que es quien menos cuesta. Crecimiento en la clase 55/55/55/45/65/35/40/45/40; Atuendo bendito (Res +10) se queda al dominarla.",
+    "why_en": "The God Hand needs Gauntlets S and White magic C: Troy joins with both very high and has a talent in each, so she is the cheapest candidate. Growths in the class 55/55/55/45/65/35/40/45/40; Divine Garb (Res +10) stays once mastered.",
+    "fits": "Casi siempre: es la candidata natural.",
+    "fits_en": "Almost always: she is the natural candidate.",
+    "parts": [
+     2,
+     3
+    ],
+    "debate": {
+     "es": "La Mano Divina es para una sola unidad: Troy, Mu u Orchel.",
+     "en": "The God Hand goes to one unit only: Troy, Mu or Orchel."
+    }
+   }
   ]
  },
  "tiers": {
   "leda": {
+   "PID_レダ": "S",
+   "PID_ジャスミン": "B",
    "PID_シロッコ": "S",
    "PID_オリンピア": "S",
    "PID_ムウ": "S",
@@ -10869,9 +10867,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
    "PID_ライサンダー": "C",
    "PID_マクシム": "C",
    "PID_ゴライアス": "C",
-   "PID_マジーデ": "C-",
-   "PID_レダ": "S",
-   "PID_ジャスミン": "B"
+   "PID_マジーデ": "C-"
   },
   "cai": {
    "PID_カイ": "S",
@@ -10917,6 +10913,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
    "PID_ペペ": "D"
   },
   "dietrich": {
+   "PID_ディートリヒ": "S",
    "PID_エスメラルダ": "S",
    "PID_ファビオ": "A+/S-",
    "PID_ノクチュラ": "A+",
@@ -10959,8 +10956,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
    "PID_ルルディヤー": "C",
    "PID_マジーデ": "C-",
    "PID_ザーコネ": "C-",
-   "PID_ペペ": "D+",
-   "PID_ディートリヒ": "S"
+   "PID_ペペ": "D+"
   },
   "theodora": {
    "PID_セオドラ": "S",
@@ -11009,6 +11005,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
    "PID_ペペ": "D/F"
   },
   "final": {
+   "PID_グラディウス": "C+/B-",
    "PID_ディートリヒ": "S+",
    "PID_イシュマール": "S",
    "PID_レダ": "S",
@@ -11071,8 +11068,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["builds"]={
    "PID_マジーデ": "C-/D",
    "PID_ペペ": "D+",
    "PID_タホウニア": "C-/D",
-   "PID_クラプカ": "D",
-   "PID_グラディウス": "C+/B-"
+   "PID_クラプカ": "D"
   }
  }
 };

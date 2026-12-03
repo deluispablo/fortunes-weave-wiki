@@ -17,7 +17,8 @@ const store = {
    else the game's own Spanish→English table I18N_EN.game); gt(spanish game text) for loose strings. */
 const LANGS = ['es', 'en'];
 const langDefault = () => (/^es\b/i.test((typeof navigator !== 'undefined' && navigator.language) || 'es') ? 'es' : 'en');
-let LANG = (v => (LANGS.includes(v) ? v : langDefault()))(store.get('lang', null));
+const langStored = () => { try { const v = localStorage.getItem('fe2.lang'); return LANGS.includes(v) ? v : store.get('lang', null); } catch (e) { return null; } };  // a raw 'es'/'en' counts too
+let LANG = (v => (LANGS.includes(v) ? v : langDefault()))(langStored());
 const isEn = () => LANG === 'en';
 const EN_DICT = () => window.I18N_EN || {};
 const fill = (s, v) => (v ? String(s).replace(/\{(\w+)\}/g, (m, k) => (k in v ? v[k] : m)) : s);
@@ -192,6 +193,24 @@ let CURSED = null;
 const isCursed = iid => (CURSED ??= new Set((((window.WIKI_EXT || {}).ignicion || {}).malditos || []).map(m => m.iid))).has(iid) || CURSED.has(refBase(iid));
 /** an item's icon; cursed treasures sit on the game's purple square */
 const itemIco = (iid, cls) => img(ico().item?.[iid], isCursed(iid) ? cls + ' ico-curse' : cls);
+/** unit types: classes.json meta.unit_types (the game's names), keyed like the IconFactor_* icons, classes' unit_types and weapons' effective */
+const UT_HREF = '#/guia/tipos-de-unidad';
+const utName = k => nm((W.classes || {}).meta?.unit_types?.[k]) || k;
+/** one effectiveness in words: «Eficaz contra Caballería (×2)», «Muy eficaz contra Vuelo (×3)» */
+const effText = e => t(e.x >= 3 ? 'Muy eficaz contra {t} (×{x})' : 'Eficaz contra {t} (×{x})', { t: utName(e.type), x: e.x });
+/** what weapon `iid` is effective against (W.items weapon.effective), with the game's icon of the Attack menu (one arrow ×2, two ×3).
+    Default: icon + linked type name + ×N per type (the item page, lists). {size: 'inline'}: icons only, text-sized, to append right after a
+    weapon link (the words go in alt and title; without the icon file, the words). '' when the weapon has none. */
+function effIcons(iid, { size } = {}) {
+  const es = ITEMS[iid]?.weapon?.effective || [];
+  if (!es.length) return '';
+  const src = e => ico().factor?.[e.type + e.x];
+  if (size === 'inline') return ` <span class="eff eff-in">${es.map(e => (src(e) ? `<img class="eff-i" src="${esc(src(e))}" alt="${esc(effText(e))}" title="${esc(effText(e))}" width="18" height="18">`
+    : `<small>${esc(effText(e))}</small>`)).join('')}</span>`;
+  return `<span class="eff">${es.map(e => `<span class="eff-t" title="${esc(effText(e))}">${img(src(e), 'eff-i')}<a href="${UT_HREF}">${esc(utName(e.type))}</a> ×${e.x}</span>`).join('')}</span>`;
+}
+/** a class's unit types (W.classes unit_types) as the game's type icon + linked name */
+const unitTypeTags = types => `<span class="eff">${(types || []).map(k => `<span class="eff-t">${img(ico().factor?.[k], 'eff-i eff-g')}<a href="${UT_HREF}">${esc(utName(k))}</a></span>`).join('')}</span>`;
 const list = xs => xs.filter(Boolean).join(', ');
 const num = n => { const [i, d] = String(n).split('.'), en = LANG === 'en'; return i.replace(/\B(?=(\d{3})+$)/g, en ? ',' : '.') + (d ? (en ? '.' : ',') + d : ''); };  // 8.000, 1.234,5 (es-ES toLocaleString skips 4-digit grouping); English 8,000, 1,234.5
 const gold = n => `${num(n)} G`;
@@ -199,13 +218,12 @@ const pct = n => (LANG === 'en' ? `${n}%` : `${String(n).replace('.', ',')} %`);
 const ul = items => (items.length ? `<ul class="fi-list">${items.join('')}</ul>` : '');
 const li = (main, sub, cls) => `<li${cls ? ` class="${cls}"` : ''}><b>${main}</b>${sub ? `<small>${sub}</small>` : ''}</li>`;
 /* research notes carry their sources inline; factOnly() keeps the fact and drops the attribution ('' when nothing factual is left) */
-const SRC_NAMES = String.raw`KeenGamer|allthings\.how|Anna'?s Notebook|annasnotebook|Serenes(?: Forest)?|Game8|GameWith|IGN|fortunesweave(?:\.co\.uk|\.online)?|Fextralife|RPG Site|Pocket Tactics|techbloat|Faerghast|Jay Dunna|CujoeTV|LinkKing7|LagSpike776|Varsona|Mobalytics|YouTube`;
-const SRC_PAREN = new RegExp(String.raw`\b(web|datos|medid[oa]|disputad\w*|sin comprobar|fuentes?|inferido|lectura|fragmento|GLID|https?)\b|\.bin\b|Anna\b|${SRC_NAMES}`, 'i');
+// source names are stripped at build time (gen/unify.py; tests/sin-fuentes.test.mjs), so none ship here
+const SRC_PAREN = new RegExp(String.raw`\b(web|datos|medid[oa]|disputad\w*|sin comprobar|fuentes?|inferido|lectura|fragmento|GLID|https?)\b|\.bin\b`, 'i');
 function factOnly(s) {
   let t = String(s ?? '');
   for (let i = 0; i < 2; i++) t = t.replace(/\s*\([^()]*\)/g, m => (SRC_PAREN.test(m) ? '' : m));  // nested parentheses: two passes
   t = t.replace(/\[conflicto[^\]]*\]/gi, '').replace(/\b(?:web:\s*)?https?:\/\/\S+/g, '').replace(/\bweb:\s*\S+/g, '')
-    .replace(new RegExp(String.raw`\b(?:${SRC_NAMES})\b\s*[:·]?\s*`, 'g'), '')
     .replace(/,?\s*\bsegún [^,.;)]*/gi, '').replace(/\s+en (?:los )?datos\b/gi, '').replace(/\b(?:medid[oa]s?|disputad[oa]s?|sin comprobar)\b/gi, '')
     .replace(/,?\s*\b(?:LSN|SQID|SSID|PID|IID|JID|SID|GLID)_[^\s,;)]*/g, '')
     .replace(/[^;.]*\.bin\b[^;.]*[;.]?\s*/g, '')
@@ -667,15 +685,13 @@ const fselHtml = (label, attrs, opts, cur) => {
 };
 const chips = (path, qs, key, opts, cur, label) => filterCtl(path, qs, key, opts, cur, label, tl);
 const routeChips = (path, qs, r) => chips(path, qs, 'r', [['todas', 'Todas las rutas'], ...ROUTE_IDS.map(x => [x, ROUTE_NAME[x]])], r || 'todas', 'Ruta');  // chips() translates keys; route names pass as they are
-/** unit types of a class, as the guide «Tipos de unidad» has them, from the game data move type: 3 armour, 6 armoured horse, 8 flier,
-    5/7/9/10/11 other mounts (the Ornius walk: cavalry, not fliers). A dismounted rider (…下馬) is infantry. Monsters (no class entry) by name:
-    beasts, flying beasts (Ruc, Guivre, Harpy), undead. Vocabulary of the week plan (FOE_ES, FOE_EFF) and the calculator. */
-const UNIT_BEAST = /ベア|オオカミ|ルフ|海獣|ヴィーグル|ハルピア|魔獣|ケートゥス|ヒュドラ/, UNIT_BFLY = /ルフ|ヴィーグル|ハルピア/, UNIT_UNDEAD = /スケルトン|ゾンビ|マミー/;
+/** unit types of a class from the game data: classes.json unit_types (game data), a dismounted rider (…下馬) from its class's dismounted
+    block, monsters from monster_classes. Same data as the class pages (unitTypeTags), in the vocabulary of the week plan (FOE_ES, FOE_EFF) and
+    the calculator; infantry is left out (no weapon is effective against it) */
+const UT_KEY = { Cavalry: 'jinete', Heavy: 'acorazado', Fly: 'volador', Beast: 'bestia', Hell: 'nomuerto', Dragon: 'dragon' };
 function unitTypes(jid) {
-  const s = String(jid || ''), m = CLASSES[s]?.move_type_q;
-  if (/下馬$/.test(s)) return [];
-  if (!CLASSES[s]) return UNIT_UNDEAD.test(s) ? ['nomuerto'] : UNIT_BEAST.test(s) ? ['bestia', ...(UNIT_BFLY.test(s) ? ['volador'] : [])] : [];
-  return [...(m === 3 || m === 6 ? ['acorazado'] : []), ...(m === 8 ? ['volador'] : [5, 6, 7, 9, 10, 11].includes(m) ? ['jinete'] : [])];
+  const s = String(jid || ''), base = s.replace(/下馬$/, ''), c = CLASSES[base] || (W.classes || {}).monster_classes?.[base];
+  return ((s !== base ? c?.dismounted?.unit_types : c?.unit_types) || []).map(k => UT_KEY[k]).filter(Boolean);
 }
 const ARMAS = [['espada', 'Espada'], ['lanza', 'Lanza'], ['hacha', 'Hacha'], ['arco', 'Arco'], ['punos', 'Guanteletes'], ['magia-negra', 'Magia negra'], ['magia-blanca', 'Magia blanca']];
 /** weapon name (class or item "Guanteletes", "magia blanca (bastón)") → ?arma= value */

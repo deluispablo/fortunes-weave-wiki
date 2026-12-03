@@ -6892,7 +6892,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["rutas"]={
    "quests_close": [],
    "extra": {
     "notes": [
-     "Señalado como el mapa más difícil: niebla de guerra y muchos bosques que dan evasión al enemigo (GameFAQs, anecdótico)."
+     "Señalado como el mapa más difícil: niebla de guerra y muchos bosques que dan evasión al enemigo."
     ]
    }
   },
@@ -8473,7 +8473,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["rutas"]={
      "pay": "10× Dátil",
      "difficulty": 1,
      "args": [],
-     "extra": "3/5 (FWUK) · 3/9 (RPG Site)"
+     "extra": "3/5 (FWUK) · 3/9"
     },
     "dietrich": {
      "state": "reclutable",
@@ -9262,7 +9262,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["rutas"]={
      "pay": "1× Pez del paraíso",
      "difficulty": 2,
      "args": [],
-     "extra": "3/8 (FWUK) · 3/6 (RPG Site)"
+     "extra": "3/8 (FWUK) · 3/6"
     }
    },
    "p23": {
@@ -10276,7 +10276,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["rutas"]={
      "args": [
       "Yan"
      ],
-     "extra": "3/8 (FWUK) · Unclear (RPG Site)"
+     "extra": "3/8 (FWUK) · Unclear"
     }
    },
    "p23": {
@@ -10913,7 +10913,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["rutas"]={
     "text": "No se conservan: inventario, oro y niveles; los reclutas empiezan cada ruta en su estado inicial."
    },
    {
-    "text": "Prestigio entre rutas: annasnotebook y allthings.how dicen que no se conserva; KeenGamer dice que sí."
+    "text": "Prestigio entre rutas: dicen que no se conserva; dice que sí."
    },
    {
     "text": "Misiones compartidas: pueden resolverse solas y pagar en rutas posteriores."

@@ -779,7 +779,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       1,
       1
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": null
     },
     "victoria": [
      "Hazte con la joya roja."
@@ -899,7 +900,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       2,
       2
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": null
     },
     "victoria": [
      "Derrota a Whill"
@@ -1760,7 +1762,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       2,
       4
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 3
     },
     "victoria": [
      "Derrota a Goliath"
@@ -2546,7 +2549,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       4,
       6
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 4
     },
     "victoria": [
      "Derrota a Zarcone"
@@ -3503,7 +3507,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       4,
       8
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 8
     },
     "victoria": [
      "Derrota a Benditz"
@@ -4462,7 +4467,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       8,
       12
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 12
     },
     "victoria": [
      "Derrota a Nuzzuo"
@@ -5304,7 +5310,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       11,
       17
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 17
     },
     "victoria": [
      "Derrota a Inyoni"
@@ -5447,7 +5454,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       16,
       22
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 23
     },
     "victoria": [
      "Derrota a Leda"
@@ -6288,7 +6296,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       21,
       29
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 25
     },
     "victoria": [
      "Derrota a Zenzele"
@@ -6667,7 +6676,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       23,
       31
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 29
     },
     "victoria": [
      "Derrota a Theodora"
@@ -6703,7 +6713,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "Mirmidón": 5,
       "Arquero": 5,
       "Soldado acorazado": 4,
-      "Jin. ornius acorazado": 3,
+      "Jinete de ornius acorazado": 3,
       "Pícaro": 2,
       "Forajido": 2
      },
@@ -6756,7 +6766,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       },
       {
        "n": "Soldado de Saramis",
-       "cls": "Jin. ornius acorazado",
+       "cls": "Jinete de ornius acorazado",
        "grupo": "Enemy_Reservoir_For_Lysander"
       }
      ]
@@ -7412,7 +7422,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 6,
-       "clase": "Jin. ornius acorazado",
+       "clase": "Jinete de ornius acorazado",
        "armas": [
         "espada",
         "hacha",
@@ -7636,7 +7646,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       26,
       36
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 31
     },
     "victoria": [
      "Derrota a Harrison"
@@ -8135,7 +8146,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 6,
-       "clase": "Jin. ornius acorazado",
+       "clase": "Jinete de ornius acorazado",
        "armas": [
         "espada",
         "hacha",
@@ -8320,7 +8331,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       28,
       38
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 33
     },
     "victoria": [
      "Derrota a Bertrand y Castor"
@@ -9100,7 +9112,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 1,
        "prestigio": 6,
-       "clase": "Jin. ornius acorazado",
+       "clase": "Jinete de ornius acorazado",
        "armas": [
         "espada",
         "hacha",
@@ -9326,7 +9338,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       1,
       1
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": null
     },
     "victoria": null,
     "derrota": null,
@@ -9408,7 +9421,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       2,
       2
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": null
     },
     "victoria": [
      "Derrota a Orejas Rojas"
@@ -9675,7 +9689,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       2,
       4
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": null
     },
     "victoria": [
      "Derrota a Anatolia"
@@ -10642,7 +10657,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       3,
       5
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 4
     },
     "victoria": [
      "Derrota a Benditz"
@@ -11692,7 +11708,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       4,
       8
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 7
     },
     "victoria": [
      "Acciona todos los mecanismos."
@@ -12720,7 +12737,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       7,
       11
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 11
     },
     "victoria": [
      "Derrota a Alexandra"
@@ -13912,7 +13930,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       10,
       16
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 14
     },
     "victoria": [
      "Derrota a Creek y Nathan"
@@ -15027,7 +15046,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       13,
       19
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 20
     },
     "victoria": [
      "Derrota a SC12_12_ケートゥス"
@@ -15466,7 +15486,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       18,
       26
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 26
     },
     "victoria": [
      "Derrota a Zenon"
@@ -15603,7 +15624,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       24,
       32
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 27
     },
     "victoria": [
      "Derrota a Anatolia"
@@ -15635,7 +15657,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "Titán menor": 8,
       "Púgil": 5,
       "Pícaro": 3,
-      "Jin. ornius acorazado": 3,
+      "Jinete de ornius acorazado": 3,
       "Titán superior": 3,
       "Chamán": 2,
       "Sacerdote": 2,
@@ -16495,7 +16517,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 5,
-       "clase": "Jin. ornius acorazado",
+       "clase": "Jinete de ornius acorazado",
        "armas": [
         "espada",
         "hacha",
@@ -16712,7 +16734,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       24,
       34
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 31
     },
     "victoria": [
      "Derrota a Bertrand"
@@ -17650,7 +17673,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 5,
-       "clase": "Jin. ornius acorazado",
+       "clase": "Jinete de ornius acorazado",
        "armas": [
         "espada",
         "hacha",
@@ -17878,7 +17901,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       28,
       38
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 34
     },
     "victoria": [
      "Derrota a Mars"
@@ -17924,7 +17948,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "La Hoja": 2,
       "Sacerdote": 2,
       "Ala Celeste": 2,
-      "Jin. ornius acorazado": 2,
+      "Jinete de ornius acorazado": 2,
       "El Blasón": 1
      },
      "por_arma": {
@@ -18856,7 +18880,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 2,
        "prestigio": 5,
-       "clase": "Jin. ornius acorazado",
+       "clase": "Jinete de ornius acorazado",
        "armas": [
         "espada",
         "hacha",
@@ -19087,7 +19111,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       1,
       1
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": null
     },
     "victoria": [
      "Logra que Theodora alcance el objetivo."
@@ -19202,7 +19227,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       2,
       2
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": null
     },
     "victoria": [
      "Derrota a Dyan"
@@ -20039,7 +20065,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       2,
       4
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": null
     },
     "victoria": [
      "Derrota a Idi"
@@ -20146,7 +20173,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       3,
       5
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 4
     },
     "victoria": [
      "Derrota a Zarcone"
@@ -21199,7 +21227,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       4,
       8
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 7
     },
     "victoria": [
      "Derrota a Bartholomé"
@@ -22158,7 +22187,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       7,
       11
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 12
     },
     "victoria": [
      "Derrota a Bahr Vahn"
@@ -23035,7 +23065,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       7,
       11
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": null
     },
     "victoria": [
      "Derrota a Bertrand"
@@ -23117,7 +23148,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       11,
       17
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 17
     },
     "victoria": [
      "Derrota a Alexandra"
@@ -24349,7 +24381,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       16,
       22
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 21
     },
     "victoria": [
      "Derrota a Nuzzuo"
@@ -25237,7 +25270,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       19,
       27
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 25
     },
     "victoria": [
      "Hazte con el epimenio."
@@ -25485,7 +25519,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       23,
       31
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 28
     },
     "victoria": [
      "Al cabo de … turnos, tus unidades tienen más orbes que el enemigo.",
@@ -25518,7 +25553,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "Pícaro": 2,
       "Sacerdote": 2,
       "Chamán": 1,
-      "Jin. ornius acorazado": 1,
+      "Jinete de ornius acorazado": 1,
       "Ala Celeste": 1,
       "Mirmidón": 1,
       "Forajido": 1
@@ -26338,7 +26373,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 5,
-       "clase": "Jin. ornius acorazado",
+       "clase": "Jinete de ornius acorazado",
        "armas": [
         "espada",
         "hacha",
@@ -26555,7 +26590,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       25,
       35
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 33
     },
     "victoria": [
      "Derrota a Cai"
@@ -27291,7 +27327,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 5,
-       "clase": "Jin. ornius acorazado",
+       "clase": "Jinete de ornius acorazado",
        "armas": [
         "espada",
         "hacha",
@@ -27503,7 +27539,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       30,
       40
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 35
     },
     "victoria": [
      "Derrota a Dyan"
@@ -28249,7 +28286,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 5,
-       "clase": "Jin. ornius acorazado",
+       "clase": "Jinete de ornius acorazado",
        "armas": [
         "espada",
         "hacha",
@@ -28467,7 +28504,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       1,
       1
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": null
     },
     "victoria": [
      "Derrota a Bjor"
@@ -28565,7 +28603,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       2,
       2
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": null
     },
     "victoria": [
      "Derrota a Balboa"
@@ -29375,7 +29414,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       2,
       4
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": null
     },
     "victoria": [
      "Al cabo de … turnos, el número de llamas azules es mayor que el de llamas rojas."
@@ -29473,7 +29513,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       3,
       5
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 4
     },
     "victoria": [
      "Logra que Leda alcance el objetivo."
@@ -30357,7 +30398,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       4,
       8
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 9
     },
     "victoria": [
      "Derrota a Jasmine"
@@ -31209,7 +31251,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       9,
       13
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 12
     },
     "victoria": [
      "Derrota a Alexandra"
@@ -32367,7 +32410,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       11,
       17
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 16
     },
     "victoria": [
      "Derrota a Lechner"
@@ -33432,7 +33476,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       16,
       22
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 19
     },
     "victoria": [
      "Derrota a Inyoni"
@@ -33575,7 +33620,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       17,
       25
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 26
     },
     "victoria": [
      "Derrota a Cai"
@@ -34647,7 +34693,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       24,
       32
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 29
     },
     "victoria": [
      "Derrota a Theodora"
@@ -34682,7 +34729,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "Chamán": 5,
       "Pícaro": 4,
       "Arquero": 3,
-      "Jin. ornius acorazado": 2,
+      "Jinete de ornius acorazado": 2,
       "Púgil": 2,
       "Sacerdote": 1
      },
@@ -34737,7 +34784,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       },
       {
        "n": "Soldado de Saramis",
-       "cls": "Jin. ornius acorazado",
+       "cls": "Jinete de ornius acorazado",
        "grupo": "Enemy_Reservoir_For_Lysander"
       }
      ]
@@ -35447,7 +35494,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Jin. ornius acorazado",
+       "clase": "Jinete de ornius acorazado",
        "armas": [
         "espada",
         "hacha",
@@ -35655,7 +35702,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       26,
       36
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 32
     },
     "victoria": [
      "Derrota a Guillermo y Mahna"
@@ -36706,7 +36754,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Jin. ornius acorazado",
+       "clase": "Jinete de ornius acorazado",
        "armas": [
         "espada",
         "hacha",
@@ -36919,7 +36967,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       29,
       39
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 35
     },
     "victoria": [
      "Derrota a Bertrand"
@@ -37730,7 +37779,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
        "estado": "reclutable",
        "apoyo": 3,
        "prestigio": 10,
-       "clase": "Jin. ornius acorazado",
+       "clase": "Jinete de ornius acorazado",
        "armas": [
         "espada",
         "hacha",
@@ -37942,7 +37991,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       30,
       35
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 35
     },
     "victoria": [
      "Derrota a Ianuarius y Lind"
@@ -38239,7 +38289,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       30,
       35
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 35
     },
     "victoria": [
      "Derrota a Ianuarius y Lind"
@@ -38536,7 +38587,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       30,
       35
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 35
     },
     "victoria": [
      "Derrota a Ianuarius y Lind"
@@ -38826,7 +38878,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       30,
       35
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 35
     },
     "victoria": [
      "Derrota a Ianuarius y Lind"
@@ -39125,7 +39178,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       31,
       37
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 36
     },
     "victoria": [
      "Derrota a Ianuarius y Lind"
@@ -39438,7 +39492,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       31,
       37
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 36
     },
     "victoria": [
      "Derrota a Ianuarius y Lind"
@@ -39751,7 +39806,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       31,
       37
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 36
     },
     "victoria": [
      "Derrota a Ianuarius y Lind"
@@ -40064,7 +40120,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       31,
       37
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 36
     },
     "victoria": [
      "Derrota a Ianuarius y Lind"
@@ -40379,7 +40436,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       32,
       39
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 37
     },
     "victoria": [
      "Derrota a Gilchris"
@@ -40638,7 +40696,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       32,
       39
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 37
     },
     "victoria": [
      "Derrota a Gilchris"
@@ -40897,7 +40956,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       32,
       39
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 37
     },
     "victoria": [
      "Derrota a Gilchris"
@@ -41156,7 +41216,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       32,
       39
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 37
     },
     "victoria": [
      "Derrota a Gilchris"
@@ -41417,7 +41478,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       33,
       41
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 38
     },
     "victoria": [
      "Derrota a Lind"
@@ -41699,7 +41761,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       33,
       41
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 38
     },
     "victoria": [
      "Derrota a Lind"
@@ -41981,7 +42044,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       33,
       41
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 38
     },
     "victoria": [
      "Derrota a Lind"
@@ -42263,7 +42327,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       33,
       41
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 38
     },
     "victoria": [
      "Derrota a Lind"
@@ -42547,7 +42612,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       34,
       43
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 39
     },
     "victoria": [
      "Derrota a Dagda"
@@ -42885,7 +42951,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       34,
       43
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 39
     },
     "victoria": [
      "Derrota a Dagda"
@@ -43223,7 +43290,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       34,
       43
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 39
     },
     "victoria": [
      "Derrota a Dagda"
@@ -43561,7 +43629,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       34,
       43
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 39
     },
     "victoria": [
      "Derrota a Dagda"
@@ -43901,7 +43970,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       35,
       45
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 40
     },
     "victoria": [
      "Derrota a Lyrah"
@@ -44216,7 +44286,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       35,
       45
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 40
     },
     "victoria": [
      "Derrota a Lyrah"
@@ -44531,7 +44602,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       35,
       45
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 40
     },
     "victoria": [
      "Derrota a Lyrah"
@@ -44846,7 +44918,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       35,
       45
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": 40
     },
     "victoria": [
      "Derrota a Lyrah"
@@ -45163,7 +45236,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       35,
       45
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": null
     },
     "victoria": [
      "Logra que … alcance el objetivo."
@@ -45421,7 +45495,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       35,
       45
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": null
     },
     "victoria": [
      "Logra que … alcance el objetivo."
@@ -45679,7 +45754,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       35,
       45
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": null
     },
     "victoria": [
      "Logra que … alcance el objetivo."
@@ -45937,7 +46013,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       35,
       45
      ],
-     "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+     "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+     "recluta": null
     },
     "victoria": [
      "Logra que … alcance el objetivo."
@@ -46198,7 +46275,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
      18,
      26
     ],
-    "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+    "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+    "recluta": 22
    },
    "victoria": [
     "Activa todos los mecanismos."
@@ -46235,7 +46313,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
     "por_clase": {
      "Jinete ligero": 6,
      "Gólem": 5,
-     "Jin. ornius acorazado": 5,
+     "Jinete de ornius acorazado": 5,
      "Chamán": 5,
      "Mirmidón": 3,
      "Sacerdote": 3,
@@ -47151,7 +47229,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
      18,
      26
     ],
-    "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+    "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+    "recluta": 23
    },
    "victoria": [
     "Derrota a Oso del Atla"
@@ -47397,7 +47476,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
      18,
      26
     ],
-    "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+    "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+    "recluta": 23
    },
    "victoria": [
     "Derrota a Oso del Atla"
@@ -47643,7 +47723,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
      18,
      26
     ],
-    "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+    "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+    "recluta": 26
    },
    "victoria": [
     "Derrota a más de la mitad de los gigantes."
@@ -48603,7 +48684,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
      18,
      26
     ],
-    "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+    "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+    "recluta": 26
    },
    "victoria": [
     "Derrota a más de la mitad de los gigantes."
@@ -49515,7 +49597,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
      18,
      26
     ],
-    "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+    "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+    "recluta": 26
    },
    "victoria": [
     "Derrota a más de la mitad de los gigantes."
@@ -50489,7 +50572,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
      18,
      26
     ],
-    "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+    "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+    "recluta": 24
    },
    "victoria": [
     "Recupera todo el cargamento de Vandahl o derrota a todos los enemigos."
@@ -50843,7 +50927,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
      18,
      26
     ],
-    "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+    "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+    "recluta": 24
    },
    "victoria": [
     "Recupera todo el cargamento de Vandahl o derrota a todos los enemigos."
@@ -51188,7 +51273,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
      18,
      26
     ],
-    "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+    "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+    "recluta": 24
    },
    "victoria": [
     "Recupera todo el cargamento de Vandahl o derrota a todos los enemigos."
@@ -51542,7 +51628,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
      24,
      32
     ],
-    "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+    "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+    "recluta": 26
    },
    "victoria": [
     "Derrota a Gigante anómalo"
@@ -51589,7 +51676,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
      "Mirmidón": 4,
      "Pícaro": 4,
      "Sacerdote": 2,
-     "Jin. ornius acorazado": 2,
+     "Jinete de ornius acorazado": 2,
      "Gigante": 2,
      "Arquero": 1
     },
@@ -52389,7 +52476,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 2,
       "prestigio": 5,
-      "clase": "Jin. ornius acorazado",
+      "clase": "Jinete de ornius acorazado",
       "armas": [
        "espada",
        "hacha",
@@ -52619,7 +52706,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
      24,
      32
     ],
-    "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+    "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+    "recluta": 26
    },
    "victoria": [
     "Derrota a Gigante anómalo"
@@ -52666,7 +52754,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
      "Mirmidón": 4,
      "Pícaro": 4,
      "Sacerdote": 2,
-     "Jin. ornius acorazado": 2,
+     "Jinete de ornius acorazado": 2,
      "Gigante": 2,
      "Arquero": 1
     },
@@ -53396,7 +53484,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 1,
       "prestigio": 6,
-      "clase": "Jin. ornius acorazado",
+      "clase": "Jinete de ornius acorazado",
       "armas": [
        "espada",
        "hacha",
@@ -53626,7 +53714,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
      24,
      32
     ],
-    "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+    "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+    "recluta": 26
    },
    "victoria": [
     "Derrota a Gigante anómalo"
@@ -53673,7 +53762,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
      "Mirmidón": 4,
      "Pícaro": 4,
      "Sacerdote": 2,
-     "Jin. ornius acorazado": 2,
+     "Jinete de ornius acorazado": 2,
      "Gigante": 2,
      "Arquero": 1
     },
@@ -54471,7 +54560,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 5,
-      "clase": "Jin. ornius acorazado",
+      "clase": "Jinete de ornius acorazado",
       "armas": [
        "espada",
        "hacha",
@@ -54701,7 +54790,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
      24,
      34
     ],
-    "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+    "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+    "recluta": 30
    },
    "victoria": [
     "Derrota a Centurio"
@@ -55686,7 +55776,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 2,
       "prestigio": 5,
-      "clase": "Jin. ornius acorazado",
+      "clase": "Jinete de ornius acorazado",
       "armas": [
        "espada",
        "hacha",
@@ -55916,7 +56006,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
      24,
      34
     ],
-    "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+    "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+    "recluta": 30
    },
    "victoria": [
     "Derrota a Centurio"
@@ -56884,7 +56975,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 10,
-      "clase": "Jin. ornius acorazado",
+      "clase": "Jinete de ornius acorazado",
       "armas": [
        "espada",
        "hacha",
@@ -57097,7 +57188,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
      24,
      34
     ],
-    "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+    "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+    "recluta": 30
    },
    "victoria": [
     "Derrota a Centurio"
@@ -58082,7 +58174,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 5,
-      "clase": "Jin. ornius acorazado",
+      "clase": "Jinete de ornius acorazado",
       "armas": [
        "espada",
        "hacha",
@@ -58312,7 +58404,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
      24,
      34
     ],
-    "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+    "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+    "recluta": 30
    },
    "victoria": null,
    "derrota": null,
@@ -59051,7 +59144,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 2,
       "prestigio": 5,
-      "clase": "Jin. ornius acorazado",
+      "clase": "Jinete de ornius acorazado",
       "armas": [
        "espada",
        "hacha",
@@ -59267,7 +59360,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
      24,
      34
     ],
-    "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+    "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+    "recluta": 30
    },
    "victoria": null,
    "derrota": null,
@@ -59944,7 +60038,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 1,
       "prestigio": 6,
-      "clase": "Jin. ornius acorazado",
+      "clase": "Jinete de ornius acorazado",
       "armas": [
        "espada",
        "hacha",
@@ -60160,7 +60254,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
      24,
      34
     ],
-    "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+    "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+    "recluta": 30
    },
    "victoria": null,
    "derrota": null,
@@ -60883,7 +60978,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 10,
-      "clase": "Jin. ornius acorazado",
+      "clase": "Jinete de ornius acorazado",
       "armas": [
        "espada",
        "hacha",
@@ -61083,7 +61178,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
      24,
      34
     ],
-    "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+    "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+    "recluta": 30
    },
    "victoria": null,
    "derrota": null,
@@ -61822,7 +61918,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 5,
-      "clase": "Jin. ornius acorazado",
+      "clase": "Jinete de ornius acorazado",
       "armas": [
        "espada",
        "hacha",
@@ -62038,7 +62134,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
      24,
      34
     ],
-    "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+    "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+    "recluta": 28
    },
    "victoria": [
     "Logra que los supervivientes de Kunlun alcancen el objetivo o derrota a la hidra pentacéfala.",
@@ -62304,7 +62401,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
      24,
      34
     ],
-    "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+    "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+    "recluta": 28
    },
    "victoria": [
     "Logra que los supervivientes de Kunlun alcancen el objetivo o derrota a la hidra pentacéfala.",
@@ -62540,7 +62638,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
      26,
      36
     ],
-    "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+    "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+    "recluta": 30
    },
    "victoria": [
     "Resiste durante … turnos."
@@ -62579,7 +62678,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
     "solo_dificil": [],
     "por_clase": {
      "Titán menor": 6,
-     "Jin. ornius acorazado": 4,
+     "Jinete de ornius acorazado": 4,
      "Ala Celeste": 4,
      "Titán superior": 3,
      "Chamán": 2,
@@ -62615,7 +62714,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
      },
      {
       "n": "Guardia",
-      "cls": "Jin. ornius acorazado",
+      "cls": "Jinete de ornius acorazado",
       "grupo": "Enemy_ReinforcementU",
       "n_unidades": 2
      }
@@ -63441,7 +63540,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 10,
-      "clase": "Jin. ornius acorazado",
+      "clase": "Jinete de ornius acorazado",
       "armas": [
        "espada",
        "hacha",
@@ -63654,7 +63753,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
      26,
      36
     ],
-    "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+    "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+    "recluta": 30
    },
    "victoria": [
     "Resiste durante … turnos."
@@ -63693,7 +63793,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
     "solo_dificil": [],
     "por_clase": {
      "Titán menor": 6,
-     "Jin. ornius acorazado": 4,
+     "Jinete de ornius acorazado": 4,
      "Ala Celeste": 4,
      "Titán superior": 3,
      "Chamán": 2,
@@ -63729,7 +63829,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
      },
      {
       "n": "Guardia",
-      "cls": "Jin. ornius acorazado",
+      "cls": "Jinete de ornius acorazado",
       "grupo": "Enemy_ReinforcementU",
       "n_unidades": 2
      }
@@ -64572,7 +64672,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
       "estado": "reclutable",
       "apoyo": 3,
       "prestigio": 5,
-      "clase": "Jin. ornius acorazado",
+      "clase": "Jinete de ornius acorazado",
       "armas": [
        "espada",
        "hacha",
@@ -64802,7 +64902,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
      11,
      17
     ],
-    "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+    "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+    "recluta": null
    },
    "victoria": null,
    "derrota": null,
@@ -65697,7 +65798,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
      16,
      22
     ],
-    "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+    "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+    "recluta": null
    },
    "victoria": [
     "Elimina una barrera enemiga y derrota a todas las unidades rivales.",
@@ -66567,7 +66669,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
      3,
      5
     ],
-    "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+    "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+    "recluta": null
    },
    "victoria": null,
    "derrota": null,
@@ -66637,7 +66740,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
      4,
      8
     ],
-    "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+    "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+    "recluta": null
    },
    "victoria": [
     "Derrota a Borges"
@@ -66716,7 +66820,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
      4,
      8
     ],
-    "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+    "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+    "recluta": null
    },
    "victoria": [
     "Derrota a Aguirre"
@@ -66795,7 +66900,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
      4,
      8
     ],
-    "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+    "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+    "recluta": null
    },
    "victoria": [
     "Derrota a Sepente"
@@ -66874,7 +66980,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
      4,
      8
     ],
-    "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+    "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+    "recluta": null
    },
    "victoria": [
     "Derrota a Camilo"
@@ -66953,7 +67060,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
      4,
      8
     ],
-    "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+    "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+    "recluta": null
    },
    "victoria": [
     "Derrota a Il-Lara"
@@ -67032,7 +67140,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
      4,
      8
     ],
-    "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+    "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+    "recluta": null
    },
    "victoria": [
     "Derrota a Cabaye"
@@ -67948,7 +68057,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
      4,
      8
     ],
-    "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+    "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+    "recluta": null
    },
    "victoria": [
     "Derrota a Damien"
@@ -68027,7 +68137,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
      4,
      8
     ],
-    "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+    "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+    "recluta": null
    },
    "victoria": [
     "Derrota a Berenguela"
@@ -68106,7 +68217,8 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["preparacion_batallas"]={
      4,
      8
     ],
-    "nota": "nivel base = media de tus 10 mejores, recortada a este rango"
+    "nota": "nivel base = media de tus 10 mejores, recortada a este rango",
+    "recluta": null
    },
    "victoria": [
     "Derrota a Oko"

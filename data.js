@@ -1449,7 +1449,7 @@ window.WIKI={
      "community_paths": [
       {
        "role": "Cai",
-       "path": "Jinete de ornius → Jin. ornius acorazado (habilidad maestra Presentir el peligro) → Caladrio o Jinete de baus → Auricalcado → El Cabalgador; montura Meganius rojo"
+       "path": "Jinete de ornius → Jinete de ornius acorazado (habilidad maestra Presentir el peligro) → Caladrio o Jinete de baus → Auricalcado → El Cabalgador; montura Meganius rojo"
       },
       {
        "role": "Cai (alternativa)",
@@ -15920,7 +15920,7 @@ window.WIKI={
     "lessons": [],
     "class_bans": [
      "Jinete de ornius",
-     "Jin. ornius acorazado",
+     "Jinete de ornius acorazado",
      "Jinete ligero",
      "Ala Celeste",
      "Cuadriguero",
@@ -27602,7 +27602,7 @@ window.WIKI={
     "lessons": [],
     "class_bans": [
      "Jinete de ornius",
-     "Jin. ornius acorazado",
+     "Jinete de ornius acorazado",
      "Jinete ligero",
      "Ala Celeste",
      "Cuadriguero",
@@ -70494,7 +70494,7 @@ window.WIKI={
      "items": {
       "IID_デーツ": 10
      },
-     "note": "prestigio 9 o 5"
+     "note": "Prestigio 9 o 5"
     }
    },
    "combat": {
@@ -89348,7 +89348,7 @@ window.WIKI={
      "autolevel_classes": {
       "1": "Plebeyo",
       "5": "Jinete de ornius",
-      "20": "Jin. ornius acorazado",
+      "20": "Jinete de ornius acorazado",
       "35": "Caladrio",
       "45": "Badb Catha"
      },
@@ -117059,7 +117059,7 @@ window.WIKI={
     "items": {
      "IID_デーツ": 10
     },
-    "note": "prestigio 9 o 5"
+    "note": "Prestigio 9 o 5"
    }
   },
   {
@@ -142307,6 +142307,12 @@ window.WIKI={
      "SID_剣スキル",
      "SID_騎兵有効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "forge": {
      "to": "IID_斬馬刀＋１",
      "mats": [
@@ -142622,6 +142628,12 @@ window.WIKI={
     "equip_skills": [
      "SID_剣スキル",
      "SID_重装有効"
+    ],
+    "effective": [
+     {
+      "type": "Heavy",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_フリッサ＋１",
@@ -143101,6 +143113,12 @@ window.WIKI={
     "equip_skills": [
      "SID_剣スキル",
      "SID_重装有効"
+    ],
+    "effective": [
+     {
+      "type": "Heavy",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_グレートソード＋１",
@@ -146462,6 +146480,12 @@ window.WIKI={
      "SID_剣スキル",
      "SID_騎兵有効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "forge": {
      "to": "IID_斬馬刀＋２",
      "mats": [
@@ -146522,6 +146546,12 @@ window.WIKI={
     "equip_skills": [
      "SID_剣スキル",
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_斬馬刀＋３",
@@ -146614,6 +146644,12 @@ window.WIKI={
      "SID_騎兵有効",
      "SID_斬馬刀効果[＋３]"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "repair": {
      "mats": [
       {
@@ -146663,6 +146699,12 @@ window.WIKI={
     "equip_skills": [
      "SID_剣スキル",
      "SID_重装有効"
+    ],
+    "effective": [
+     {
+      "type": "Heavy",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_フリッサ＋２",
@@ -146724,6 +146766,12 @@ window.WIKI={
     "equip_skills": [
      "SID_剣スキル",
      "SID_重装有効"
+    ],
+    "effective": [
+     {
+      "type": "Heavy",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_フリッサ＋３",
@@ -146836,6 +146884,12 @@ window.WIKI={
      "SID_剣スキル",
      "SID_重装有効",
      "SID_フリッサ効果[＋３]"
+    ],
+    "effective": [
+     {
+      "type": "Heavy",
+      "x": 2
+     }
     ],
     "repair": {
      "mats": [
@@ -147088,6 +147142,12 @@ window.WIKI={
      "SID_剣スキル",
      "SID_重装有効"
     ],
+    "effective": [
+     {
+      "type": "Heavy",
+      "x": 2
+     }
+    ],
     "forge": {
      "to": "IID_グレートソード＋２",
      "mats": [
@@ -147158,6 +147218,12 @@ window.WIKI={
     "equip_skills": [
      "SID_剣スキル",
      "SID_重装有効"
+    ],
+    "effective": [
+     {
+      "type": "Heavy",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_グレートソード＋３",
@@ -147244,6 +147310,12 @@ window.WIKI={
      "SID_剣スキル",
      "SID_重装有効",
      "SID_グレートソード効果[＋３]"
+    ],
+    "effective": [
+     {
+      "type": "Heavy",
+      "x": 2
+     }
     ],
     "repair": {
      "mats": [
@@ -149161,6 +149233,12 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵有効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "forge": {
      "to": "IID_木製の槍＋１",
      "mats": [
@@ -149340,6 +149418,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ]
    },
    "used_by": {
@@ -149380,6 +149464,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_青銅の槍＋１",
@@ -149813,6 +149903,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ]
    },
    "used_by": {
@@ -149853,6 +149949,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_鉄の槍＋１",
@@ -150402,6 +150504,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ]
    },
    "used_by": {
@@ -150443,6 +150551,12 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵有効",
      "SID_ダ・ミナの槍効果"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_ダ・ミナの槍＋１",
@@ -150836,6 +150950,12 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵有効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "forge": {
      "to": "IID_銀の槍＋１",
      "mats": [
@@ -150937,6 +151057,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_手槍＋１",
@@ -151280,6 +151406,12 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵有効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "forge": {
      "to": "IID_ショートスピア＋１",
      "mats": [
@@ -151593,6 +151725,12 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵有効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "forge": {
      "to": "IID_スレンドスピア＋１",
      "mats": [
@@ -151734,6 +151872,16 @@ window.WIKI={
      "SID_騎兵有効",
      "SID_重装有効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     },
+     {
+      "type": "Heavy",
+      "x": 2
+     }
+    ],
     "forge": {
      "to": "IID_ハルバード＋１",
      "mats": [
@@ -151846,6 +151994,16 @@ window.WIKI={
      "SID_騎兵有効",
      "SID_重装有効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     },
+     {
+      "type": "Heavy",
+      "x": 2
+     }
+    ],
     "forge": {
      "to": "IID_ゲキ＋１",
      "mats": [
@@ -151950,6 +152108,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_グレイブ＋１",
@@ -152102,6 +152266,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ]
    },
    "used_by": {
@@ -152143,6 +152313,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_偃月刀＋１",
@@ -152286,6 +152462,12 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵特効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 3
+     }
+    ],
     "forge": {
      "to": "IID_ナイトキラー＋１",
      "mats": [
@@ -152411,6 +152593,12 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵有効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "forge": {
      "to": "IID_アウロラの星槍＋１",
      "mats": [
@@ -152497,6 +152685,12 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵有効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "repair": {
      "mats": [
       {
@@ -152552,6 +152746,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_ソレルの輝槍＋１",
@@ -152612,6 +152812,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ]
    },
    "used_by": {
@@ -152652,6 +152858,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_シンザのモリ＋１",
@@ -152735,6 +152947,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_マハマドゥの槍＋１",
@@ -152820,6 +153038,12 @@ window.WIKI={
      "SID_騎兵有効",
      "SID_遺骸",
      "SID_魂魄の天冠"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ]
    },
    "used_by": {
@@ -152862,6 +153086,12 @@ window.WIKI={
      "SID_騎兵有効",
      "SID_遺骸",
      "SID_魂魄の天冠"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ]
    },
    "used_by": {
@@ -152902,6 +153132,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_ルルディヤーの槍＋１",
@@ -152970,6 +153206,12 @@ window.WIKI={
      "SID_遺骸",
      "SID_魂魄の天冠"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "forge": {
      "to": "IID_邪槍ムーエン＋１",
      "mats": [
@@ -153031,6 +153273,12 @@ window.WIKI={
      "SID_遺骸",
      "SID_魂魄の天冠"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "forge": {
      "to": "IID_邪槍ハノーア＋１",
      "mats": [
@@ -153089,6 +153337,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_魔槍グランシーダ＋１",
@@ -153197,6 +153451,12 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵有効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "forge": {
      "to": "IID_聖槍アッサル＋１",
      "mats": [
@@ -153264,6 +153524,12 @@ window.WIKI={
      "SID_騎兵有効",
      "SID_遺骸",
      "SID_魂魄の天冠"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_妖槍ヴェンデッタ＋１",
@@ -153335,6 +153601,12 @@ window.WIKI={
      "SID_騎兵有効",
      "SID_遺骸",
      "SID_魂魄の天冠"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ]
    },
    "used_by": {
@@ -153375,6 +153647,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_木製の槍＋２",
@@ -153435,6 +153713,12 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵有効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "forge": {
      "to": "IID_木製の槍＋３",
      "mats": [
@@ -153493,6 +153777,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_木製の槍＋４",
@@ -153553,6 +153843,12 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵有効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "forge": {
      "to": "IID_木製の槍＋５",
      "mats": [
@@ -153612,6 +153908,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_木製の槍＋６",
@@ -153675,6 +153977,12 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵有効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "forge": {
      "to": "IID_木製の槍＋７",
      "mats": [
@@ -153736,6 +154044,12 @@ window.WIKI={
     },
     "equip_skills": [
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_木製の槍＋８",
@@ -153799,6 +154113,12 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵有効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "forge": {
      "to": "IID_木製の槍＋９",
      "mats": [
@@ -153861,6 +154181,12 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵有効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "repair": {
      "mats": [
       {
@@ -153909,6 +154235,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_青銅の槍＋２",
@@ -153968,6 +154300,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_青銅の槍＋３",
@@ -154030,6 +154368,12 @@ window.WIKI={
     },
     "equip_skills": [
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_青銅の槍＋４",
@@ -154102,6 +154446,12 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵有効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "forge": {
      "to": "IID_青銅の槍＋５",
      "mats": [
@@ -154164,6 +154514,12 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵有効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "repair": {
      "mats": [
       {
@@ -154212,6 +154568,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_鉄の槍＋２",
@@ -154316,6 +154678,12 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵有効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "forge": {
      "to": "IID_鉄の槍＋３",
      "mats": [
@@ -154419,6 +154787,12 @@ window.WIKI={
     },
     "equip_skills": [
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_鉄の槍＋４",
@@ -154532,6 +154906,12 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵有効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "forge": {
      "to": "IID_鉄の槍＋５",
      "mats": [
@@ -154594,6 +154974,12 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵有効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "repair": {
      "mats": [
       {
@@ -154643,6 +155029,12 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵有効",
      "SID_ダ・ミナの槍効果[＋１]"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_ダ・ミナの槍＋２",
@@ -154704,6 +155096,12 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵有効",
      "SID_ダ・ミナの槍効果[＋２]"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_ダ・ミナの槍＋３",
@@ -154816,6 +155214,12 @@ window.WIKI={
      "SID_騎兵有効",
      "SID_ダ・ミナの槍効果[＋３]"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "repair": {
      "mats": [
       {
@@ -154864,6 +155268,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_銀の槍＋２",
@@ -154925,6 +155335,12 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵有効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "forge": {
      "to": "IID_銀の槍＋３",
      "mats": [
@@ -154985,6 +155401,12 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵有効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "repair": {
      "mats": [
       {
@@ -155033,6 +155455,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_手槍＋２",
@@ -155138,6 +155566,12 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵有効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "forge": {
      "to": "IID_手槍＋３",
      "mats": [
@@ -155241,6 +155675,12 @@ window.WIKI={
      "SID_騎兵有効",
      "SID_手槍効果[＋３]"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "repair": {
      "mats": [
       {
@@ -155289,6 +155729,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_ショートスピア＋２",
@@ -155390,6 +155836,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_ショートスピア＋３",
@@ -155540,6 +155992,12 @@ window.WIKI={
      "SID_騎兵有効",
      "SID_ショートスピア効果[＋３]"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "repair": {
      "mats": [
       {
@@ -155588,6 +156046,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_スレンドスピア＋２",
@@ -155648,6 +156112,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_スレンドスピア＋３",
@@ -155710,6 +156180,12 @@ window.WIKI={
      "SID_騎兵有効",
      "SID_スレンドスピア効果[＋３]"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "repair": {
      "mats": [
       {
@@ -155760,6 +156236,16 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵有効",
      "SID_重装有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     },
+     {
+      "type": "Heavy",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_ハルバード＋２",
@@ -155822,6 +156308,16 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵有効",
      "SID_重装有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     },
+     {
+      "type": "Heavy",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_ハルバード＋３",
@@ -155917,6 +156413,16 @@ window.WIKI={
      "SID_重装有効",
      "SID_ハルバード効果[＋３]"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     },
+     {
+      "type": "Heavy",
+      "x": 2
+     }
+    ],
     "repair": {
      "mats": [
       {
@@ -155967,6 +156473,16 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵有効",
      "SID_重装有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     },
+     {
+      "type": "Heavy",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_ゲキ＋２",
@@ -156029,6 +156545,16 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵有効",
      "SID_重装有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     },
+     {
+      "type": "Heavy",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_ゲキ＋３",
@@ -156128,6 +156654,16 @@ window.WIKI={
      "SID_騎兵有効",
      "SID_重装有効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     },
+     {
+      "type": "Heavy",
+      "x": 2
+     }
+    ],
     "repair": {
      "mats": [
       {
@@ -156177,6 +156713,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_グレイブ＋２",
@@ -156248,6 +156790,12 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵有効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "forge": {
      "to": "IID_グレイブ＋３",
      "mats": [
@@ -156309,6 +156857,12 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵有効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "repair": {
      "mats": [
       {
@@ -156358,6 +156912,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_偃月刀＋２",
@@ -156419,6 +156979,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_偃月刀＋３",
@@ -156511,6 +157077,12 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵有効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "repair": {
      "mats": [
       {
@@ -156588,6 +157160,12 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵特効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 3
+     }
+    ],
     "forge": {
      "to": "IID_ナイトキラー＋２",
      "mats": [
@@ -156647,6 +157225,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_騎兵特効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 3
+     }
     ],
     "forge": {
      "to": "IID_ナイトキラー＋３",
@@ -156731,6 +157315,12 @@ window.WIKI={
      "SID_騎兵特効",
      "SID_ナイトキラー効果[＋３]"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 3
+     }
+    ],
     "repair": {
      "mats": [
       {
@@ -156779,6 +157369,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_アウロラの星槍＋２",
@@ -156840,6 +157436,12 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵有効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "forge": {
      "to": "IID_アウロラの星槍＋３",
      "mats": [
@@ -156900,6 +157502,12 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵有効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "repair": {
      "mats": [
       {
@@ -156948,6 +157556,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_ソレルの輝槍＋２",
@@ -157009,6 +157623,12 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵有効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "forge": {
      "to": "IID_ソレルの輝槍＋３",
      "mats": [
@@ -157068,6 +157688,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_ソレルの輝槍＋４",
@@ -157129,6 +157755,12 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵有効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "forge": {
      "to": "IID_ソレルの輝槍＋５",
      "mats": [
@@ -157189,6 +157821,12 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵有効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "repair": {
      "mats": [
       {
@@ -157237,6 +157875,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_シンザのモリ＋２",
@@ -157298,6 +157942,12 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵有効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "forge": {
      "to": "IID_シンザのモリ＋３",
      "mats": [
@@ -157358,6 +158008,12 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵有効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "repair": {
      "mats": [
       {
@@ -157406,6 +158062,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_マハマドゥの槍＋２",
@@ -157465,6 +158127,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_マハマドゥの槍＋３",
@@ -157526,6 +158194,12 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵有効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "forge": {
      "to": "IID_マハマドゥの槍＋４",
      "mats": [
@@ -157585,6 +158259,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_マハマドゥの槍＋５",
@@ -157646,6 +158326,12 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵有効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "repair": {
      "mats": [
       {
@@ -157694,6 +158380,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_ルルディヤーの槍＋２",
@@ -157755,6 +158447,12 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵有効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "forge": {
      "to": "IID_ルルディヤーの槍＋３",
      "mats": [
@@ -157815,6 +158513,12 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵有効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "repair": {
      "mats": [
       {
@@ -157865,6 +158569,12 @@ window.WIKI={
      "SID_騎兵有効",
      "SID_遺骸",
      "SID_魂魄の天冠"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_邪槍ムーエン＋２",
@@ -157928,6 +158638,12 @@ window.WIKI={
      "SID_遺骸",
      "SID_魂魄の天冠"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "forge": {
      "to": "IID_邪槍ムーエン＋３",
      "mats": [
@@ -157990,6 +158706,12 @@ window.WIKI={
      "SID_遺骸",
      "SID_魂魄の天冠"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "repair": {
      "mats": [
       {
@@ -158040,6 +158762,12 @@ window.WIKI={
      "SID_騎兵有効",
      "SID_遺骸",
      "SID_魂魄の天冠"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_邪槍ハノーア＋２",
@@ -158103,6 +158831,12 @@ window.WIKI={
      "SID_遺骸",
      "SID_魂魄の天冠"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "forge": {
      "to": "IID_邪槍ハノーア＋３",
      "mats": [
@@ -158165,6 +158899,12 @@ window.WIKI={
      "SID_遺骸",
      "SID_魂魄の天冠"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "repair": {
      "mats": [
       {
@@ -158213,6 +158953,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_魔槍グランシーダ＋２",
@@ -158298,6 +159044,12 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵有効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "forge": {
      "to": "IID_魔槍グランシーダ＋３",
      "mats": [
@@ -158382,6 +159134,12 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵有効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "repair": {
      "mats": [
       {
@@ -158455,6 +159213,12 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵有効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "forge": {
      "to": "IID_聖槍アッサル＋２",
      "mats": [
@@ -158514,6 +159278,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_聖槍アッサル＋３",
@@ -158576,6 +159346,12 @@ window.WIKI={
      "SID_騎兵有効",
      "SID_聖槍アッサル効果[＋３]"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "repair": {
      "mats": [
       {
@@ -158626,6 +159402,12 @@ window.WIKI={
      "SID_騎兵有効",
      "SID_遺骸",
      "SID_魂魄の天冠"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_妖槍ヴェンデッタ＋２",
@@ -158689,6 +159471,12 @@ window.WIKI={
      "SID_遺骸",
      "SID_魂魄の天冠"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "forge": {
      "to": "IID_妖槍ヴェンデッタ＋３",
      "mats": [
@@ -158750,6 +159538,12 @@ window.WIKI={
      "SID_騎兵有効",
      "SID_遺骸",
      "SID_魂魄の天冠"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "repair": {
      "mats": [
@@ -161630,6 +162424,12 @@ window.WIKI={
      "SID_斧スキル",
      "SID_騎兵有効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "forge": {
      "to": "IID_バルディッシュ＋１",
      "mats": [
@@ -161745,6 +162545,12 @@ window.WIKI={
     "equip_skills": [
      "SID_斧スキル",
      "SID_重装特効"
+    ],
+    "effective": [
+     {
+      "type": "Heavy",
+      "x": 3
+     }
     ],
     "forge": {
      "to": "IID_ハンマー＋１",
@@ -165681,6 +166487,12 @@ window.WIKI={
      "SID_斧スキル",
      "SID_騎兵有効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "forge": {
      "to": "IID_バルディッシュ＋２",
      "mats": [
@@ -165742,6 +166554,12 @@ window.WIKI={
     "equip_skills": [
      "SID_斧スキル",
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_バルディッシュ＋３",
@@ -165813,6 +166631,12 @@ window.WIKI={
      "SID_騎兵有効",
      "SID_バルディッシュ効果[＋３]"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "repair": {
      "mats": [
       {
@@ -165862,6 +166686,12 @@ window.WIKI={
     "equip_skills": [
      "SID_斧スキル",
      "SID_重装特効"
+    ],
+    "effective": [
+     {
+      "type": "Heavy",
+      "x": 3
+     }
     ],
     "forge": {
      "to": "IID_ハンマー＋２",
@@ -165932,6 +166762,12 @@ window.WIKI={
     "equip_skills": [
      "SID_斧スキル",
      "SID_重装特効"
+    ],
+    "effective": [
+     {
+      "type": "Heavy",
+      "x": 3
+     }
     ],
     "forge": {
      "to": "IID_ハンマー＋３",
@@ -166016,6 +166852,12 @@ window.WIKI={
     "equip_skills": [
      "SID_斧スキル",
      "SID_重装特効"
+    ],
+    "effective": [
+     {
+      "type": "Heavy",
+      "x": 3
+     }
     ],
     "repair": {
      "mats": [
@@ -167285,6 +168127,12 @@ window.WIKI={
     "equip_skills": [
      "SID_飛行特効"
     ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
+    ],
     "forge": {
      "to": "IID_木製の弓＋１",
      "mats": [
@@ -167514,6 +168362,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_飛行特効"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ],
     "forge": {
      "to": "IID_青銅の弓＋１",
@@ -167860,6 +168714,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_飛行特効"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ],
     "forge": {
      "to": "IID_鉄の弓＋１",
@@ -168316,6 +169176,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_飛行特効"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ]
    },
    "used_by": {
@@ -168357,6 +169223,12 @@ window.WIKI={
     "equip_skills": [
      "SID_飛行特効",
      "SID_ダ・ミナの弓効果"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ],
     "forge": {
      "to": "IID_ダ・ミナの弓＋１",
@@ -168701,6 +169573,12 @@ window.WIKI={
     "equip_skills": [
      "SID_飛行特効"
     ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
+    ],
     "forge": {
      "to": "IID_銀の弓＋１",
      "mats": [
@@ -168823,6 +169701,16 @@ window.WIKI={
     "equip_skills": [
      "SID_飛行特効",
      "SID_獣有効"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     },
+     {
+      "type": "Beast",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_獣狩りの弓＋１",
@@ -168960,6 +169848,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_飛行特効"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ],
     "forge": {
      "to": "IID_ロングボウ＋１",
@@ -169116,6 +170010,12 @@ window.WIKI={
     "equip_skills": [
      "SID_飛行特効"
     ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
+    ],
     "forge": {
      "to": "IID_ショートボウ＋１",
      "mats": [
@@ -169184,6 +170084,16 @@ window.WIKI={
     "equip_skills": [
      "SID_飛行特効",
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     },
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_馬殺しの弓＋１",
@@ -169337,6 +170247,12 @@ window.WIKI={
     "equip_skills": [
      "SID_飛行特効"
     ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
+    ],
     "forge": {
      "to": "IID_バトルボウ＋１",
      "mats": [
@@ -169449,6 +170365,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_飛行特効"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ],
     "forge": {
      "to": "IID_風の弓＋１",
@@ -169629,6 +170551,12 @@ window.WIKI={
      "SID_飛行特効",
      "SID_毒の弓効果"
     ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
+    ],
     "forge": {
      "to": "IID_毒の弓＋１",
      "mats": [
@@ -169770,6 +170698,12 @@ window.WIKI={
      "SID_遺骸",
      "SID_魂魄の天冠"
     ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
+    ],
     "forge": {
      "to": "IID_アガゼの弓＋１",
      "mats": [
@@ -169831,6 +170765,12 @@ window.WIKI={
      "SID_遺骸",
      "SID_魂魄の天冠"
     ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
+    ],
     "forge": {
      "to": "IID_ヘダグの弓＋１",
      "mats": [
@@ -169891,6 +170831,12 @@ window.WIKI={
      "SID_飛行特効",
      "SID_遺骸",
      "SID_魂魄の天冠"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ]
    },
    "used_by": {
@@ -169933,6 +170879,12 @@ window.WIKI={
      "SID_飛行特効",
      "SID_遺骸",
      "SID_魂魄の天冠"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ]
    },
    "used_by": {
@@ -169975,6 +170927,12 @@ window.WIKI={
      "SID_飛行特効",
      "SID_遺骸",
      "SID_魂魄の天冠"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ]
    },
    "used_by": {
@@ -170015,6 +170973,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_飛行特効"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ],
     "forge": {
      "to": "IID_イデアの弓＋１",
@@ -170083,6 +171047,12 @@ window.WIKI={
     "equip_skills": [
      "SID_飛行特効"
     ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
+    ],
     "forge": {
      "to": "IID_カーラの聖弓＋１",
      "mats": [
@@ -170150,6 +171120,12 @@ window.WIKI={
     "equip_skills": [
      "SID_飛行特効"
     ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
+    ],
     "forge": {
      "to": "IID_木製の弓＋２",
      "mats": [
@@ -170208,6 +171184,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_飛行特効"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ],
     "forge": {
      "to": "IID_木製の弓＋３",
@@ -170268,6 +171250,12 @@ window.WIKI={
     "equip_skills": [
      "SID_飛行特効"
     ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
+    ],
     "forge": {
      "to": "IID_木製の弓＋４",
      "mats": [
@@ -170326,6 +171314,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_飛行特効"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ],
     "forge": {
      "to": "IID_木製の弓＋５",
@@ -170386,6 +171380,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_飛行特効"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ],
     "forge": {
      "to": "IID_木製の弓＋６",
@@ -170449,6 +171449,12 @@ window.WIKI={
     "equip_skills": [
      "SID_飛行特効"
     ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
+    ],
     "forge": {
      "to": "IID_木製の弓＋７",
      "mats": [
@@ -170510,6 +171516,12 @@ window.WIKI={
     },
     "equip_skills": [
      "SID_飛行特効"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ],
     "forge": {
      "to": "IID_木製の弓＋８",
@@ -170573,6 +171585,12 @@ window.WIKI={
     "equip_skills": [
      "SID_飛行特効"
     ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
+    ],
     "forge": {
      "to": "IID_木製の弓＋９",
      "mats": [
@@ -170635,6 +171653,12 @@ window.WIKI={
     "equip_skills": [
      "SID_飛行特効"
     ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
+    ],
     "repair": {
      "mats": [
       {
@@ -170683,6 +171707,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_飛行特効"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ],
     "forge": {
      "to": "IID_青銅の弓＋２",
@@ -170742,6 +171772,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_飛行特効"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ],
     "forge": {
      "to": "IID_青銅の弓＋３",
@@ -170804,6 +171840,12 @@ window.WIKI={
     },
     "equip_skills": [
      "SID_飛行特効"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ],
     "forge": {
      "to": "IID_青銅の弓＋４",
@@ -170876,6 +171918,12 @@ window.WIKI={
     "equip_skills": [
      "SID_飛行特効"
     ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
+    ],
     "forge": {
      "to": "IID_青銅の弓＋５",
      "mats": [
@@ -170938,6 +171986,12 @@ window.WIKI={
     "equip_skills": [
      "SID_飛行特効"
     ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
+    ],
     "repair": {
      "mats": [
       {
@@ -170986,6 +172040,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_飛行特効"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ],
     "forge": {
      "to": "IID_鉄の弓＋２",
@@ -171089,6 +172149,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_飛行特効"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ],
     "forge": {
      "to": "IID_鉄の弓＋３",
@@ -171194,6 +172260,12 @@ window.WIKI={
     "equip_skills": [
      "SID_飛行特効"
     ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
+    ],
     "forge": {
      "to": "IID_鉄の弓＋４",
      "mats": [
@@ -171286,6 +172358,12 @@ window.WIKI={
     "equip_skills": [
      "SID_飛行特効"
     ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
+    ],
     "forge": {
      "to": "IID_鉄の弓＋５",
      "mats": [
@@ -171348,6 +172426,12 @@ window.WIKI={
     "equip_skills": [
      "SID_飛行特効"
     ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
+    ],
     "repair": {
      "mats": [
       {
@@ -171397,6 +172481,12 @@ window.WIKI={
     "equip_skills": [
      "SID_飛行特効",
      "SID_ダ・ミナの弓効果[＋１]"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ],
     "forge": {
      "to": "IID_ダ・ミナの弓＋２",
@@ -171458,6 +172548,12 @@ window.WIKI={
     "equip_skills": [
      "SID_飛行特効",
      "SID_ダ・ミナの弓効果[＋２]"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ],
     "forge": {
      "to": "IID_ダ・ミナの弓＋３",
@@ -171570,6 +172666,12 @@ window.WIKI={
      "SID_飛行特効",
      "SID_ダ・ミナの弓効果[＋３]"
     ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
+    ],
     "repair": {
      "mats": [
       {
@@ -171618,6 +172720,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_飛行特効"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ],
     "forge": {
      "to": "IID_銀の弓＋２",
@@ -171679,6 +172787,12 @@ window.WIKI={
     "equip_skills": [
      "SID_飛行特効"
     ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
+    ],
     "forge": {
      "to": "IID_銀の弓＋３",
      "mats": [
@@ -171739,6 +172853,12 @@ window.WIKI={
     "equip_skills": [
      "SID_飛行特効"
     ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
+    ],
     "repair": {
      "mats": [
       {
@@ -171788,6 +172908,16 @@ window.WIKI={
     "equip_skills": [
      "SID_飛行特効",
      "SID_獣有効"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     },
+     {
+      "type": "Beast",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_獣狩りの弓＋２",
@@ -171849,6 +172979,16 @@ window.WIKI={
     "equip_skills": [
      "SID_飛行特効",
      "SID_獣有効"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     },
+     {
+      "type": "Beast",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_獣狩りの弓＋３",
@@ -171934,6 +173074,16 @@ window.WIKI={
      "SID_獣有効",
      "SID_獣狩りの弓効果[＋３]"
     ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     },
+     {
+      "type": "Beast",
+      "x": 2
+     }
+    ],
     "repair": {
      "mats": [
       {
@@ -171982,6 +173132,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_飛行特効"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ],
     "forge": {
      "to": "IID_ロングボウ＋２",
@@ -172051,6 +173207,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_飛行特効"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ],
     "forge": {
      "to": "IID_ロングボウ＋３",
@@ -172141,6 +173303,12 @@ window.WIKI={
     "equip_skills": [
      "SID_飛行特効"
     ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
+    ],
     "repair": {
      "mats": [
       {
@@ -172219,6 +173387,12 @@ window.WIKI={
      "SID_飛行特効",
      "SID_ショートボウ効果[＋１]"
     ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
+    ],
     "forge": {
      "to": "IID_ショートボウ＋２",
      "mats": [
@@ -172279,6 +173453,12 @@ window.WIKI={
     "equip_skills": [
      "SID_飛行特効",
      "SID_ショートボウ効果[＋２]"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ],
     "forge": {
      "to": "IID_ショートボウ＋３",
@@ -172341,6 +173521,12 @@ window.WIKI={
      "SID_飛行特効",
      "SID_ショートボウ効果[＋３]"
     ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
+    ],
     "repair": {
      "mats": [
       {
@@ -172390,6 +173576,16 @@ window.WIKI={
     "equip_skills": [
      "SID_飛行特効",
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     },
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_馬殺しの弓＋２",
@@ -172460,6 +173656,16 @@ window.WIKI={
     "equip_skills": [
      "SID_飛行特効",
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     },
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_馬殺しの弓＋３",
@@ -172552,6 +173758,16 @@ window.WIKI={
      "SID_騎兵有効",
      "SID_馬殺しの弓効果[＋３]"
     ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     },
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "repair": {
      "mats": [
       {
@@ -172600,6 +173816,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_飛行特効"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ],
     "forge": {
      "to": "IID_バトルボウ＋２",
@@ -172660,6 +173882,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_飛行特効"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ],
     "forge": {
      "to": "IID_バトルボウ＋３",
@@ -172731,6 +173959,12 @@ window.WIKI={
      "SID_飛行特効",
      "SID_バトルボウ効果[＋３]"
     ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
+    ],
     "repair": {
      "mats": [
       {
@@ -172780,6 +174014,12 @@ window.WIKI={
     "equip_skills": [
      "SID_飛行特効",
      "SID_風の弓効果[＋１]"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ],
     "forge": {
      "to": "IID_風の弓＋２",
@@ -172841,6 +174081,12 @@ window.WIKI={
     "equip_skills": [
      "SID_飛行特効",
      "SID_風の弓効果[＋２]"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ],
     "forge": {
      "to": "IID_風の弓＋３",
@@ -172925,6 +174171,12 @@ window.WIKI={
      "SID_飛行特効",
      "SID_風の弓効果[＋３]"
     ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
+    ],
     "repair": {
      "mats": [
       {
@@ -172974,6 +174226,12 @@ window.WIKI={
     "equip_skills": [
      "SID_飛行特効",
      "SID_毒の弓効果[＋１]"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ],
     "forge": {
      "to": "IID_毒の弓＋２",
@@ -173034,6 +174292,12 @@ window.WIKI={
     "equip_skills": [
      "SID_飛行特効",
      "SID_毒の弓効果[＋２]"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ],
     "forge": {
      "to": "IID_毒の弓＋３",
@@ -173096,6 +174360,12 @@ window.WIKI={
      "SID_飛行特効",
      "SID_毒の弓効果[＋３]"
     ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
+    ],
     "forge": {
      "to": "IID_毒の弓＋４",
      "mats": [
@@ -173156,6 +174426,12 @@ window.WIKI={
     "equip_skills": [
      "SID_飛行特効",
      "SID_毒の弓効果[＋４]"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ],
     "forge": {
      "to": "IID_毒の弓＋５",
@@ -173218,6 +174494,12 @@ window.WIKI={
      "SID_飛行特効",
      "SID_毒の弓効果[＋５]"
     ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
+    ],
     "repair": {
      "mats": [
       {
@@ -173268,6 +174550,12 @@ window.WIKI={
      "SID_飛行特効",
      "SID_遺骸",
      "SID_魂魄の天冠"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ],
     "forge": {
      "to": "IID_アガゼの弓＋２",
@@ -173331,6 +174619,12 @@ window.WIKI={
      "SID_遺骸",
      "SID_魂魄の天冠"
     ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
+    ],
     "forge": {
      "to": "IID_アガゼの弓＋３",
      "mats": [
@@ -173393,6 +174687,12 @@ window.WIKI={
      "SID_遺骸",
      "SID_魂魄の天冠"
     ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
+    ],
     "repair": {
      "mats": [
       {
@@ -173443,6 +174743,12 @@ window.WIKI={
      "SID_飛行特効",
      "SID_遺骸",
      "SID_魂魄の天冠"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ],
     "forge": {
      "to": "IID_ヘダグの弓＋２",
@@ -173506,6 +174812,12 @@ window.WIKI={
      "SID_遺骸",
      "SID_魂魄の天冠"
     ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
+    ],
     "forge": {
      "to": "IID_ヘダグの弓＋３",
      "mats": [
@@ -173568,6 +174880,12 @@ window.WIKI={
      "SID_遺骸",
      "SID_魂魄の天冠"
     ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
+    ],
     "repair": {
      "mats": [
       {
@@ -173617,6 +174935,12 @@ window.WIKI={
     "equip_skills": [
      "SID_飛行特効",
      "SID_イデアの弓効果[＋１]"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ],
     "forge": {
      "to": "IID_イデアの弓＋２",
@@ -173679,6 +175003,12 @@ window.WIKI={
      "SID_飛行特効",
      "SID_イデアの弓効果[＋２]"
     ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
+    ],
     "forge": {
      "to": "IID_イデアの弓＋３",
      "mats": [
@@ -173740,6 +175070,12 @@ window.WIKI={
      "SID_飛行特効",
      "SID_イデアの弓効果[＋３]"
     ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
+    ],
     "repair": {
      "mats": [
       {
@@ -173788,6 +175124,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_飛行特効"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ],
     "forge": {
      "to": "IID_カーラの聖弓＋２",
@@ -173849,6 +175191,12 @@ window.WIKI={
     "equip_skills": [
      "SID_飛行特効"
     ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
+    ],
     "forge": {
      "to": "IID_カーラの聖弓＋３",
      "mats": [
@@ -173908,6 +175256,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_飛行特効"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ],
     "repair": {
      "mats": [
@@ -180693,6 +182047,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_飛行有効"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 2
+     }
     ]
    },
    "used_by": {
@@ -180733,6 +182093,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_飛行有効"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 2
+     }
     ]
    },
    "used_by": {
@@ -180968,6 +182334,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_飛行有効"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 2
+     }
     ]
    },
    "used_by": {
@@ -181130,6 +182502,12 @@ window.WIKI={
      "SID_飛行有効",
      "SID_物理防御効果",
      "SID_崑崙魔法"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 2
+     }
     ]
    },
    "used_by": {
@@ -181782,6 +183160,12 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵特効",
      "SID_闇魔法"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 3
+     }
     ]
    },
    "used_by": {
@@ -182070,6 +183454,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_冥魔有効"
+    ],
+    "effective": [
+     {
+      "type": "Hell",
+      "x": 2
+     }
     ]
    },
    "used_by": {
@@ -182148,6 +183538,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_冥魔有効"
+    ],
+    "effective": [
+     {
+      "type": "Hell",
+      "x": 2
+     }
     ]
    },
    "used_by": {
@@ -213733,6 +215129,12 @@ window.WIKI={
      "SID_弓砲台",
      "SID_飛行特効",
      "SID_追撃禁止効果"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ]
    },
    "used_by": {
@@ -213775,6 +215177,12 @@ window.WIKI={
      "SID_弓砲台",
      "SID_飛行特効",
      "SID_追撃禁止効果"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ]
    },
    "used_by": {
@@ -213817,6 +215225,12 @@ window.WIKI={
      "SID_弓砲台",
      "SID_飛行特効",
      "SID_追撃禁止効果"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ]
    },
    "used_by": {
@@ -213859,6 +215273,12 @@ window.WIKI={
      "SID_弓砲台",
      "SID_飛行特効",
      "SID_追撃禁止効果"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ]
    },
    "used_by": {
@@ -213901,6 +215321,12 @@ window.WIKI={
      "SID_弓砲台",
      "SID_飛行特効",
      "SID_追撃禁止効果"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ]
    },
    "used_by": {
@@ -213943,6 +215369,12 @@ window.WIKI={
      "SID_弓砲台",
      "SID_飛行特効",
      "SID_追撃禁止効果"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ]
    },
    "used_by": {
@@ -213985,6 +215417,12 @@ window.WIKI={
      "SID_弓砲台",
      "SID_飛行特効",
      "SID_追撃禁止効果"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ]
    },
    "used_by": {
@@ -214027,6 +215465,12 @@ window.WIKI={
      "SID_弓砲台",
      "SID_飛行特効",
      "SID_追撃禁止効果"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ]
    },
    "used_by": {
@@ -214069,6 +215513,12 @@ window.WIKI={
      "SID_弓砲台",
      "SID_飛行特効",
      "SID_追撃禁止効果"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ]
    },
    "used_by": {
@@ -214111,6 +215561,12 @@ window.WIKI={
      "SID_弓砲台",
      "SID_飛行特効",
      "SID_追撃禁止効果"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ]
    },
    "used_by": {
@@ -214153,6 +215609,12 @@ window.WIKI={
      "SID_弓砲台",
      "SID_飛行特効",
      "SID_追撃禁止効果"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ]
    },
    "used_by": {
@@ -214195,6 +215657,12 @@ window.WIKI={
      "SID_弓砲台",
      "SID_飛行特効",
      "SID_追撃禁止効果"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ]
    },
    "used_by": {
@@ -242194,7 +243662,7 @@ window.WIKI={
      "animals": [
       "馬"
      ],
-     "note": "captura fallida deja estiércol"
+     "note": "Captura fallida deja estiércol"
     },
     {
      "type": "atraer animal (estiércol)",
@@ -242202,7 +243670,7 @@ window.WIKI={
      "animals": [
       "馬"
      ],
-     "note": "captura fallida deja estiércol"
+     "note": "Captura fallida deja estiércol"
     },
     {
      "type": "atraer animal (estiércol)",
@@ -242210,7 +243678,7 @@ window.WIKI={
      "animals": [
       "馬"
      ],
-     "note": "captura fallida deja estiércol"
+     "note": "Captura fallida deja estiércol"
     },
     {
      "type": "atraer animal (estiércol)",
@@ -242218,7 +243686,7 @@ window.WIKI={
      "animals": [
       "馬"
      ],
-     "note": "captura fallida deja estiércol"
+     "note": "Captura fallida deja estiércol"
     },
     {
      "type": "atraer animal (estiércol)",
@@ -242226,7 +243694,7 @@ window.WIKI={
      "animals": [
       "馬"
      ],
-     "note": "captura fallida deja estiércol"
+     "note": "Captura fallida deja estiércol"
     }
    ],
    "used_by": {
@@ -242255,7 +243723,7 @@ window.WIKI={
      "animals": [
       "オルニウス"
      ],
-     "note": "captura fallida deja estiércol"
+     "note": "Captura fallida deja estiércol"
     },
     {
      "type": "atraer animal (estiércol)",
@@ -242263,7 +243731,7 @@ window.WIKI={
      "animals": [
       "オルニウス"
      ],
-     "note": "captura fallida deja estiércol"
+     "note": "Captura fallida deja estiércol"
     },
     {
      "type": "atraer animal (estiércol)",
@@ -242272,7 +243740,7 @@ window.WIKI={
       "オルニウス",
       "メガニウス"
      ],
-     "note": "captura fallida deja estiércol"
+     "note": "Captura fallida deja estiércol"
     },
     {
      "type": "atraer animal (estiércol)",
@@ -242280,7 +243748,7 @@ window.WIKI={
      "animals": [
       "メガニウス"
      ],
-     "note": "captura fallida deja estiércol"
+     "note": "Captura fallida deja estiércol"
     },
     {
      "type": "atraer animal (estiércol)",
@@ -242288,7 +243756,7 @@ window.WIKI={
      "animals": [
       "マジニウス"
      ],
-     "note": "captura fallida deja estiércol"
+     "note": "Captura fallida deja estiércol"
     },
     {
      "type": "atraer animal (estiércol)",
@@ -242296,7 +243764,7 @@ window.WIKI={
      "animals": [
       "オルニウス"
      ],
-     "note": "captura fallida deja estiércol"
+     "note": "Captura fallida deja estiércol"
     },
     {
      "type": "atraer animal (estiércol)",
@@ -242304,7 +243772,7 @@ window.WIKI={
      "animals": [
       "マジニウス"
      ],
-     "note": "captura fallida deja estiércol"
+     "note": "Captura fallida deja estiércol"
     },
     {
      "type": "atraer animal (estiércol)",
@@ -242312,7 +243780,7 @@ window.WIKI={
      "animals": [
       "マジニウス"
      ],
-     "note": "captura fallida deja estiércol"
+     "note": "Captura fallida deja estiércol"
     },
     {
      "type": "atraer animal (estiércol)",
@@ -242320,7 +243788,7 @@ window.WIKI={
      "animals": [
       "マジニウス"
      ],
-     "note": "captura fallida deja estiércol"
+     "note": "Captura fallida deja estiércol"
     }
    ],
    "used_by": {
@@ -242349,7 +243817,7 @@ window.WIKI={
      "animals": [
       "ペガサス"
      ],
-     "note": "captura fallida deja estiércol"
+     "note": "Captura fallida deja estiércol"
     },
     {
      "type": "atraer animal (estiércol)",
@@ -242357,7 +243825,7 @@ window.WIKI={
      "animals": [
       "ペガサス"
      ],
-     "note": "captura fallida deja estiércol"
+     "note": "Captura fallida deja estiércol"
     },
     {
      "type": "atraer animal (estiércol)",
@@ -242365,7 +243833,7 @@ window.WIKI={
      "animals": [
       "ペガサス"
      ],
-     "note": "captura fallida deja estiércol"
+     "note": "Captura fallida deja estiércol"
     },
     {
      "type": "atraer animal (estiércol)",
@@ -242373,7 +243841,7 @@ window.WIKI={
      "animals": [
       "ファルコン"
      ],
-     "note": "captura fallida deja estiércol"
+     "note": "Captura fallida deja estiércol"
     }
    ],
    "used_by": {
@@ -242402,7 +243870,7 @@ window.WIKI={
      "animals": [
       "バウ"
      ],
-     "note": "captura fallida deja estiércol"
+     "note": "Captura fallida deja estiércol"
     },
     {
      "type": "atraer animal (estiércol)",
@@ -242410,7 +243878,7 @@ window.WIKI={
      "animals": [
       "バウ"
      ],
-     "note": "captura fallida deja estiércol"
+     "note": "Captura fallida deja estiércol"
     },
     {
      "type": "atraer animal (estiércol)",
@@ -242418,7 +243886,7 @@ window.WIKI={
      "animals": [
       "バウ"
      ],
-     "note": "captura fallida deja estiércol"
+     "note": "Captura fallida deja estiércol"
     },
     {
      "type": "atraer animal (estiércol)",
@@ -242426,7 +243894,7 @@ window.WIKI={
      "animals": [
       "バウ"
      ],
-     "note": "captura fallida deja estiércol"
+     "note": "Captura fallida deja estiércol"
     },
     {
      "type": "atraer animal (estiércol)",
@@ -242434,7 +243902,7 @@ window.WIKI={
      "animals": [
       "バウ"
      ],
-     "note": "captura fallida deja estiércol"
+     "note": "Captura fallida deja estiércol"
     }
    ],
    "used_by": {
@@ -243342,7 +244810,7 @@ window.WIKI={
     },
     {
      "type": "cambio de clase",
-     "what": "examen a Jin. ornius acorazado"
+     "what": "examen a Jinete de ornius acorazado"
     },
     {
      "type": "cambio de clase",
@@ -269802,6 +271270,12 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵有効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "forge": {
      "to": "IID_氷の救世の槍＋１",
      "mats": [
@@ -270158,6 +271632,12 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵有効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "forge": {
      "to": "IID_氷の救世の槍＋２",
      "mats": [
@@ -270218,6 +271698,12 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵有効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "forge": {
      "to": "IID_氷の救世の槍＋３",
      "mats": [
@@ -270277,6 +271763,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "repair": {
      "mats": [
@@ -270757,6 +272249,12 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵有効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "forge": {
      "to": "IID_試作品７号|",
      "mats": [
@@ -270919,6 +272417,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_飛行特効"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ],
     "forge": {
      "to": "IID_試作品11号|",
@@ -271169,6 +272673,12 @@ window.WIKI={
     "equip_skills": [
      "SID_騎兵有効"
     ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
+    ],
     "forge": {
      "to": "IID_試作品７号||",
      "mats": [
@@ -271227,6 +272737,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "forge": {
      "to": "IID_試作品７号|||",
@@ -271287,6 +272803,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_騎兵有効"
+    ],
+    "effective": [
+     {
+      "type": "Cavalry",
+      "x": 2
+     }
     ],
     "repair": {
      "mats": [
@@ -271505,6 +273027,12 @@ window.WIKI={
     "equip_skills": [
      "SID_飛行特効"
     ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
+    ],
     "forge": {
      "to": "IID_試作品11号||",
      "mats": [
@@ -271563,6 +273091,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_飛行特効"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ],
     "forge": {
      "to": "IID_試作品11号|||",
@@ -271623,6 +273157,12 @@ window.WIKI={
     "stat_bonus": {},
     "equip_skills": [
      "SID_飛行特効"
+    ],
+    "effective": [
+     {
+      "type": "Fly",
+      "x": 3
+     }
     ],
     "repair": {
      "mats": [
@@ -271756,6 +273296,36 @@ window.WIKI={
      "renown": "Parte 3",
      "rec_level": null
     }
+   },
+   "unit_types": {
+    "Foot": {
+     "es": "Infantería",
+     "en": "Infantry"
+    },
+    "Cavalry": {
+     "es": "Caballería",
+     "en": "Cavalry"
+    },
+    "Heavy": {
+     "es": "Acorazado",
+     "en": "Armored"
+    },
+    "Fly": {
+     "es": "Vuelo",
+     "en": "Flying"
+    },
+    "Dragon": {
+     "es": "Dragón",
+     "en": "Dragon"
+    },
+    "Beast": {
+     "es": "Bestia",
+     "en": "Beast"
+    },
+    "Hell": {
+     "es": "Muerto viviente",
+     "en": "Undead"
+    }
    }
   },
   "classes": {
@@ -271800,6 +273370,9 @@ window.WIKI={
     "mount_default": null,
     "mount_kind": null,
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Foot"
+    ],
     "move_type_q": 1,
     "mov": 4,
     "weapons_usable": [
@@ -271867,7 +273440,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 30,
      "Str": 30,
@@ -271879,7 +273452,7 @@ window.WIKI={
      "Res": 30,
      "Cha": 0
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 0,
      "Str": 0,
@@ -271978,6 +273551,9 @@ window.WIKI={
     "mount_default": null,
     "mount_kind": null,
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Foot"
+    ],
     "move_type_q": 1,
     "mov": 4,
     "weapons_usable": [
@@ -272037,7 +273613,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 55,
      "Str": 55,
@@ -272049,7 +273625,7 @@ window.WIKI={
      "Res": 15,
      "Cha": 0
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 10,
      "Str": 10,
@@ -272075,8 +273651,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "攻勢",
-    "licence_note": "Parte 1: exámenes desde el cap. 5 (cap. 4 en la ruta de Theodora); licencia inicial en Dagsion desde el cap. 4 en la ruta de Cai. Prestigio 1.",
-    "cai_part1": "Parte 1: exámenes desde el cap. 5 (cap. 4 en la ruta de Theodora); licencia inicial en Dagsion desde el cap. 4 en la ruta de Cai. Prestigio 1.",
+    "licence_note": "Parte 1: exámenes desde el cap. 5 (cap. 4 en la ruta de Theodora); licencia inicial en Dagsion desde el cap. 4 y en los mercados de varias ciudades toda la Parte 1, en todas las rutas. Prestigio 1.",
+    "cai_part1": "Parte 1: exámenes desde el cap. 5 (cap. 4 en la ruta de Theodora); licencia inicial en Dagsion desde el cap. 4 y en los mercados de varias ciudades toda la Parte 1, en todas las rutas. Prestigio 1.",
     "route_part_conditions": {
      "need_flags": [],
      "hidden_routes": []
@@ -272140,6 +273716,10 @@ window.WIKI={
     "mount_default": null,
     "mount_kind": null,
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Foot",
+     "Heavy"
+    ],
     "move_type_q": 3,
     "mov": 4,
     "weapons_usable": [
@@ -272200,7 +273780,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 50,
      "Str": 50,
@@ -272212,7 +273792,7 @@ window.WIKI={
      "Res": 15,
      "Cha": 0
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 10,
      "Str": 5,
@@ -272238,8 +273818,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "防衛",
-    "licence_note": "Parte 1: exámenes desde el cap. 5 (cap. 4 en la ruta de Theodora); licencia inicial en Dagsion desde el cap. 4 en la ruta de Cai. Prestigio 1.",
-    "cai_part1": "Parte 1: exámenes desde el cap. 5 (cap. 4 en la ruta de Theodora); licencia inicial en Dagsion desde el cap. 4 en la ruta de Cai. Prestigio 1.",
+    "licence_note": "Parte 1: exámenes desde el cap. 5 (cap. 4 en la ruta de Theodora); licencia inicial en Dagsion desde el cap. 4 y en los mercados de varias ciudades toda la Parte 1, en todas las rutas. Prestigio 1.",
+    "cai_part1": "Parte 1: exámenes desde el cap. 5 (cap. 4 en la ruta de Theodora); licencia inicial en Dagsion desde el cap. 4 y en los mercados de varias ciudades toda la Parte 1, en todas las rutas. Prestigio 1.",
     "route_part_conditions": {
      "need_flags": [],
      "hidden_routes": []
@@ -272302,6 +273882,9 @@ window.WIKI={
     "mount_default": null,
     "mount_kind": null,
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Foot"
+    ],
     "move_type_q": 2,
     "mov": 4,
     "weapons_usable": [
@@ -272359,7 +273942,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 40,
      "Str": 35,
@@ -272371,7 +273954,7 @@ window.WIKI={
      "Res": 25,
      "Cha": 0
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 10,
      "Str": 0,
@@ -272397,8 +273980,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "援護",
-    "licence_note": "Parte 1: exámenes desde el cap. 5 (cap. 4 en la ruta de Theodora); licencia inicial en Dagsion desde el cap. 4 en la ruta de Cai. Prestigio 1.",
-    "cai_part1": "Parte 1: exámenes desde el cap. 5 (cap. 4 en la ruta de Theodora); licencia inicial en Dagsion desde el cap. 4 en la ruta de Cai. Prestigio 1.",
+    "licence_note": "Parte 1: exámenes desde el cap. 5 (cap. 4 en la ruta de Theodora); licencia inicial en Dagsion desde el cap. 4 y en los mercados de varias ciudades toda la Parte 1, en todas las rutas. Prestigio 1.",
+    "cai_part1": "Parte 1: exámenes desde el cap. 5 (cap. 4 en la ruta de Theodora); licencia inicial en Dagsion desde el cap. 4 y en los mercados de varias ciudades toda la Parte 1, en todas las rutas. Prestigio 1.",
     "route_part_conditions": {
      "need_flags": [],
      "hidden_routes": []
@@ -272461,6 +274044,9 @@ window.WIKI={
     "mount_default": null,
     "mount_kind": null,
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Foot"
+    ],
     "move_type_q": 4,
     "mov": 4,
     "weapons_usable": [
@@ -272524,7 +274110,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 35,
      "Str": 20,
@@ -272536,7 +274122,7 @@ window.WIKI={
      "Res": 35,
      "Cha": 0
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 5,
      "Str": -5,
@@ -272562,8 +274148,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "魔道",
-    "licence_note": "Parte 1: exámenes desde el cap. 5 (cap. 4 en la ruta de Theodora); licencia inicial en Dagsion desde el cap. 4 en la ruta de Cai. Prestigio 1.",
-    "cai_part1": "Parte 1: exámenes desde el cap. 5 (cap. 4 en la ruta de Theodora); licencia inicial en Dagsion desde el cap. 4 en la ruta de Cai. Prestigio 1.",
+    "licence_note": "Parte 1: exámenes desde el cap. 5 (cap. 4 en la ruta de Theodora); licencia inicial en Dagsion desde el cap. 4 y en los mercados de varias ciudades toda la Parte 1, en todas las rutas. Prestigio 1.",
+    "cai_part1": "Parte 1: exámenes desde el cap. 5 (cap. 4 en la ruta de Theodora); licencia inicial en Dagsion desde el cap. 4 y en los mercados de varias ciudades toda la Parte 1, en todas las rutas. Prestigio 1.",
     "route_part_conditions": {
      "need_flags": [],
      "hidden_routes": []
@@ -272636,6 +274222,9 @@ window.WIKI={
     "mount_default": "RID_デフォルト駝鳥",
     "mount_kind": "Ornius",
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Cavalry"
+    ],
     "move_type_q": 7,
     "mov": 5,
     "weapons_usable": [
@@ -272696,7 +274285,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 50,
      "Str": 40,
@@ -272708,7 +274297,7 @@ window.WIKI={
      "Res": 30,
      "Cha": 0
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 10,
      "Str": 0,
@@ -272739,8 +274328,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "飛兵",
-    "licence_note": "Parte 1: exámenes desde el cap. 5 (cap. 4 en la ruta de Theodora); licencia inicial en Dagsion desde el cap. 4 en la ruta de Cai. Prestigio 1.",
-    "cai_part1": "Parte 1: exámenes desde el cap. 5 (cap. 4 en la ruta de Theodora); licencia inicial en Dagsion desde el cap. 4 en la ruta de Cai. Prestigio 1.",
+    "licence_note": "Parte 1: exámenes desde el cap. 5 (cap. 4 en la ruta de Theodora); licencia inicial en Dagsion desde el cap. 4 y en los mercados de varias ciudades toda la Parte 1, en todas las rutas. Prestigio 1.",
+    "cai_part1": "Parte 1: exámenes desde el cap. 5 (cap. 4 en la ruta de Theodora); licencia inicial en Dagsion desde el cap. 4 y en los mercados de varias ciudades toda la Parte 1, en todas las rutas. Prestigio 1.",
     "route_part_conditions": {
      "need_flags": [],
      "hidden_routes": []
@@ -272760,6 +274349,9 @@ window.WIKI={
       "Mov": 0
      },
      "mov": 4,
+     "unit_types": [
+      "Foot"
+     ],
      "skills": [
       "Montar/Desmontar"
      ]
@@ -272810,6 +274402,9 @@ window.WIKI={
     "mount_default": null,
     "mount_kind": null,
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Foot"
+    ],
     "move_type_q": 1,
     "mov": 5,
     "weapons_usable": [
@@ -272867,7 +274462,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 45,
      "Str": 40,
@@ -272879,7 +274474,7 @@ window.WIKI={
      "Res": 20,
      "Cha": 5
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 10,
      "Str": 0,
@@ -272914,8 +274509,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "連携",
-    "licence_note": "Parte 1: prestigio 4; licencia intermedia en Dagsion desde el cap. 6 en la ruta de Cai y en varios mercados toda la Parte 1.",
-    "cai_part1": "Parte 1: prestigio 4; licencia intermedia en Dagsion desde el cap. 6 en la ruta de Cai y en varios mercados toda la Parte 1.",
+    "licence_note": "Parte 1: prestigio 4; licencia intermedia en Dagsion desde el cap. 6 y en los mercados de varias ciudades toda la Parte 1, en todas las rutas.",
+    "cai_part1": "Parte 1: prestigio 4; licencia intermedia en Dagsion desde el cap. 6 y en los mercados de varias ciudades toda la Parte 1, en todas las rutas.",
     "route_part_conditions": {
      "need_flags": [],
      "hidden_routes": []
@@ -272968,6 +274563,9 @@ window.WIKI={
     "mount_default": null,
     "mount_kind": null,
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Foot"
+    ],
     "move_type_q": 1,
     "mov": 5,
     "weapons_usable": [
@@ -273023,7 +274621,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 40,
      "Str": 40,
@@ -273035,7 +274633,7 @@ window.WIKI={
      "Res": 25,
      "Cha": 5
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 10,
      "Str": 0,
@@ -273070,8 +274668,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "援護",
-    "licence_note": "Parte 1: prestigio 4; licencia intermedia en Dagsion desde el cap. 6 en la ruta de Cai y en varios mercados toda la Parte 1.",
-    "cai_part1": "Parte 1: prestigio 4; licencia intermedia en Dagsion desde el cap. 6 en la ruta de Cai y en varios mercados toda la Parte 1.",
+    "licence_note": "Parte 1: prestigio 4; licencia intermedia en Dagsion desde el cap. 6 y en los mercados de varias ciudades toda la Parte 1, en todas las rutas.",
+    "cai_part1": "Parte 1: prestigio 4; licencia intermedia en Dagsion desde el cap. 6 y en los mercados de varias ciudades toda la Parte 1, en todas las rutas.",
     "route_part_conditions": {
      "need_flags": [],
      "hidden_routes": []
@@ -273134,6 +274732,9 @@ window.WIKI={
     "mount_default": null,
     "mount_kind": null,
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Foot"
+    ],
     "move_type_q": 2,
     "mov": 5,
     "weapons_usable": [
@@ -273191,7 +274792,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 40,
      "Str": 35,
@@ -273203,7 +274804,7 @@ window.WIKI={
      "Res": 30,
      "Cha": 5
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 10,
      "Str": 0,
@@ -273242,8 +274843,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "援護",
-    "licence_note": "Parte 1: prestigio 4; licencia intermedia en Dagsion desde el cap. 6 en la ruta de Cai y en varios mercados toda la Parte 1.",
-    "cai_part1": "Parte 1: prestigio 4; licencia intermedia en Dagsion desde el cap. 6 en la ruta de Cai y en varios mercados toda la Parte 1.",
+    "licence_note": "Parte 1: prestigio 4; licencia intermedia en Dagsion desde el cap. 6 y en los mercados de varias ciudades toda la Parte 1, en todas las rutas.",
+    "cai_part1": "Parte 1: prestigio 4; licencia intermedia en Dagsion desde el cap. 6 y en los mercados de varias ciudades toda la Parte 1, en todas las rutas.",
     "route_part_conditions": {
      "need_flags": [],
      "hidden_routes": []
@@ -273313,6 +274914,10 @@ window.WIKI={
     "mount_default": null,
     "mount_kind": null,
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Foot",
+     "Heavy"
+    ],
     "move_type_q": 3,
     "mov": 4,
     "weapons_usable": [
@@ -273373,7 +274978,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 55,
      "Str": 50,
@@ -273385,7 +274990,7 @@ window.WIKI={
      "Res": 20,
      "Cha": 5
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 10,
      "Str": 10,
@@ -273420,8 +275025,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "防衛",
-    "licence_note": "Parte 1: prestigio 4; licencia intermedia en Dagsion desde el cap. 6 en la ruta de Cai y en varios mercados toda la Parte 1.",
-    "cai_part1": "Parte 1: prestigio 4; licencia intermedia en Dagsion desde el cap. 6 en la ruta de Cai y en varios mercados toda la Parte 1.",
+    "licence_note": "Parte 1: prestigio 4; licencia intermedia en Dagsion desde el cap. 6 y en los mercados de varias ciudades toda la Parte 1, en todas las rutas.",
+    "cai_part1": "Parte 1: prestigio 4; licencia intermedia en Dagsion desde el cap. 6 y en los mercados de varias ciudades toda la Parte 1, en todas las rutas.",
     "route_part_conditions": {
      "need_flags": [],
      "hidden_routes": []
@@ -273484,6 +275089,9 @@ window.WIKI={
     "mount_default": null,
     "mount_kind": null,
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Foot"
+    ],
     "move_type_q": 1,
     "mov": 5,
     "weapons_usable": [
@@ -273543,7 +275151,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 55,
      "Str": 55,
@@ -273555,7 +275163,7 @@ window.WIKI={
      "Res": 20,
      "Cha": 5
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 15,
      "Str": 15,
@@ -273590,8 +275198,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "攻勢",
-    "licence_note": "Parte 1: prestigio 4; licencia intermedia en Dagsion desde el cap. 6 en la ruta de Cai y en varios mercados toda la Parte 1.",
-    "cai_part1": "Parte 1: prestigio 4; licencia intermedia en Dagsion desde el cap. 6 en la ruta de Cai y en varios mercados toda la Parte 1.",
+    "licence_note": "Parte 1: prestigio 4; licencia intermedia en Dagsion desde el cap. 6 y en los mercados de varias ciudades toda la Parte 1, en todas las rutas.",
+    "cai_part1": "Parte 1: prestigio 4; licencia intermedia en Dagsion desde el cap. 6 y en los mercados de varias ciudades toda la Parte 1, en todas las rutas.",
     "route_part_conditions": {
      "need_flags": [],
      "hidden_routes": []
@@ -273641,6 +275249,9 @@ window.WIKI={
     "mount_default": null,
     "mount_kind": null,
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Foot"
+    ],
     "move_type_q": 2,
     "mov": 5,
     "weapons_usable": [
@@ -273696,7 +275307,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 50,
      "Str": 50,
@@ -273708,7 +275319,7 @@ window.WIKI={
      "Res": 20,
      "Cha": 5
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 15,
      "Str": 10,
@@ -273743,8 +275354,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "攻勢",
-    "licence_note": "Parte 1: prestigio 4; licencia intermedia en Dagsion desde el cap. 6 en la ruta de Cai y en varios mercados toda la Parte 1.",
-    "cai_part1": "Parte 1: prestigio 4; licencia intermedia en Dagsion desde el cap. 6 en la ruta de Cai y en varios mercados toda la Parte 1.",
+    "licence_note": "Parte 1: prestigio 4; licencia intermedia en Dagsion desde el cap. 6 y en los mercados de varias ciudades toda la Parte 1, en todas las rutas.",
+    "cai_part1": "Parte 1: prestigio 4; licencia intermedia en Dagsion desde el cap. 6 y en los mercados de varias ciudades toda la Parte 1, en todas las rutas.",
     "route_part_conditions": {
      "need_flags": [],
      "hidden_routes": []
@@ -273796,6 +275407,9 @@ window.WIKI={
     "mount_default": null,
     "mount_kind": null,
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Foot"
+    ],
     "move_type_q": 4,
     "mov": 5,
     "weapons_usable": [
@@ -273857,7 +275471,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 30,
      "Str": 20,
@@ -273869,7 +275483,7 @@ window.WIKI={
      "Res": 35,
      "Cha": 5
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 5,
      "Str": -5,
@@ -273904,8 +275518,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "魔道",
-    "licence_note": "Parte 1: prestigio 4; licencia intermedia en Dagsion desde el cap. 6 en la ruta de Cai y en varios mercados toda la Parte 1.",
-    "cai_part1": "Parte 1: prestigio 4; licencia intermedia en Dagsion desde el cap. 6 en la ruta de Cai y en varios mercados toda la Parte 1.",
+    "licence_note": "Parte 1: prestigio 4; licencia intermedia en Dagsion desde el cap. 6 y en los mercados de varias ciudades toda la Parte 1, en todas las rutas.",
+    "cai_part1": "Parte 1: prestigio 4; licencia intermedia en Dagsion desde el cap. 6 y en los mercados de varias ciudades toda la Parte 1, en todas las rutas.",
     "route_part_conditions": {
      "need_flags": [],
      "hidden_routes": []
@@ -273958,6 +275572,9 @@ window.WIKI={
     "mount_default": null,
     "mount_kind": null,
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Foot"
+    ],
     "move_type_q": 4,
     "mov": 5,
     "weapons_usable": [
@@ -274019,7 +275636,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 30,
      "Str": 20,
@@ -274031,7 +275648,7 @@ window.WIKI={
      "Res": 45,
      "Cha": 5
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 5,
      "Str": -5,
@@ -274066,8 +275683,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "魔道",
-    "licence_note": "Parte 1: prestigio 4; licencia intermedia en Dagsion desde el cap. 6 en la ruta de Cai y en varios mercados toda la Parte 1.",
-    "cai_part1": "Parte 1: prestigio 4; licencia intermedia en Dagsion desde el cap. 6 en la ruta de Cai y en varios mercados toda la Parte 1.",
+    "licence_note": "Parte 1: prestigio 4; licencia intermedia en Dagsion desde el cap. 6 y en los mercados de varias ciudades toda la Parte 1, en todas las rutas.",
+    "cai_part1": "Parte 1: prestigio 4; licencia intermedia en Dagsion desde el cap. 6 y en los mercados de varias ciudades toda la Parte 1, en todas las rutas.",
     "route_part_conditions": {
      "need_flags": [],
      "hidden_routes": []
@@ -274075,7 +275692,7 @@ window.WIKI={
     "dismounted": null
    },
    "JID_騎甲駝兵": {
-    "es": "Jin. ornius acorazado",
+    "es": "Jinete de ornius acorazado",
     "en": "Armored Ornius Rider",
     "jp": "騎甲駝兵",
     "hash": "300b0abd",
@@ -274139,6 +275756,9 @@ window.WIKI={
     "mount_default": "RID_デフォルト駝鳥",
     "mount_kind": "Ornius",
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Cavalry"
+    ],
     "move_type_q": 7,
     "mov": 6,
     "weapons_usable": [
@@ -274199,7 +275819,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 45,
      "Str": 35,
@@ -274211,7 +275831,7 @@ window.WIKI={
      "Res": 30,
      "Cha": 5
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 10,
      "Str": 0,
@@ -274242,8 +275862,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "飛兵",
-    "licence_note": "Parte 1: prestigio 4; licencia intermedia en Dagsion desde el cap. 6 en la ruta de Cai y en varios mercados toda la Parte 1.",
-    "cai_part1": "Parte 1: prestigio 4; licencia intermedia en Dagsion desde el cap. 6 en la ruta de Cai y en varios mercados toda la Parte 1.",
+    "licence_note": "Parte 1: prestigio 4; licencia intermedia en Dagsion desde el cap. 6 y en los mercados de varias ciudades toda la Parte 1, en todas las rutas.",
+    "cai_part1": "Parte 1: prestigio 4; licencia intermedia en Dagsion desde el cap. 6 y en los mercados de varias ciudades toda la Parte 1, en todas las rutas.",
     "route_part_conditions": {
      "need_flags": [],
      "hidden_routes": []
@@ -274263,6 +275883,9 @@ window.WIKI={
       "Mov": 1
      },
      "mov": 5,
+     "unit_types": [
+      "Foot"
+     ],
      "skills": [
       "Montar/Desmontar"
      ]
@@ -274334,6 +275957,9 @@ window.WIKI={
     "mount_default": "RID_デフォルト騎馬",
     "mount_kind": "Caballo",
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Cavalry"
+    ],
     "move_type_q": 5,
     "mov": 6,
     "weapons_usable": [
@@ -274393,7 +276019,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 45,
      "Str": 45,
@@ -274405,7 +276031,7 @@ window.WIKI={
      "Res": 30,
      "Cha": 5
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 10,
      "Str": 5,
@@ -274436,8 +276062,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "騎兵",
-    "licence_note": "Parte 1: prestigio 4; licencia intermedia en Dagsion desde el cap. 6 en la ruta de Cai y en varios mercados toda la Parte 1.",
-    "cai_part1": "Parte 1: prestigio 4; licencia intermedia en Dagsion desde el cap. 6 en la ruta de Cai y en varios mercados toda la Parte 1.",
+    "licence_note": "Parte 1: prestigio 4; licencia intermedia en Dagsion desde el cap. 6 y en los mercados de varias ciudades toda la Parte 1, en todas las rutas.",
+    "cai_part1": "Parte 1: prestigio 4; licencia intermedia en Dagsion desde el cap. 6 y en los mercados de varias ciudades toda la Parte 1, en todas las rutas.",
     "route_part_conditions": {
      "need_flags": [],
      "hidden_routes": []
@@ -274457,6 +276083,9 @@ window.WIKI={
       "Mov": 1
      },
      "mov": 5,
+     "unit_types": [
+      "Foot"
+     ],
      "skills": [
       "Montar/Desmontar"
      ]
@@ -274527,6 +276156,9 @@ window.WIKI={
     "mount_default": "RID_デフォルト天馬",
     "mount_kind": "Pegaso",
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Fly"
+    ],
     "move_type_q": 8,
     "mov": 6,
     "weapons_usable": [
@@ -274584,7 +276216,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 35,
      "Str": 30,
@@ -274596,7 +276228,7 @@ window.WIKI={
      "Res": 35,
      "Cha": 5
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 10,
      "Str": 0,
@@ -274627,8 +276259,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "飛兵",
-    "licence_note": "Parte 1: prestigio 4; licencia intermedia en Dagsion desde el cap. 6 en la ruta de Cai y en varios mercados toda la Parte 1.",
-    "cai_part1": "Parte 1: prestigio 4; licencia intermedia en Dagsion desde el cap. 6 en la ruta de Cai y en varios mercados toda la Parte 1.",
+    "licence_note": "Parte 1: prestigio 4; licencia intermedia en Dagsion desde el cap. 6 y en los mercados de varias ciudades toda la Parte 1, en todas las rutas.",
+    "cai_part1": "Parte 1: prestigio 4; licencia intermedia en Dagsion desde el cap. 6 y en los mercados de varias ciudades toda la Parte 1, en todas las rutas.",
     "route_part_conditions": {
      "need_flags": [],
      "hidden_routes": []
@@ -274648,6 +276280,9 @@ window.WIKI={
       "Mov": 1
      },
      "mov": 5,
+     "unit_types": [
+      "Foot"
+     ],
      "skills": [
       "Montar/Desmontar"
      ]
@@ -274718,6 +276353,9 @@ window.WIKI={
       "reach": 7
      }
     ],
+    "unit_types": [
+     "Cavalry"
+    ],
     "move_type_q": 9,
     "mov": 5,
     "weapons_usable": [
@@ -274773,7 +276411,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 60,
      "Str": 50,
@@ -274785,7 +276423,7 @@ window.WIKI={
      "Res": 25,
      "Cha": 10
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 10,
      "Str": 5,
@@ -274828,8 +276466,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "騎兵",
-    "licence_note": "Parte 1: prestigio 4; licencia intermedia en Dagsion desde el cap. 6 en la ruta de Cai y en varios mercados toda la Parte 1.",
-    "cai_part1": "Parte 1: prestigio 4; licencia intermedia en Dagsion desde el cap. 6 en la ruta de Cai y en varios mercados toda la Parte 1.",
+    "licence_note": "Parte 1: prestigio 4; licencia intermedia en Dagsion desde el cap. 6 y en los mercados de varias ciudades toda la Parte 1, en todas las rutas.",
+    "cai_part1": "Parte 1: prestigio 4; licencia intermedia en Dagsion desde el cap. 6 y en los mercados de varias ciudades toda la Parte 1, en todas las rutas.",
     "route_part_conditions": {
      "need_flags": [],
      "hidden_routes": []
@@ -274849,6 +276487,9 @@ window.WIKI={
       "Mov": 1
      },
      "mov": 5,
+     "unit_types": [
+      "Foot"
+     ],
      "skills": [
       "Cuadriga acorazada",
       "Maniobra de cuadriga",
@@ -274902,6 +276543,9 @@ window.WIKI={
     "mount_default": null,
     "mount_kind": null,
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Foot"
+    ],
     "move_type_q": 1,
     "mov": 5,
     "weapons_usable": [
@@ -274959,7 +276603,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 50,
      "Str": 45,
@@ -274971,7 +276615,7 @@ window.WIKI={
      "Res": 15,
      "Cha": 10
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 10,
      "Str": 5,
@@ -275006,8 +276650,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "連携",
-    "licence_note": "Parte 1: prestigio 8; licencia avanzada: Megaira 1 + 1 por capítulo y Dagsion desde el cap. 10 en la ruta de Cai (2, +1 por capítulo).",
-    "cai_part1": "Parte 1: prestigio 8; licencia avanzada: Megaira 1 + 1 por capítulo y Dagsion desde el cap. 10 en la ruta de Cai (2, +1 por capítulo).",
+    "licence_note": "Parte 1: prestigio 8; licencia avanzada en el mercado de Megaira (1, +1 por capítulo) toda la Parte 1 y en Dagsion desde el cap. 10 (2, +1 por capítulo), en todas las rutas; en la Parte 3, en Dagsion sin límite.",
+    "cai_part1": "Parte 1: prestigio 8; licencia avanzada en el mercado de Megaira (1, +1 por capítulo) toda la Parte 1 y en Dagsion desde el cap. 10 (2, +1 por capítulo), en todas las rutas; en la Parte 3, en Dagsion sin límite.",
     "route_part_conditions": {
      "need_flags": [],
      "hidden_routes": []
@@ -275059,6 +276703,9 @@ window.WIKI={
     "mount_default": null,
     "mount_kind": null,
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Foot"
+    ],
     "move_type_q": 1,
     "mov": 5,
     "weapons_usable": [
@@ -275114,7 +276761,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 30,
      "Str": 30,
@@ -275126,7 +276773,7 @@ window.WIKI={
      "Res": 25,
      "Cha": 10
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 10,
      "Str": 5,
@@ -275161,8 +276808,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "援護",
-    "licence_note": "Parte 1: prestigio 8; licencia avanzada: Megaira 1 + 1 por capítulo y Dagsion desde el cap. 10 en la ruta de Cai (2, +1 por capítulo).",
-    "cai_part1": "Parte 1: prestigio 8; licencia avanzada: Megaira 1 + 1 por capítulo y Dagsion desde el cap. 10 en la ruta de Cai (2, +1 por capítulo).",
+    "licence_note": "Parte 1: prestigio 8; licencia avanzada en el mercado de Megaira (1, +1 por capítulo) toda la Parte 1 y en Dagsion desde el cap. 10 (2, +1 por capítulo), en todas las rutas; en la Parte 3, en Dagsion sin límite.",
+    "cai_part1": "Parte 1: prestigio 8; licencia avanzada en el mercado de Megaira (1, +1 por capítulo) toda la Parte 1 y en Dagsion desde el cap. 10 (2, +1 por capítulo), en todas las rutas; en la Parte 3, en Dagsion sin límite.",
     "route_part_conditions": {
      "need_flags": [],
      "hidden_routes": []
@@ -275224,6 +276871,9 @@ window.WIKI={
     "mount_default": "RID_デフォルト騎馬",
     "mount_kind": "Caballo",
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Cavalry"
+    ],
     "move_type_q": 11,
     "mov": 6,
     "weapons_usable": [
@@ -275281,7 +276931,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 35,
      "Str": 35,
@@ -275293,7 +276943,7 @@ window.WIKI={
      "Res": 25,
      "Cha": 10
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 10,
      "Str": 5,
@@ -275332,8 +276982,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "騎兵",
-    "licence_note": "Parte 1: prestigio 8; licencia avanzada: Megaira 1 + 1 por capítulo y Dagsion desde el cap. 10 en la ruta de Cai (2, +1 por capítulo).",
-    "cai_part1": "Parte 1: prestigio 8; licencia avanzada: Megaira 1 + 1 por capítulo y Dagsion desde el cap. 10 en la ruta de Cai (2, +1 por capítulo).",
+    "licence_note": "Parte 1: prestigio 8; licencia avanzada en el mercado de Megaira (1, +1 por capítulo) toda la Parte 1 y en Dagsion desde el cap. 10 (2, +1 por capítulo), en todas las rutas; en la Parte 3, en Dagsion sin límite.",
+    "cai_part1": "Parte 1: prestigio 8; licencia avanzada en el mercado de Megaira (1, +1 por capítulo) toda la Parte 1 y en Dagsion desde el cap. 10 (2, +1 por capítulo), en todas las rutas; en la Parte 3, en Dagsion sin límite.",
     "route_part_conditions": {
      "need_flags": [],
      "hidden_routes": []
@@ -275353,6 +277003,9 @@ window.WIKI={
       "Mov": 1
      },
      "mov": 5,
+     "unit_types": [
+      "Foot"
+     ],
      "skills": [
       "Montar/Desmontar",
       "Técnicas+1",
@@ -275440,6 +277093,9 @@ window.WIKI={
     "mount_default": null,
     "mount_kind": null,
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Foot"
+    ],
     "move_type_q": 2,
     "mov": 5,
     "weapons_usable": [
@@ -275497,7 +277153,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 30,
      "Str": 30,
@@ -275509,7 +277165,7 @@ window.WIKI={
      "Res": 30,
      "Cha": 10
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 10,
      "Str": 5,
@@ -275548,8 +277204,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "援護",
-    "licence_note": "Parte 1: prestigio 8; licencia avanzada: Megaira 1 + 1 por capítulo y Dagsion desde el cap. 10 en la ruta de Cai (2, +1 por capítulo).",
-    "cai_part1": "NO desbloqueable en Cai Parte 1. Parte 1: prestigio 8; licencia avanzada: Megaira 1 + 1 por capítulo y Dagsion desde el cap. 10 en la ruta de Cai (2, +1 por capítulo).",
+    "licence_note": "Parte 1: prestigio 8; licencia avanzada en el mercado de Megaira (1, +1 por capítulo) toda la Parte 1 y en Dagsion desde el cap. 10 (2, +1 por capítulo), en todas las rutas; en la Parte 3, en Dagsion sin límite.",
+    "cai_part1": "NO desbloqueable en Cai Parte 1. Parte 1: prestigio 8; licencia avanzada en el mercado de Megaira (1, +1 por capítulo) toda la Parte 1 y en Dagsion desde el cap. 10 (2, +1 por capítulo), en todas las rutas; en la Parte 3, en Dagsion sin límite.",
     "route_part_conditions": {
      "need_flags": [
       "共有_兵種解放_レンジャー"
@@ -275635,6 +277291,9 @@ window.WIKI={
     "mount_default": null,
     "mount_kind": null,
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Foot"
+    ],
     "move_type_q": 1,
     "mov": 5,
     "weapons_usable": [
@@ -275692,7 +277351,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 30,
      "Str": 30,
@@ -275704,7 +277363,7 @@ window.WIKI={
      "Res": 25,
      "Cha": 15
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 15,
      "Str": 5,
@@ -275748,8 +277407,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "連携",
-    "licence_note": "Parte 1: prestigio 8; licencia avanzada: Megaira 1 + 1 por capítulo y Dagsion desde el cap. 10 en la ruta de Cai (2, +1 por capítulo).",
-    "cai_part1": "NO desbloqueable en Cai Parte 1. Parte 1: prestigio 8; licencia avanzada: Megaira 1 + 1 por capítulo y Dagsion desde el cap. 10 en la ruta de Cai (2, +1 por capítulo).",
+    "licence_note": "Parte 1: prestigio 8; licencia avanzada en el mercado de Megaira (1, +1 por capítulo) toda la Parte 1 y en Dagsion desde el cap. 10 (2, +1 por capítulo), en todas las rutas; en la Parte 3, en Dagsion sin límite.",
+    "cai_part1": "NO desbloqueable en Cai Parte 1. Parte 1: prestigio 8; licencia avanzada en el mercado de Megaira (1, +1 por capítulo) toda la Parte 1 y en Dagsion desde el cap. 10 (2, +1 por capítulo), en todas las rutas; en la Parte 3, en Dagsion sin límite.",
     "route_part_conditions": {
      "need_flags": [
       "共有_兵種解放_踊り子"
@@ -275831,6 +277490,9 @@ window.WIKI={
     "mount_default": null,
     "mount_kind": null,
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Foot"
+    ],
     "move_type_q": 1,
     "mov": 5,
     "weapons_usable": [
@@ -275888,7 +277550,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 35,
      "Str": 40,
@@ -275900,7 +277562,7 @@ window.WIKI={
      "Res": 35,
      "Cha": 10
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 10,
      "Str": 10,
@@ -275935,8 +277597,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "防衛",
-    "licence_note": "Parte 1: prestigio 8; licencia avanzada: Megaira 1 + 1 por capítulo y Dagsion desde el cap. 10 en la ruta de Cai (2, +1 por capítulo).",
-    "cai_part1": "NO desbloqueable en Cai Parte 1. Parte 1: prestigio 8; licencia avanzada: Megaira 1 + 1 por capítulo y Dagsion desde el cap. 10 en la ruta de Cai (2, +1 por capítulo).",
+    "licence_note": "Parte 1: prestigio 8; licencia avanzada en el mercado de Megaira (1, +1 por capítulo) toda la Parte 1 y en Dagsion desde el cap. 10 (2, +1 por capítulo), en todas las rutas; en la Parte 3, en Dagsion sin límite.",
+    "cai_part1": "NO desbloqueable en Cai Parte 1. Parte 1: prestigio 8; licencia avanzada en el mercado de Megaira (1, +1 por capítulo) toda la Parte 1 y en Dagsion desde el cap. 10 (2, +1 por capítulo), en todas las rutas; en la Parte 3, en Dagsion sin límite.",
     "route_part_conditions": {
      "need_flags": [
       "共有_兵種解放_ガーディアン"
@@ -276016,6 +277678,10 @@ window.WIKI={
     "mount_default": null,
     "mount_kind": null,
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Foot",
+     "Heavy"
+    ],
     "move_type_q": 3,
     "mov": 4,
     "weapons_usable": [
@@ -276074,7 +277740,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 55,
      "Str": 55,
@@ -276086,7 +277752,7 @@ window.WIKI={
      "Res": 10,
      "Cha": 10
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 15,
      "Str": 15,
@@ -276121,8 +277787,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "防衛",
-    "licence_note": "Parte 1: prestigio 8; licencia avanzada: Megaira 1 + 1 por capítulo y Dagsion desde el cap. 10 en la ruta de Cai (2, +1 por capítulo).",
-    "cai_part1": "Parte 1: prestigio 8; licencia avanzada: Megaira 1 + 1 por capítulo y Dagsion desde el cap. 10 en la ruta de Cai (2, +1 por capítulo).",
+    "licence_note": "Parte 1: prestigio 8; licencia avanzada en el mercado de Megaira (1, +1 por capítulo) toda la Parte 1 y en Dagsion desde el cap. 10 (2, +1 por capítulo), en todas las rutas; en la Parte 3, en Dagsion sin límite.",
+    "cai_part1": "Parte 1: prestigio 8; licencia avanzada en el mercado de Megaira (1, +1 por capítulo) toda la Parte 1 y en Dagsion desde el cap. 10 (2, +1 por capítulo), en todas las rutas; en la Parte 3, en Dagsion sin límite.",
     "route_part_conditions": {
      "need_flags": [],
      "hidden_routes": []
@@ -276193,6 +277859,9 @@ window.WIKI={
     "mount_default": null,
     "mount_kind": null,
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Foot"
+    ],
     "move_type_q": 1,
     "mov": 5,
     "weapons_usable": [
@@ -276252,7 +277921,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 60,
      "Str": 60,
@@ -276264,7 +277933,7 @@ window.WIKI={
      "Res": 20,
      "Cha": 10
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 20,
      "Str": 20,
@@ -276303,8 +277972,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "攻勢",
-    "licence_note": "Parte 1: prestigio 8; licencia avanzada: Megaira 1 + 1 por capítulo y Dagsion desde el cap. 10 en la ruta de Cai (2, +1 por capítulo).",
-    "cai_part1": "Parte 1: prestigio 8; licencia avanzada: Megaira 1 + 1 por capítulo y Dagsion desde el cap. 10 en la ruta de Cai (2, +1 por capítulo).",
+    "licence_note": "Parte 1: prestigio 8; licencia avanzada en el mercado de Megaira (1, +1 por capítulo) toda la Parte 1 y en Dagsion desde el cap. 10 (2, +1 por capítulo), en todas las rutas; en la Parte 3, en Dagsion sin límite.",
+    "cai_part1": "Parte 1: prestigio 8; licencia avanzada en el mercado de Megaira (1, +1 por capítulo) toda la Parte 1 y en Dagsion desde el cap. 10 (2, +1 por capítulo), en todas las rutas; en la Parte 3, en Dagsion sin límite.",
     "route_part_conditions": {
      "need_flags": [],
      "hidden_routes": []
@@ -276373,6 +278042,9 @@ window.WIKI={
     "mount_default": null,
     "mount_kind": null,
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Foot"
+    ],
     "move_type_q": 1,
     "mov": 5,
     "weapons_usable": [
@@ -276430,7 +278102,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 45,
      "Str": 40,
@@ -276442,7 +278114,7 @@ window.WIKI={
      "Res": 30,
      "Cha": 10
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 15,
      "Str": 10,
@@ -276477,8 +278149,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "攻勢",
-    "licence_note": "Parte 1: prestigio 8; licencia avanzada: Megaira 1 + 1 por capítulo y Dagsion desde el cap. 10 en la ruta de Cai (2, +1 por capítulo).",
-    "cai_part1": "NO desbloqueable en Cai Parte 1. Parte 1: prestigio 8; licencia avanzada: Megaira 1 + 1 por capítulo y Dagsion desde el cap. 10 en la ruta de Cai (2, +1 por capítulo).",
+    "licence_note": "Parte 1: prestigio 8; licencia avanzada en el mercado de Megaira (1, +1 por capítulo) toda la Parte 1 y en Dagsion desde el cap. 10 (2, +1 por capítulo), en todas las rutas; en la Parte 3, en Dagsion sin límite.",
+    "cai_part1": "NO desbloqueable en Cai Parte 1. Parte 1: prestigio 8; licencia avanzada en el mercado de Megaira (1, +1 por capítulo) toda la Parte 1 y en Dagsion desde el cap. 10 (2, +1 por capítulo), en todas las rutas; en la Parte 3, en Dagsion sin límite.",
     "route_part_conditions": {
      "need_flags": [
       "共有_兵種解放_鍛冶師"
@@ -276537,6 +278209,9 @@ window.WIKI={
     "mount_default": null,
     "mount_kind": null,
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Foot"
+    ],
     "move_type_q": 4,
     "mov": 5,
     "weapons_usable": [
@@ -276598,7 +278273,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 25,
      "Str": 20,
@@ -276610,7 +278285,7 @@ window.WIKI={
      "Res": 35,
      "Cha": 10
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 10,
      "Str": -5,
@@ -276645,8 +278320,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "魔道",
-    "licence_note": "Parte 1: prestigio 8; licencia avanzada: Megaira 1 + 1 por capítulo y Dagsion desde el cap. 10 en la ruta de Cai (2, +1 por capítulo).",
-    "cai_part1": "Parte 1: prestigio 8; licencia avanzada: Megaira 1 + 1 por capítulo y Dagsion desde el cap. 10 en la ruta de Cai (2, +1 por capítulo).",
+    "licence_note": "Parte 1: prestigio 8; licencia avanzada en el mercado de Megaira (1, +1 por capítulo) toda la Parte 1 y en Dagsion desde el cap. 10 (2, +1 por capítulo), en todas las rutas; en la Parte 3, en Dagsion sin límite.",
+    "cai_part1": "Parte 1: prestigio 8; licencia avanzada en el mercado de Megaira (1, +1 por capítulo) toda la Parte 1 y en Dagsion desde el cap. 10 (2, +1 por capítulo), en todas las rutas; en la Parte 3, en Dagsion sin límite.",
     "route_part_conditions": {
      "need_flags": [],
      "hidden_routes": []
@@ -276699,6 +278374,9 @@ window.WIKI={
     "mount_default": null,
     "mount_kind": null,
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Foot"
+    ],
     "move_type_q": 4,
     "mov": 5,
     "weapons_usable": [
@@ -276760,7 +278438,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 25,
      "Str": 20,
@@ -276772,7 +278450,7 @@ window.WIKI={
      "Res": 40,
      "Cha": 10
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 10,
      "Str": -5,
@@ -276807,8 +278485,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "魔道",
-    "licence_note": "Parte 1: prestigio 8; licencia avanzada: Megaira 1 + 1 por capítulo y Dagsion desde el cap. 10 en la ruta de Cai (2, +1 por capítulo).",
-    "cai_part1": "Parte 1: prestigio 8; licencia avanzada: Megaira 1 + 1 por capítulo y Dagsion desde el cap. 10 en la ruta de Cai (2, +1 por capítulo).",
+    "licence_note": "Parte 1: prestigio 8; licencia avanzada en el mercado de Megaira (1, +1 por capítulo) toda la Parte 1 y en Dagsion desde el cap. 10 (2, +1 por capítulo), en todas las rutas; en la Parte 3, en Dagsion sin límite.",
+    "cai_part1": "Parte 1: prestigio 8; licencia avanzada en el mercado de Megaira (1, +1 por capítulo) toda la Parte 1 y en Dagsion desde el cap. 10 (2, +1 por capítulo), en todas las rutas; en la Parte 3, en Dagsion sin límite.",
     "route_part_conditions": {
      "need_flags": [],
      "hidden_routes": []
@@ -276881,6 +278559,9 @@ window.WIKI={
     "mount_default": "RID_デフォルト騎馬",
     "mount_kind": "Caballo",
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Cavalry"
+    ],
     "move_type_q": 5,
     "mov": 6,
     "weapons_usable": [
@@ -276940,7 +278621,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 45,
      "Str": 40,
@@ -276952,7 +278633,7 @@ window.WIKI={
      "Res": 30,
      "Cha": 10
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 10,
      "Str": 10,
@@ -276987,8 +278668,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "騎兵",
-    "licence_note": "Parte 1: prestigio 8; licencia avanzada: Megaira 1 + 1 por capítulo y Dagsion desde el cap. 10 en la ruta de Cai (2, +1 por capítulo).",
-    "cai_part1": "Parte 1: prestigio 8; licencia avanzada: Megaira 1 + 1 por capítulo y Dagsion desde el cap. 10 en la ruta de Cai (2, +1 por capítulo).",
+    "licence_note": "Parte 1: prestigio 8; licencia avanzada en el mercado de Megaira (1, +1 por capítulo) toda la Parte 1 y en Dagsion desde el cap. 10 (2, +1 por capítulo), en todas las rutas; en la Parte 3, en Dagsion sin límite.",
+    "cai_part1": "Parte 1: prestigio 8; licencia avanzada en el mercado de Megaira (1, +1 por capítulo) toda la Parte 1 y en Dagsion desde el cap. 10 (2, +1 por capítulo), en todas las rutas; en la Parte 3, en Dagsion sin límite.",
     "route_part_conditions": {
      "need_flags": [],
      "hidden_routes": []
@@ -277008,6 +278689,9 @@ window.WIKI={
       "Mov": 1
      },
      "mov": 5,
+     "unit_types": [
+      "Foot"
+     ],
      "skills": [
       "Montar/Desmontar",
       "Técnicas+2"
@@ -277098,6 +278782,10 @@ window.WIKI={
     "mount_default": "RID_デフォルト騎馬",
     "mount_kind": "Caballo",
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Cavalry",
+     "Heavy"
+    ],
     "move_type_q": 6,
     "mov": 5,
     "weapons_usable": [
@@ -277158,7 +278846,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 60,
      "Str": 55,
@@ -277170,7 +278858,7 @@ window.WIKI={
      "Res": 15,
      "Cha": 10
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 15,
      "Str": 15,
@@ -277209,8 +278897,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "騎兵",
-    "licence_note": "Parte 1: prestigio 8; licencia avanzada: Megaira 1 + 1 por capítulo y Dagsion desde el cap. 10 en la ruta de Cai (2, +1 por capítulo).",
-    "cai_part1": "NO desbloqueable en Cai Parte 1. Parte 1: prestigio 8; licencia avanzada: Megaira 1 + 1 por capítulo y Dagsion desde el cap. 10 en la ruta de Cai (2, +1 por capítulo).",
+    "licence_note": "Parte 1: prestigio 8; licencia avanzada en el mercado de Megaira (1, +1 por capítulo) toda la Parte 1 y en Dagsion desde el cap. 10 (2, +1 por capítulo), en todas las rutas; en la Parte 3, en Dagsion sin límite.",
+    "cai_part1": "NO desbloqueable en Cai Parte 1. Parte 1: prestigio 8; licencia avanzada en el mercado de Megaira (1, +1 por capítulo) toda la Parte 1 y en Dagsion desde el cap. 10 (2, +1 por capítulo), en todas las rutas; en la Parte 3, en Dagsion sin límite.",
     "route_part_conditions": {
      "need_flags": [
       "共有_兵種解放_カタフラクト"
@@ -277237,6 +278925,10 @@ window.WIKI={
       "Mov": 0
      },
      "mov": 4,
+     "unit_types": [
+      "Foot",
+      "Heavy"
+     ],
      "skills": [
       "Montar/Desmontar",
       "Técnicas+1",
@@ -277332,6 +279024,9 @@ window.WIKI={
     "mount_default": "RID_デフォルト騎馬",
     "mount_kind": "Caballo",
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Cavalry"
+    ],
     "move_type_q": 5,
     "mov": 6,
     "weapons_usable": [
@@ -277389,7 +279084,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 30,
      "Str": 25,
@@ -277401,7 +279096,7 @@ window.WIKI={
      "Res": 35,
      "Cha": 10
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 10,
      "Str": 0,
@@ -277440,8 +279135,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "魔道",
-    "licence_note": "Parte 1: prestigio 8; licencia avanzada: Megaira 1 + 1 por capítulo y Dagsion desde el cap. 10 en la ruta de Cai (2, +1 por capítulo).",
-    "cai_part1": "Parte 1: prestigio 8; licencia avanzada: Megaira 1 + 1 por capítulo y Dagsion desde el cap. 10 en la ruta de Cai (2, +1 por capítulo). Además requiere desbloqueo: Formación de Bertrand (prestigio 10).",
+    "licence_note": "Parte 1: prestigio 8; licencia avanzada en el mercado de Megaira (1, +1 por capítulo) toda la Parte 1 y en Dagsion desde el cap. 10 (2, +1 por capítulo), en todas las rutas; en la Parte 3, en Dagsion sin límite.",
+    "cai_part1": "Parte 1: prestigio 8; licencia avanzada en el mercado de Megaira (1, +1 por capítulo) toda la Parte 1 y en Dagsion desde el cap. 10 (2, +1 por capítulo), en todas las rutas; en la Parte 3, en Dagsion sin límite. Además requiere desbloqueo: Formación de Bertrand (prestigio 10).",
     "route_part_conditions": {
      "need_flags": [
       "共有_兵種解放_トルバドール"
@@ -277472,6 +279167,9 @@ window.WIKI={
       "Mov": 1
      },
      "mov": 5,
+     "unit_types": [
+      "Foot"
+     ],
      "skills": [
       "Montar/Desmontar",
       "San +5 magia",
@@ -277546,6 +279244,9 @@ window.WIKI={
     "mount_default": "RID_デフォルト駝鳥",
     "mount_kind": "Ornius",
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Cavalry"
+    ],
     "move_type_q": 7,
     "mov": 6,
     "weapons_usable": [
@@ -277608,7 +279309,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 40,
      "Str": 35,
@@ -277620,7 +279321,7 @@ window.WIKI={
      "Res": 35,
      "Cha": 10
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 15,
      "Str": 0,
@@ -277659,8 +279360,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "飛兵",
-    "licence_note": "Parte 1: prestigio 8; licencia avanzada: Megaira 1 + 1 por capítulo y Dagsion desde el cap. 10 en la ruta de Cai (2, +1 por capítulo).",
-    "cai_part1": "Parte 1: prestigio 8; licencia avanzada: Megaira 1 + 1 por capítulo y Dagsion desde el cap. 10 en la ruta de Cai (2, +1 por capítulo). Además requiere desbloqueo: Formación de Castor (prestigio 7).",
+    "licence_note": "Parte 1: prestigio 8; licencia avanzada en el mercado de Megaira (1, +1 por capítulo) toda la Parte 1 y en Dagsion desde el cap. 10 (2, +1 por capítulo), en todas las rutas; en la Parte 3, en Dagsion sin límite.",
+    "cai_part1": "Parte 1: prestigio 8; licencia avanzada en el mercado de Megaira (1, +1 por capítulo) toda la Parte 1 y en Dagsion desde el cap. 10 (2, +1 por capítulo), en todas las rutas; en la Parte 3, en Dagsion sin límite. Además requiere desbloqueo: Formación de Castor (prestigio 7).",
     "route_part_conditions": {
      "need_flags": [
       "共有_兵種解放_カラドリオス"
@@ -277687,6 +279388,9 @@ window.WIKI={
       "Mov": 1
      },
      "mov": 5,
+     "unit_types": [
+      "Foot"
+     ],
      "skills": [
       "Montar/Desmontar",
       "La senda negra",
@@ -277782,6 +279486,9 @@ window.WIKI={
     "mount_default": "RID_デフォルト飛竜",
     "mount_kind": "Bau",
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Fly"
+    ],
     "move_type_q": 8,
     "mov": 6,
     "weapons_usable": [
@@ -277841,7 +279548,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 40,
      "Str": 40,
@@ -277853,7 +279560,7 @@ window.WIKI={
      "Res": 30,
      "Cha": 10
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 15,
      "Str": 5,
@@ -277888,8 +279595,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "飛兵",
-    "licence_note": "Parte 1: prestigio 8; licencia avanzada: Megaira 1 + 1 por capítulo y Dagsion desde el cap. 10 en la ruta de Cai (2, +1 por capítulo).",
-    "cai_part1": "Parte 1: prestigio 8; licencia avanzada: Megaira 1 + 1 por capítulo y Dagsion desde el cap. 10 en la ruta de Cai (2, +1 por capítulo). Además requiere desbloqueo: Formación de Aurora (prestigio 8).",
+    "licence_note": "Parte 1: prestigio 8; licencia avanzada en el mercado de Megaira (1, +1 por capítulo) toda la Parte 1 y en Dagsion desde el cap. 10 (2, +1 por capítulo), en todas las rutas; en la Parte 3, en Dagsion sin límite.",
+    "cai_part1": "Parte 1: prestigio 8; licencia avanzada en el mercado de Megaira (1, +1 por capítulo) toda la Parte 1 y en Dagsion desde el cap. 10 (2, +1 por capítulo), en todas las rutas; en la Parte 3, en Dagsion sin límite. Además requiere desbloqueo: Formación de Aurora (prestigio 8).",
     "route_part_conditions": {
      "need_flags": [
       "共有_兵種解放_ドラグーン"
@@ -277920,6 +279627,9 @@ window.WIKI={
       "Mov": 1
      },
      "mov": 5,
+     "unit_types": [
+      "Foot"
+     ],
      "skills": [
       "Montar/Desmontar",
       "Técnicas+1"
@@ -277987,6 +279697,9 @@ window.WIKI={
       "reach": 7
      }
     ],
+    "unit_types": [
+     "Cavalry"
+    ],
     "move_type_q": 10,
     "mov": 5,
     "weapons_usable": [],
@@ -278040,7 +279753,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 50,
      "Str": 50,
@@ -278052,7 +279765,7 @@ window.WIKI={
      "Res": 20,
      "Cha": 10
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 20,
      "Str": 10,
@@ -278103,7 +279816,7 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "騎兵",
-    "licence_note": "Parte 1: prestigio 8; licencia avanzada: Megaira 1 + 1 por capítulo y Dagsion desde el cap. 10 en la ruta de Cai (2, +1 por capítulo).",
+    "licence_note": "Parte 1: prestigio 8; licencia avanzada en el mercado de Megaira (1, +1 por capítulo) toda la Parte 1 y en Dagsion desde el cap. 10 (2, +1 por capítulo), en todas las rutas; en la Parte 3, en Dagsion sin límite.",
     "cai_part1": "Solo Parte 3.",
     "route_part_conditions": {
      "need_flags": [
@@ -278127,6 +279840,9 @@ window.WIKI={
       "Mov": 1
      },
      "mov": 5,
+     "unit_types": [
+      "Foot"
+     ],
      "skills": [
       "Botas de elefante",
       "Maniobra de elefante",
@@ -278192,6 +279908,9 @@ window.WIKI={
     "mount_default": null,
     "mount_kind": null,
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Foot"
+    ],
     "move_type_q": 1,
     "mov": 5,
     "weapons_usable": [
@@ -278249,7 +279968,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 35,
      "Str": 35,
@@ -278261,7 +279980,7 @@ window.WIKI={
      "Res": 20,
      "Cha": 15
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 15,
      "Str": 10,
@@ -278296,8 +280015,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "連携",
-    "licence_note": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; web: desde el tramo 2 de la Parte 3.",
-    "cai_part1": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; web: desde el tramo 2 de la Parte 3.",
+    "licence_note": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; desde el tramo 2 de la Parte 3.",
+    "cai_part1": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; desde el tramo 2 de la Parte 3.",
     "route_part_conditions": {
      "need_flags": [
       "共有_兵種解放_ソードマスター"
@@ -278354,6 +280073,9 @@ window.WIKI={
     "mount_default": null,
     "mount_kind": null,
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Foot"
+    ],
     "move_type_q": 1,
     "mov": 5,
     "weapons_usable": [
@@ -278409,7 +280131,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 30,
      "Str": 30,
@@ -278421,7 +280143,7 @@ window.WIKI={
      "Res": 25,
      "Cha": 15
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 15,
      "Str": 5,
@@ -278456,8 +280178,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "援護",
-    "licence_note": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; web: desde el tramo 2 de la Parte 3.",
-    "cai_part1": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; web: desde el tramo 2 de la Parte 3.",
+    "licence_note": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; desde el tramo 2 de la Parte 3.",
+    "cai_part1": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; desde el tramo 2 de la Parte 3.",
     "route_part_conditions": {
      "need_flags": [],
      "hidden_routes": []
@@ -278509,6 +280231,9 @@ window.WIKI={
     "mount_default": null,
     "mount_kind": null,
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Foot"
+    ],
     "move_type_q": 1,
     "mov": 5,
     "weapons_usable": [
@@ -278566,7 +280291,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 35,
      "Str": 40,
@@ -278578,7 +280303,7 @@ window.WIKI={
      "Res": 35,
      "Cha": 15
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 15,
      "Str": 15,
@@ -278617,8 +280342,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "防衛",
-    "licence_note": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; web: desde el tramo 2 de la Parte 3.",
-    "cai_part1": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; web: desde el tramo 2 de la Parte 3.",
+    "licence_note": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; desde el tramo 2 de la Parte 3.",
+    "cai_part1": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; desde el tramo 2 de la Parte 3.",
     "route_part_conditions": {
      "need_flags": [],
      "hidden_routes": []
@@ -278698,6 +280423,9 @@ window.WIKI={
     "mount_default": "RID_デフォルト騎馬",
     "mount_kind": "Caballo",
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Cavalry"
+    ],
     "move_type_q": 5,
     "mov": 7,
     "weapons_usable": [
@@ -278755,7 +280483,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 40,
      "Str": 40,
@@ -278767,7 +280495,7 @@ window.WIKI={
      "Res": 30,
      "Cha": 15
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 10,
      "Str": 15,
@@ -278806,8 +280534,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "騎兵",
-    "licence_note": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; web: desde el tramo 2 de la Parte 3.",
-    "cai_part1": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; web: desde el tramo 2 de la Parte 3.",
+    "licence_note": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; desde el tramo 2 de la Parte 3.",
+    "cai_part1": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; desde el tramo 2 de la Parte 3.",
     "route_part_conditions": {
      "need_flags": [
       "共有_兵種解放_ハイエピタフ"
@@ -278834,6 +280562,9 @@ window.WIKI={
       "Mov": 1
      },
      "mov": 5,
+     "unit_types": [
+      "Foot"
+     ],
      "skills": [
       "Montar/Desmontar",
       "Crí +10 espada",
@@ -278907,6 +280638,9 @@ window.WIKI={
     "mount_default": "RID_デフォルト騎馬",
     "mount_kind": "Caballo",
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Cavalry"
+    ],
     "move_type_q": 11,
     "mov": 7,
     "weapons_usable": [
@@ -278964,7 +280698,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 35,
      "Str": 35,
@@ -278976,7 +280710,7 @@ window.WIKI={
      "Res": 25,
      "Cha": 15
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 10,
      "Str": 10,
@@ -279015,8 +280749,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "騎兵",
-    "licence_note": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; web: desde el tramo 2 de la Parte 3.",
-    "cai_part1": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; web: desde el tramo 2 de la Parte 3.",
+    "licence_note": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; desde el tramo 2 de la Parte 3.",
+    "cai_part1": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; desde el tramo 2 de la Parte 3.",
     "route_part_conditions": {
      "need_flags": [
       "共有_兵種解放_ボウナイト"
@@ -279043,6 +280777,9 @@ window.WIKI={
       "Mov": 1
      },
      "mov": 5,
+     "unit_types": [
+      "Foot"
+     ],
      "skills": [
       "Montar/Desmontar",
       "Técnicas+2",
@@ -279105,6 +280842,9 @@ window.WIKI={
     "mount_default": null,
     "mount_kind": null,
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Foot"
+    ],
     "move_type_q": 2,
     "mov": 5,
     "weapons_usable": [
@@ -279162,7 +280902,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 30,
      "Str": 30,
@@ -279174,7 +280914,7 @@ window.WIKI={
      "Res": 30,
      "Cha": 15
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 15,
      "Str": 5,
@@ -279213,8 +280953,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "援護",
-    "licence_note": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; web: desde el tramo 2 de la Parte 3.",
-    "cai_part1": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; web: desde el tramo 2 de la Parte 3.",
+    "licence_note": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; desde el tramo 2 de la Parte 3.",
+    "cai_part1": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; desde el tramo 2 de la Parte 3.",
     "route_part_conditions": {
      "need_flags": [],
      "hidden_routes": []
@@ -279276,6 +281016,9 @@ window.WIKI={
     "mount_default": null,
     "mount_kind": null,
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Foot"
+    ],
     "move_type_q": 2,
     "mov": 5,
     "weapons_usable": [
@@ -279333,7 +281076,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 30,
      "Str": 25,
@@ -279345,7 +281088,7 @@ window.WIKI={
      "Res": 40,
      "Cha": 15
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 15,
      "Str": 0,
@@ -279384,8 +281127,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "援護",
-    "licence_note": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; web: desde el tramo 2 de la Parte 3.",
-    "cai_part1": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; web: desde el tramo 2 de la Parte 3.",
+    "licence_note": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; desde el tramo 2 de la Parte 3.",
+    "cai_part1": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; desde el tramo 2 de la Parte 3.",
     "route_part_conditions": {
      "need_flags": [
       "共有_兵種解放_トリックスター"
@@ -279462,6 +281205,9 @@ window.WIKI={
     "mount_default": null,
     "mount_kind": null,
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Foot"
+    ],
     "move_type_q": 1,
     "mov": 5,
     "weapons_usable": [
@@ -279521,7 +281267,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 50,
      "Str": 60,
@@ -279533,7 +281279,7 @@ window.WIKI={
      "Res": 15,
      "Cha": 15
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 25,
      "Str": 25,
@@ -279572,8 +281318,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "攻勢",
-    "licence_note": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; web: desde el tramo 2 de la Parte 3.",
-    "cai_part1": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; web: desde el tramo 2 de la Parte 3.",
+    "licence_note": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; desde el tramo 2 de la Parte 3.",
+    "cai_part1": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; desde el tramo 2 de la Parte 3.",
     "route_part_conditions": {
      "need_flags": [],
      "hidden_routes": []
@@ -279640,6 +281386,10 @@ window.WIKI={
     "mount_default": null,
     "mount_kind": null,
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Foot",
+     "Heavy"
+    ],
     "move_type_q": 3,
     "mov": 4,
     "weapons_usable": [
@@ -279698,7 +281448,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 50,
      "Str": 45,
@@ -279710,7 +281460,7 @@ window.WIKI={
      "Res": 10,
      "Cha": 15
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 25,
      "Str": 20,
@@ -279745,8 +281495,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "防衛",
-    "licence_note": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; web: desde el tramo 2 de la Parte 3.",
-    "cai_part1": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; web: desde el tramo 2 de la Parte 3.",
+    "licence_note": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; desde el tramo 2 de la Parte 3.",
+    "cai_part1": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; desde el tramo 2 de la Parte 3.",
     "route_part_conditions": {
      "need_flags": [],
      "hidden_routes": []
@@ -279818,6 +281568,9 @@ window.WIKI={
     "mount_default": null,
     "mount_kind": null,
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Foot"
+    ],
     "move_type_q": 2,
     "mov": 5,
     "weapons_usable": [
@@ -279875,7 +281628,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 35,
      "Str": 35,
@@ -279887,7 +281640,7 @@ window.WIKI={
      "Res": 35,
      "Cha": 15
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 15,
      "Str": 10,
@@ -279926,8 +281679,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "攻勢",
-    "licence_note": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; web: desde el tramo 2 de la Parte 3.",
-    "cai_part1": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; web: desde el tramo 2 de la Parte 3.",
+    "licence_note": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; desde el tramo 2 de la Parte 3.",
+    "cai_part1": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; desde el tramo 2 de la Parte 3.",
     "route_part_conditions": {
      "need_flags": [
       "共有_兵種解放_バトルモンク"
@@ -279984,6 +281737,9 @@ window.WIKI={
     "mount_default": null,
     "mount_kind": null,
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Foot"
+    ],
     "move_type_q": 4,
     "mov": 5,
     "weapons_usable": [
@@ -280043,7 +281799,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 25,
      "Str": 20,
@@ -280055,7 +281811,7 @@ window.WIKI={
      "Res": 35,
      "Cha": 15
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 10,
      "Str": -5,
@@ -280090,8 +281846,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "魔道",
-    "licence_note": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; web: desde el tramo 2 de la Parte 3.",
-    "cai_part1": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; web: desde el tramo 2 de la Parte 3.",
+    "licence_note": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; desde el tramo 2 de la Parte 3.",
+    "cai_part1": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; desde el tramo 2 de la Parte 3.",
     "route_part_conditions": {
      "need_flags": [],
      "hidden_routes": []
@@ -280143,6 +281899,9 @@ window.WIKI={
     "mount_default": null,
     "mount_kind": null,
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Foot"
+    ],
     "move_type_q": 4,
     "mov": 5,
     "weapons_usable": [
@@ -280202,7 +281961,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 30,
      "Str": 20,
@@ -280214,7 +281973,7 @@ window.WIKI={
      "Res": 45,
      "Cha": 15
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 10,
      "Str": -5,
@@ -280249,8 +282008,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "魔道",
-    "licence_note": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; web: desde el tramo 2 de la Parte 3.",
-    "cai_part1": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; web: desde el tramo 2 de la Parte 3.",
+    "licence_note": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; desde el tramo 2 de la Parte 3.",
+    "cai_part1": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; desde el tramo 2 de la Parte 3.",
     "route_part_conditions": {
      "need_flags": [],
      "hidden_routes": []
@@ -280312,6 +282071,9 @@ window.WIKI={
     "mount_default": null,
     "mount_kind": null,
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Foot"
+    ],
     "move_type_q": 4,
     "mov": 5,
     "weapons_usable": [
@@ -280371,7 +282133,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 25,
      "Str": 20,
@@ -280383,7 +282145,7 @@ window.WIKI={
      "Res": 35,
      "Cha": 15
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 10,
      "Str": -5,
@@ -280422,8 +282184,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "魔道",
-    "licence_note": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; web: desde el tramo 2 de la Parte 3.",
-    "cai_part1": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; web: desde el tramo 2 de la Parte 3.",
+    "licence_note": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; desde el tramo 2 de la Parte 3.",
+    "cai_part1": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; desde el tramo 2 de la Parte 3.",
     "route_part_conditions": {
      "need_flags": [
       "共有_兵種解放_覚者"
@@ -280502,6 +282264,9 @@ window.WIKI={
     "mount_default": "RID_デフォルト騎馬",
     "mount_kind": "Caballo",
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Cavalry"
+    ],
     "move_type_q": 5,
     "mov": 7,
     "weapons_usable": [
@@ -280561,7 +282326,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 45,
      "Str": 40,
@@ -280573,7 +282338,7 @@ window.WIKI={
      "Res": 30,
      "Cha": 15
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 15,
      "Str": 15,
@@ -280608,8 +282373,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "騎兵",
-    "licence_note": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; web: desde el tramo 2 de la Parte 3.",
-    "cai_part1": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; web: desde el tramo 2 de la Parte 3.",
+    "licence_note": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; desde el tramo 2 de la Parte 3.",
+    "cai_part1": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; desde el tramo 2 de la Parte 3.",
     "route_part_conditions": {
      "need_flags": [],
      "hidden_routes": []
@@ -280629,6 +282394,9 @@ window.WIKI={
       "Mov": 1
      },
      "mov": 5,
+     "unit_types": [
+      "Foot"
+     ],
      "skills": [
       "Montar/Desmontar",
       "Técnicas+3"
@@ -280718,6 +282486,10 @@ window.WIKI={
     "mount_default": "RID_デフォルト騎馬",
     "mount_kind": "Caballo",
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Cavalry",
+     "Heavy"
+    ],
     "move_type_q": 6,
     "mov": 6,
     "weapons_usable": [
@@ -280778,7 +282550,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 50,
      "Str": 45,
@@ -280790,7 +282562,7 @@ window.WIKI={
      "Res": 15,
      "Cha": 15
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 20,
      "Str": 20,
@@ -280829,8 +282601,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "騎兵",
-    "licence_note": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; web: desde el tramo 2 de la Parte 3.",
-    "cai_part1": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; web: desde el tramo 2 de la Parte 3.",
+    "licence_note": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; desde el tramo 2 de la Parte 3.",
+    "cai_part1": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; desde el tramo 2 de la Parte 3.",
     "route_part_conditions": {
      "need_flags": [
       "共有_兵種解放_グレートナイト"
@@ -280857,6 +282629,10 @@ window.WIKI={
       "Mov": 1
      },
      "mov": 5,
+     "unit_types": [
+      "Foot",
+      "Heavy"
+     ],
      "skills": [
       "Montar/Desmontar",
       "Técnicas+2",
@@ -280929,6 +282705,9 @@ window.WIKI={
     "mount_default": "RID_デフォルト騎馬",
     "mount_kind": "Caballo",
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Cavalry"
+    ],
     "move_type_q": 5,
     "mov": 7,
     "weapons_usable": [
@@ -280990,7 +282769,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 40,
      "Str": 35,
@@ -281002,7 +282781,7 @@ window.WIKI={
      "Res": 35,
      "Cha": 15
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 10,
      "Str": 10,
@@ -281041,8 +282820,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "騎兵",
-    "licence_note": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; web: desde el tramo 2 de la Parte 3.",
-    "cai_part1": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; web: desde el tramo 2 de la Parte 3.",
+    "licence_note": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; desde el tramo 2 de la Parte 3.",
+    "cai_part1": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; desde el tramo 2 de la Parte 3.",
     "route_part_conditions": {
      "need_flags": [
       "共有_兵種解放_セーレ"
@@ -281069,6 +282848,9 @@ window.WIKI={
       "Mov": 1
      },
      "mov": 5,
+     "unit_types": [
+      "Foot"
+     ],
      "skills": [
       "Montar/Desmontar",
       "La senda blanca",
@@ -281152,6 +282934,9 @@ window.WIKI={
     "mount_default": "RID_デフォルト騎馬",
     "mount_kind": "Caballo",
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Cavalry"
+    ],
     "move_type_q": 5,
     "mov": 7,
     "weapons_usable": [
@@ -281209,7 +282994,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 30,
      "Str": 25,
@@ -281221,7 +283006,7 @@ window.WIKI={
      "Res": 35,
      "Cha": 15
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 10,
      "Str": 0,
@@ -281260,8 +283045,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "魔道",
-    "licence_note": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; web: desde el tramo 2 de la Parte 3.",
-    "cai_part1": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; web: desde el tramo 2 de la Parte 3.",
+    "licence_note": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; desde el tramo 2 de la Parte 3.",
+    "cai_part1": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; desde el tramo 2 de la Parte 3.",
     "route_part_conditions": {
      "need_flags": [
       "共有_兵種解放_ヴァルキュリウム"
@@ -281288,6 +283073,9 @@ window.WIKI={
       "Mov": 1
      },
      "mov": 5,
+     "unit_types": [
+      "Foot"
+     ],
      "skills": [
       "Montar/Desmontar",
       "San +10 magia",
@@ -281353,6 +283141,9 @@ window.WIKI={
     "mount_default": "RID_デフォルト天馬",
     "mount_kind": "Pegaso",
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Fly"
+    ],
     "move_type_q": 8,
     "mov": 7,
     "weapons_usable": [
@@ -281412,7 +283203,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 40,
      "Str": 35,
@@ -281424,7 +283215,7 @@ window.WIKI={
      "Res": 35,
      "Cha": 15
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 15,
      "Str": 5,
@@ -281463,8 +283254,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "飛兵",
-    "licence_note": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; web: desde el tramo 2 de la Parte 3.",
-    "cai_part1": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; web: desde el tramo 2 de la Parte 3.",
+    "licence_note": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; desde el tramo 2 de la Parte 3.",
+    "cai_part1": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; desde el tramo 2 de la Parte 3.",
     "route_part_conditions": {
      "need_flags": [
       "共有_兵種解放_バイヴ・カハ"
@@ -281491,6 +283282,9 @@ window.WIKI={
       "Mov": 1
      },
      "mov": 5,
+     "unit_types": [
+      "Foot"
+     ],
      "skills": [
       "Montar/Desmontar",
       "La senda negra",
@@ -281561,6 +283355,9 @@ window.WIKI={
     "mount_default": "RID_デフォルト天馬",
     "mount_kind": "Pegaso",
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Fly"
+    ],
     "move_type_q": 8,
     "mov": 7,
     "weapons_usable": [
@@ -281618,7 +283415,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 35,
      "Str": 35,
@@ -281630,7 +283427,7 @@ window.WIKI={
      "Res": 40,
      "Cha": 15
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 15,
      "Str": 5,
@@ -281669,8 +283466,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "飛兵",
-    "licence_note": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; web: desde el tramo 2 de la Parte 3.",
-    "cai_part1": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; web: desde el tramo 2 de la Parte 3.",
+    "licence_note": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; desde el tramo 2 de la Parte 3.",
+    "cai_part1": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; desde el tramo 2 de la Parte 3.",
     "route_part_conditions": {
      "need_flags": [],
      "hidden_routes": []
@@ -281690,6 +283487,9 @@ window.WIKI={
       "Mov": 1
      },
      "mov": 5,
+     "unit_types": [
+      "Foot"
+     ],
      "skills": [
       "Montar/Desmontar",
       "Técnicas+1",
@@ -281760,6 +283560,9 @@ window.WIKI={
     "mount_default": "RID_デフォルト飛竜",
     "mount_kind": "Bau",
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Fly"
+    ],
     "move_type_q": 8,
     "mov": 7,
     "weapons_usable": [
@@ -281819,7 +283622,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 40,
      "Str": 40,
@@ -281831,7 +283634,7 @@ window.WIKI={
      "Res": 30,
      "Cha": 15
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 15,
      "Str": 5,
@@ -281866,8 +283669,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "飛兵",
-    "licence_note": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; web: desde el tramo 2 de la Parte 3.",
-    "cai_part1": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; web: desde el tramo 2 de la Parte 3.",
+    "licence_note": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; desde el tramo 2 de la Parte 3.",
+    "cai_part1": "Solo Parte 3: la Licencia magistral solo se vende en Parte 3; desde el tramo 2 de la Parte 3.",
     "route_part_conditions": {
      "need_flags": [],
      "hidden_routes": []
@@ -281887,6 +283690,9 @@ window.WIKI={
       "Mov": 1
      },
      "mov": 5,
+     "unit_types": [
+      "Foot"
+     ],
      "skills": [
       "Montar/Desmontar",
       "Técnicas+2"
@@ -281936,6 +283742,9 @@ window.WIKI={
     "mount_default": null,
     "mount_kind": null,
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Foot"
+    ],
     "move_type_q": 1,
     "mov": 6,
     "weapons_usable": [
@@ -281993,7 +283802,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 35,
      "Str": 35,
@@ -282005,7 +283814,7 @@ window.WIKI={
      "Res": 20,
      "Cha": 20
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 15,
      "Str": 10,
@@ -282045,8 +283854,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "連携",
-    "licence_note": "Solo Parte 3: objeto divino único (precio 0, no se vende); web: desde el tramo 4 de Parte 3, examen al 100 %.",
-    "cai_part1": "Solo Parte 3: objeto divino único (precio 0, no se vende); web: desde el tramo 4 de Parte 3, examen al 100 %.",
+    "licence_note": "Solo Parte 3: objeto divino único (precio 0, no se vende), en una sala del Templo del Halo, que se abre con las cinco Llaves del Halo; desde el tramo 4 de Parte 3, examen al 100 %.",
+    "cai_part1": "Solo Parte 3: objeto divino único (precio 0, no se vende), en una sala del Templo del Halo, que se abre con las cinco Llaves del Halo; desde el tramo 4 de Parte 3, examen al 100 %.",
     "route_part_conditions": {
      "need_flags": [],
      "hidden_routes": []
@@ -282106,6 +283915,9 @@ window.WIKI={
     "mount_default": null,
     "mount_kind": null,
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Foot"
+    ],
     "move_type_q": 1,
     "mov": 6,
     "weapons_usable": [
@@ -282163,7 +283975,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 30,
      "Str": 30,
@@ -282175,7 +283987,7 @@ window.WIKI={
      "Res": 30,
      "Cha": 20
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 15,
      "Str": 5,
@@ -282214,8 +284026,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "援護",
-    "licence_note": "Solo Parte 3: objeto divino único (precio 0, no se vende); web: desde el tramo 4 de Parte 3, examen al 100 %.",
-    "cai_part1": "Solo Parte 3: objeto divino único (precio 0, no se vende); web: desde el tramo 4 de Parte 3, examen al 100 %.",
+    "licence_note": "Solo Parte 3: objeto divino único (precio 0, no se vende), en una sala del Templo del Halo, que se abre con las cinco Llaves del Halo; desde el tramo 4 de Parte 3, examen al 100 %.",
+    "cai_part1": "Solo Parte 3: objeto divino único (precio 0, no se vende), en una sala del Templo del Halo, que se abre con las cinco Llaves del Halo; desde el tramo 4 de Parte 3, examen al 100 %.",
     "route_part_conditions": {
      "need_flags": [],
      "hidden_routes": []
@@ -282265,6 +284077,9 @@ window.WIKI={
     "mount_default": null,
     "mount_kind": null,
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Foot"
+    ],
     "move_type_q": 1,
     "mov": 6,
     "weapons_usable": [
@@ -282322,7 +284137,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 35,
      "Str": 40,
@@ -282334,7 +284149,7 @@ window.WIKI={
      "Res": 35,
      "Cha": 20
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 15,
      "Str": 15,
@@ -282373,8 +284188,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "防衛",
-    "licence_note": "Solo Parte 3: objeto divino único (precio 0, no se vende); web: desde el tramo 4 de Parte 3, examen al 100 %.",
-    "cai_part1": "Solo Parte 3: objeto divino único (precio 0, no se vende); web: desde el tramo 4 de Parte 3, examen al 100 %.",
+    "licence_note": "Solo Parte 3: objeto divino único (precio 0, no se vende), en una sala del Templo del Halo, que se abre con las cinco Llaves del Halo; desde el tramo 4 de Parte 3, examen al 100 %.",
+    "cai_part1": "Solo Parte 3: objeto divino único (precio 0, no se vende), en una sala del Templo del Halo, que se abre con las cinco Llaves del Halo; desde el tramo 4 de Parte 3, examen al 100 %.",
     "route_part_conditions": {
      "need_flags": [],
      "hidden_routes": []
@@ -282431,6 +284246,9 @@ window.WIKI={
     "mount_default": null,
     "mount_kind": null,
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Foot"
+    ],
     "move_type_q": 1,
     "mov": 6,
     "weapons_usable": [
@@ -282488,7 +284306,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 30,
      "Str": 30,
@@ -282500,7 +284318,7 @@ window.WIKI={
      "Res": 25,
      "Cha": 20
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 15,
      "Str": 5,
@@ -282544,8 +284362,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "連携",
-    "licence_note": "Solo Parte 3: objeto divino único (precio 0, no se vende); web: desde el tramo 4 de Parte 3, examen al 100 %.",
-    "cai_part1": "Solo Parte 3: objeto divino único (precio 0, no se vende); web: desde el tramo 4 de Parte 3, examen al 100 %.",
+    "licence_note": "Solo Parte 3: objeto divino único (precio 0, no se vende), en una sala del Templo del Halo, que se abre con las cinco Llaves del Halo; desde el tramo 4 de Parte 3, examen al 100 %.",
+    "cai_part1": "Solo Parte 3: objeto divino único (precio 0, no se vende), en una sala del Templo del Halo, que se abre con las cinco Llaves del Halo; desde el tramo 4 de Parte 3, examen al 100 %.",
     "route_part_conditions": {
      "need_flags": [],
      "hidden_routes": []
@@ -282613,6 +284431,9 @@ window.WIKI={
     "mount_default": null,
     "mount_kind": null,
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Foot"
+    ],
     "move_type_q": 1,
     "mov": 6,
     "weapons_usable": [
@@ -282672,7 +284493,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 50,
      "Str": 50,
@@ -282684,7 +284505,7 @@ window.WIKI={
      "Res": 15,
      "Cha": 20
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 30,
      "Str": 30,
@@ -282723,8 +284544,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "攻勢",
-    "licence_note": "Solo Parte 3: objeto divino único (precio 0, no se vende); web: desde el tramo 4 de Parte 3, examen al 100 %.",
-    "cai_part1": "Solo Parte 3: objeto divino único (precio 0, no se vende); web: desde el tramo 4 de Parte 3, examen al 100 %.",
+    "licence_note": "Solo Parte 3: objeto divino único (precio 0, no se vende), en una sala del Templo del Halo, que se abre con las cinco Llaves del Halo; desde el tramo 4 de Parte 3, examen al 100 %.",
+    "cai_part1": "Solo Parte 3: objeto divino único (precio 0, no se vende), en una sala del Templo del Halo, que se abre con las cinco Llaves del Halo; desde el tramo 4 de Parte 3, examen al 100 %.",
     "route_part_conditions": {
      "need_flags": [],
      "hidden_routes": []
@@ -282781,6 +284602,9 @@ window.WIKI={
     "mount_default": null,
     "mount_kind": null,
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Foot"
+    ],
     "move_type_q": 2,
     "mov": 6,
     "weapons_usable": [
@@ -282838,7 +284662,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 35,
      "Str": 35,
@@ -282850,7 +284674,7 @@ window.WIKI={
      "Res": 35,
      "Cha": 20
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 15,
      "Str": 10,
@@ -282889,8 +284713,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "攻勢",
-    "licence_note": "Solo Parte 3: objeto divino único (precio 0, no se vende); web: desde el tramo 4 de Parte 3, examen al 100 %.",
-    "cai_part1": "Solo Parte 3: objeto divino único (precio 0, no se vende); web: desde el tramo 4 de Parte 3, examen al 100 %.",
+    "licence_note": "Solo Parte 3: objeto divino único (precio 0, no se vende), en una sala del Templo del Halo, que se abre con las cinco Llaves del Halo; desde el tramo 4 de Parte 3, examen al 100 %.",
+    "cai_part1": "Solo Parte 3: objeto divino único (precio 0, no se vende), en una sala del Templo del Halo, que se abre con las cinco Llaves del Halo; desde el tramo 4 de Parte 3, examen al 100 %.",
     "route_part_conditions": {
      "need_flags": [],
      "hidden_routes": []
@@ -282950,6 +284774,9 @@ window.WIKI={
     "mount_default": null,
     "mount_kind": null,
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Foot"
+    ],
     "move_type_q": 4,
     "mov": 6,
     "weapons_usable": [
@@ -283013,7 +284840,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 30,
      "Str": 20,
@@ -283025,7 +284852,7 @@ window.WIKI={
      "Res": 45,
      "Cha": 20
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 10,
      "Str": -5,
@@ -283064,8 +284891,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "魔道",
-    "licence_note": "Solo Parte 3: objeto divino único (precio 0, no se vende); web: desde el tramo 4 de Parte 3, examen al 100 %.",
-    "cai_part1": "Solo Parte 3: objeto divino único (precio 0, no se vende); web: desde el tramo 4 de Parte 3, examen al 100 %.",
+    "licence_note": "Solo Parte 3: objeto divino único (precio 0, no se vende), en una sala del Templo del Halo, que se abre con las cinco Llaves del Halo; desde el tramo 4 de Parte 3, examen al 100 %.",
+    "cai_part1": "Solo Parte 3: objeto divino único (precio 0, no se vende), en una sala del Templo del Halo, que se abre con las cinco Llaves del Halo; desde el tramo 4 de Parte 3, examen al 100 %.",
     "route_part_conditions": {
      "need_flags": [],
      "hidden_routes": []
@@ -283143,6 +284970,9 @@ window.WIKI={
     "mount_default": "RID_デフォルト騎馬",
     "mount_kind": "Caballo",
     "mount_bonus_factor": 1,
+    "unit_types": [
+     "Cavalry"
+    ],
     "move_type_q": 5,
     "mov": 8,
     "weapons_usable": [
@@ -283202,7 +285032,7 @@ window.WIKI={
      "Res": 99,
      "Cha": 99
     },
-    "caps_note": "Todas 99 en datos. Tope real = min(personal, clase) + modificador fijo de la clase.",
+    "caps_note": "El tope de la clase es 99 en todos los atributos; el tope real es el menor entre el personal y el de la clase, más el modificador fijo de la clase.",
     "class_base_growth": {
      "HP": 45,
      "Str": 40,
@@ -283214,7 +285044,7 @@ window.WIKI={
      "Res": 30,
      "Cha": 20
     },
-    "class_base_growth_note": "se usa si el crecimiento personal es 0",
+    "class_base_growth_note": "Se usa si el crecimiento personal es 0",
     "growth_modifiers": {
      "HP": 20,
      "Str": 15,
@@ -283253,8 +285083,8 @@ window.WIKI={
     ],
     "mastery_note": "Al dominar la clase, su habilidad maestra queda de forma permanente",
     "support_effect_q": "騎兵",
-    "licence_note": "Solo Parte 3: objeto divino único (precio 0, no se vende); web: desde el tramo 4 de Parte 3, examen al 100 %.",
-    "cai_part1": "Solo Parte 3: objeto divino único (precio 0, no se vende); web: desde el tramo 4 de Parte 3, examen al 100 %.",
+    "licence_note": "Solo Parte 3: objeto divino único (precio 0, no se vende), en una sala del Templo del Halo, que se abre con las cinco Llaves del Halo; desde el tramo 4 de Parte 3, examen al 100 %.",
+    "cai_part1": "Solo Parte 3: objeto divino único (precio 0, no se vende), en una sala del Templo del Halo, que se abre con las cinco Llaves del Halo; desde el tramo 4 de Parte 3, examen al 100 %.",
     "route_part_conditions": {
      "need_flags": [],
      "hidden_routes": []
@@ -283274,6 +285104,9 @@ window.WIKI={
       "Mov": 2
      },
      "mov": 6,
+     "unit_types": [
+      "Foot"
+     ],
      "skills": [
       "Montar/Desmontar",
       "Técnicas+3"
@@ -283286,223 +285119,350 @@ window.WIKI={
     "es": "Kusarik",
     "en": "Kusarik",
     "jp": "クサリク",
-    "move_type": 1
+    "move_type": 1,
+    "unit_types": [
+     "Beast"
+    ]
    },
    "JID_ノブタ": {
     "es": "Jabalí de las arenas",
     "en": "Sand Boar",
     "jp": "ノブタ",
-    "move_type": 1
+    "move_type": 1,
+    "unit_types": [
+     "Beast"
+    ]
    },
    "JID_ヤク": {
     "es": "Yarco",
     "en": "Yarc",
     "jp": "ヤク",
-    "move_type": 1
+    "move_type": 1,
+    "unit_types": [
+     "Beast"
+    ]
    },
    "JID_ワラジムシ": {
     "es": "Porcelio",
     "en": "Blight Louse",
     "jp": "ワラジムシ",
-    "move_type": 1
+    "move_type": 1,
+    "unit_types": [
+     "Beast"
+    ]
    },
    "JID_サンドバアル": {
     "es": "Diablo de las arenas",
     "en": "Sandbael",
     "jp": "サンドバアル",
-    "move_type": 1
+    "move_type": 1,
+    "unit_types": [
+     "Beast",
+     "Heavy"
+    ]
    },
    "JID_タテジマオオカミ": {
     "es": "Lobo rayado",
     "en": "Striped Wolf",
     "jp": "タテジマオオカミ",
-    "move_type": 12
+    "move_type": 12,
+    "unit_types": [
+     "Beast"
+    ]
    },
    "JID_サンドヴィーグル": {
     "es": "Guivre",
     "en": "Vouivre",
     "jp": "サンドヴィーグル",
-    "move_type": 8
+    "move_type": 8,
+    "unit_types": [
+     "Beast",
+     "Fly"
+    ]
    },
    "JID_海獣": {
     "es": "Bestia marina",
     "en": "Sea Beast",
     "jp": "海獣",
-    "move_type": 14
+    "move_type": 14,
+    "unit_types": [
+     "Beast"
+    ]
    },
    "JID_アトラスベア": {
     "es": "Oso del Atla",
     "en": "Atlas Bear",
     "jp": "アトラスベア",
-    "move_type": 10
+    "move_type": 10,
+    "unit_types": [
+     "Beast"
+    ]
    },
    "JID_アトラスベア小": {
     "es": "Osezno del Atla",
     "en": "Minor Atlas Bear",
     "jp": "アトラスベア小",
-    "move_type": 1
+    "move_type": 1,
+    "unit_types": [
+     "Beast"
+    ]
    },
    "JID_砂虫": {
     "es": "Gusano de las arenas",
     "en": "Sandworm",
     "jp": "砂虫",
-    "move_type": 10
+    "move_type": 10,
+    "unit_types": [
+     "Beast"
+    ]
    },
    "JID_巨人": {
     "es": "Gigante",
     "en": "Giant",
     "jp": "巨人",
-    "move_type": 10
+    "move_type": 10,
+    "unit_types": [
+     "Beast"
+    ]
    },
    "JID_タイタニス小型": {
     "es": "Titán menor",
     "en": "Lesser Titanus",
     "jp": "タイタニス小型",
-    "move_type": 13
+    "move_type": 13,
+    "unit_types": [
+     "Foot"
+    ]
    },
    "JID_タイタニス大型": {
     "es": "Titán superior",
     "en": "Greater Titanus",
     "jp": "タイタニス大型",
-    "move_type": 10
+    "move_type": 10,
+    "unit_types": [
+     "Foot"
+    ]
    },
    "JID_ゴーレム": {
     "es": "Gólem",
     "en": "Golem",
     "jp": "ゴーレム",
-    "move_type": 10
+    "move_type": 10,
+    "unit_types": [
+     "Foot"
+    ]
    },
    "JID_ケートゥス": {
     "es": "Cetus",
     "en": "Cetus",
     "jp": "ケートゥス",
-    "move_type": 16
+    "move_type": 16,
+    "unit_types": [
+     "Dragon"
+    ]
    },
    "JID_ディガンマ": {
     "es": "Digamma",
     "en": "Digamma",
     "jp": "ディガンマ",
-    "move_type": 1
+    "move_type": 1,
+    "unit_types": [
+     "Beast"
+    ]
    },
    "JID_クイン・ヒュドラー": {
     "es": "Hidra pentacéfala",
     "en": "Pentkehydra",
     "jp": "クイン・ヒュドラー",
-    "move_type": 15
+    "move_type": 15,
+    "unit_types": [
+     "Beast"
+    ]
    },
    "JID_巨鳥ルフ": {
     "es": "Ruc",
     "en": "Rukh",
     "jp": "巨鳥ルフ",
-    "move_type": 8
+    "move_type": 8,
+    "unit_types": [
+     "Beast",
+     "Fly"
+    ]
    },
    "JID_魔鳥ハルピア": {
     "es": "Harpía",
     "en": "Harpyia",
     "jp": "魔鳥ハルピア",
-    "move_type": 8
+    "move_type": 8,
+    "unit_types": [
+     "Beast",
+     "Fly"
+    ]
    },
    "JID_鎧兵": {
     "es": "Armadura animada",
     "en": "Living Armor",
     "jp": "鎧兵",
-    "move_type": 1
+    "move_type": 1,
+    "unit_types": [
+     "Foot"
+    ]
    },
    "JID_ダグザ竜": {
     "es": "El Ocaso",
     "en": "The Skyblotter",
     "jp": "ダグザ竜",
-    "move_type": 8
+    "move_type": 8,
+    "unit_types": [
+     "Dragon",
+     "Fly"
+    ]
    },
    "JID_バロール竜": {
     "es": "La Tiniebla Absoluta",
     "en": "The Darkest Dark",
     "jp": "バロール竜",
-    "move_type": 8
+    "move_type": 8,
+    "unit_types": [
+     "Dragon",
+     "Fly",
+     "Hell"
+    ]
    },
    "JID_マーズ竜": {
     "es": "El Blasón",
     "en": "The Brandisher",
     "jp": "マーズ竜",
-    "move_type": 10
+    "move_type": 10,
+    "unit_types": [
+     "Dragon"
+    ]
    },
    "JID_ライラー竜_２部": {
     "es": "La Invocadora",
     "en": "The Beckoner",
     "jp": "ライラー竜_２部",
-    "move_type": 15
+    "move_type": 15,
+    "unit_types": [
+     "Dragon"
+    ]
    },
    "JID_ライラー繭": {
     "es": "Pupa de carne",
     "en": "Flesh Pod",
     "jp": "ライラー繭",
-    "move_type": 15
+    "move_type": 15,
+    "unit_types": [
+     "Dragon"
+    ]
    },
    "JID_ライラー竜_３部": {
     "es": "La Invocadora",
     "en": "The Beckoner",
     "jp": "ライラー竜_３部",
-    "move_type": 15
+    "move_type": 15,
+    "unit_types": [
+     "Dragon"
+    ]
    },
    "JID_レダ召喚魔獣": {
     "es": "Bestia demoniaca",
     "en": "Demonic Beast",
     "jp": "レダ召喚魔獣",
-    "move_type": 10
+    "move_type": 10,
+    "unit_types": [
+     "Dragon"
+    ]
    },
    "JID_スケルトン歩兵": {
     "es": "Esqueleto",
     "en": "Skellion",
     "jp": "スケルトン歩兵",
-    "move_type": 1
+    "move_type": 1,
+    "unit_types": [
+     "Hell",
+     "Foot"
+    ]
    },
    "JID_スケルトン駝鳥": {
     "es": "Esqueleto",
     "en": "Skellion",
     "jp": "スケルトン駝鳥",
-    "move_type": 7
+    "move_type": 7,
+    "unit_types": [
+     "Hell",
+     "Cavalry"
+    ]
    },
    "JID_スケルトン騎馬": {
     "es": "Esqueleto",
     "en": "Skellion",
     "jp": "スケルトン騎馬",
-    "move_type": 5
+    "move_type": 5,
+    "unit_types": [
+     "Hell",
+     "Cavalry"
+    ]
    },
    "JID_マミー金": {
     "es": "Momia",
     "en": "Mummy",
     "jp": "マミー金",
-    "move_type": 1
+    "move_type": 1,
+    "unit_types": [
+     "Hell",
+     "Foot"
+    ]
    },
    "JID_マミー銀": {
     "es": "Momia",
     "en": "Mummy",
     "jp": "マミー銀",
-    "move_type": 1
+    "move_type": 1,
+    "unit_types": [
+     "Hell",
+     "Foot"
+    ]
    },
    "JID_マミー": {
     "es": "Momia",
     "en": "Mummy",
     "jp": "マミー",
-    "move_type": 1
+    "move_type": 1,
+    "unit_types": [
+     "Hell",
+     "Foot"
+    ]
    },
    "JID_ドラゴンゾンビ": {
     "es": "Necrodragón",
     "en": "Necrodragon",
     "jp": "ドラゴンゾンビ",
-    "move_type": 8
+    "move_type": 8,
+    "unit_types": [
+     "Hell",
+     "Dragon",
+     "Fly"
+    ]
    },
    "JID_バロールの影": {
     "es": "Umbra",
     "en": "Shade",
     "jp": "バロールの影",
-    "move_type": 1
+    "move_type": 1,
+    "unit_types": [
+     "Hell",
+     "Foot"
+    ]
    },
    "JID_冥界の柱": {
     "es": "Pilar del inframundo",
     "en": "Underworld Pillar",
     "jp": "冥界の柱",
-    "move_type": 15
+    "move_type": 15,
+    "unit_types": [
+     "Hell"
+    ]
    }
   },
   "licences": {
@@ -284236,7 +286196,7 @@ window.WIKI={
     },
     "bond_skills_stage1": [],
     "bond_skills_stage2": [],
-    "bond_skills_note": "datos: dos fases (1/2). Web: se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
+    "bond_skills_note": "Datos: dos fases (1/2). Se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
     "riding_classes": [
      "Jinete ligero",
      "Cuadriguero",
@@ -284318,10 +286278,10 @@ window.WIKI={
     },
     "bond_skills_stage1": [],
     "bond_skills_stage2": [],
-    "bond_skills_note": "datos: dos fases (1/2). Web: se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
+    "bond_skills_note": "Datos: dos fases (1/2). Se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
     "riding_classes": [
      "Jinete de ornius",
-     "Jin. ornius acorazado",
+     "Jinete de ornius acorazado",
      "Caladrio"
     ],
     "release_rewards": {},
@@ -284392,7 +286352,7 @@ window.WIKI={
     },
     "bond_skills_stage1": [],
     "bond_skills_stage2": [],
-    "bond_skills_note": "datos: dos fases (1/2). Web: se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
+    "bond_skills_note": "Datos: dos fases (1/2). Se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
     "riding_classes": [
      "Ala Celeste",
      "Badb Catha",
@@ -284464,7 +286424,7 @@ window.WIKI={
     },
     "bond_skills_stage1": [],
     "bond_skills_stage2": [],
-    "bond_skills_note": "datos: dos fases (1/2). Web: se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
+    "bond_skills_note": "Datos: dos fases (1/2). Se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
     "riding_classes": [
      "Jinete de baus",
      "Paladín bau"
@@ -284534,7 +286494,7 @@ window.WIKI={
     },
     "bond_skills_stage1": [],
     "bond_skills_stage2": [],
-    "bond_skills_note": "datos: dos fases (1/2). Web: se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
+    "bond_skills_note": "Datos: dos fases (1/2). Se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
     "riding_classes": [
      "Jinete de elefantes"
     ],
@@ -284661,7 +286621,7 @@ window.WIKI={
       "desc_es": "Caballería. Otorga Evit +10."
      }
     ],
-    "bond_skills_note": "datos: dos fases (1/2). Web: se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
+    "bond_skills_note": "Datos: dos fases (1/2). Se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
     "riding_classes": [
      "Jinete ligero",
      "Cuadriguero",
@@ -285229,7 +287189,7 @@ window.WIKI={
       "desc_es": "Caballería. Tras el combate, la unidad puede desplazarse hasta 2 casillas."
      }
     ],
-    "bond_skills_note": "datos: dos fases (1/2). Web: se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
+    "bond_skills_note": "Datos: dos fases (1/2). Se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
     "riding_classes": [
      "Jinete ligero",
      "Cuadriguero",
@@ -285734,7 +287694,7 @@ window.WIKI={
       "desc_es": "Caballería. Tras el combate, la unidad puede desplazarse hasta 2 casillas."
      }
     ],
-    "bond_skills_note": "datos: dos fases (1/2). Web: se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
+    "bond_skills_note": "Datos: dos fases (1/2). Se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
     "riding_classes": [
      "Jinete ligero",
      "Cuadriguero",
@@ -286244,7 +288204,7 @@ window.WIKI={
       "desc_es": "Caballería. Tras el combate, restaura bastantes PV a la unidad."
      }
     ],
-    "bond_skills_note": "datos: dos fases (1/2). Web: se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
+    "bond_skills_note": "Datos: dos fases (1/2). Se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
     "riding_classes": [
      "Jinete ligero",
      "Cuadriguero",
@@ -286735,10 +288695,10 @@ window.WIKI={
       "desc_es": "Caballería. En combate, si la unidad está en terreno favorable, otorga Esq +10, Def +3 y Res +3."
      }
     ],
-    "bond_skills_note": "datos: dos fases (1/2). Web: se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
+    "bond_skills_note": "Datos: dos fases (1/2). Se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
     "riding_classes": [
      "Jinete de ornius",
-     "Jin. ornius acorazado",
+     "Jinete de ornius acorazado",
      "Caladrio"
     ],
     "release_rewards": {
@@ -287200,10 +289160,10 @@ window.WIKI={
       "desc_es": "Caballería. Tras el combate, restaura bastantes PV a la unidad."
      }
     ],
-    "bond_skills_note": "datos: dos fases (1/2). Web: se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
+    "bond_skills_note": "Datos: dos fases (1/2). Se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
     "riding_classes": [
      "Jinete de ornius",
-     "Jin. ornius acorazado",
+     "Jinete de ornius acorazado",
      "Caladrio"
     ],
     "release_rewards": {
@@ -287638,10 +289598,10 @@ window.WIKI={
       "desc_es": "Caballería. Otorga Con +4."
      }
     ],
-    "bond_skills_note": "datos: dos fases (1/2). Web: se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
+    "bond_skills_note": "Datos: dos fases (1/2). Se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
     "riding_classes": [
      "Jinete de ornius",
-     "Jin. ornius acorazado",
+     "Jinete de ornius acorazado",
      "Caladrio"
     ],
     "release_rewards": {
@@ -288102,10 +290062,10 @@ window.WIKI={
       "desc_es": "Caballería. Reduce al 50 % el daño sufrido por críticos."
      }
     ],
-    "bond_skills_note": "datos: dos fases (1/2). Web: se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
+    "bond_skills_note": "Datos: dos fases (1/2). Se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
     "riding_classes": [
      "Jinete de ornius",
-     "Jin. ornius acorazado",
+     "Jinete de ornius acorazado",
      "Caladrio"
     ],
     "release_rewards": {
@@ -288541,10 +290501,10 @@ window.WIKI={
       "desc_es": "Caballería. Si la unidad tiene magia equipada, otorga Gol +15."
      }
     ],
-    "bond_skills_note": "datos: dos fases (1/2). Web: se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
+    "bond_skills_note": "Datos: dos fases (1/2). Se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
     "riding_classes": [
      "Jinete de ornius",
-     "Jin. ornius acorazado",
+     "Jinete de ornius acorazado",
      "Caladrio"
     ],
     "release_rewards": {
@@ -289006,10 +290966,10 @@ window.WIKI={
       "desc_es": "Caballería. Tras el combate, la unidad puede desplazarse hasta 2 casillas."
      }
     ],
-    "bond_skills_note": "datos: dos fases (1/2). Web: se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
+    "bond_skills_note": "Datos: dos fases (1/2). Se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
     "riding_classes": [
      "Jinete de ornius",
-     "Jin. ornius acorazado",
+     "Jinete de ornius acorazado",
      "Caladrio"
     ],
     "release_rewards": {
@@ -289442,7 +291402,7 @@ window.WIKI={
       "desc_es": "Voladores. En combate, si el enemigo usa magia, otorga Ata +5 a la unidad."
      }
     ],
-    "bond_skills_note": "datos: dos fases (1/2). Web: se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
+    "bond_skills_note": "Datos: dos fases (1/2). Se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
     "riding_classes": [
      "Ala Celeste",
      "Badb Catha",
@@ -289951,7 +291911,7 @@ window.WIKI={
       "desc_es": "Voladores. En combate, otorga Esq +20. Probabilidad: Mag %."
      }
     ],
-    "bond_skills_note": "datos: dos fases (1/2). Web: se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
+    "bond_skills_note": "Datos: dos fases (1/2). Se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
     "riding_classes": [
      "Ala Celeste",
      "Badb Catha",
@@ -290433,7 +292393,7 @@ window.WIKI={
       "desc_es": "Voladores. En combate, si el enemigo usa un arco, otorga Esq +15 a la unidad."
      }
     ],
-    "bond_skills_note": "datos: dos fases (1/2). Web: se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
+    "bond_skills_note": "Datos: dos fases (1/2). Se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
     "riding_classes": [
      "Ala Celeste",
      "Badb Catha",
@@ -290952,7 +292912,7 @@ window.WIKI={
       "desc_es": "Voladores. Si la unidad realiza un ataque doble, otorga Ata +4 en el segundo golpe."
      }
     ],
-    "bond_skills_note": "datos: dos fases (1/2). Web: se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
+    "bond_skills_note": "Datos: dos fases (1/2). Se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
     "riding_classes": [
      "Ala Celeste",
      "Badb Catha",
@@ -291429,7 +293389,7 @@ window.WIKI={
       "desc_es": "Voladores. Otorga Ata +4 al atacar con una técnica."
      }
     ],
-    "bond_skills_note": "datos: dos fases (1/2). Web: se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
+    "bond_skills_note": "Datos: dos fases (1/2). Se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
     "riding_classes": [
      "Jinete de baus",
      "Paladín bau"
@@ -291889,7 +293849,7 @@ window.WIKI={
       "desc_es": "Voladores. Otorga Gol +15 al atacar con una técnica."
      }
     ],
-    "bond_skills_note": "datos: dos fases (1/2). Web: se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
+    "bond_skills_note": "Datos: dos fases (1/2). Se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
     "riding_classes": [
      "Jinete de baus",
      "Paladín bau"
@@ -292293,7 +294253,7 @@ window.WIKI={
       "desc_es": "Voladores. Tras el combate, la unidad puede desplazarse hasta 2 casillas."
      }
     ],
-    "bond_skills_note": "datos: dos fases (1/2). Web: se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
+    "bond_skills_note": "Datos: dos fases (1/2). Se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
     "riding_classes": [
      "Jinete de baus",
      "Paladín bau"
@@ -292717,7 +294677,7 @@ window.WIKI={
       "desc_es": "Caballería. Otorga Mov +2."
      }
     ],
-    "bond_skills_note": "datos: dos fases (1/2). Web: se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
+    "bond_skills_note": "Datos: dos fases (1/2). Se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
     "riding_classes": [
      "Jinete de elefantes"
     ],
@@ -292795,7 +294755,7 @@ window.WIKI={
     },
     "release_note": "datos: tabla de sorteo del objeto que deja al liberarla según vínculo; tutorial ES lo confirma",
     "lure_spots": [],
-    "where_else": "No se atrae: misión de Parte 3 «Comida para los elefantes» (datos); web: recompensa de 戦象乗りの絆.",
+    "where_else": "No se atrae: misión de Parte 3 «Comida para los elefantes»; recompensa de 戦象乗りの絆.",
     "cai_only": true,
     "default": false,
     "food_scores": {
@@ -293149,7 +295109,7 @@ window.WIKI={
       "desc_es": "Caballería. Otorga Mov +2."
      }
     ],
-    "bond_skills_note": "datos: dos fases (1/2). Web: se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
+    "bond_skills_note": "Datos: dos fases (1/2). Se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
     "riding_classes": [
      "Jinete ligero",
      "Cuadriguero",
@@ -293616,7 +295576,7 @@ window.WIKI={
       "desc_es": "Voladores. Otorga Mov +2."
      }
     ],
-    "bond_skills_note": "datos: dos fases (1/2). Web: se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
+    "bond_skills_note": "Datos: dos fases (1/2). Se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
     "riding_classes": [
      "Ala Celeste",
      "Badb Catha",
@@ -294067,7 +296027,7 @@ window.WIKI={
       "desc_es": "Caballería. Otorga Mov +2."
      }
     ],
-    "bond_skills_note": "datos: dos fases (1/2). Web: se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
+    "bond_skills_note": "Datos: dos fases (1/2). Se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
     "riding_classes": [
      "Jinete ligero",
      "Cuadriguero",
@@ -294534,7 +296494,7 @@ window.WIKI={
       "desc_es": "Voladores. Otorga Mov +2."
      }
     ],
-    "bond_skills_note": "datos: dos fases (1/2). Web: se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
+    "bond_skills_note": "Datos: dos fases (1/2). Se activan con vínculo 3 y 5, solo montado en una clase del mismo tipo.",
     "riding_classes": [
      "Ala Celeste",
      "Badb Catha",
@@ -296080,7 +298040,7 @@ window.WIKI={
   "effective_growth_example": {
    "unit": "Cai",
    "class": "JID_騎甲駝兵",
-   "class_es": "Jin. ornius acorazado",
+   "class_es": "Jinete de ornius acorazado",
    "mount": "RID_メガニウス",
    "bond_example": 4,
    "personal": {
@@ -296162,7 +298122,7 @@ window.WIKI={
   "community_paths": [
    {
     "role": "Cai",
-    "path": "Jinete de ornius → Jin. ornius acorazado (habilidad maestra Presentir el peligro) → Caladrio o Jinete de baus → Auricalcado → El Cabalgador; montura Meganius rojo"
+    "path": "Jinete de ornius → Jinete de ornius acorazado (habilidad maestra Presentir el peligro) → Caladrio o Jinete de baus → Auricalcado → El Cabalgador; montura Meganius rojo"
    },
    {
     "role": "Cai (alternativa)",
@@ -296194,7 +298154,7 @@ window.WIKI={
    },
    {
     "role": "Habilidades maestras tempranas",
-    "path": "Habilidad contenida (Chamán), Contra mayor (Soldado acorazado), Presentir el peligro (Jin. ornius acorazado)"
+    "path": "Habilidad contenida (Chamán), Contra mayor (Soldado acorazado), Presentir el peligro (Jinete de ornius acorazado)"
    },
    {
     "role": "Regla general",
@@ -296342,7 +298302,7 @@ window.WIKI={
     },
     {
      "how": "clase",
-     "who": "Jin. ornius acorazado",
+     "who": "Jinete de ornius acorazado",
      "tier": 2
     },
     {
@@ -297181,7 +299141,7 @@ window.WIKI={
    "learned_by": [
     {
      "how": "habilidad maestra",
-     "who": "Jin. ornius acorazado",
+     "who": "Jinete de ornius acorazado",
      "tier": 2
     }
    ],
@@ -349677,19 +351637,19 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 1",
+     "how": "Vínculo de montura fase 1",
      "who": "Caballo salvaje"
     },
     {
-     "how": "vínculo de montura fase 1",
+     "how": "Vínculo de montura fase 1",
      "who": "Caballo negro"
     },
     {
-     "how": "vínculo de montura fase 1",
+     "how": "Vínculo de montura fase 1",
      "who": "Rocinán"
     },
     {
-     "how": "vínculo de montura fase 1",
+     "how": "Vínculo de montura fase 1",
      "who": "Hermano de Rocinán"
     }
    ],
@@ -349716,7 +351676,7 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 1",
+     "how": "Vínculo de montura fase 1",
      "who": "Caballo salvaje"
     }
    ],
@@ -349740,19 +351700,19 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 2",
+     "how": "Vínculo de montura fase 2",
      "who": "Caballo salvaje"
     },
     {
-     "how": "vínculo de montura fase 2",
+     "how": "Vínculo de montura fase 2",
      "who": "Caballo negro"
     },
     {
-     "how": "vínculo de montura fase 2",
+     "how": "Vínculo de montura fase 2",
      "who": "Rocinán"
     },
     {
-     "how": "vínculo de montura fase 2",
+     "how": "Vínculo de montura fase 2",
      "who": "Hermano de Rocinán"
     }
    ],
@@ -349779,7 +351739,7 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 2",
+     "how": "Vínculo de montura fase 2",
      "who": "Caballo salvaje"
     }
    ],
@@ -349803,7 +351763,7 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 1",
+     "how": "Vínculo de montura fase 1",
      "who": "Caballo de Ferganá"
     }
    ],
@@ -349827,7 +351787,7 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 1",
+     "how": "Vínculo de montura fase 1",
      "who": "Caballo de Ferganá"
     }
    ],
@@ -349851,11 +351811,11 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 1",
+     "how": "Vínculo de montura fase 1",
      "who": "Caballo de Ferganá"
     },
     {
-     "how": "vínculo de montura fase 1",
+     "how": "Vínculo de montura fase 1",
      "who": "Caballo negro"
     }
    ],
@@ -349880,7 +351840,7 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 2",
+     "how": "Vínculo de montura fase 2",
      "who": "Caballo de Ferganá"
     }
    ],
@@ -349904,7 +351864,7 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 2",
+     "how": "Vínculo de montura fase 2",
      "who": "Caballo de Ferganá"
     }
    ],
@@ -349928,11 +351888,11 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 2",
+     "how": "Vínculo de montura fase 2",
      "who": "Caballo de Ferganá"
     },
     {
-     "how": "vínculo de montura fase 2",
+     "how": "Vínculo de montura fase 2",
      "who": "Caballo negro"
     }
    ],
@@ -349957,7 +351917,7 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 1",
+     "how": "Vínculo de montura fase 1",
      "who": "Monoceronte"
     }
    ],
@@ -349981,7 +351941,7 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 1",
+     "how": "Vínculo de montura fase 1",
      "who": "Monoceronte"
     }
    ],
@@ -350005,7 +351965,7 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 2",
+     "how": "Vínculo de montura fase 2",
      "who": "Monoceronte"
     }
    ],
@@ -350029,7 +351989,7 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 2",
+     "how": "Vínculo de montura fase 2",
      "who": "Monoceronte"
     }
    ],
@@ -350053,19 +352013,19 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 1",
+     "how": "Vínculo de montura fase 1",
      "who": "Ornius salvaje"
     },
     {
-     "how": "vínculo de montura fase 1",
+     "how": "Vínculo de montura fase 1",
      "who": "Meganius"
     },
     {
-     "how": "vínculo de montura fase 1",
+     "how": "Vínculo de montura fase 1",
      "who": "Meganius rojo"
     },
     {
-     "how": "vínculo de montura fase 1",
+     "how": "Vínculo de montura fase 1",
      "who": "Magonius"
     }
    ],
@@ -350092,7 +352052,7 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 1",
+     "how": "Vínculo de montura fase 1",
      "who": "Ornius salvaje"
     }
    ],
@@ -350116,19 +352076,19 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 2",
+     "how": "Vínculo de montura fase 2",
      "who": "Ornius salvaje"
     },
     {
-     "how": "vínculo de montura fase 2",
+     "how": "Vínculo de montura fase 2",
      "who": "Meganius"
     },
     {
-     "how": "vínculo de montura fase 2",
+     "how": "Vínculo de montura fase 2",
      "who": "Meganius rojo"
     },
     {
-     "how": "vínculo de montura fase 2",
+     "how": "Vínculo de montura fase 2",
      "who": "Magonius"
     }
    ],
@@ -350155,7 +352115,7 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 2",
+     "how": "Vínculo de montura fase 2",
      "who": "Ornius salvaje"
     }
    ],
@@ -350179,7 +352139,7 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 1",
+     "how": "Vínculo de montura fase 1",
      "who": "Ornius blanco"
     }
    ],
@@ -350203,7 +352163,7 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 1",
+     "how": "Vínculo de montura fase 1",
      "who": "Ornius blanco"
     }
    ],
@@ -350227,7 +352187,7 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 2",
+     "how": "Vínculo de montura fase 2",
      "who": "Ornius blanco"
     }
    ],
@@ -350251,7 +352211,7 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 2",
+     "how": "Vínculo de montura fase 2",
      "who": "Ornius blanco"
     }
    ],
@@ -350275,7 +352235,7 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 1",
+     "how": "Vínculo de montura fase 1",
      "who": "Meganius"
     }
    ],
@@ -350299,7 +352259,7 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 2",
+     "how": "Vínculo de montura fase 2",
      "who": "Meganius"
     }
    ],
@@ -350323,7 +352283,7 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 1",
+     "how": "Vínculo de montura fase 1",
      "who": "Meganius rojo"
     }
    ],
@@ -350347,7 +352307,7 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 2",
+     "how": "Vínculo de montura fase 2",
      "who": "Meganius rojo"
     }
    ],
@@ -350371,7 +352331,7 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 1",
+     "how": "Vínculo de montura fase 1",
      "who": "Magonius"
     }
    ],
@@ -350395,7 +352355,7 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 2",
+     "how": "Vínculo de montura fase 2",
      "who": "Magonius"
     }
    ],
@@ -350419,7 +352379,7 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 1",
+     "how": "Vínculo de montura fase 1",
      "who": "Magonius negro"
     }
    ],
@@ -350443,7 +352403,7 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 1",
+     "how": "Vínculo de montura fase 1",
      "who": "Magonius negro"
     }
    ],
@@ -350467,7 +352427,7 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 2",
+     "how": "Vínculo de montura fase 2",
      "who": "Magonius negro"
     }
    ],
@@ -350491,7 +352451,7 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 2",
+     "how": "Vínculo de montura fase 2",
      "who": "Magonius negro"
     }
    ],
@@ -350515,27 +352475,27 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 1",
+     "how": "Vínculo de montura fase 1",
      "who": "Pegaso salvaje"
     },
     {
-     "how": "vínculo de montura fase 1",
+     "how": "Vínculo de montura fase 1",
      "who": "Pegaso oscuro"
     },
     {
-     "how": "vínculo de montura fase 1",
+     "how": "Vínculo de montura fase 1",
      "who": "Halicornio"
     },
     {
-     "how": "vínculo de montura fase 1",
+     "how": "Vínculo de montura fase 1",
      "who": "Halicornio rojo"
     },
     {
-     "how": "vínculo de montura fase 1",
+     "how": "Vínculo de montura fase 1",
      "who": "Bucephalus"
     },
     {
-     "how": "vínculo de montura fase 1",
+     "how": "Vínculo de montura fase 1",
      "who": "Potro de Bucephalus"
     }
    ],
@@ -350564,7 +352524,7 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 1",
+     "how": "Vínculo de montura fase 1",
      "who": "Pegaso salvaje"
     }
    ],
@@ -350588,27 +352548,27 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 2",
+     "how": "Vínculo de montura fase 2",
      "who": "Pegaso salvaje"
     },
     {
-     "how": "vínculo de montura fase 2",
+     "how": "Vínculo de montura fase 2",
      "who": "Pegaso oscuro"
     },
     {
-     "how": "vínculo de montura fase 2",
+     "how": "Vínculo de montura fase 2",
      "who": "Halicornio"
     },
     {
-     "how": "vínculo de montura fase 2",
+     "how": "Vínculo de montura fase 2",
      "who": "Halicornio rojo"
     },
     {
-     "how": "vínculo de montura fase 2",
+     "how": "Vínculo de montura fase 2",
      "who": "Bucephalus"
     },
     {
-     "how": "vínculo de montura fase 2",
+     "how": "Vínculo de montura fase 2",
      "who": "Potro de Bucephalus"
     }
    ],
@@ -350637,7 +352597,7 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 2",
+     "how": "Vínculo de montura fase 2",
      "who": "Pegaso salvaje"
     }
    ],
@@ -350661,7 +352621,7 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 1",
+     "how": "Vínculo de montura fase 1",
      "who": "Pegaso oscuro"
     }
    ],
@@ -350685,7 +352645,7 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 2",
+     "how": "Vínculo de montura fase 2",
      "who": "Pegaso oscuro"
     }
    ],
@@ -350709,7 +352669,7 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 1",
+     "how": "Vínculo de montura fase 1",
      "who": "Halicornio"
     }
    ],
@@ -350733,7 +352693,7 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 1",
+     "how": "Vínculo de montura fase 1",
      "who": "Halicornio"
     }
    ],
@@ -350757,7 +352717,7 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 2",
+     "how": "Vínculo de montura fase 2",
      "who": "Halicornio"
     }
    ],
@@ -350781,7 +352741,7 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 2",
+     "how": "Vínculo de montura fase 2",
      "who": "Halicornio"
     }
    ],
@@ -350805,7 +352765,7 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 1",
+     "how": "Vínculo de montura fase 1",
      "who": "Halicornio rojo"
     }
    ],
@@ -350829,7 +352789,7 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 2",
+     "how": "Vínculo de montura fase 2",
      "who": "Halicornio rojo"
     }
    ],
@@ -350853,11 +352813,11 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 1",
+     "how": "Vínculo de montura fase 1",
      "who": "Bau salvaje"
     },
     {
-     "how": "vínculo de montura fase 1",
+     "how": "Vínculo de montura fase 1",
      "who": "Bau rojo"
     }
    ],
@@ -350882,7 +352842,7 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 1",
+     "how": "Vínculo de montura fase 1",
      "who": "Bau salvaje"
     }
    ],
@@ -350906,11 +352866,11 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 2",
+     "how": "Vínculo de montura fase 2",
      "who": "Bau salvaje"
     },
     {
-     "how": "vínculo de montura fase 2",
+     "how": "Vínculo de montura fase 2",
      "who": "Bau rojo"
     }
    ],
@@ -350935,7 +352895,7 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 2",
+     "how": "Vínculo de montura fase 2",
      "who": "Bau salvaje"
     }
    ],
@@ -350959,7 +352919,7 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 1",
+     "how": "Vínculo de montura fase 1",
      "who": "Bau rojo"
     }
    ],
@@ -350983,7 +352943,7 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 2",
+     "how": "Vínculo de montura fase 2",
      "who": "Bau rojo"
     }
    ],
@@ -351007,7 +352967,7 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 1",
+     "how": "Vínculo de montura fase 1",
      "who": "Bau negro"
     }
    ],
@@ -351031,7 +352991,7 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 1",
+     "how": "Vínculo de montura fase 1",
      "who": "Bau negro"
     }
    ],
@@ -351055,7 +353015,7 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 2",
+     "how": "Vínculo de montura fase 2",
      "who": "Bau negro"
     }
    ],
@@ -351079,7 +353039,7 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 2",
+     "how": "Vínculo de montura fase 2",
      "who": "Bau negro"
     }
    ],
@@ -351103,7 +353063,7 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 1",
+     "how": "Vínculo de montura fase 1",
      "who": "Elefante saramita"
     }
    ],
@@ -351127,7 +353087,7 @@ window.WIKI={
    "kind_es": "Habilidad de Montura",
    "learned_by": [
     {
-     "how": "vínculo de montura fase 2",
+     "how": "Vínculo de montura fase 2",
      "who": "Elefante saramita"
     }
    ],
@@ -407326,7 +409286,7 @@ window.WIKI={
       "jp": "ハクレン"
      },
      "plot_mutation_pct": 30,
-     "faerghast": {
+     "plots": {
       "plant": {
        "id": "IID_ハクレン",
        "es": "Hakuren"
@@ -407633,7 +409593,7 @@ window.WIKI={
       "jp": "ユキトウ"
      },
      "plot_mutation_pct": 20,
-     "faerghast": {
+     "plots": {
       "plant": {
        "id": "IID_ユキトウ",
        "es": "Yukito"
@@ -408505,7 +410465,7 @@ window.WIKI={
       "jp": "グルマオサ"
      },
      "plot_mutation_pct": 30,
-     "faerghast": {
+     "plots": {
       "plant": {
        "id": "IID_グルマオサ",
        "es": "Glirmosa"
@@ -409074,7 +411034,7 @@ window.WIKI={
       "jp": "煉獄草"
      },
      "plot_mutation_pct": 30,
-     "faerghast": {
+     "plots": {
       "plant": {
        "id": "IID_煉獄草",
        "es": "Hierba del tormento"
@@ -410279,7 +412239,7 @@ window.WIKI={
       "jp": "ウサモス"
      },
      "plot_mutation_pct": 10,
-     "faerghast": {
+     "plots": {
       "plant": {
        "id": "IID_ウサモス",
        "es": "Usama"
@@ -410560,7 +412520,7 @@ window.WIKI={
       "jp": "アパチア"
      },
      "plot_mutation_pct": 10,
-     "faerghast": {
+     "plots": {
       "plant": {
        "id": "IID_アパチア",
        "es": "Apatta"
@@ -411273,7 +413233,7 @@ window.WIKI={
       "jp": "グルマオサ"
      },
      "plot_mutation_pct": 30,
-     "faerghast": {
+     "plots": {
       "plant": {
        "id": "IID_グルマオサ",
        "es": "Glirmosa"
@@ -411872,7 +413832,7 @@ window.WIKI={
       "jp": "ココミンジ"
      },
      "plot_mutation_pct": 10,
-     "faerghast": {
+     "plots": {
       "plant": {
        "id": "IID_ココミンジ",
        "es": "Cocominj"
@@ -413807,7 +415767,7 @@ window.WIKI={
       "jp": "ココミンジ"
      },
      "plot_mutation_pct": 10,
-     "faerghast": {
+     "plots": {
       "plant": {
        "id": "IID_ココミンジ",
        "es": "Cocominj"
@@ -418974,7 +420934,7 @@ window.WIKI={
       "jp": "シャルミュール"
      },
      "plot_mutation_pct": 10,
-     "faerghast": {
+     "plots": {
       "plant": {
        "id": "IID_シャルミュール",
        "es": "Zamir"
@@ -419559,7 +421519,7 @@ window.WIKI={
       "jp": "ニネイアッカ"
      },
      "plot_mutation_pct": 20,
-     "faerghast": {
+     "plots": {
       "plant": {
        "id": "IID_ニネイアッカ",
        "es": "Ninokka"
@@ -419858,7 +421818,7 @@ window.WIKI={
       "jp": "チャノキ"
      },
      "plot_mutation_pct": 20,
-     "faerghast": {
+     "plots": {
       "plant": {
        "id": "IID_チャノキ",
        "es": "Árbol del té"
@@ -419973,7 +421933,7 @@ window.WIKI={
       "jp": "クレストル"
      },
      "plot_mutation_pct": 10,
-     "faerghast": {
+     "plots": {
       "plant": {
        "id": "IID_クレストル",
        "es": "Crestor"
@@ -420070,7 +422030,7 @@ window.WIKI={
       "jp": "ハクレン"
      },
      "plot_mutation_pct": 10,
-     "faerghast": {
+     "plots": {
       "plant": {
        "id": "IID_ハクレン",
        "es": "Hakuren"
@@ -421436,7 +423396,7 @@ window.WIKI={
       "jp": "ダッカモンジュ"
      },
      "plot_mutation_pct": 5,
-     "faerghast": {
+     "plots": {
       "plant": {
        "id": "IID_ダッカモンジュ",
        "es": "Manja dakka"
@@ -426914,7 +428874,7 @@ window.WIKI={
       "jp": "グルマオサ"
      },
      "plot_mutation_pct": 20,
-     "faerghast": {
+     "plots": {
       "plant": {
        "id": "IID_グルマオサ",
        "es": "Glirmosa"
@@ -443280,7 +445240,7 @@ window.WIKI={
       "place_jp": "リベイラ村",
       "vs": null,
       "objective_es": null,
-      "enemy_level": "dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
+      "enemy_level": "Dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
      },
      {
       "id": "SC11_01",
@@ -443292,7 +445252,7 @@ window.WIKI={
       "place_jp": "リベイラ村",
       "vs": null,
       "objective_es": "Toma la joya roja; luego derrota a Nero",
-      "enemy_level": "dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
+      "enemy_level": "Dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
      }
     ],
     "flags_on": [
@@ -443455,7 +445415,7 @@ window.WIKI={
       "place_jp": "アイソボス平原",
       "vs": null,
       "objective_es": null,
-      "enemy_level": "dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
+      "enemy_level": "Dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
      },
      {
       "id": "SC11_03",
@@ -443467,7 +445427,7 @@ window.WIKI={
       "place_jp": "エリッサ平原",
       "vs": null,
       "objective_es": "Defiende el carruaje",
-      "enemy_level": "dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
+      "enemy_level": "Dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
      }
     ],
     "flags_on": [
@@ -443635,7 +445595,7 @@ window.WIKI={
       "place_jp": "帝都ダグシオン",
       "vs": null,
       "objective_es": "Derrota a Goliath",
-      "enemy_level": "dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
+      "enemy_level": "Dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
      }
     ],
     "flags_on": [
@@ -443911,7 +445871,7 @@ window.WIKI={
       "place_jp": "帝都ダグシオン",
       "vs": null,
       "objective_es": null,
-      "enemy_level": "dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
+      "enemy_level": "Dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
      },
      {
       "id": "SC11_05",
@@ -443923,7 +445883,7 @@ window.WIKI={
       "place_jp": "帝都ダグシオン",
       "vs": "VSザーコネ",
       "objective_es": "Derrota a Zarcone",
-      "enemy_level": "dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
+      "enemy_level": "Dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
      }
     ],
     "flags_on": [
@@ -444120,7 +446080,7 @@ window.WIKI={
       "place_jp": "帝都ダグシオン",
       "vs": "VSベンディッツ",
       "objective_es": "Derrota a Benditz",
-      "enemy_level": "dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
+      "enemy_level": "Dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
      }
     ],
     "flags_on": [
@@ -444419,7 +446379,7 @@ window.WIKI={
       "place_jp": "死都アム・ルー",
       "vs": null,
       "objective_es": "Derrota a Nuzzuo",
-      "enemy_level": "dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
+      "enemy_level": "Dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
      },
      {
       "id": "BD11_08",
@@ -444431,7 +446391,7 @@ window.WIKI={
       "place_jp": "バロール神殿",
       "vs": null,
       "objective_es": null,
-      "enemy_level": "dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
+      "enemy_level": "Dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
      },
      {
       "id": "WD11_08",
@@ -444443,7 +446403,7 @@ window.WIKI={
       "place_jp": "バロール神殿",
       "vs": null,
       "objective_es": null,
-      "enemy_level": "dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
+      "enemy_level": "Dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
      }
     ],
     "flags_on": [
@@ -444718,7 +446678,7 @@ window.WIKI={
       "place_jp": "【カイ篇稽古】ダグシオン1",
       "vs": null,
       "objective_es": null,
-      "enemy_level": "dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
+      "enemy_level": "Dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
      },
      {
       "id": "SC11_09",
@@ -444730,7 +446690,7 @@ window.WIKI={
       "place_jp": "帝都ダグシオン",
       "vs": "VSイニオニ",
       "objective_es": "Derrota a Inyoni",
-      "enemy_level": "dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
+      "enemy_level": "Dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
      }
     ],
     "flags_on": [],
@@ -444969,7 +446929,7 @@ window.WIKI={
       "place_jp": null,
       "vs": null,
       "objective_es": null,
-      "enemy_level": "dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
+      "enemy_level": "Dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
      },
      {
       "id": "KL_02",
@@ -444981,7 +446941,7 @@ window.WIKI={
       "place_jp": "【カイ篇稽古】ダグシオン2",
       "vs": null,
       "objective_es": null,
-      "enemy_level": "dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
+      "enemy_level": "Dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
      },
      {
       "id": "SC11_10",
@@ -444993,7 +446953,7 @@ window.WIKI={
       "place_jp": "帝都ダグシオン",
       "vs": "カイVSレダ",
       "objective_es": "Combate contra Leda",
-      "enemy_level": "dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
+      "enemy_level": "Dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
      },
      {
       "id": "BD11_10",
@@ -445005,7 +446965,7 @@ window.WIKI={
       "place_jp": "帝都ダグシオン",
       "vs": null,
       "objective_es": null,
-      "enemy_level": "dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
+      "enemy_level": "Dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
      }
     ],
     "flags_on": [
@@ -445301,7 +447261,7 @@ window.WIKI={
       "place_jp": "白き谷ザナド(ゼンゼルの楽園)",
       "vs": null,
       "objective_es": "Derrota a Zenzele",
-      "enemy_level": "dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
+      "enemy_level": "Dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
      }
     ],
     "flags_on": [
@@ -445490,7 +447450,7 @@ window.WIKI={
       "place_jp": "【外伝】ベルトラン",
       "vs": null,
       "objective_es": null,
-      "enemy_level": "dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
+      "enemy_level": "Dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
      },
      {
       "id": "SCXX_05",
@@ -445502,7 +447462,7 @@ window.WIKI={
       "place_jp": "【外伝】タリムーン",
       "vs": null,
       "objective_es": null,
-      "enemy_level": "dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
+      "enemy_level": "Dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
      },
      {
       "id": "SCXX_08",
@@ -445514,7 +447474,7 @@ window.WIKI={
       "place_jp": "【外伝】ソレル",
       "vs": null,
       "objective_es": null,
-      "enemy_level": "dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
+      "enemy_level": "Dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
      },
      {
       "id": "SC11_12",
@@ -445526,7 +447486,7 @@ window.WIKI={
       "place_jp": "帝都ダグシオン",
       "vs": null,
       "objective_es": "Derrota a Theodora",
-      "enemy_level": "dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
+      "enemy_level": "Dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
      },
      {
       "id": "BD11_12",
@@ -445538,7 +447498,7 @@ window.WIKI={
       "place_jp": "帝都ダグシオン",
       "vs": null,
       "objective_es": null,
-      "enemy_level": "dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
+      "enemy_level": "Dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
      }
     ],
     "flags_on": [
@@ -445771,7 +447731,7 @@ window.WIKI={
       "place_jp": "【外伝】オルヘル",
       "vs": null,
       "objective_es": null,
-      "enemy_level": "dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
+      "enemy_level": "Dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
      },
      {
       "id": "SC11_13",
@@ -445783,7 +447743,7 @@ window.WIKI={
       "place_jp": "帝都ダグシオン",
       "vs": null,
       "objective_es": "Derrota a todos los enemigos",
-      "enemy_level": "dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
+      "enemy_level": "Dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
      }
     ],
     "flags_on": [
@@ -445978,7 +447938,7 @@ window.WIKI={
       "place_jp": "帝都ダグシオン",
       "vs": "ベルトランVSディートリヒ",
       "objective_es": null,
-      "enemy_level": "dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
+      "enemy_level": "Dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
      },
      {
       "id": "SC11_14",
@@ -445990,7 +447950,7 @@ window.WIKI={
       "place_jp": "帝都ダグシオン",
       "vs": null,
       "objective_es": "Derrota a Bertrand y a Castor",
-      "enemy_level": "dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
+      "enemy_level": "Dinámico: Dispos=0; nivel base = media recortada de las 10 mejores unidades del ejército, +2 tropa, +3 oficiales, +5 jefes"
      }
     ],
     "flags_on": [
@@ -513370,13 +515330,13 @@ window.WIKI={
       {
        "id": "JID_騎甲駝兵",
        "tier": 2,
-       "es": "Jin. ornius acorazado",
+       "es": "Jinete de ornius acorazado",
        "en": "Armored Ornius Rider"
       },
       {
        "id": "JID_騎甲駝兵下馬",
        "tier": 2,
-       "es": "Jin. ornius acorazado",
+       "es": "Jinete de ornius acorazado",
        "en": "Armored Ornius Rider"
       },
       {
@@ -514410,7 +516370,7 @@ window.WIKI={
    },
    "battle_rank_dispute": {
     "datos": "6th 50, 7th 50, 8th 45, 9th 40, 10th 40, then 30",
-    "extra": "Anna: 6th and below 30 (https://annasnotebook.net/en/mechanics/bonds/)",
+    "extra": "Anna: 6th and below 30",
     "measured_skirmish": {
      "value": [
       52,
@@ -514880,7 +516840,7 @@ window.WIKI={
       "JID_ザ・キャバリアー下馬"
      ]
     },
-    "extra": "up to 4 adjacent allies; pair bonus on top (annasnotebook bonds)"
+    "extra": "Up to 4 adjacent allies; pair bonus on top"
    },
    "link_gauge_cost": {
     "指示_連携消費_攻撃_支援Lv1": {
@@ -531486,7 +533446,7 @@ window.WIKI={
     ],
     [
      "Cómo funciona",
-     "<p><b>Probabilidad de aprobar.</b> (100 − penalización × rangos que faltan + Sue/2 redondeada hacia arriba) × multiplicador de nivel, entre 0 y 100. La penalización es de 30 o 15 por rango según la clase (50 en La Eternidad); en un grupo de armas alternativas cuenta solo la que menos rangos pide. Se usa la Suerte con sus bonos. El multiplicador por niveles por debajo del recomendado es ×100 / 50 / 32 / 18 / 8 / 2 % (0 a 5 niveles); con 6 o más no se puede. Si falta algún rango, el máximo es 99 %. Ejemplo: Cai como Augur, 100 − 30 + 15/2 = 78.</p>\n<p><b>Resultado fijado.</b> La tirada del examen sale de la misma secuencia que las subidas de nivel de la unidad, y el examen la avanza un paso apruebe o no. Si un examen de menos de 100 % no va a aprobar, recargar no cambia nada; subir un nivel antes (o hacer otro examen) sí cambia el resultado. Una clase ya aprobada se puede elegir después con «Cambiar de clase» sin examen ni licencia. Las clases divinas y el Bailarín solo se pueden examinar cumpliendo todos los requisitos.</p>\n<p><b>Licencias.</b> <a href=\"#/objeto/IID_下級資格手形\">Inicial</a>, <a href=\"#/objeto/IID_中級資格手形\">intermedia</a>, <a href=\"#/objeto/IID_上級資格手形\">avanzada</a> y <a href=\"#/objeto/IID_最上級資格手形\">magistral</a>: 300 / 500 / 3000 / 8000 G de precio base. Se venden en cantidad limitada: en la Parte 1 las avanzadas son el cuello de botella, una por capítulo en el mercado de Megaira y más en Dagsion desde el cap. 10 (capítulos de la ruta de Cai). La licencia de Bailarín y las divinas se pueden devolver con «Reutilizar licencia» para que otra unidad se examine.</p>\n<p><b>Desbloqueos especiales.</b> Algunas clases piden, además de la licencia, una condición propia de cada ruta. En la Parte 1 cada una solo se abre en las rutas de la tabla:</p>\n<div class=\"tw\"><table class=\"md\"><tr><th>Clase</th><th>Ruta de Cai</th><th>Ruta de Dietrich</th><th>Ruta de Theodora</th><th>Ruta de Leda</th></tr><tr><td><a href=\"#/clase/JID_カラドリオス\">Caladrio</a></td><td>Formación de Castor (Prestigio 7)</td><td>—</td><td>—</td><td>—</td></tr><tr><td><a href=\"#/clase/JID_ドラグーン\">Jinete de baus</a></td><td>Formación de Aurora (Prestigio 8)</td><td>—</td><td>14 envíos de suministros</td><td>—</td></tr><tr><td><a href=\"#/clase/JID_トルバドール\">Trovador</a></td><td>Formación de Bertrand (Prestigio 10)</td><td>—</td><td>—</td><td><a href=\"#/mision/SQID_レダ篇_酒場興行5\">Nuevas bebidas para la nobleza</a></td></tr><tr><td><a href=\"#/clase/JID_ガーディアン\">Guardián</a></td><td>—</td><td><a href=\"#/mision/SQID_ディートリヒ篇_挑戦状5\">Duelo de Temerario: Il-Lara</a></td><td>10 envíos de suministros</td><td>—</td></tr><tr><td><a href=\"#/clase/JID_レンジャー\">Rastreador</a></td><td>—</td><td><a href=\"#/mision/SQID_ディートリヒ篇_挑戦状9\">Duelo de Temerario: Oko</a></td><td>—</td><td><a href=\"#/mision/SQID_レダ篇_酒場興行5\">Nuevas bebidas para la nobleza</a></td></tr><tr><td><a href=\"#/clase/JID_鍛冶師\">Herrero</a></td><td>—</td><td>10 mejoras con Potenciar técnicas</td><td>—</td><td>—</td></tr><tr><td><a href=\"#/clase/JID_カタフラクト\">Catafracto</a></td><td>—</td><td>—</td><td>8 envíos de suministros</td><td>—</td></tr><tr><td><a href=\"#/clase/JID_踊り子\">Bailarín</a></td><td>—</td><td>—</td><td>—</td><td><a href=\"#/mision/SQID_レダ篇_踊り子への道\">La sucesora del gran bailarín</a> (hasta el cap. 10)</td></tr></table></div>\n<p>Los envíos de suministros de Theodora cuentan por número: vale cualquiera de los 14 envíos de Bonaventure (2 por capítulo, caps. 5–11), no uno concreto. Haciéndolos en orden, el 8.º es uno del cap. 8, el 10.º uno del cap. 9 y el 14.º el último del cap. 11; por eso a menudo se asocia cada clase a un envío concreto.</p>\n<p>En la Parte 3 las peticiones de los dioses abren las clases supremas para todas las rutas (Espadachín, Prodigio, Caballero arco, Monje soldado, Jinete pesado y Valquiria), y el <a href=\"#/clase/JID_戦象兵\">Jinete de elefantes</a> llega al volver a Dagsion tras la Parte 2. Truhan, Iluminado, Seir y Badb Catha van ligadas a Talimun, Orchel, Bertrand y Anatolia; cómo se abren está sin confirmar.</p>\n<p><b>Las clases iniciales sí piden armas.</b> El examen lista «Comp. adicionales» y basta con una del grupo (Gladiador: Espada, Hacha o Guanteletes D).</p>"
+     "<p><b>Probabilidad de aprobar.</b> (100 − penalización × rangos que faltan + Sue/2 redondeada hacia arriba) × multiplicador de nivel, entre 0 y 100. La penalización es de 30 o 15 por rango según la clase (50 en La Eternidad); en un grupo de armas alternativas cuenta solo la que menos rangos pide. Se usa la Suerte con sus bonos. El multiplicador por niveles por debajo del recomendado es ×100 / 50 / 32 / 18 / 8 / 2 % (0 a 5 niveles); con 6 o más no se puede. Si falta algún rango, el máximo es 99 %. Ejemplo: Cai como Augur, 100 − 30 + 15/2 = 78.</p>\n<p><b>Resultado fijado.</b> La tirada del examen sale de la misma secuencia que las subidas de nivel de la unidad, y el examen la avanza un paso apruebe o no. Si un examen de menos de 100 % no va a aprobar, recargar no cambia nada; subir un nivel antes (o hacer otro examen) sí cambia el resultado. Una clase ya aprobada se puede elegir después con «Cambiar de clase» sin examen ni licencia. Las clases divinas y el Bailarín solo se pueden examinar cumpliendo todos los requisitos.</p>\n<p><b>Licencias.</b> <a href=\"#/objeto/IID_下級資格手形\">Inicial</a>, <a href=\"#/objeto/IID_中級資格手形\">intermedia</a>, <a href=\"#/objeto/IID_上級資格手形\">avanzada</a> y <a href=\"#/objeto/IID_最上級資格手形\">magistral</a>: 300 / 500 / 3000 / 8000 G de precio base. Se venden en cantidad limitada: en la Parte 1 las avanzadas son el cuello de botella, una por capítulo en el mercado de Megaira y dos más en Dagsion desde el cap. 10 (+1 por capítulo), en todas las rutas. La licencia de Bailarín y las divinas se pueden devolver con «Reutilizar licencia» para que otra unidad se examine.</p>\n<p><b>Desbloqueos especiales.</b> Algunas clases piden, además de la licencia, una condición propia de cada ruta. En la Parte 1 cada una solo se abre en las rutas de la tabla:</p>\n<div class=\"tw\"><table class=\"md\"><tr><th>Clase</th><th>Ruta de Cai</th><th>Ruta de Dietrich</th><th>Ruta de Theodora</th><th>Ruta de Leda</th></tr><tr><td><a href=\"#/clase/JID_カラドリオス\">Caladrio</a></td><td>Formación de Castor (Prestigio 7)</td><td>—</td><td>—</td><td>—</td></tr><tr><td><a href=\"#/clase/JID_ドラグーン\">Jinete de baus</a></td><td>Formación de Aurora (Prestigio 8)</td><td>—</td><td>14 envíos de suministros</td><td>—</td></tr><tr><td><a href=\"#/clase/JID_トルバドール\">Trovador</a></td><td>Formación de Bertrand (Prestigio 10)</td><td>—</td><td>—</td><td><a href=\"#/mision/SQID_レダ篇_酒場興行5\">Nuevas bebidas para la nobleza</a></td></tr><tr><td><a href=\"#/clase/JID_ガーディアン\">Guardián</a></td><td>—</td><td><a href=\"#/mision/SQID_ディートリヒ篇_挑戦状5\">Duelo de Temerario: Il-Lara</a></td><td>10 envíos de suministros</td><td>—</td></tr><tr><td><a href=\"#/clase/JID_レンジャー\">Rastreador</a></td><td>—</td><td><a href=\"#/mision/SQID_ディートリヒ篇_挑戦状9\">Duelo de Temerario: Oko</a></td><td>—</td><td><a href=\"#/mision/SQID_レダ篇_酒場興行5\">Nuevas bebidas para la nobleza</a></td></tr><tr><td><a href=\"#/clase/JID_鍛冶師\">Herrero</a></td><td>—</td><td>10 mejoras con Potenciar técnicas</td><td>—</td><td>—</td></tr><tr><td><a href=\"#/clase/JID_カタフラクト\">Catafracto</a></td><td>—</td><td>—</td><td>8 envíos de suministros</td><td>—</td></tr><tr><td><a href=\"#/clase/JID_踊り子\">Bailarín</a></td><td>—</td><td>—</td><td>—</td><td><a href=\"#/mision/SQID_レダ篇_踊り子への道\">La sucesora del gran bailarín</a> (hasta el cap. 10)</td></tr></table></div>\n<p>Los envíos de suministros de Theodora cuentan por número: vale cualquiera de los 14 envíos de Bonaventure (2 por capítulo, caps. 5–11), no uno concreto. Haciéndolos en orden, el 8.º es uno del cap. 8, el 10.º uno del cap. 9 y el 14.º el último del cap. 11; por eso a menudo se asocia cada clase a un envío concreto.</p>\n<p>En la Parte 3 las peticiones de los dioses abren las clases supremas para todas las rutas (Espadachín, Prodigio, Caballero arco, Monje soldado, Jinete pesado y Valquiria), y el <a href=\"#/clase/JID_戦象兵\">Jinete de elefantes</a> llega al volver a Dagsion tras la Parte 2. Truhan, Iluminado, Seir y Badb Catha van ligadas a Talimun, Orchel, Bertrand y Anatolia; cómo se abren está sin confirmar.</p>\n<p><b>Las clases iniciales sí piden armas.</b> El examen lista «Comp. adicionales» y basta con una del grupo (Gladiador: Espada, Hacha o Guanteletes D).</p>"
     ],
     [
      "Tipos",
@@ -531494,7 +533454,7 @@ window.WIKI={
     ],
     [
      "Familias de clase",
-     "<p>La ficha agrupa las clases en cinco familias, una por clase inicial; las divinas también entran en una de ellas.</p>\n<div class=\"tw\"><table class=\"md\"><tr><th>Familia</th><th>Inicial</th><th>Ejemplos</th></tr><tr><td>Gladiadores</td><td><a href=\"#/clase/JID_闘士\">Gladiador</a></td><td><a href=\"#/clase/JID_剣士\">Mirmidón</a>, <a href=\"#/clase/JID_ブリガンド\">Forajido</a>, <a href=\"#/clase/JID_セスタス\">Púgil</a>, <a href=\"#/clase/JID_ウォーリアー\">Guerrero</a>, <a href=\"#/clase/JID_踊り子\">Bailarín</a>, <a href=\"#/clase/JID_ソードマスター\">Espadachín</a>, <a href=\"#/clase/JID_バトルマスター\">Batallador</a></td></tr><tr><td>Cazadores</td><td><a href=\"#/clase/JID_猟兵\">Cazador</a></td><td><a href=\"#/clase/JID_アーチャー\">Arquero</a>, <a href=\"#/clase/JID_ローグ\">Pícaro</a>, <a href=\"#/clase/JID_スナイパー\">Tirador</a>, <a href=\"#/clase/JID_フォレストナイト\">Jinete arquero</a>, <a href=\"#/clase/JID_マスターアーチ\">Maestro arquero</a>, <a href=\"#/clase/JID_シャドーシーカー\">Buscasombras</a></td></tr><tr><td>Soldados</td><td><a href=\"#/clase/JID_兵士\">Soldado</a></td><td><a href=\"#/clase/JID_重装歩兵\">Soldado acorazado</a>, <a href=\"#/clase/JID_軽騎兵\">Jinete ligero</a>, <a href=\"#/clase/JID_戦車兵\">Cuadriguero</a>, <a href=\"#/clase/JID_ヘヴィアーマー\">Hoplita</a>, <a href=\"#/clase/JID_カタフラクト\">Catafracto</a>, <a href=\"#/clase/JID_グレートナイト\">Jinete pesado</a></td></tr><tr><td>Voladores</td><td><a href=\"#/clase/JID_飛駝兵\">Jinete de ornius</a></td><td><a href=\"#/clase/JID_騎甲駝兵\">Jin. ornius acorazado</a>, <a href=\"#/clase/JID_天翼兵\">Ala Celeste</a>, <a href=\"#/clase/JID_カラドリオス\">Caladrio</a>, <a href=\"#/clase/JID_ドラグーン\">Jinete de baus</a>, <a href=\"#/clase/JID_ドラゴンマスター\">Paladín bau</a></td></tr><tr><td>Magos</td><td><a href=\"#/clase/JID_呪い師\">Augur</a></td><td><a href=\"#/clase/JID_シャーマン\">Chamán</a>, <a href=\"#/clase/JID_プリースト\">Sacerdote</a>, <a href=\"#/clase/JID_ウァテス\">Vate</a>, <a href=\"#/clase/JID_ビショップ\">Obispo</a>, <a href=\"#/clase/JID_トルバドール\">Trovador</a>, <a href=\"#/clase/JID_ヴァルキュリウム\">Valquiria</a></td></tr></table></div>\n<p>En la pestaña Clase de la ficha, <b>«P. hasta dominarla»</b> dice cuánta EXP de clase falta para dominar la clase actual.</p>"
+     "<p>La ficha agrupa las clases en cinco familias, una por clase inicial; las divinas también entran en una de ellas.</p>\n<div class=\"tw\"><table class=\"md\"><tr><th>Familia</th><th>Inicial</th><th>Ejemplos</th></tr><tr><td>Gladiadores</td><td><a href=\"#/clase/JID_闘士\">Gladiador</a></td><td><a href=\"#/clase/JID_剣士\">Mirmidón</a>, <a href=\"#/clase/JID_ブリガンド\">Forajido</a>, <a href=\"#/clase/JID_セスタス\">Púgil</a>, <a href=\"#/clase/JID_ウォーリアー\">Guerrero</a>, <a href=\"#/clase/JID_踊り子\">Bailarín</a>, <a href=\"#/clase/JID_ソードマスター\">Espadachín</a>, <a href=\"#/clase/JID_バトルマスター\">Batallador</a></td></tr><tr><td>Cazadores</td><td><a href=\"#/clase/JID_猟兵\">Cazador</a></td><td><a href=\"#/clase/JID_アーチャー\">Arquero</a>, <a href=\"#/clase/JID_ローグ\">Pícaro</a>, <a href=\"#/clase/JID_スナイパー\">Tirador</a>, <a href=\"#/clase/JID_フォレストナイト\">Jinete arquero</a>, <a href=\"#/clase/JID_マスターアーチ\">Maestro arquero</a>, <a href=\"#/clase/JID_シャドーシーカー\">Buscasombras</a></td></tr><tr><td>Soldados</td><td><a href=\"#/clase/JID_兵士\">Soldado</a></td><td><a href=\"#/clase/JID_重装歩兵\">Soldado acorazado</a>, <a href=\"#/clase/JID_軽騎兵\">Jinete ligero</a>, <a href=\"#/clase/JID_戦車兵\">Cuadriguero</a>, <a href=\"#/clase/JID_ヘヴィアーマー\">Hoplita</a>, <a href=\"#/clase/JID_カタフラクト\">Catafracto</a>, <a href=\"#/clase/JID_グレートナイト\">Jinete pesado</a></td></tr><tr><td>Voladores</td><td><a href=\"#/clase/JID_飛駝兵\">Jinete de ornius</a></td><td><a href=\"#/clase/JID_騎甲駝兵\">Jinete de ornius acorazado</a>, <a href=\"#/clase/JID_天翼兵\">Ala Celeste</a>, <a href=\"#/clase/JID_カラドリオス\">Caladrio</a>, <a href=\"#/clase/JID_ドラグーン\">Jinete de baus</a>, <a href=\"#/clase/JID_ドラゴンマスター\">Paladín bau</a></td></tr><tr><td>Magos</td><td><a href=\"#/clase/JID_呪い師\">Augur</a></td><td><a href=\"#/clase/JID_シャーマン\">Chamán</a>, <a href=\"#/clase/JID_プリースト\">Sacerdote</a>, <a href=\"#/clase/JID_ウァテス\">Vate</a>, <a href=\"#/clase/JID_ビショップ\">Obispo</a>, <a href=\"#/clase/JID_トルバドール\">Trovador</a>, <a href=\"#/clase/JID_ヴァルキュリウム\">Valquiria</a></td></tr></table></div>\n<p>En la pestaña Clase de la ficha, <b>«P. hasta dominarla»</b> dice cuánta EXP de clase falta para dominar la clase actual.</p>"
     ],
     [
      "Tipo de movimiento",
@@ -531571,7 +533531,7 @@ window.WIKI={
     ],
     [
      "Tipos",
-     "<div class=\"tw\"><table class=\"md\"><tr><th>Tipo</th><th>Cómo se consigue</th><th>¿Se equipa?</th></tr><tr><td>Personal</td><td>Propia de cada personaje; muchas mejoran a Nv 20 y Nv 35</td><td>Fija</td></tr><tr><td>De clase</td><td>Mientras se está en la clase</td><td>Fija, cambia con la clase</td></tr><tr><td>Maestra</td><td>Dominando la clase (EXP de clase)</td><td>Sí, en cualquier clase y para siempre</td></tr><tr><td>Por competencia</td><td>Al llegar a ciertos rangos (Coraza C: <a href=\"#/habilidad/SID_重装移動術\">Coraza ágil</a>; Infantería C: <a href=\"#/habilidad/SID_身躱し\">Eludir</a>…)</td><td>Sí</td></tr><tr><td>De montura (ruta de Cai)</td><td>Con vínculo suficiente con el animal montado</td><td>Se elige en Despliegue</td></tr><tr><td>Efecto… (termas)</td><td>Bañarse desde Prestigio 8; una al azar del baño</td><td>Sí, durante todo el capítulo</td></tr><tr><td>De ignición</td><td>Señores y algunos personajes; controlan el medidor de ignición</td><td>Fija (ver <a href=\"#/guia/ignicion\">Ignición</a>)</td></tr><tr><td>Halo</td><td>Activación innata de ciertos personajes</td><td>Fija (ver <a href=\"#/guia/halos\">Halos</a>)</td></tr></table></div>\n<p>Las maestras de las clases iniciales son muy pequeñas (<a href=\"#/habilidad/SID_攻撃の基本\">Principios de ataque</a>: Fue +1; <a href=\"#/habilidad/SID_狩猟の基本\">Principios de caza</a>: Hab +1 y Vel +1). Las de las intermedias ya cambian builds: <a href=\"#/habilidad/SID_好調\">Crescendo</a> (<a href=\"#/clase/JID_アーチャー\">Arquero</a>, Gol +3 por baja hasta +30 en esa batalla), <a href=\"#/habilidad/SID_大反撃\">Contra mayor</a> (<a href=\"#/clase/JID_重装歩兵\">Soldado acorazado</a>, Ata +3 si el enemigo ataca primero) y <a href=\"#/habilidad/SID_脅威の察知\">Presentir el peligro</a> (<a href=\"#/clase/JID_騎甲駝兵\">Jin. ornius acorazado</a>, Esq +20 contra ataques eficaces). Entre las avanzadas destacan <a href=\"#/habilidad/SID_熟練の技\">Técnica entrenada</a> (<a href=\"#/clase/JID_ウォーリアー\">Guerrero</a>, Gol +10 con técnicas), <a href=\"#/habilidad/SID_残心\">Siempre alerta</a> (<a href=\"#/clase/JID_シドー\">Shido</a>) y <a href=\"#/habilidad/SID_駆け抜け\">Arreón</a> (<a href=\"#/clase/JID_カラドリオス\">Caladrio</a>, Mov +1 por baja). Las de las clases divinas (Parte 3) dan +10 a un atributo.</p>"
+     "<div class=\"tw\"><table class=\"md\"><tr><th>Tipo</th><th>Cómo se consigue</th><th>¿Se equipa?</th></tr><tr><td>Personal</td><td>Propia de cada personaje; muchas mejoran a Nv 20 y Nv 35</td><td>Fija</td></tr><tr><td>De clase</td><td>Mientras se está en la clase</td><td>Fija, cambia con la clase</td></tr><tr><td>Maestra</td><td>Dominando la clase (EXP de clase)</td><td>Sí, en cualquier clase y para siempre</td></tr><tr><td>Por competencia</td><td>Al llegar a ciertos rangos (Coraza C: <a href=\"#/habilidad/SID_重装移動術\">Coraza ágil</a>; Infantería C: <a href=\"#/habilidad/SID_身躱し\">Eludir</a>…)</td><td>Sí</td></tr><tr><td>De montura (ruta de Cai)</td><td>Con vínculo suficiente con el animal montado</td><td>Se elige en Despliegue</td></tr><tr><td>Efecto… (termas)</td><td>Bañarse desde Prestigio 8; una al azar del baño</td><td>Sí, durante todo el capítulo</td></tr><tr><td>De ignición</td><td>Señores y algunos personajes; controlan el medidor de ignición</td><td>Fija (ver <a href=\"#/guia/ignicion\">Ignición</a>)</td></tr><tr><td>Halo</td><td>Activación innata de ciertos personajes</td><td>Fija (ver <a href=\"#/guia/halos\">Halos</a>)</td></tr></table></div>\n<p>Las maestras de las clases iniciales son muy pequeñas (<a href=\"#/habilidad/SID_攻撃の基本\">Principios de ataque</a>: Fue +1; <a href=\"#/habilidad/SID_狩猟の基本\">Principios de caza</a>: Hab +1 y Vel +1). Las de las intermedias ya cambian builds: <a href=\"#/habilidad/SID_好調\">Crescendo</a> (<a href=\"#/clase/JID_アーチャー\">Arquero</a>, Gol +3 por baja hasta +30 en esa batalla), <a href=\"#/habilidad/SID_大反撃\">Contra mayor</a> (<a href=\"#/clase/JID_重装歩兵\">Soldado acorazado</a>, Ata +3 si el enemigo ataca primero) y <a href=\"#/habilidad/SID_脅威の察知\">Presentir el peligro</a> (<a href=\"#/clase/JID_騎甲駝兵\">Jinete de ornius acorazado</a>, Esq +20 contra ataques eficaces). Entre las avanzadas destacan <a href=\"#/habilidad/SID_熟練の技\">Técnica entrenada</a> (<a href=\"#/clase/JID_ウォーリアー\">Guerrero</a>, Gol +10 con técnicas), <a href=\"#/habilidad/SID_残心\">Siempre alerta</a> (<a href=\"#/clase/JID_シドー\">Shido</a>) y <a href=\"#/habilidad/SID_駆け抜け\">Arreón</a> (<a href=\"#/clase/JID_カラドリオス\">Caladrio</a>, Mov +1 por baja). Las de las clases divinas (Parte 3) dan +10 a un atributo.</p>"
     ],
     [
      "Cómo se consigue",
@@ -531706,7 +533666,7 @@ window.WIKI={
     ],
     [
      "Consejos de min-max",
-     "<ul>\n<li>Asegurar el ataque doble antes que la Fue: es el mayor salto de daño.</li>\n<li>El escudo da Def pero resta su peso a la VA y, con ella, a la Esq: a quien deba doblar o esquivar, mejor sin escudo ni orbe si su Con no cubre el peso.</li>\n<li>Golpear y retirarse en una Batalla rápida sube competencias sin gastar turnos de historia: tope de 15 asaltos por combate, retirarse antes de matar al último enemigo; sitios y umbrales en <a href=\"#/trucos?s=retirada\">Golpear y retirarse</a><span class=\"gu-com\" title=\"Dato de la comunidad\"><span class=\"sr-only\">(dato de la comunidad)</span></span>.</li>\n<li>Los señores con magia (Cai, Theodora, Eshmel) suben Magia negra o blanca con el ataque preventivo en una mazmorra sin gastar usos (<a href=\"#/trucos?s=magia-senores\">truco</a>)<span class=\"gu-com\" title=\"Dato de la comunidad\"><span class=\"sr-only\">(dato de la comunidad)</span></span>.</li>\n<li>Armas clave en la Parte 1 de la ruta de Cai: Flyssa (eficaz contra acorazados), Zanbato y Antijinetes (contra caballería), Alabarda, Arco largo, Arco de caza y Anillas de Qiankun<span class=\"gu-com\" title=\"Dato de la comunidad\"><span class=\"sr-only\">(dato de la comunidad)</span></span>.</li>\n<li>Muchos enemigos llevan un Crí negativo oculto: ver <a href=\"#/guia/combate\">Combate</a>.</li>\n</ul>"
+     "<ul>\n<li>Asegurar el ataque doble antes que la Fue: es el mayor salto de daño.</li>\n<li>Velocidad antes que peso: un arma que pierde el doble por su peso solo compensa si pega más que los dos golpes de una ligera. En <a href=\"#/equipo\">Equipo</a> cada unidad indica si dobla al enemigo típico del capítulo y cuánta VA le falta; para quien ataca, una clase o una montura con más crecimiento de Vel acerca el doble.</li>\n<li>El escudo da Def pero resta su peso a la VA y, con ella, a la Esq: a quien deba doblar o esquivar, mejor sin escudo ni orbe si su Con no cubre el peso.</li>\n<li>Golpear y retirarse en una Batalla rápida sube competencias sin gastar turnos de historia: tope de 15 asaltos por combate, retirarse antes de matar al último enemigo; sitios y umbrales en <a href=\"#/trucos?s=retirada\">Golpear y retirarse</a><span class=\"gu-com\" title=\"Dato de la comunidad\"><span class=\"sr-only\">(dato de la comunidad)</span></span>.</li>\n<li>Los señores con magia (Cai, Theodora, Eshmel) suben Magia negra o blanca con el ataque preventivo en una mazmorra sin gastar usos (<a href=\"#/trucos?s=magia-senores\">truco</a>)<span class=\"gu-com\" title=\"Dato de la comunidad\"><span class=\"sr-only\">(dato de la comunidad)</span></span>.</li>\n<li>Armas clave en la Parte 1 de la ruta de Cai: Flyssa (eficaz contra acorazados), Zanbato y Antijinetes (contra caballería), Alabarda, Arco largo, Arco de caza y Anillas de Qiankun<span class=\"gu-com\" title=\"Dato de la comunidad\"><span class=\"sr-only\">(dato de la comunidad)</span></span>.</li>\n<li>Muchos enemigos llevan un Crí negativo oculto: ver <a href=\"#/guia/combate\">Combate</a>.</li>\n</ul>"
     ]
    ]
   },
@@ -533149,7 +535109,7 @@ window.WIKI={
     ],
     [
      "Coste de movimiento",
-     "<p>Mov que cuesta cada casilla según el tipo de movimiento de la clase. «—» = no se puede entrar.</p>\n<div class=\"tw\"><table class=\"md\"><tr><th>Terreno</th><th>A pie</th><th>Ligero</th><th>Acoraz.</th><th>Mago</th><th>Montado</th><th>Ornius</th><th>Volador</th><th>Jin. bosque</th></tr><tr><td>Llano, puente, cubierta</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td></tr><tr><td>Matorral, Arboleda, Bosque, Maleza</td><td>2</td><td>1</td><td>2</td><td>2</td><td>3</td><td>2</td><td>1</td><td>2</td></tr><tr><td>Espesura, Maleza densa</td><td>2</td><td>1</td><td>2</td><td>2</td><td>4</td><td>2</td><td>1</td><td>2</td></tr><tr><td>Desierto, Arena</td><td>2</td><td>2</td><td>2</td><td>1</td><td>4</td><td>2</td><td>1</td><td>4</td></tr><tr><td>Orilla, Ciénaga</td><td>2</td><td>2</td><td>2</td><td>2</td><td>3</td><td>3</td><td>1</td><td>3</td></tr><tr><td>Yermo</td><td>1</td><td>1</td><td>1</td><td>1</td><td>2</td><td>1</td><td>1</td><td>2</td></tr><tr><td>Escaleras</td><td>1</td><td>1</td><td>1</td><td>1</td><td>3</td><td>2</td><td>1</td><td>3</td></tr><tr><td>Trampa</td><td>2</td><td>2</td><td>2</td><td>2</td><td>2</td><td>2</td><td>1</td><td>2</td></tr><tr><td>Montaña, barranco, muralla, roca, edificio, parapeto</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>1</td><td>—</td></tr><tr><td>Río, estanque, mar</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>1</td><td>—</td></tr></table></div>\n<p><b>Qué clase usa cada tipo:</b></p>\n<ul>\n<li><b>A pie:</b> casi toda la infantería (<a href=\"#/clase/JID_剣士\">Mirmidón</a>, <a href=\"#/clase/JID_闘士\">Gladiador</a>, <a href=\"#/clase/JID_アーチャー\">Arquero</a>, <a href=\"#/clase/JID_ブリガンド\">Forajido</a>, <a href=\"#/clase/JID_ガーディアン\">Guardián</a>…) y cualquier jinete desmontado que no sea mago.</li>\n<li><b>Ligero:</b> <a href=\"#/clase/JID_猟兵\">Cazador</a>, <a href=\"#/clase/JID_ローグ\">Pícaro</a>, <a href=\"#/clase/JID_セスタス\">Púgil</a>, <a href=\"#/clase/JID_レンジャー\">Rastreador</a>, <a href=\"#/clase/JID_シャドーシーカー\">Buscasombras</a>, <a href=\"#/clase/JID_トリックスター\">Truhan</a> y <a href=\"#/clase/JID_バトルモンク\">Monje soldado</a>.</li>\n<li><b>Acorazado:</b> <a href=\"#/clase/JID_兵士\">Soldado</a>, <a href=\"#/clase/JID_重装歩兵\">Soldado acorazado</a>, <a href=\"#/clase/JID_ヘヴィアーマー\">Hoplita</a> y <a href=\"#/clase/JID_フォートレス\">Caballero bastión</a>.</li>\n<li><b>Mago:</b> <a href=\"#/clase/JID_呪い師\">Augur</a>, <a href=\"#/clase/JID_シャーマン\">Chamán</a>, <a href=\"#/clase/JID_プリースト\">Sacerdote</a>, <a href=\"#/clase/JID_ウァテス\">Vate</a>, <a href=\"#/clase/JID_ビショップ\">Obispo</a>, <a href=\"#/clase/JID_ドルイド\">Druida</a>, <a href=\"#/clase/JID_ワイズマン\">Docto</a>, <a href=\"#/clase/JID_覚者\">Iluminado</a>, y los magos montados al desmontar (<a href=\"#/clase/JID_トルバドール\">Trovador</a>, <a href=\"#/clase/JID_ヴァルキュリウム\">Valquiria</a>, <a href=\"#/clase/JID_カラドリオス\">Caladrio</a>, <a href=\"#/clase/JID_バイヴ・カハ\">Badb Catha</a>).</li>\n<li><b>Montado:</b> <a href=\"#/clase/JID_軽騎兵\">Jinete ligero</a>, <a href=\"#/clase/JID_バーディンガー\">Jinete bardado</a>, <a href=\"#/clase/JID_トルバドール\">Trovador</a>, <a href=\"#/clase/JID_ハイエピタフ\">Prodigio</a>, <a href=\"#/clase/JID_オリハルディア\">Auricalcado</a>, <a href=\"#/clase/JID_セーレ\">Seir</a>, <a href=\"#/clase/JID_ヴァルキュリウム\">Valquiria</a>. <a href=\"#/clase/JID_カタフラクト\">Catafracto</a> y <a href=\"#/clase/JID_グレートナイト\">Jinete pesado</a> van en una variante pesada con los mismos costes.</li>\n<li><b>Ornius:</b> <a href=\"#/clase/JID_飛駝兵\">Jinete de ornius</a>, <a href=\"#/clase/JID_騎甲駝兵\">Jin. ornius acorazado</a> y <a href=\"#/clase/JID_カラドリオス\">Caladrio</a>.</li>\n<li><b>Volador:</b> <a href=\"#/clase/JID_天翼兵\">Ala Celeste</a>, <a href=\"#/clase/JID_ドラグーン\">Jinete de baus</a>, <a href=\"#/clase/JID_聖天翼兵\">Jinete celeste</a>, <a href=\"#/clase/JID_ドラゴンマスター\">Paladín bau</a> y <a href=\"#/clase/JID_バイヴ・カハ\">Badb Catha</a>.</li>\n<li><b>Jinete del bosque:</b> <a href=\"#/clase/JID_フォレストナイト\">Jinete arquero</a> y <a href=\"#/clase/JID_ボウナイト\">Caballero arco</a>. <a href=\"#/clase/JID_戦車兵\">Cuadriguero</a> (carro) y <a href=\"#/clase/JID_戦象兵\">Jinete de elefantes</a> (unidad grande) tienen tipos propios.</li>\n</ul>\n<p>El acorazado no paga más que la infantería: lo que lo frena es su Mov bajo. La caballería pierde mucho Mov en bosque, desierto y escaleras. Al desmontar se pasa a mover a pie (o como mago).</p>"
+     "<p>Mov que cuesta cada casilla según el tipo de movimiento de la clase. «—» = no se puede entrar.</p>\n<div class=\"tw\"><table class=\"md\"><tr><th>Terreno</th><th>A pie</th><th>Ligero</th><th>Acoraz.</th><th>Mago</th><th>Montado</th><th>Ornius</th><th>Volador</th><th>Jin. bosque</th></tr><tr><td>Llano, puente, cubierta</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td></tr><tr><td>Matorral, Arboleda, Bosque, Maleza</td><td>2</td><td>1</td><td>2</td><td>2</td><td>3</td><td>2</td><td>1</td><td>2</td></tr><tr><td>Espesura, Maleza densa</td><td>2</td><td>1</td><td>2</td><td>2</td><td>4</td><td>2</td><td>1</td><td>2</td></tr><tr><td>Desierto, Arena</td><td>2</td><td>2</td><td>2</td><td>1</td><td>4</td><td>2</td><td>1</td><td>4</td></tr><tr><td>Orilla, Ciénaga</td><td>2</td><td>2</td><td>2</td><td>2</td><td>3</td><td>3</td><td>1</td><td>3</td></tr><tr><td>Yermo</td><td>1</td><td>1</td><td>1</td><td>1</td><td>2</td><td>1</td><td>1</td><td>2</td></tr><tr><td>Escaleras</td><td>1</td><td>1</td><td>1</td><td>1</td><td>3</td><td>2</td><td>1</td><td>3</td></tr><tr><td>Trampa</td><td>2</td><td>2</td><td>2</td><td>2</td><td>2</td><td>2</td><td>1</td><td>2</td></tr><tr><td>Montaña, barranco, muralla, roca, edificio, parapeto</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>1</td><td>—</td></tr><tr><td>Río, estanque, mar</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>1</td><td>—</td></tr></table></div>\n<p><b>Qué clase usa cada tipo:</b></p>\n<ul>\n<li><b>A pie:</b> casi toda la infantería (<a href=\"#/clase/JID_剣士\">Mirmidón</a>, <a href=\"#/clase/JID_闘士\">Gladiador</a>, <a href=\"#/clase/JID_アーチャー\">Arquero</a>, <a href=\"#/clase/JID_ブリガンド\">Forajido</a>, <a href=\"#/clase/JID_ガーディアン\">Guardián</a>…) y cualquier jinete desmontado que no sea mago.</li>\n<li><b>Ligero:</b> <a href=\"#/clase/JID_猟兵\">Cazador</a>, <a href=\"#/clase/JID_ローグ\">Pícaro</a>, <a href=\"#/clase/JID_セスタス\">Púgil</a>, <a href=\"#/clase/JID_レンジャー\">Rastreador</a>, <a href=\"#/clase/JID_シャドーシーカー\">Buscasombras</a>, <a href=\"#/clase/JID_トリックスター\">Truhan</a> y <a href=\"#/clase/JID_バトルモンク\">Monje soldado</a>.</li>\n<li><b>Acorazado:</b> <a href=\"#/clase/JID_兵士\">Soldado</a>, <a href=\"#/clase/JID_重装歩兵\">Soldado acorazado</a>, <a href=\"#/clase/JID_ヘヴィアーマー\">Hoplita</a> y <a href=\"#/clase/JID_フォートレス\">Caballero bastión</a>.</li>\n<li><b>Mago:</b> <a href=\"#/clase/JID_呪い師\">Augur</a>, <a href=\"#/clase/JID_シャーマン\">Chamán</a>, <a href=\"#/clase/JID_プリースト\">Sacerdote</a>, <a href=\"#/clase/JID_ウァテス\">Vate</a>, <a href=\"#/clase/JID_ビショップ\">Obispo</a>, <a href=\"#/clase/JID_ドルイド\">Druida</a>, <a href=\"#/clase/JID_ワイズマン\">Docto</a>, <a href=\"#/clase/JID_覚者\">Iluminado</a>, y los magos montados al desmontar (<a href=\"#/clase/JID_トルバドール\">Trovador</a>, <a href=\"#/clase/JID_ヴァルキュリウム\">Valquiria</a>, <a href=\"#/clase/JID_カラドリオス\">Caladrio</a>, <a href=\"#/clase/JID_バイヴ・カハ\">Badb Catha</a>).</li>\n<li><b>Montado:</b> <a href=\"#/clase/JID_軽騎兵\">Jinete ligero</a>, <a href=\"#/clase/JID_バーディンガー\">Jinete bardado</a>, <a href=\"#/clase/JID_トルバドール\">Trovador</a>, <a href=\"#/clase/JID_ハイエピタフ\">Prodigio</a>, <a href=\"#/clase/JID_オリハルディア\">Auricalcado</a>, <a href=\"#/clase/JID_セーレ\">Seir</a>, <a href=\"#/clase/JID_ヴァルキュリウム\">Valquiria</a>. <a href=\"#/clase/JID_カタフラクト\">Catafracto</a> y <a href=\"#/clase/JID_グレートナイト\">Jinete pesado</a> van en una variante pesada con los mismos costes.</li>\n<li><b>Ornius:</b> <a href=\"#/clase/JID_飛駝兵\">Jinete de ornius</a>, <a href=\"#/clase/JID_騎甲駝兵\">Jinete de ornius acorazado</a> y <a href=\"#/clase/JID_カラドリオス\">Caladrio</a>.</li>\n<li><b>Volador:</b> <a href=\"#/clase/JID_天翼兵\">Ala Celeste</a>, <a href=\"#/clase/JID_ドラグーン\">Jinete de baus</a>, <a href=\"#/clase/JID_聖天翼兵\">Jinete celeste</a>, <a href=\"#/clase/JID_ドラゴンマスター\">Paladín bau</a> y <a href=\"#/clase/JID_バイヴ・カハ\">Badb Catha</a>.</li>\n<li><b>Jinete del bosque:</b> <a href=\"#/clase/JID_フォレストナイト\">Jinete arquero</a> y <a href=\"#/clase/JID_ボウナイト\">Caballero arco</a>. <a href=\"#/clase/JID_戦車兵\">Cuadriguero</a> (carro) y <a href=\"#/clase/JID_戦象兵\">Jinete de elefantes</a> (unidad grande) tienen tipos propios.</li>\n</ul>\n<p>El acorazado no paga más que la infantería: lo que lo frena es su Mov bajo. La caballería pierde mucho Mov en bosque, desierto y escaleras. Al desmontar se pasa a mover a pie (o como mago).</p>"
     ],
     [
      "Clima y visibilidad",
@@ -533227,15 +535187,15 @@ window.WIKI={
    "secs": [
     [
      "En resumen",
-     "<ul>\n<li>Cada clase tiene uno o dos tipos: Infantería, Caballería, Acorazado, Vuelo, Bestia, Dragón o Muerto viviente.</li>\n<li>«Eficaz» dobla la Pot del arma y «muy eficaz» la triplica; también multiplica el bono de Ata de algunas habilidades de combate, pero nunca la Fue ni la Mag. Si un ataque tiene varias eficacias, solo cuenta la mayor.</li>\n<li>Arcos: muy eficaces contra voladores. Lanzas: eficaces contra caballería. Algunas espadas y lanzas pesadas son eficaces contra acorazados, y el Martillo es muy eficaz.</li>\n<li>Desmontar cambia el Mov y quita la debilidad de montado; un volador desmontado ya no teme a los arcos.</li>\n<li>El <a href=\"#/habilidad/SID_冥府の加護\">Favor infernal</a> reduce a la mitad el daño no eficaz; la <a href=\"#/habilidad/SID_救世の光\">Luz salvadora</a> de <a href=\"#/personaje/PID_イシュマール\">Eshmel</a> y la <a href=\"#/objeto/IID_清めの剣\">Espada purificadora</a> lo anulan.</li>\n</ul>"
+     "<ul>\n<li>Cada clase tiene uno o dos tipos: Infantería, Caballería, Acorazado, Vuelo, Bestia, Dragón o Muerto viviente.</li>\n<li>«Eficaz» dobla la Pot del arma y «muy eficaz» la triplica; también multiplica el bono de Ata de algunas habilidades de combate, pero nunca la Fue ni la Mag. Si un ataque tiene varias eficacias, solo cuenta la mayor.</li>\n<li>Arcos y balista: muy eficaces contra voladores. Lanzas: eficaces contra caballería. Flyssa, Mandoble, Alabarda y Ji son eficaces contra acorazados, y el Martillo es muy eficaz.</li>\n<li>Desmontar cambia el Mov y quita la debilidad de montado; un volador desmontado ya no teme a los arcos.</li>\n<li>El <a href=\"#/habilidad/SID_冥府の加護\">Favor infernal</a> reduce a la mitad el daño no eficaz; la <a href=\"#/habilidad/SID_救世の光\">Luz salvadora</a> de <a href=\"#/personaje/PID_イシュマール\">Eshmel</a> y la <a href=\"#/objeto/IID_清めの剣\">Espada purificadora</a> lo anulan.</li>\n</ul>"
     ],
     [
      "Qué clase es de cada tipo",
-     "<div class=\"tw\"><table class=\"md\"><tr><th>Tipo</th><th>Clases jugables</th></tr><tr><td>Infantería</td><td>Casi todas las de a pie y los jinetes desmontados</td></tr><tr><td>Acorazado (y además infantería)</td><td>Soldado, Soldado acorazado, Hoplita, Caballero bastión</td></tr><tr><td>Caballería</td><td>Jinete ligero, Jinete bardado, Trovador, Prodigio, Auricalcado, Seir, Valquiria, Jinete arquero, Caballero arco, Cuadriguero, Jinete de ornius, Jin. ornius acorazado, Caladrio, Jinete de elefantes</td></tr><tr><td>Caballería y Acorazado</td><td>Catafracto, Jinete pesado</td></tr><tr><td>Vuelo</td><td>Ala Celeste, Jinete de baus, Jinete celeste, Paladín bau, Badb Catha</td></tr></table></div>\n<p>Los enemigos añaden Bestia (osos, lobos, gigantes, digammas, Bestia marina), Dragón (Cetus y varios jefes finales), Bestia y Vuelo (Guivre, Harpía, Ruc) y Muerto viviente (esqueletos, momias, umbras y Necrodragón).</p>\n<p>Los jinetes de ornius son caballería, no voladores: no temen a los arcos, pero sí a las lanzas.</p>"
+     "<div class=\"tw\"><table class=\"md\"><tr><th>Tipo</th><th>Clases jugables</th></tr><tr><td>Infantería</td><td>Casi todas las de a pie y los jinetes desmontados</td></tr><tr><td>Acorazado (y además infantería)</td><td>Soldado, Soldado acorazado, Hoplita, Caballero bastión</td></tr><tr><td>Caballería</td><td>Jinete ligero, Jinete bardado, Trovador, Prodigio, Auricalcado, Seir, Valquiria, Jinete arquero, Caballero arco, Cuadriguero, Jinete de ornius, Jinete de ornius acorazado, Caladrio, Jinete de elefantes, El Cabalgador</td></tr><tr><td>Caballería y Acorazado</td><td>Catafracto, Jinete pesado</td></tr><tr><td>Vuelo</td><td>Ala Celeste, Jinete de baus, Jinete celeste, Paladín bau, Badb Catha</td></tr></table></div>\n<p>Los enemigos añaden Bestia (osos, lobos, jabalíes, gusanos, gigantes, digammas, Hidra pentacéfala, Bestia marina), Bestia y Vuelo (Guivre, Harpía, Ruc), Bestia y Acorazado (Diablo de las arenas), Dragón (Cetus, Bestia demoniaca y varios jefes finales; El Ocaso y La Tiniebla Absoluta también son Vuelo) y Muerto viviente (esqueletos, momias, umbras, Pilar del inframundo y La Tiniebla Absoluta). Los esqueletos montados también son Caballería, y el Necrodragón también es Dragón y Vuelo. Titanes, Gólem y Armadura animada son Infantería.</p>\n<p>Los jinetes de ornius son caballería, no voladores: no temen a los arcos, pero sí a las lanzas.</p>"
     ],
     [
      "Qué es eficaz contra qué",
-     "<div class=\"tw\"><table class=\"md\"><tr><th>Contra</th><th>Muy eficaz (×3)</th><th>Eficaz (×2)</th></tr><tr><td>Vuelo</td><td>Todos los arcos y la balista</td><td>Magias de viento (Viento, Vendaval de acero, Rueda de cristal, Excalibur)</td></tr><tr><td>Caballería</td><td>Antijinetes, Púas oscuras Τ</td><td>Casi todas las lanzas, Zanbato, Bardiche, Arco anticaballería</td></tr><tr><td>Acorazado</td><td>Martillo</td><td>Flyssa, Mandoble, Alabarda, Ji</td></tr><tr><td>Bestia</td><td>—</td><td>Arco de caza</td></tr><tr><td>Muerto viviente</td><td>Ruina celestial, Séptimo cielo+</td><td>Haz estelar, Ángeles, Rayo divino, Lanze, Canto de pureza</td></tr></table></div>\n<p>Algunas habilidades y técnicas también dan eficacia: <a href=\"#/habilidad/SID_燕返し\">Derribar</a> contra voladores, <a href=\"#/habilidad/SID_鎧通し\">Perforacorazas</a> y <a href=\"#/habilidad/SID_兜割り\">Destrozayelmos</a> contra acorazados, <a href=\"#/habilidad/SID_槍衾B\">Muro de lanzas</a> contra caballería, <a href=\"#/habilidad/SID_血閃\">Flebotomía</a> contra dragones. El icono de eficacia aparece en la ficha del arma.</p>\n<p><b>Anular la eficacia.</b> El <a href=\"#/objeto/IID_ゼピュロスの盾\">Escudo de Zephyrus</a> anula la eficacia contra voladores. <a href=\"#/habilidad/SID_黄金騎走\">Montura dorada</a> anula la eficacia contra caballería. Algunos enemigos llevan Negar antivoladores, antibestias, antidragones o antitodo.</p>"
+     "<div class=\"tw\"><table class=\"md\"><tr><th>Contra</th><th>Muy eficaz (×3)</th><th>Eficaz (×2)</th></tr><tr><td>Vuelo</td><td>Todos los arcos y la balista</td><td>Magias de viento (Viento, Vendaval de acero, Rueda de cristal, Excalibur)</td></tr><tr><td>Caballería</td><td>Antijinetes, Púas oscuras Τ</td><td>Todas las lanzas, Zanbato, Bardiche, Arco anticaballería</td></tr><tr><td>Acorazado</td><td>Martillo</td><td>Flyssa, Mandoble, Alabarda, Ji</td></tr><tr><td>Bestia</td><td>—</td><td>Arco de caza</td></tr><tr><td>Muerto viviente</td><td>—</td><td>Ángeles, Haz estelar</td></tr><tr><td>Dragón</td><td>—</td><td>—</td></tr></table></div>\n<p>La tabla recoge solo armas. Algunas habilidades también dan eficacia al usarlas: las técnicas de combate <a href=\"#/habilidad/SID_燕返し\">Derribar</a> contra voladores, <a href=\"#/habilidad/SID_鎧通し\">Perforacorazas</a> y <a href=\"#/habilidad/SID_兜割り\">Destrozayelmos</a> contra acorazados y <a href=\"#/habilidad/SID_血閃\">Flebotomía</a> (técnica de la <a href=\"#/objeto/IID_アンスウェラー\">Respondedora</a>) contra dragones; la táctica de batallón <a href=\"#/habilidad/SID_槍衾B\">Muro de lanzas</a> contra caballería.</p>\n<p>Contra muertos vivientes hay además habilidades de ignición: <a href=\"#/habilidad/SID_白鴉烈光槍０\">Rayo divino</a> y <a href=\"#/habilidad/SID_白鴉烈光槍３\">Séptimo cielo</a> son eficaces (×2), y <a href=\"#/habilidad/SID_白鴉烈光槍４\">Séptimo cielo+</a> y <a href=\"#/habilidad/SID_白鴉烈光槍５\">Ruina celestial</a>, variantes del mismo ataque de <a href=\"#/personaje/PID_イシュマール\">Eshmel</a>, muy eficaces (×3). <a href=\"#/habilidad/SID_ランツェ\">Lanze</a>, de <a href=\"#/personaje/PID_オルヘル\">Orchel</a>, es eficaz. <a href=\"#/habilidad/SID_滅冥の歌\">Canto de pureza</a>, de <a href=\"#/personaje/PID_レダ\">Leda</a> en el nivel 10, hace eficaces contra muertos vivientes a los aliados al alcance hasta la siguiente fase.</p>\n<p>El icono de eficacia aparece junto al arma en el menú Atacar: una flecha si es eficaz, dos si es muy eficaz.</p>\n<p><b>Anular la eficacia.</b> El <a href=\"#/objeto/IID_ゼピュロスの盾\">Escudo de Zephyrus</a> anula la eficacia contra voladores. <a href=\"#/habilidad/SID_黄金騎走\">Montura dorada</a> anula la eficacia contra caballería. Algunos enemigos llevan Negar antivoladores, antibestias, antidragones o antitodo.</p>"
     ],
     [
      "Desmontar",
@@ -535069,15 +537029,15 @@ window.WIKI={
     ],
     [
      "Equipo y tier list",
-     "<p>Consenso de varias listas<span class=\"gu-com\" title=\"Dato de la comunidad\"><span class=\"sr-only\">(dato de la comunidad)</span></span>. Coste = apoyo con Cai / Prestigio (+ pago); «Cap.» es el primero en que puedes pagarlo haciendo todo.</p>\n<div class=\"tw\"><table class=\"md\"><tr><th>Unidad</th><th>Coste</th><th>Cap.</th><th>Nota</th><th>Rol</th></tr><tr><td><a href=\"#/personaje/PID_カイ\">Cai</a></td><td>—</td><td>1</td><td>S</td><td>Híbrido montado (Caladrio)</td></tr><tr><td><a href=\"#/personaje/PID_グザラン\">Guzran</a></td><td>1/2</td><td>3</td><td>S/A+</td><td>Delantero (Shido)</td></tr><tr><td><a href=\"#/personaje/PID_ノクチュラ\">Noctula</a></td><td>1/4</td><td>5</td><td>A+</td><td>Tanque de esquiva (Púgil)</td></tr><tr><td><a href=\"#/personaje/PID_エスメラルダ\">Esmeralda</a></td><td>2/7 + misión</td><td>7</td><td>A+</td><td>Tanque con lanzas arrojadizas</td></tr><tr><td><a href=\"#/personaje/PID_ヌッツォ\">Nuzzuo</a></td><td>2/6 + 3 Arcos de hierro</td><td>7</td><td>A</td><td>Arquero montado</td></tr><tr><td><a href=\"#/personaje/PID_ピーテル\">Peter</a></td><td>—</td><td>1</td><td>A−</td><td>Cuadriguero</td></tr><tr><td><a href=\"#/personaje/PID_アレキサンドラ\">Alexandra</a></td><td>2/7</td><td>7</td><td>A−</td><td>Ala Celeste antimagos</td></tr><tr><td><a href=\"#/personaje/PID_ティアラ\">Tialla</a></td><td>—</td><td>1</td><td>B+/A−</td><td>Sanadora (Obispo o Trovador)</td></tr><tr><td><a href=\"#/personaje/PID_ソフィア\">Sofia</a></td><td>3/9</td><td>8</td><td>B+/A−</td><td>Sanadora de alcance</td></tr><tr><td><a href=\"#/personaje/PID_ウルタンド\">Ultand</a></td><td>—</td><td>6</td><td>B+</td><td>Apoyo con aura; Caladrio</td></tr><tr><td><a href=\"#/personaje/PID_ニネ\">Ninae</a></td><td>3/6 + Pez del paraíso</td><td>7</td><td>B+</td><td>Antimagia</td></tr><tr><td><a href=\"#/personaje/PID_ナジャ\">Nezha</a></td><td>3/6 + 3 Carnes de gusano</td><td>7</td><td>B+</td><td>Shido</td></tr><tr><td><a href=\"#/personaje/PID_セテス\">Seteth</a></td><td>3/6 + misión</td><td>7</td><td>B+</td><td>Jinete de baus</td></tr><tr><td><a href=\"#/personaje/PID_シロッコ\">Sirocco</a></td><td>3/9 + misión</td><td>8</td><td>B+</td><td>Mago con Espada trueno</td></tr><tr><td><a href=\"#/personaje/PID_オリンピア\">Olympia</a></td><td>3/8 + misión</td><td>8</td><td>B+</td><td>Maga de crítico</td></tr><tr><td><a href=\"#/personaje/PID_ムウ\">Mu</a></td><td>3/9 + 3 Glirmosas</td><td>8</td><td>B+</td><td>Espadachina</td></tr><tr><td><a href=\"#/personaje/PID_ヨーカイ\">Yang Jie</a></td><td>2/3 + evento</td><td>4</td><td>B</td><td>Sanador y tanque</td></tr><tr><td><a href=\"#/personaje/PID_ロレッタ\">Loretta</a></td><td>3/7 + 3 Espadas de hierro</td><td>7</td><td>B</td><td>Ala Celeste</td></tr><tr><td><a href=\"#/personaje/PID_マジーデ\">Majide</a></td><td>2/5 + evento</td><td>6</td><td>B−</td><td>Tanque temprano (Hoplita)</td></tr><tr><td><a href=\"#/personaje/PID_ゴライアス\">Goliath</a></td><td>3/7 + 3 Comidas de gigante</td><td>7</td><td>B−</td><td>Tanque</td></tr><tr><td><a href=\"#/personaje/PID_イニオニ\">Inyoni</a></td><td>3/8 + 6000 G</td><td>8</td><td>B−</td><td>Arquero de Fue</td></tr><tr><td><a href=\"#/personaje/PID_ダンテ\">Dante</a></td><td>3/10 + 8000 G</td><td>10</td><td>B−</td><td>Maga de apoyo</td></tr></table></div>\n<p>Builds según tu roster: <a href=\"#/equipo?ir=eq-equipamiento\">Mi partida › Equipo</a>.</p>\n<ul>\n<li><b>Cai:</b> Jinete de ornius → Jin. ornius acorazado → Caladrio, con lanza y <a href=\"#/objeto/IID_サンダーソード\">Espada trueno</a><span class=\"gu-com\" title=\"Dato de la comunidad\"><span class=\"sr-only\">(dato de la comunidad)</span></span>. El examen de Caladrio pide Magia negra B y Equitación D: sube su magia pronto. <a href=\"#/clase/JID_バーディンガー\">Jinete bardado</a> y Jinete de baus son las alternativas<span class=\"gu-com\" title=\"Dato de la comunidad\"><span class=\"sr-only\">(dato de la comunidad)</span></span>.</li>\n<li><b>Peter:</b> Cuadriguero con Caballo de Ferganá arregla su Fue baja<span class=\"gu-com\" title=\"Dato de la comunidad\"><span class=\"sr-only\">(dato de la comunidad)</span></span>.</li>\n<li><b>Guzran:</b> Shido si ya tienes tanque (Esmeralda); si no, Soldado acorazado → <a href=\"#/clase/JID_ヘヴィアーマー\">Hoplita</a><span class=\"gu-com\" title=\"Dato de la comunidad\"><span class=\"sr-only\">(dato de la comunidad)</span></span>.</li>\n<li><b>Tialla y Ultand:</b> Tialla cura; Ultand cura un poco al vecino tras cada combate y le sube la Evit, así que va pegada a quien ataca. Con Sofia en el equipo, Tialla puede pasar a Trovador<span class=\"gu-com\" title=\"Dato de la comunidad\"><span class=\"sr-only\">(dato de la comunidad)</span></span>.</li>\n</ul>"
+     "<p>Consenso de varias listas<span class=\"gu-com\" title=\"Dato de la comunidad\"><span class=\"sr-only\">(dato de la comunidad)</span></span>. Coste = apoyo con Cai / Prestigio (+ pago); «Cap.» es el primero en que puedes pagarlo haciendo todo.</p>\n<div class=\"tw\"><table class=\"md\"><tr><th>Unidad</th><th>Coste</th><th>Cap.</th><th>Nota</th><th>Rol</th></tr><tr><td><a href=\"#/personaje/PID_カイ\">Cai</a></td><td>—</td><td>1</td><td>S</td><td>Híbrido montado (Caladrio)</td></tr><tr><td><a href=\"#/personaje/PID_グザラン\">Guzran</a></td><td>1/2</td><td>3</td><td>S/A+</td><td>Delantero (Shido)</td></tr><tr><td><a href=\"#/personaje/PID_ノクチュラ\">Noctula</a></td><td>1/4</td><td>5</td><td>A+</td><td>Tanque de esquiva (Púgil)</td></tr><tr><td><a href=\"#/personaje/PID_エスメラルダ\">Esmeralda</a></td><td>2/7 + misión</td><td>7</td><td>A+</td><td>Tanque con lanzas arrojadizas</td></tr><tr><td><a href=\"#/personaje/PID_ヌッツォ\">Nuzzuo</a></td><td>2/6 + 3 Arcos de hierro</td><td>7</td><td>A</td><td>Arquero montado</td></tr><tr><td><a href=\"#/personaje/PID_ピーテル\">Peter</a></td><td>—</td><td>1</td><td>A−</td><td>Cuadriguero</td></tr><tr><td><a href=\"#/personaje/PID_アレキサンドラ\">Alexandra</a></td><td>2/7</td><td>7</td><td>A−</td><td>Ala Celeste antimagos</td></tr><tr><td><a href=\"#/personaje/PID_ティアラ\">Tialla</a></td><td>—</td><td>1</td><td>B+/A−</td><td>Sanadora (Obispo o Trovador)</td></tr><tr><td><a href=\"#/personaje/PID_ソフィア\">Sofia</a></td><td>3/9</td><td>8</td><td>B+/A−</td><td>Sanadora de alcance</td></tr><tr><td><a href=\"#/personaje/PID_ウルタンド\">Ultand</a></td><td>—</td><td>6</td><td>B+</td><td>Apoyo con aura; Caladrio</td></tr><tr><td><a href=\"#/personaje/PID_ニネ\">Ninae</a></td><td>3/6 + Pez del paraíso</td><td>7</td><td>B+</td><td>Antimagia</td></tr><tr><td><a href=\"#/personaje/PID_ナジャ\">Nezha</a></td><td>3/6 + 3 Carnes de gusano</td><td>7</td><td>B+</td><td>Shido</td></tr><tr><td><a href=\"#/personaje/PID_セテス\">Seteth</a></td><td>3/6 + misión</td><td>7</td><td>B+</td><td>Jinete de baus</td></tr><tr><td><a href=\"#/personaje/PID_シロッコ\">Sirocco</a></td><td>3/9 + misión</td><td>8</td><td>B+</td><td>Mago con Espada trueno</td></tr><tr><td><a href=\"#/personaje/PID_オリンピア\">Olympia</a></td><td>3/8 + misión</td><td>8</td><td>B+</td><td>Maga de crítico</td></tr><tr><td><a href=\"#/personaje/PID_ムウ\">Mu</a></td><td>3/9 + 3 Glirmosas</td><td>8</td><td>B+</td><td>Espadachina</td></tr><tr><td><a href=\"#/personaje/PID_ヨーカイ\">Yang Jie</a></td><td>2/3 + evento</td><td>4</td><td>B</td><td>Sanador y tanque</td></tr><tr><td><a href=\"#/personaje/PID_ロレッタ\">Loretta</a></td><td>3/7 + 3 Espadas de hierro</td><td>7</td><td>B</td><td>Ala Celeste</td></tr><tr><td><a href=\"#/personaje/PID_マジーデ\">Majide</a></td><td>2/5 + evento</td><td>6</td><td>B−</td><td>Tanque temprano (Hoplita)</td></tr><tr><td><a href=\"#/personaje/PID_ゴライアス\">Goliath</a></td><td>3/7 + 3 Comidas de gigante</td><td>7</td><td>B−</td><td>Tanque</td></tr><tr><td><a href=\"#/personaje/PID_イニオニ\">Inyoni</a></td><td>3/8 + 6000 G</td><td>8</td><td>B−</td><td>Arquero de Fue</td></tr><tr><td><a href=\"#/personaje/PID_ダンテ\">Dante</a></td><td>3/10 + 8000 G</td><td>10</td><td>B−</td><td>Maga de apoyo</td></tr></table></div>\n<p>Builds según tu roster: <a href=\"#/equipo?ir=eq-equipamiento\">Mi partida › Equipo</a>.</p>\n<ul>\n<li><b>Cai:</b> Jinete de ornius → Jinete de ornius acorazado → Caladrio, con lanza y <a href=\"#/objeto/IID_サンダーソード\">Espada trueno</a><span class=\"gu-com\" title=\"Dato de la comunidad\"><span class=\"sr-only\">(dato de la comunidad)</span></span>. El examen de Caladrio pide Magia negra B y Equitación D: sube su magia pronto. <a href=\"#/clase/JID_バーディンガー\">Jinete bardado</a> y Jinete de baus son las alternativas<span class=\"gu-com\" title=\"Dato de la comunidad\"><span class=\"sr-only\">(dato de la comunidad)</span></span>.</li>\n<li><b>Peter:</b> Cuadriguero con Caballo de Ferganá arregla su Fue baja<span class=\"gu-com\" title=\"Dato de la comunidad\"><span class=\"sr-only\">(dato de la comunidad)</span></span>.</li>\n<li><b>Guzran:</b> Shido si ya tienes tanque (Esmeralda); si no, Soldado acorazado → <a href=\"#/clase/JID_ヘヴィアーマー\">Hoplita</a><span class=\"gu-com\" title=\"Dato de la comunidad\"><span class=\"sr-only\">(dato de la comunidad)</span></span>.</li>\n<li><b>Tialla y Ultand:</b> Tialla cura; Ultand cura un poco al vecino tras cada combate y le sube la Evit, así que va pegada a quien ataca. Con Sofia en el equipo, Tialla puede pasar a Trovador<span class=\"gu-com\" title=\"Dato de la comunidad\"><span class=\"sr-only\">(dato de la comunidad)</span></span>.</li>\n</ul>"
     ],
     [
      "Equipo montado",
-     "<p>En esta ruta casi todo rol rinde más montado. Con vínculo 5, la montura suma +25 de crecimiento y +5 fijos (el Cuadriguero, el doble). Clase más montura: <a href=\"#/clase/JID_トルバドール\">Trovador</a> 100, <a href=\"#/clase/JID_カラドリオス\">Caladrio</a> 95, <a href=\"#/clase/JID_戦車兵\">Cuadriguero</a> 95, <a href=\"#/clase/JID_ドラグーン\">Jinete de baus</a> 85, Jinete arquero 80, Ala Celeste y Jinete bardado 70. A pie, lo mejor de la Parte 1 da 65 (Tirador, Obispo).</p>\n<ul>\n<li><b>Solo cuenta montado:</b> en los niveles que se suben montado y en una clase de esa especie. La Parte 2 no tiene monturas.</li>\n<li><b>Debilidades:</b> las lanzas son eficaces contra la caballería y los arcos, muy eficaces contra los voladores. Desmontar quita la debilidad y también el bono.</li>\n<li><b>Línea del ornius:</b> <a href=\"#/clase/JID_飛駝兵\">Jinete de ornius</a> (examen del cap. 5, Lanza o Hacha D) con <a href=\"#/montura/RID_オルニウス\">Ornius salvaje</a> crece Vel +20 y Hab +15 desde el principio. Pide lanza o hacha, y sus clases no entrenan Magia negra: Caladrio se alcanza pasando por Chamán. <a href=\"#/clase/JID_ローグ\">Pícaro</a> no entrena Equitación.</li>\n<li><b>Vínculo pronto:</b> cada animal come una vez al día y el vínculo sube para quien le da de comer, así que la unidad tiene que estar reclutada. Con comida ★★★ del tipo y sabor correctos, vínculo 5 en 10 días; el cap. 5 tiene 27.</li>\n</ul>\n<div class=\"tw\"><table class=\"md\"><tr><th>Unidad</th><th>Build</th><th>Montura</th><th>Crecimiento (clase + montura)</th></tr><tr><td>Cai</td><td>Jinete de ornius → Chamán → Caladrio</td><td>Magonius negro</td><td>Vel 65, PV 60, Mag 60</td></tr><tr><td>Peter</td><td>Cazador → Cuadriguero</td><td>Caballo de Ferganá</td><td>Hab 85, PV 60, Def 60</td></tr><tr><td>Nuzzuo</td><td>Pícaro → Jinete arquero</td><td>Caballo salvaje</td><td>Vel 70, PV 65, Hab 60</td></tr><tr><td>Guzran</td><td>Gladiador → Jinete ligero → Jinete bardado</td><td>Caballo de Ferganá</td><td>PV 60, Fue 60, Hab 50</td></tr><tr><td>Seteth</td><td>Jinete de ornius → Jin. ornius acorazado → Jinete de baus</td><td>Ornius salvaje luego Bau salvaje</td><td>PV 60, Fue 60, Hab 55</td></tr><tr><td>Alexandra</td><td>Jinete de ornius → Ala Celeste</td><td>Ornius salvaje luego Bucephalus</td><td>Vel 70, Car 60, Sue 55</td></tr><tr><td>Ninae</td><td>Soldado → Ala Celeste</td><td>Pegaso salvaje</td><td>Res 60, PV 55, Sue 55</td></tr><tr><td>Ultand</td><td>Augur → Chamán → Caladrio</td><td>Magonius negro</td><td>PV 60, Mag 60, Sue 60</td></tr><tr><td>Tialla</td><td>Augur → Sacerdote → Trovador</td><td>Monoceronte</td><td>Sue 65, Res 65, Mag 60</td></tr><tr><td>Sofia</td><td>Augur → Sacerdote → Trovador</td><td>Monoceronte</td><td>Res 65, Mag 60, PV 50</td></tr><tr><td>Noctula</td><td>Gladiador → Púgil → Guerrero</td><td>— (guanteletes)</td><td>PV 65, Fue 55, Def 50</td></tr><tr><td>Esmeralda</td><td>Soldado → Soldado acorazado → Hoplita</td><td>— (tanque)</td><td>Def 75, Fue 70</td></tr></table></div>\n<ul>\n<li><b>Capturas del cap. 5:</b> 2 Caballos de Ferganá, 2 Magonius negros, 1 Caballo salvaje, 2 Ornius salvajes, 1 Bau salvaje, 1 Pegaso salvaje y 2 Monocerontes, más 2 Ornius salvajes y otro Pegaso para las misiones. El Ferganá, el Magonius negro y el Monoceronte son la especie rara de su campo: con cebo ★★★ sale el 50 % de las veces, y se puede repetir cada día porque la tirada se hace con cada cebo.</li>\n<li><b>Alternativas montadas:</b> Nezha de Jinete bardado; Esmeralda por la línea del ornius hasta Jinete de baus (Vel 45 en vez de 25) si otra unidad hace de tanque; Olympia o Dante de Caladrio. Están en <a href=\"#/equipo?ir=eq-equipamiento\">Mi partida › Equipo</a>.</li>\n<li><b>En los caps. 11–12 caben 8:</b> Cai, Tialla, Peter, Guzran, Noctula, Esmeralda, Nuzzuo y Alexandra o Seteth; los demás, en escaramuzas y mazmorras.</li>\n</ul>"
+     "<p>En esta ruta casi todo rol rinde más montado. Con vínculo 5, la montura suma +25 de crecimiento y +5 fijos (el Cuadriguero, el doble). Clase más montura: <a href=\"#/clase/JID_トルバドール\">Trovador</a> 100, <a href=\"#/clase/JID_カラドリオス\">Caladrio</a> 95, <a href=\"#/clase/JID_戦車兵\">Cuadriguero</a> 95, <a href=\"#/clase/JID_ドラグーン\">Jinete de baus</a> 85, Jinete arquero 80, Ala Celeste y Jinete bardado 70. A pie, lo mejor de la Parte 1 da 65 (Tirador, Obispo).</p>\n<ul>\n<li><b>Solo cuenta montado:</b> en los niveles que se suben montado y en una clase de esa especie. La Parte 2 no tiene monturas.</li>\n<li><b>Debilidades:</b> las lanzas son eficaces contra la caballería y los arcos, muy eficaces contra los voladores. Desmontar quita la debilidad y también el bono.</li>\n<li><b>Línea del ornius:</b> <a href=\"#/clase/JID_飛駝兵\">Jinete de ornius</a> (examen del cap. 5, Lanza o Hacha D) con <a href=\"#/montura/RID_オルニウス\">Ornius salvaje</a> crece Vel +20 y Hab +15 desde el principio. Pide lanza o hacha, y sus clases no entrenan Magia negra: Caladrio se alcanza pasando por Chamán. <a href=\"#/clase/JID_ローグ\">Pícaro</a> no entrena Equitación.</li>\n<li><b>Vínculo pronto:</b> cada animal come una vez al día y el vínculo sube para quien le da de comer, así que la unidad tiene que estar reclutada. Con comida ★★★ del tipo y sabor correctos, vínculo 5 en 10 días; el cap. 5 tiene 27.</li>\n</ul>\n<div class=\"tw\"><table class=\"md\"><tr><th>Unidad</th><th>Build</th><th>Montura</th><th>Crecimiento (clase + montura)</th></tr><tr><td>Cai</td><td>Jinete de ornius → Chamán → Caladrio</td><td>Magonius negro</td><td>Vel 65, PV 60, Mag 60</td></tr><tr><td>Peter</td><td>Cazador → Cuadriguero</td><td>Caballo de Ferganá</td><td>Hab 85, PV 60, Def 60</td></tr><tr><td>Nuzzuo</td><td>Pícaro → Jinete arquero</td><td>Caballo salvaje</td><td>Vel 70, PV 65, Hab 60</td></tr><tr><td>Guzran</td><td>Gladiador → Jinete ligero → Jinete bardado</td><td>Caballo de Ferganá</td><td>PV 60, Fue 60, Hab 50</td></tr><tr><td>Seteth</td><td>Jinete de ornius → Jinete de ornius acorazado → Jinete de baus</td><td>Ornius salvaje luego Bau salvaje</td><td>PV 60, Fue 60, Hab 55</td></tr><tr><td>Alexandra</td><td>Jinete de ornius → Ala Celeste</td><td>Ornius salvaje luego Bucephalus</td><td>Vel 70, Car 60, Sue 55</td></tr><tr><td>Ninae</td><td>Soldado → Ala Celeste</td><td>Pegaso salvaje</td><td>Res 60, PV 55, Sue 55</td></tr><tr><td>Ultand</td><td>Augur → Chamán → Caladrio</td><td>Magonius negro</td><td>PV 60, Mag 60, Sue 60</td></tr><tr><td>Tialla</td><td>Augur → Sacerdote → Trovador</td><td>Monoceronte</td><td>Sue 65, Res 65, Mag 60</td></tr><tr><td>Sofia</td><td>Augur → Sacerdote → Trovador</td><td>Monoceronte</td><td>Res 65, Mag 60, PV 50</td></tr><tr><td>Noctula</td><td>Gladiador → Púgil → Guerrero</td><td>— (guanteletes)</td><td>PV 65, Fue 55, Def 50</td></tr><tr><td>Esmeralda</td><td>Soldado → Soldado acorazado → Hoplita</td><td>— (tanque)</td><td>Def 75, Fue 70</td></tr></table></div>\n<ul>\n<li><b>Capturas del cap. 5:</b> 2 Caballos de Ferganá, 2 Magonius negros, 1 Caballo salvaje, 2 Ornius salvajes, 1 Bau salvaje, 1 Pegaso salvaje y 2 Monocerontes, más 2 Ornius salvajes y otro Pegaso para las misiones. El Ferganá, el Magonius negro y el Monoceronte son la especie rara de su campo: con cebo ★★★ sale el 50 % de las veces, y se puede repetir cada día porque la tirada se hace con cada cebo.</li>\n<li><b>Alternativas montadas:</b> Nezha de Jinete bardado; Esmeralda por la línea del ornius hasta Jinete de baus (Vel 45 en vez de 25) si otra unidad hace de tanque; Olympia o Dante de Caladrio. Están en <a href=\"#/equipo?ir=eq-equipamiento\">Mi partida › Equipo</a>.</li>\n<li><b>En los caps. 11–12 caben 8:</b> Cai, Tialla, Peter, Guzran, Noctula, Esmeralda, Nuzzuo y Alexandra o Seteth; los demás, en escaramuzas y mazmorras.</li>\n</ul>"
     ],
     [
      "Métodos de minmax",
-     "<p>Principios comunes en <a href=\"#/guia/minmax\">Min-max</a>; lo propio de la ruta de Cai:</p>\n<ul>\n<li><b>EXP:</b> la batalla principal no basta. Gasta los turnos que sobran en escaramuzas y en las mazmorras (las alcantarillas de Dagsion no gastan turno) y lleva siempre las plazas llenas. El nivel enemigo sigue a tus 10 unidades más altas (<a href=\"#/guia/experiencia-y-niveles\">Experiencia y niveles</a>, <a href=\"#/guia/escaramuzas\">Escaramuzas</a>).</li>\n<li><b>Crecimientos:</b> cambia de clase antes de cada tope y aprovecha los mínimos de clase al aprobar (<a href=\"#/trucos?s=minimos\">Mínimos</a>, <a href=\"#/trucos?s=secuencia\">Secuencia de subidas</a>).</li>\n<li><b>Monturas, solo si sirven:</b> el vínculo suma atributos y crecimientos solo en una clase montada de la misma especie (cualquier ornius vale para cualquier clase de ornius): ornius (Jinete de ornius, Jin. ornius acorazado, Caladrio), caballo (Jinete ligero, Cuadriguero, Jinete arquero, Jinete bardado, Trovador), pegaso (Ala Celeste) y bau (Jinete de baus). Una por unidad que vaya a montar, capturada pronto: cada combate montado suma 1 de vínculo y el crecimiento solo cuenta en los niveles que se ganan montado. En la Parte 2 se quedan guardadas y vuelven en la Parte 3 con Cai (<a href=\"#/guia/monturas\">Monturas</a>).</li>\n<li><b>Cuadriguero:</b> dobla lo que da la montura. Con caballo, la Fue llega a +15, igual que Forajido: rinde sobre todo en PV, Hab y Def (<a href=\"#/clase/JID_戦車兵\">Cuadriguero</a>).</li>\n<li><b>Apoyos:</b> comidas, regalos y Teatro cada semana; apoyo 3 con Cai antes de llegar al rango que pide cada recluta, sobre todo los seis de rango 10 (<a href=\"#/guia/comidas\">Comidas</a>, <a href=\"#/trucos?s=bonos-apoyo\">Mejoras de apoyo</a>).</li>\n<li><b>Dinero:</b> 205 350 G en misiones, 80 000 G en Desvíos y 16 000 G de Formación; los reclutas de pago cuestan 31 000 G. Lo que quede al cerrar el cap. 12 se pierde: gástalo en equipo y refinado (<a href=\"#/guia/tiendas\">Tiendas</a>).</li>\n<li><b>Prestigio:</b> misiones (6270 entre las 79), Desvíos (600), audiencias (+50 cada una, 24 como máximo), batallas principales e historia. Sobran unos 3000: salta primero las misiones baratas y lejanas (<a href=\"#/guia/prestigio\">Prestigio</a>).</li>\n</ul>"
+     "<p>Principios comunes en <a href=\"#/guia/minmax\">Min-max</a>; lo propio de la ruta de Cai:</p>\n<ul>\n<li><b>EXP:</b> la batalla principal no basta. Gasta los turnos que sobran en escaramuzas y en las mazmorras (las alcantarillas de Dagsion no gastan turno) y lleva siempre las plazas llenas. El nivel enemigo sigue a tus 10 unidades más altas (<a href=\"#/guia/experiencia-y-niveles\">Experiencia y niveles</a>, <a href=\"#/guia/escaramuzas\">Escaramuzas</a>).</li>\n<li><b>Crecimientos:</b> cambia de clase antes de cada tope y aprovecha los mínimos de clase al aprobar (<a href=\"#/trucos?s=minimos\">Mínimos</a>, <a href=\"#/trucos?s=secuencia\">Secuencia de subidas</a>).</li>\n<li><b>Monturas, solo si sirven:</b> el vínculo suma atributos y crecimientos solo en una clase montada de la misma especie (cualquier ornius vale para cualquier clase de ornius): ornius (Jinete de ornius, Jinete de ornius acorazado, Caladrio), caballo (Jinete ligero, Cuadriguero, Jinete arquero, Jinete bardado, Trovador), pegaso (Ala Celeste) y bau (Jinete de baus). Una por unidad que vaya a montar, capturada pronto: cada combate montado suma 1 de vínculo y el crecimiento solo cuenta en los niveles que se ganan montado. En la Parte 2 se quedan guardadas y vuelven en la Parte 3 con Cai (<a href=\"#/guia/monturas\">Monturas</a>).</li>\n<li><b>Cuadriguero:</b> dobla lo que da la montura. Con caballo, la Fue llega a +15, igual que Forajido: rinde sobre todo en PV, Hab y Def (<a href=\"#/clase/JID_戦車兵\">Cuadriguero</a>).</li>\n<li><b>Apoyos:</b> comidas, regalos y Teatro cada semana; apoyo 3 con Cai antes de llegar al rango que pide cada recluta, sobre todo los seis de rango 10 (<a href=\"#/guia/comidas\">Comidas</a>, <a href=\"#/trucos?s=bonos-apoyo\">Mejoras de apoyo</a>).</li>\n<li><b>Dinero:</b> 205 350 G en misiones, 80 000 G en Desvíos y 16 000 G de Formación; los reclutas de pago cuestan 31 000 G. Lo que quede al cerrar el cap. 12 se pierde: gástalo en equipo y refinado (<a href=\"#/guia/tiendas\">Tiendas</a>).</li>\n<li><b>Prestigio:</b> misiones (6270 entre las 79), Desvíos (600), audiencias (+50 cada una, 24 como máximo), batallas principales e historia. Sobran unos 3000: salta primero las misiones baratas y lejanas (<a href=\"#/guia/prestigio\">Prestigio</a>).</li>\n</ul>"
     ],
     [
      "Errores de las fuentes",

@@ -37,7 +37,7 @@ function homeTips() {
       `<button class="hm-q" type="button" data-pal aria-haspopup="dialog" aria-keyshortcuts="/ Control+K">${navIcon('q')}<span>${t('Busca un personaje, objeto, lugar…')}</span><kbd aria-hidden="true">/</kbd></button>` +
       (rec.length ? `<p class="hm-rec"><span>${t('Recientes:')}</span>${rec.map(r => `<a href="${esc(r.href)}">${esc(r.label)}</a>`).join('')}</p>` : '') + '</div>';
   }
-  /** Recomendadas (game8 style): what most visits come for, first; the min-max guide of the chosen route */
+  /** Recomendadas: what most visits come for, first; the min-max guide of the chosen route */
   function recommended() {
     const r = ctxChosen() ? ctxGet().route : '', mm = r && (W.guias || []).some(g => g.id === `minmax-${r}`) ? `minmax-${r}` : 'minmax';
     const items = [[`#/guia/${mm}`, 'cap', r && mm !== 'minmax' ? t('Min-max de {r}', { r: ROUTE_NAME[r] }) : t('Min-max por ruta')],

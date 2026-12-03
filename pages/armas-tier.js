@@ -88,9 +88,10 @@ function armsSrcLine(s) {
       : x.routes.length ? esc(list(x.routes.map(k => ROUTE_NAME[k]))) : '') || '—';
     const row = x => { const it = ITEMS[x.iid], w = it.weapon, rk = rankOf(x.iid);
       const tags = [...x.marks.map(m => MARK[m](x.cap)), rk && t('Rango {r}', { r: rk })].filter(Boolean).map(s => `<span class="mm-tag">${esc(s)}</span>`).join('');
-      return `<details class="aw-u"><summary>${itemIco(x.iid, 'ico')}<span class="aw-n">${esc(nm(it))}</span><span class="mm-tag">${x.tier}</span>${armsCurseTag(x.iid)}<span class="aw-w">${when(x)}</span></summary><div class="aw-b">` + (tags ? `<p>${tags}</p>` : '') +
+      return `<details class="aw-u"><summary>${itemIco(x.iid, 'ico')}<span class="aw-n">${esc(nm(it))}</span>${effIcons(x.iid, { size: 'inline' })}<span class="mm-tag">${x.tier}</span>${armsCurseTag(x.iid)}<span class="aw-w">${when(x)}</span></summary><div class="aw-b">` + (tags ? `<p>${tags}</p>` : '') +
         `<p>${esc(LANG === 'en' ? x.why_en : x.why)} ${COM()}</p>` + (x.src ? `<p>${armsSrcLine(x.src)}</p>` : '') +
         `<p class="mut">${t('Pot {m}, peso {w}', { m: w.might, w: w.weight })} · ${L('objeto', x.iid, t('Ficha'))}</p>` +
+        (w.effective ? `<p>${t('Eficaz contra')}: ${effIcons(x.iid)}</p>` : '') +
         (x.web ? `<p class="mut">${esc(LANG === 'en' ? x.web.en : x.web.es)}</p>` : '') + '</div></details>'; };
     const types = Object.keys(cat).filter(ty => !arma || ty === arma);
     const body = types.length ? types.map(ty => `<section class="card aw-g"><h2>${t(ARMS_H[ty] || ty)}</h2>${cat[ty].map(row).join('')}</section>`).join('')

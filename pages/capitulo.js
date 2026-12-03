@@ -118,7 +118,7 @@
     // a barter whose payment cannot be had on this route and part is dropped too
     const sellable = (where, i) => !r0 || !(ITEMS[i]?.obtain || []).some(o => o.type === 'barter' && o.where === where) || (ITEMS[i].obtain || []).some(o => o.type === 'barter' && o.where === where && barterOk(o, r0, c.key));
     const shop = Object.entries(c.news.shop).filter(([where]) => spotAccess(spotOfLabel(where), c.route, c.key).ok).map(([where, ids]) => [where, ids.filter(i => sellable(where, i))]).filter(([, ids]) => ids.length).map(([where, ids]) =>  // places closed on this route and part are left out
-      `<div class="cp-shop"><span>${spotA(spotOfLabel(where), dt(where))}</span>${list(ids.map(i => itemIco(i, 'ico') + L('objeto', i)))}</div>`).join('');
+      `<div class="cp-shop"><span>${spotA(spotOfLabel(where), dt(where))}</span>${list(ids.map(i => itemIco(i, 'ico') + L('objeto', i) + effIcons(i, { size: 'inline' })))}</div>`).join('');
     return kvRows([
       [t('Se unen'), list(c.joins.map(n => nl(n) + esc(jr(n))))],
       [t('Se van'), list(c.leaves.map(nl))],

@@ -340,10 +340,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["apoyos"]={
     "Ala Celeste",
     "Badb Catha",
     "Caladrio",
-    "Jin. ornius acorazado",
     "Jinete celeste",
     "Jinete de baus",
     "Jinete de ornius",
+    "Jinete de ornius acorazado",
     "Paladín bau"
    ]
   }
@@ -17852,7 +17852,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["apoyos"]={
    "in_game": true,
    "fwuk": [
     "Dietrich - Ravishing Shadow",
-    "Game8’s version"
+    "’s version"
    ]
   },
   {
@@ -18084,7 +18084,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["apoyos"]={
    "in_game": true,
    "fwuk": [
     "Cai - Hell's-Eye",
-    "Game8’s version"
+    "’s version"
    ]
   },
   {
@@ -18147,7 +18147,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["apoyos"]={
    "in_game": true,
    "fwuk": [
     "Leda - Siren of the Six-String",
-    "Game8’s version"
+    "’s version"
    ]
   },
   {
@@ -18754,7 +18754,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["apoyos"]={
   },
   {
    "t": "Si te saltas la C dentro de su ventana, la B y la A de esa pareja ya no salen; solo se arregla rejugando el capítulo desde la Sala de los obeliscos.",
-   "o": "web:IGN vía"
+   "o": "Vía"
   },
   {
    "t": "Ver una conversación suma puntos de apoyo a la pareja (支援加算値 = 50; 0 en las de Eshmel).",
@@ -18762,7 +18762,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["apoyos"]={
   },
   {
    "t": "Los bonos de pareja se activan desde el nivel 2 con la pareja adyacente y no crecen; los de clase crecen del nivel 2 al 5.",
-   "o": "datos ( sin niveles; Job por nivel) + web:Faerghast y otros, hoja «Fire Emblem: Fortune's Weave Support Bonuses» (Google Sheets 1rqy2jDs_48jSQnO936srgHRvwwDQG0Br93Q7f7iPeb0)"
+   "o": "Datos ( sin niveles; Job por nivel) + y otros, hoja «Fire Emblem: Fortune's Weave Support Bonuses» (Google Sheets 1rqy2jDs_48jSQnO936srgHRvwwDQG0Br93Q7f7iPeb0)"
   }
  ]
 };

@@ -268,7 +268,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
   "IID_ダ・ミナの弓": "Arco de Da Mina",
   "IID_ダ・ミナの剣": "Espada de Da Mina",
   "PID_SC11_12_騎甲駝兵": "Soldado de Saramis",
-  "JID_騎甲駝兵": "Jin. ornius acorazado",
+  "JID_騎甲駝兵": "Jinete de ornius acorazado",
   "PID_SC11_12_重装歩兵": "Soldado de Saramis",
   "IID_ナイトキラー": "Antijinetes",
   "PID_SC11_12_ブリガンド": "Soldado de Saramis",
@@ -5240,8 +5240,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "extra": [
     [
-     "Lind incendia filas enteras: retira a todos hacia el sur el primer turno y aguanta sobre las casillas verdes de curación. Usa el Destello purificador contra los soldados del inframundo y remata con Hong Hua. Unos 14 turnos.",
-     "https://allthings.how/?p=190390"
+     "Lind incendia filas enteras: retira a todos hacia el sur el primer turno y aguanta sobre las casillas verdes de curación. Usa el Destello purificador contra los soldados del inframundo y remata con Hong Hua. Unos 14 turnos."
     ]
    ],
    "m": "Tr065/SC00_05",
@@ -5533,8 +5532,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "extra": [
     [
-     "Toma la joya roja y después derrota a Nero (huye con poca vida y acaba la batalla). Desgasta con Peter y Tialla y remata con Cai; en un matorral Cai esquiva más.",
-     "https://fortunesweave.co.uk/chapters/cai/1/1"
+     "Toma la joya roja y después derrota a Nero (huye con poca vida y acaba la batalla). Desgasta con Peter y Tialla y remata con Cai; en un matorral Cai esquiva más."
     ]
    ],
    "m": "Tr000/SC11_01",
@@ -5825,8 +5823,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "extra": [
     [
-     "Castor guarda el norte; Cai, Tialla y Peter el sur. Las lanzas rinden bien contra los jinetes.",
-     "https://www.rpgsite.net/guide/21213-fire-emblem-fortunes-weave-part-i-cais-path-walkthrough"
+     "Castor guarda el norte; Cai, Tialla y Peter el sur. Las lanzas rinden bien contra los jinetes."
     ]
    ],
    "m": "Tr001/SC11_03",
@@ -6531,8 +6528,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "extra": [
     [
-     "Goliath es nivel 8. Divide en dos grupos (Ultand con Cai a la izquierda) y ataca desde lejos; las barricadas y los arqueros cubren el acceso norte. Sin cofres.",
-     "https://fortunesweave.co.uk/chapters/cai/1/3"
+     "Goliath es nivel 8. Divide en dos grupos (Ultand con Cai a la izquierda) y ataca desde lejos; las barricadas y los arqueros cubren el acceso norte. Sin cofres."
     ]
    ],
    "m": "Tr002x/SC11_04",
@@ -7293,8 +7289,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "extra": [
     [
-     "Cruza por el puente, no por los bajíos. Orchel y Bonaventure pueden curar. Para reclutar a Zarcone elige «negociar».",
-     "https://www.rpgsite.net/guide/21213-fire-emblem-fortunes-weave-part-i-cais-path-walkthrough"
+     "Cruza por el puente, no por los bajíos. Orchel y Bonaventure pueden curar. Para reclutar a Zarcone elige «negociar»."
     ]
    ],
    "m": "Tr003/",
@@ -7965,8 +7960,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "extra": [
     [
-     "Dos cofres (Zanbato y Escudo de hierro) que piden una llave: la llevan los caballeros que corren hacia ellos. Si un enemigo saquea un cofre, derrótalo para recuperarlo.",
-     "https://fortunesweave.co.uk/chapters/cai/1/5"
+     "Dos cofres (Zanbato y Escudo de hierro) que piden una llave: la llevan los caballeros que corren hacia ellos. Si un enemigo saquea un cofre, derrótalo para recuperarlo."
     ]
    ],
    "m": "Tr004/",
@@ -8554,12 +8548,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "extra": [
     [
-     "Niebla de guerra. En la esquina noroeste hay un cofre con Lingote; su llave la lleva un adivino cercano. Mata primero a los tres hechiceros que suben Def/Res a los enemigos cada turno.",
-     "https://fortunesweave.co.uk/chapters/cai/1/6"
+     "Niebla de guerra. En la esquina noroeste hay un cofre con Lingote; su llave la lleva un adivino cercano. Mata primero a los tres hechiceros que suben Def/Res a los enemigos cada turno."
     ],
     [
-     "Una unidad voladora llega rápido al hechicero del oeste.",
-     "https://gamewith.jp/fefw/577387"
+     "Una unidad voladora llega rápido al hechicero del oeste."
     ]
    ],
    "m": "Tr005/SC11_07",
@@ -9274,12 +9266,10 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "extra": [
     [
-     "Recoge en el turno 1 la Espada purificadora que deja Talimun (eficaz contra muertos vivientes). Los obstáculos bajos frenan a la infantería.",
-     "https://fortunesweave.co.uk/chapters/cai/1/7"
+     "Recoge en el turno 1 la Espada purificadora que deja Talimun (eficaz contra muertos vivientes). Los obstáculos bajos frenan a la infantería."
     ],
     [
-     "Inyoni recupera su reserva de vida y se potencia al romperla: acaba con él en un solo turno. Dispara una flecha de largo alcance cada 3 turnos; baja a los pegasos.",
-     "https://gamewith.jp/fefw/577587"
+     "Inyoni recupera su reserva de vida y se potencia al romperla: acaba con él en un solo turno. Dispara una flecha de largo alcance cada 3 turnos; baja a los pegasos."
     ]
    ],
    "m": "Tr007/SC11_09",
@@ -10152,8 +10142,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "extra": [
     [
-     "Buccar cambia de bando en el turno 3. Explosivos y armas perforantes ayudan. Termina en un duelo de evento.",
-     "https://www.rpgsite.net/guide/21213-fire-emblem-fortunes-weave-part-i-cais-path-walkthrough"
+     "Buccar cambia de bando en el turno 3. Explosivos y armas perforantes ayudan. Termina en un duelo de evento."
     ]
    ],
    "m": "Tr008/SC11_10",
@@ -10545,8 +10534,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "extra": [
     [
-     "Niebla de guerra en Utopía; derrota a Zenzele. Aurora trae Curar, Recuperar, Fortificar y Teletransporte.",
-     "https://www.rpgsite.net/guide/21213-fire-emblem-fortunes-weave-part-i-cais-path-walkthrough"
+     "Niebla de guerra en Utopía; derrota a Zenzele. Aurora trae Curar, Recuperar, Fortificar y Teletransporte."
     ]
    ],
    "m": "Tr009/SC11_11",
@@ -11259,8 +11247,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "extra": [
     [
-     "Tu círculo mágico inicial sube Def y Res: aguanta en él. El de Theodora le da esquiva, defensa y curación, así que atráela fuera. Un jinete de camello salta el muro tras su aviso.",
-     "https://gamewith.jp/fefw/577621"
+     "Tu círculo mágico inicial sube Def y Res: aguanta en él. El de Theodora le da esquiva, defensa y curación, así que atráela fuera. Un jinete de camello salta el muro tras su aviso."
     ]
    ],
    "m": "Tr008/SC11_12",
@@ -12043,8 +12030,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "extra": [
     [
-     "Tu equipo va al este y los invitados al oeste. La casilla del sureste da +40 de esquiva; el grupo del norte no sale de su casilla de bonificación.",
-     "https://www.rpgsite.net/guide/21213-fire-emblem-fortunes-weave-part-i-cais-path-walkthrough"
+     "Tu equipo va al este y los invitados al oeste. La casilla del sureste da +40 de esquiva; el grupo del norte no sale de su casilla de bonificación."
     ],
     [
      "Si reclutaste a Goliath, al terminar tu primera fase no entra él como invitado sino un soldado de Bertrand que le sustituye.",
@@ -13190,8 +13176,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "extra": [
     [
-     "La barrera cae al activar dos interruptores o al derrotar a Castor. Cada círculo mágico funciona una vez: mueve a Cai entre ellos. Divide en dos grupos con su propio sanador.",
-     "https://gamewith.jp/fefw/577780"
+     "La barrera cae al activar dos interruptores o al derrotar a Castor. Cada círculo mágico funciona una vez: mueve a Cai entre ellos. Divide en dos grupos con su propio sanador."
     ],
     [
      "Goliath, Maxim y Dante luchan aquí como enemigos; si ya los reclutaste, en su lugar sale un sustituto.",
@@ -13369,8 +13354,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "extra": [
     [
-     "Batalla tutorial contra bandidos.",
-     "https://www.rpgsite.net/guide/21212-fire-emblem-fortunes-weave-part-i-dietrichs-path-walkthrough"
+     "Batalla tutorial contra bandidos."
     ]
    ],
    "m": "Tr011/SC12_00",
@@ -13585,8 +13569,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "extra": [
     [
-     "La Bendición de Fortuna se activa en el turno 2.",
-     "https://www.rpgsite.net/guide/21212-fire-emblem-fortunes-weave-part-i-dietrichs-path-walkthrough"
+     "La Bendición de Fortuna se activa en el turno 2."
     ]
    ],
    "m": "Tr012/SC12_01",
@@ -13934,8 +13917,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "extra": [
     [
-     "El objetivo cambia a mitad de batalla: hay que derrotar a Anatolia.",
-     "https://www.rpgsite.net/guide/21212-fire-emblem-fortunes-weave-part-i-dietrichs-path-walkthrough"
+     "El objetivo cambia a mitad de batalla: hay que derrotar a Anatolia."
     ]
    ],
    "m": "Tr015/SC12_03",
@@ -15058,8 +15040,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "extra": [
     [
-     "Límite de 10 turnos para accionar los interruptores.",
-     "https://www.rpgsite.net/guide/21212-fire-emblem-fortunes-weave-part-i-dietrichs-path-walkthrough"
+     "Límite de 10 turnos para accionar los interruptores."
     ]
    ],
    "m": "Tr015/SC12_08",
@@ -20954,8 +20935,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "extra": [
     [
-     "Fase 1: separa flancos izquierdo y derecho y vigila la artillería; no golpees al Blandidor con ella o llamará refuerzos. Fase 2: Dietrich contra Mars en solitario.",
-     "https://fortunesweave.co.uk/chapters/dietrich/1/12"
+     "Fase 1: separa flancos izquierdo y derecho y vigila la artillería; no golpees al Blandidor con ella o llamará refuerzos. Fase 2: Dietrich contra Mars en solitario."
     ]
    ],
    "m": "Tr008/SC12_17",
@@ -24011,8 +23991,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "extra": [
     [
-     "Llueve del turno 5 al 9.",
-     "https://www.rpgsite.net/guide/21211-fire-emblem-fortunes-weave-part-i-theodoras-path-walkthrough"
+     "Llueve del turno 5 al 9."
     ]
    ],
    "m": "Tr028/SC13_04",
@@ -26744,8 +26723,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "extra": [
     [
-     "Límite de 20 turnos contra Nuzzuo.",
-     "https://www.rpgsite.net/guide/21211-fire-emblem-fortunes-weave-part-i-theodoras-path-walkthrough"
+     "Límite de 20 turnos contra Nuzzuo."
     ]
    ],
    "m": "Tr060/SC13_09",
@@ -27363,8 +27341,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "extra": [
     [
-     "Hazte con el Epimenio para ganar.",
-     "https://www.rpgsite.net/guide/21211-fire-emblem-fortunes-weave-part-i-theodoras-path-walkthrough"
+     "Hazte con el Epimenio para ganar."
     ]
    ],
    "m": "Tr052/SC13_10",
@@ -27792,8 +27769,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "extra": [
     [
-     "Competición de orbes durante 12 turnos.",
-     "https://www.rpgsite.net/guide/21211-fire-emblem-fortunes-weave-part-i-theodoras-path-walkthrough"
+     "Competición de orbes durante 12 turnos."
     ]
    ],
    "m": "Tr008/SC13_11",
@@ -30504,8 +30480,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "extra": [
     [
-     "Usa la llave del cofre antes de que caiga Balboa; Balboa suelta el Abanico de hierro de Lakshashi.",
-     "https://www.rpgsite.net/guide/21210-fire-emblem-fortunes-weave-part-i-ledas-path-walkthrough"
+     "Usa la llave del cofre antes de que caiga Balboa; Balboa suelta el Abanico de hierro de Lakshashi."
     ]
    ],
    "m": "Tr055/SC14_01",
@@ -30861,8 +30836,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "extra": [
     [
-     "Concurso de llamas de 10 turnos.",
-     "https://www.rpgsite.net/guide/21210-fire-emblem-fortunes-weave-part-i-ledas-path-walkthrough"
+     "Concurso de llamas de 10 turnos."
     ]
    ],
    "m": "Tr017/SC14_03",
@@ -36260,8 +36234,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "extra": [
     [
-     "Buccar cambia de bando en el turno 1.",
-     "https://www.rpgsite.net/guide/21210-fire-emblem-fortunes-weave-part-i-ledas-path-walkthrough"
+     "Buccar cambia de bando en el turno 1."
     ]
    ],
    "m": "Tr008/SC14_12",
@@ -38270,8 +38243,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "extra": [
     [
-     "Batalla difícil contra Martila y Guillermo.",
-     "https://www.rpgsite.net/guide/21210-fire-emblem-fortunes-weave-part-i-ledas-path-walkthrough"
+     "Batalla difícil contra Martila y Guillermo."
     ]
    ],
    "m": "Tr051/SC14_14",
@@ -39074,8 +39046,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "extra": [
     [
-     "Bertrand trae pronto refuerzos por las casillas de teletransporte del norte. Las llamas se extienden desde el turno 7: avanza al norte. Al final de cada corredor de artillería hay un cofre de armas cerrado; la llave la lleva un enemigo marcado (o ábrelo con un pícaro o explorador).",
-     "https://fortunesweave.co.uk/chapters/leda/1/12"
+     "Bertrand trae pronto refuerzos por las casillas de teletransporte del norte. Las llamas se extienden desde el turno 7: avanza al norte. Al final de cada corredor de artillería hay un cofre de armas cerrado; la llave la lleva un enemigo marcado (o ábrelo con un pícaro o explorador)."
     ],
     [
      "Goliath, Maxim y Dante luchan aquí como enemigos; si ya los reclutaste, en su lugar sale un sustituto.",
@@ -48275,8 +48246,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "extra": [
     [
-     "Todos los enemigos con nombre son de caballería: lleva armas anticaballería. Algunos genéricos tienen varias barras de vida. Atráelos por grupos. Creek suelta Espada relámpago +1 y un guerrero del oeste Martillo +1. Sube a nivel 37–38 con el Entrenamiento.",
-     "https://fortunesweave.co.uk/chapters/theodora/2/1"
+     "Todos los enemigos con nombre son de caballería: lleva armas anticaballería. Algunos genéricos tienen varias barras de vida. Atráelos por grupos. Creek suelta Espada relámpago +1 y un guerrero del oeste Martillo +1. Sube a nivel 37–38 con el Entrenamiento."
     ]
    ],
    "m": "Tr058/SC30_00",
@@ -49495,8 +49465,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "extra": [
     [
-     "Un explorador del sureste suelta Espada purificadora +1 y huye desde el turno 4; otro del oeste suelta Arco matacaballos +1 y se mueve desde el turno 8. Creek se une.",
-     "https://www.rpgsite.net/guide/21325-fire-emblem-fortunes-weave-part-2-war-walkthrough"
+     "Un explorador del sureste suelta Espada purificadora +1 y huye desde el turno 4; otro del oeste suelta Arco matacaballos +1 y se mueve desde el turno 8. Creek se une."
     ]
    ],
    "m": "Tr063/SC30_01",
@@ -50766,8 +50735,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "extra": [
     [
-     "Aswan y Tahonia deben sobrevivir (vuelven en la Parte 3). Nathan se une si Creek le da el golpe final.",
-     "https://www.rpgsite.net/guide/21325-fire-emblem-fortunes-weave-part-2-war-walkthrough"
+     "Aswan y Tahonia deben sobrevivir (vuelven en la Parte 3). Nathan se une si Creek le da el golpe final."
     ]
    ],
    "m": "Tr064/SC30_03",
@@ -53406,8 +53374,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "extra": [
     [
-     "Los gólems sueltan armas +1 (Mandoble, Jamadhar, Guja y Arco largo).",
-     "https://www.rpgsite.net/guide/21325-fire-emblem-fortunes-weave-part-2-war-walkthrough"
+     "Los gólems sueltan armas +1 (Mandoble, Jamadhar, Guja y Arco largo)."
     ]
    ],
    "m": "Tr068/SC30_06",
@@ -54597,8 +54564,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "extra": [
     [
-     "Rompe primero los escudos de las esquinas con golpes débiles. En su fase de capullo cada golpe la cura: solo golpes muy fuertes.",
-     "https://fortunesweave.co.uk/chapters/cai/2/6"
+     "Rompe primero los escudos de las esquinas con golpes débiles. En su fase de capullo cada golpe la cura: solo golpes muy fuertes."
     ]
    ],
    "m": "Tr010/SC30_07",
@@ -55891,8 +55857,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "extra": [
     [
-     "Lleva a Leda al destino. Envía al protagonista y a los fuertes por el oeste y evita los batallones del centro. La Bendición de Aurora ayuda mucho.",
-     "https://fortunesweave.co.uk/chapters/cai/2/6"
+     "Lleva a Leda al destino. Envía al protagonista y a los fuertes por el oeste y evita los batallones del centro. La Bendición de Aurora ayuda mucho."
     ]
    ],
    "m": "Tr010/SC30_08",
@@ -56683,8 +56648,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "extra": [
     [
-     "Llegan refuerzos en tres oleadas (turnos 3, 5 y 7) alrededor del punto de guardia central: mantenlo hasta la tercera.",
-     "https://fortunesweave.co.uk/chapters/shared/3/1"
+     "Llegan refuerzos en tres oleadas (turnos 3, 5 y 7) alrededor del punto de guardia central: mantenlo hasta la tercera."
     ]
    ],
    "m": "Tr010/SC00_06",
@@ -60276,8 +60240,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "extra": [
     [
-     "Señalado en foros como el mapa más difícil: niebla y mucho bosque que da esquiva al enemigo.",
-     "https://gamefaqs.gamespot.com/boards/559193-fire-emblem-fortunes-weave/81201042"
+     "Señalado en foros como el mapa más difícil: niebla y mucho bosque que da esquiva al enemigo."
     ]
    ],
    "m": "Tr026/SC00_08",
@@ -69941,8 +69904,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["batallas"]={
    ],
    "extra": [
     [
-     "Balor tiene 4 barras de vida; antes hay que destruir al menos 8 puertas. Hasta 25 unidades.",
-     "https://www.rpgsite.net/guide/21433-fire-emblem-fortunes-weave-part-iii-salvation-walkthrough"
+     "Balor tiene 4 barras de vida; antes hay que destruir al menos 8 puertas. Hasta 25 unidades."
     ]
    ],
    "m": "Tr085/SC00_15",

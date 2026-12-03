@@ -442,6 +442,13 @@ img.ico { width: 18px; height: 18px; object-fit: contain; vertical-align: -4px; 
 img.ico.ico-personaje { width: 22px; height: 22px; border-radius: 50%; object-fit: cover; object-position: 50% 15%; vertical-align: -6px; background: var(--chip2); }
 /* cursed treasures: the game shows their icon's frame in purple (TUT_Bmap_CursedTreasure_001); the icon is opaque, so it is tinted */
 img.ico-curse { filter: hue-rotate(-75deg) saturate(2) brightness(.82); }
+/* effectiveness (core.js effIcons) and unit types (unitTypeTags): the game's IconFactor_* icons; the bare type glyph is pale, so it sits on a dark tile */
+.eff { display: inline-flex; flex-wrap: wrap; gap: 2px var(--s2); vertical-align: middle; }
+.eff-t { white-space: nowrap; }
+img.eff-i { width: 20px; height: 20px; object-fit: contain; vertical-align: -5px; margin-right: 3px; }
+.eff-in { gap: 2px; margin-left: 2px; }
+.eff-in img.eff-i { width: 1.15em; height: 1.15em; vertical-align: -.2em; margin: 0; }
+img.eff-g { background: #2a1f18; border-radius: 3px; padding: 1px; }
 tr.on > td { background: var(--surface2); font-weight: 600; }  /* the refine step a «+N» link came for */
 
 /* ---------- listing filters, gift chips, supports and battles (pages/apoyos.js, batallas.js, mundo.js, mapa.js) ---------- */

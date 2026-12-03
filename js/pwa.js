@@ -25,7 +25,8 @@ function showUpdate(reg) {
 if (SW_OK) document.addEventListener('wiki:ready', () => {  // after the scripts: the first install must not compete with them
   navigator.serviceWorker.register('sw.js').then(reg => {
     const waiting = () => { if (reg.waiting && navigator.serviceWorker.controller) showUpdate(reg); };
-    waiting();
+    // a version already waiting at load (an older tab kept it from activating): take it now, silently; the next navigation uses it
+    if (reg.waiting && navigator.serviceWorker.controller) reg.waiting.postMessage('skip-waiting');
     reg.addEventListener('updatefound', () => {
       const w = reg.installing;
       w?.addEventListener('statechange', () => { if (w.state === 'installed') waiting(); });

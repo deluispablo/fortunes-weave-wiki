@@ -462,7 +462,7 @@
   function dificultad(qs) {
     const tb = ['parches', 'dlc'].includes(qs.t) ? qs.t : 'dif', D = G.difficulty || {}, DL = G.dlc || {};
     const wtab = w => tw(H(['Arma', 'Tipo', 'Pod.', 'Gol.', 'Crít.', 'Peso', 'Alc.', 'Usos', 'Efecto']), w.filter(i => i?.w?.type).map(i =>
-      [obj(i), esc(gx(i.w.type)), i.w.might, i.w.hit, i.w.crit, i.w.weight, (i.w.range || []).join('–'), i.w.uses, esc(i.desc ? gx(i.desc) : '')]));
+      [obj(i) + effIcons(i.id, { size: 'inline' }), esc(gx(i.w.type)), i.w.might, i.w.hit, i.w.crit, i.w.weight, (i.w.range || []).join('–'), i.w.uses, esc(i.desc ? gx(i.desc) : '')]));
     let body;
     if (tb === 'dif') {
       body = card(t('Normal y Difícil'), kv([['Nivel de los enemigos', t('igual en las dos')], ['Golpe y crítico enemigos en Normal', t('Golpe −30, Crítico −50 (en batallas rápidas solo Crítico −50)')],

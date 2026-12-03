@@ -13741,7 +13741,7 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["guerra"]={
    },
    {
     "id": "JID_騎甲駝兵",
-    "es": "Jin. ornius acorazado",
+    "es": "Jinete de ornius acorazado",
     "ranks": {
      "Lanza": "C",
      "Hacha": "C",

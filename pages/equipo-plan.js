@@ -79,10 +79,22 @@ function teamTargets(pid, route, key) {
     [mm?.best?.[0], t('clase recomendada')], [mm?.alt?.[0], t('alternativa a la recomendada')], [rec?.jid, t('clase avanzada recomendada')]]
     .filter(([j], i, a) => j && CLASSES[j] && teamCan(pid, j, partBlk(key)) && a.findIndex(x => x[0] === j) === i);
 }
-/** starting class: a recruit's class at the level they join with (core.js joinAt, upper end of the chapter's range); otherwise
-    the last of the game's default Part 1 classes (or the data class when it is higher) */
+/** a Part 1 recruit joining at `key` on `route`: the level the game gives them, BattleField 勧誘 − 1 of the chapter's last battle
+    (preparacion_batallas nivel.recluta; progresion.md §7, checked with Mikaela Nv17 and Alexandra Nv23), and the class of their
+    Growth list at that level. The autolevel takes that class straight from the list, with no route check (progresion.md D3), so a
+    route-locked class can be the one they arrive in. null for story joins, lords and Parts 2–3 */
+function teamJoin(pid, route, key) {
+  const jk = route ? joinKeyFor(pid, route, key) : null, cap = CAPS[jk];
+  if (!cap || cap.part !== 1 || !scoutedOn(pid, route)) return null;
+  const bs = ((window.WIKI_EXT || {}).preparacion_batallas?.rutas?.[route] || []).filter(x => x.cap === cap.n && x.nivel?.recluta);
+  const lv = bs.at(-1)?.nivel.recluta || cap.level?.[0];  // shortcut: 勧誘 0 means the army's base level − 1, not in the data; the range's floor stands in
+  const at = lvPath(pid).filter(([l]) => l <= lv).pop();
+  return lv && at ? { lv, key: jk, jid: at[1], es: at[2] } : null;
+}
+/** starting class: a recruit's class at the level they join with (teamJoin); otherwise the last of the game's default Part 1
+    classes (or the data class when it is higher) */
 function teamStart(pid, route, key) {
-  const j = route ? joinAt(pid, route, joinKeyFor(pid, route, key)) : null, jj = j?.classes.at(-1)?.[1];
+  const jj = teamJoin(pid, route, key)?.jid;
   if (jj && CLASSES[jj]) return jj;
   const cb = teamCombat(pid), defs = (cb.default_classes_p1 || []).map(teamJid).filter(Boolean), d = defs[defs.length - 1];
   return d && (CLASSES[d].tier || 0) >= (CLASSES[cb.class]?.tier || 0) ? d : cb.class;
@@ -139,14 +151,23 @@ const CUADRI = Object.keys(CLASSES).find(k => CLASSES[k].es === 'Cuadriguero');
 /** best bond-5 growth per stat among catchable horses: what a Cuadriguero stage adds twice (used by the class path search) */
 const CUADRI_HORSE = Object.fromEntries(STAT_KEYS.map(k => [k, Math.max(0, ...Object.values(MOUNTS).filter(m => m.kind === 'Caballo' && !m.unique_q).map(m => m.growth_by_bond?.['5']?.[k] || 0))]));
 /** best class path from the start class to `target` (one class per tier, each usable when reached). Order, from strongest:
-    fewest mount-type changes, current mount kept longest, listed masteries, the game's class tree, growth in the target's top stats */
-function teamPath(pid, target, route, weapon, key) {
+    fewest mount-type changes, current mount kept longest, listed masteries, the game's class tree, then — for a build that attacks (any main
+    weapon but white magic) — Spd growth along the path (the double attack: VA ≥ enemy Vel + 4 is the biggest damage jump), then growth in
+    the target's top stats. `all`: every valid path with its score [{path, sc}] (tests) */
+function teamPath(pid, target, route, weapon, key, all = false) {
   if (!weapon) {  // the first candidate weapon with a valid path is the build's main weapon
     for (const w of teamMainWeapons(pid, target, route, key)) { const p = teamPath(pid, target, route, w, key); if (p) return p; }
     return null;
   }
+  const found = [];
   const start = teamStart(pid, route, key), w = weapon, t0 = CLASSES[start]?.tier || 0, tT = CLASSES[target].tier;
-  if (tT <= t0) return null;
+  if (target === start)  // a recruit who arrives in the target class (teamJoin): the build is reached, nothing to take
+    return !(CLASSES[start].weapons_usable || []).includes(w) ? null : all ? [{ path: [], sc: [0, 1, 0, 0, 0, 0] }] : { path: [], weapon: w };
+  if (tT < t0) return null;
+  if (tT === t0) {  // a unit that joins at the target's tier (Part 3) changes class sideways: one exam, never a lower class
+    const ok = teamUsable(pid, target, route, w, new Set([w, ...supportOf(start), ...examExtra(target, new Set([w, ...supportOf(start)]), new Set(trainsOf(start)))]), partBlk(key));
+    return !ok ? null : all ? [{ path: [target], sc: [0, 1, 0, 0, 0, 0] }] : { path: [target], weapon: w };
+  }
   const top = teamTop(teamGrowth(pid, target));
   const byTier = t => Object.keys(CLASSES).filter(j => CLASSES[j].tier === t).sort();
   const base = new Set([w, ...supportOf(start)]);
@@ -157,8 +178,9 @@ function teamPath(pid, target, route, weapon, key) {
     for (let i = 1; i < kinds.length; i++) if (kinds[i] !== kinds[i - 1]) { changes++; kept = Math.min(kept, i - 1); }
     const mast = path.reduce((a, j) => a + (MAST_LIST[masteryOf(j)] || 0), 0);
     const tree = path.reduce((a, j, i) => a + (CLASSES[j].tree_prev === (i ? path[i - 1] : start) ? 1 : 0), 0);
-    const grow = path.reduce((a, j) => a + top.reduce((x, st) => x + teamGrowth(pid, j)[st] + (j === CUADRI ? 2 * CUADRI_HORSE[st] : 0), 0), 0);
-    return [-changes, kept, mast, tree, grow];
+    const g = (j, st) => teamGrowth(pid, j)[st] + (j === CUADRI ? 2 * CUADRI_HORSE[st] : 0);
+    const grow = path.reduce((a, j) => a + top.reduce((x, st) => x + g(j, st), 0), 0), spd = w === 'Magia blanca' ? 0 : path.reduce((a, j) => a + g(j, 'Spd'), 0);  // i18n-ignore (data value)
+    return [-changes, kept, mast, tree, spd, grow];
   };
   const better = (a, b) => { for (let i = 0; i < a.length; i++) if (a[i] !== b[i]) return a[i] > b[i]; return false; };
   const canAll = trainsOf(start);
@@ -167,13 +189,151 @@ function teamPath(pid, target, route, weapon, key) {
     if (t === tT) {
       if (!teamUsable(pid, target, route, w, plus(target, path, trained), partBlk(key))) return;
       const full = [...path, target], sc = score(full);
+      if (all) found.push({ path: full, sc });
       if (!best || better(sc, best.sc)) best = { path: full, sc };
       return;
     }
     for (const j of byTier(t)) if (teamUsable(pid, j, route, w, plus(j, path, trained), partBlk(key))) walk(t + 1, [...path, j], new Set([...plus(j, path, trained), ...supportOf(j)]));
   };
   walk(t0 + 1, [], base);
+  if (all) return found;
   return best ? { path: best.path, weapon: w } : null;
+}
+/* ---------------- skills and arts to equip for a build (game data: masteries, the unit's learn table, class Técnicas+N) ---------------- */
+// shortcut: 5 skill slots and 3 base art slots are the in-game screen's numbers (guide «Habilidades › Ranuras»); the data tables do not hold
+// them. Técnicas+1/+2/+3 (SID_戦技装備＋N, a class skill) add art slots, up to 6.
+const SKILL_SLOTS = 5, ART_SLOTS = 3;
+const PROF_RANK = { E: 1, 'E+': 2, D: 3, 'D+': 4, C: 5, 'C+': 6, B: 7, 'B+': 8, A: 9, 'A+': 10, S: 10, 'S+': 11 };
+/** stats a skill text raises or uses: the words the goals look for (game text) */
+const SKILL_TAG = { spd: /Vel \+|VA \+|ataque doble/, def: /Def \+|Res \+|Esq \+|Evit \+|daño sufrido|reducir a la mitad el daño/, atk: /Fue \+|Mag \+|Ata \+|Crí \+|Gol \+|multiplicar por [\d.]+ el daño|Pot/, heal: /Curar|cura|restaura .*PV/ };
+/** skills and arts unit `pid` should equip in build `b` (gear `s`) for `goal` ('doble' | 'pasivas' | a role list): every candidate the data
+    gives — the masteries of its class path (equipped once the class is mastered), the passive skills and arts of its learn table for the
+    build's weapon and what its target class trains, an art its weapon grants — ranked: what the goal looks for first (doble: speed; pasivas:
+    damage (the synergy lives in its weapons); a tank: defence; a healer: healing; else damage), a recommended mastery next, then rank reached by the
+    chapter's cap (a rank above it after). Text marked «Infantería.» needs an unmounted class and «Acorazados.» an armoured one. → {skills, arts, artSlots}: up to the
+    slots, each {id, why, from: {jid} | {prof, rank} | {iid}} */
+function teamKit(pid, b, s, goal, key) {
+  const tgt = CLASSES[b.target] || {}, cap = teamRankCap(key), roles = Array.isArray(goal) ? goal : [];
+  const fits = d => !(/^Infantería\./.test(d) && tgt.mounted) && !(/^Acorazados\./.test(d) && !((tgt.skills_trainable_q?.Coraza || 0) > 0));  // i18n-ignore (game text)
+  // pasivas: the weapons carry the personal-skill synergy; a skill is never said to «match» a personal skill by a shared word (Ata) alone
+  const want = goal === 'doble' ? ['spd', 'atk'] : goal === 'pasivas' ? ['atk', 'spd'] : roles.includes('tanque') ? ['def', 'atk'] : roles.includes('sanador') ? ['heal', 'def'] : ['atk', 'spd'];
+  const why = (d, rec) => { const tag = want.find(k => SKILL_TAG[k].test(d));
+    return [tag && { spd: t('acerca el ataque doble'), def: t('aguanta más'), atk: t('más daño'), heal: t('cura más') }[tag], rec && t('maestría recomendada')].filter(Boolean).join(' · '); };
+  const score = (d, rk, rec) => { const i = want.findIndex(k => SKILL_TAG[k].test(d)); return (rk <= cap ? 1000 : 0) + (i < 0 ? 0 : (want.length - i) * 100) + (rec ? 50 : 0) + rk; };  // reached by the chapter's rank cap first
+  const profs = new Set([b.weapon, ...trainsOf(b.target)].filter(Boolean)), learn = (((window.WIKI_EXT || {}).detalle || {}).learn || {})[pid] || [];
+  const cand = [];
+  [...new Set([b.start, ...b.steps.map(x => x.jid), b.bridge?.jid].filter(Boolean))].forEach(j => { const m = CLASSES[j]?.mastery_skill?.[0]; if (!m?.id) return;
+    const d = m.desc_es || '', rec = MAST_REC.has(m.es); if (fits(d) && (CLASSES[j].tier || 0) > 1) cand.push({ id: m.id, art: false, d, sc: score(d, 5, rec), from: { jid: j }, rec }); });  // a tier-1 mastery (+1 to a stat) is never worth a slot
+  // arts only for a weapon type it carries (weapon 1 or 2): a lance build gets no sword art because its class could hold a sword
+  const carried = new Set([s.w0, s.w1].filter(Boolean).map(x => (ARMAS.find(a => a[0] === armaKey(ITEMS[x].weapon.type)) || [])[1]).filter(Boolean));
+  learn.filter(([pr]) => profs.has(pr)).forEach(([pr, rk, sid]) => { const k = SKILLS[sid]?.kind_es, d = SKILLS[sid]?.desc_es || '';
+    if ((k === 'pasiva' || (k === 'técnica de combate' && (carried.has(pr) || !WEAPON_NAMES.includes(pr)))) && fits(d)) cand.push({ id: sid, art: k !== 'pasiva', d, sc: score(d, PROF_RANK[rk] || 0, false), from: { prof: pr, rank: rk, later: (PROF_RANK[rk] || 0) > cap } }); });  // i18n-ignore (data values)
+  const byName = Object.fromEntries(Object.entries(SKILLS).filter(([, x]) => x.kind_es === 'técnica de combate').map(([id, x]) => [x.es, id]));  // i18n-ignore (data value)
+  [s.w0, s.w1].filter(Boolean).forEach(iid => { const n = /Otorga(?: a [^ ]+)? la técnica ([^.]+)\./.exec(ITEMS[iid]?.effect_es || '')?.[1], id = n && byName[n];
+    if (id && !(itemOwner(iid) && itemOwner(iid) !== pid)) cand.push({ id, art: true, d: SKILLS[id].desc_es || '', sc: 1e4, from: { iid }, own: true }); });
+  const uniq = xs => xs.filter((x, i) => xs.findIndex(y => y.id === x.id) === i).sort((a, z) => z.sc - a.sc || a.id.localeCompare(z.id));
+  const artSlots = Math.min(6, ART_SLOTS + Math.max(0, ...(tgt.skills || []).map(x => +(/^SID_戦技装備＋(\d)/.exec(x.id)?.[1] || 0)).map(n => ({ 1: 1, 2: 2, 3: 3 })[n] || 0)));
+  const out = x => ({ id: x.id, from: x.from, why: x.own ? t('la otorga su arma') : why(x.d, x.rec) || (!x.art ? '' : WEAPON_NAMES.includes(x.from.prof) ? t('técnica del arma que lleva') : t('técnica de {p}', { p: t(x.from.prof) })) });
+  // only what serves the goal (a skill with no reason is no recommendation: the slot stays free); arts always fill their slots
+  return { skills: uniq(cand.filter(x => !x.art)).map(out).filter(x => x.why).slice(0, SKILL_SLOTS), arts: uniq(cand.filter(x => x.art)).slice(0, artSlots).map(out), artSlots };
+}
+/** «Cómo usarlo» for a variant card `c` (game data: its weapons' effectiveness skills, its target class's unit type, its Def/Res and attack speed
+    against the chapter's typical enemy, its personal skills and roles): {good, avoid, pair}, each a short list (2 items at most) */
+/** unit types some weapon is effective against (W.items weapon.effective) */
+let EFF_VS_ = null;
+const EFF_VS = () => (EFF_VS_ ??= new Set(Object.values(ITEMS).flatMap(i => (i.weapon?.effective || []).map(e => e.type))));
+function teamUse(pid, c, key) {
+  const s = c.s, tgt = c.b.target, f = teamFight(pid, s.c, key, teamCon(pid, key, s.c)), w = teamWants(pid), roles = c.b.roles || [];
+  const eff = [...new Set([s.w0, s.w1].filter(Boolean).flatMap(x => (ITEMS[x].weapon.effective || []).map(e => e.type)))];  // items.json weapon.effective
+  const def = teamStat(pid, tgt, key, 'Def'), res = teamStat(pid, tgt, key, 'Res'), va = Math.floor(f.spd) - (s.w0 ? Math.max(0, teamWt(pid, s.w0) - f.con) : 0);
+  const good = [eff.length && t('sus armas son eficaces contra {k}', { k: list(eff.map(utName)) }), c.dbl >= 0 && t('dobla al enemigo típico del capítulo'),
+    w.nodbl && c.dbl < 0 && t('los enemigos que tampoco doblan: su habilidad personal le da Ata +{n}', { n: w.nodbl }),
+    def >= res + 5 && t('aguanta mejor los golpes físicos'), res >= def + 5 && t('aguanta mejor la magia')].filter(Boolean);
+  // its class's unit types (game data) that some weapon is effective against
+  const avoid = [...(CLASSES[tgt]?.unit_types || []).filter(k => EFF_VS().has(k)).map(k => t('las armas eficaces contra {t}', { t: utName(k) })),
+    def >= res + 5 && t('los magos (Res baja)'), Math.ceil(f.foeSpd) >= va + 4 && t('los enemigos rápidos: le doblan')].filter(Boolean);
+  const pair = [w.status && t('junto a quien inflija estados alterados, que su habilidad personal aprovecha'), w.throw && !roles.includes('tanque') && t('detrás de la primera línea: lanza a 2 casillas'),
+    roles.includes('tanque') && t('delante, cubriendo a arqueros y magos'), roles.includes('sanador') && !roles.includes('tanque') && t('detrás del tanque'),
+    def >= res + 5 && !roles.includes('tanque') && t('cerca de un sanador o de alguien con Res alta'), c.dbl < 0 && !w.nodbl && !roles.includes('tanque') && !roles.includes('sanador') && t('con quien remate: no dobla')].filter(Boolean);
+  return { good: good.slice(0, 2), avoid: avoid.slice(0, 2), pair: pair.slice(0, 2) };
+}
+/* ---------------- build variants: the same unit built four ways, side by side ---------------- */
+const VARIANT_KINDS = ['doble', 'cerca', 'pasivas', 'natural', 'equipo'];  // ids; labels and the legend in builds.js
+/** build `b` cut at class `cls` (its start or one of its steps): what the unit has by then, for the kit of that class */
+const teamBuildAt = (b, cls) => { const i = b.steps.findIndex(x => x.jid === cls), steps = i < 0 ? [] : b.steps.slice(0, i + 1);
+  return { ...b, target: cls, steps, bridge: b.bridge && steps.some(x => x.jid === b.bridge.jid) ? b.bridge : null }; };
+/** one stage of a variant: class `cls` at chapter `k` (gear on hand there, the double attack against that chapter's typical enemy, the
+    skills and arts to equip and how to use it). `goal`: teamKit's goal */
+function teamStage(pid, b, cls, route, k, goal) {
+  const bb = teamBuildAt(b, cls), s = teamSlots(bb, null, route, k, cls), f = teamFight(pid, cls, k, teamCon(pid, k, cls));
+  const dbl = s.dbl ?? teamDblGap(f, '', /^Escudos/.test(ITEMS[s.g]?.section || '') ? '' : s.g);  // spells: no weapon weight; the equipment's Vel/Con count
+  const st = { c: cls, key: k, b: bb, s, dbl, dmg: s.w0 ? teamRoundDmg(f, s.w0) : 0 };
+  st.use = teamUse(pid, st, k);
+  st.kit = teamKit(pid, bb, s, goal, k);
+  return st;
+}
+/** `pid`'s build variants on `route` at `key`: every valid published build (or the computed one when none) as a card {id, o, b, jids, now,
+    goal, final, kinds, why: {kind: text}, trade}. now: the stage of the class reached at `key` (teamStage); goal: the stage of the build's
+    last class with an exam chapter, at that chapter, when not reached yet; final: a later class with no chapter in the data (a divine
+    class: its object waits in the Templo del Halo) — no numbers for it. s, dbl, kit and use alias `now`. kinds (all about `now`): «doble»
+    (it doubles the chapter's typical enemy, most margin), else «cerca» (closest to doubling), «pasivas» (most weapons its personal skills
+    or own weapon reward), «natural» (the first published build), «equipo» (what teamChoose recommends around `plan`'s team). Cards with
+    none are the other published builds. Order: doble/cerca, pasivas, natural, equipo, the rest */
+/** «{w} (su arma propia)»: English needs the unit's pronoun, Spanish «su» covers both */
+const ownWeapon = (pid, w) => (LANG === 'en' ? t(CHARS[pid]?.gender === 'f' ? '{w} (su arma propia, de ella)' : '{w} (su arma propia, de él)', { w }) : t('{w} (su arma propia)', { w }));
+/** the chapter a build step shows at `key`: in Parts 2–3 a step reached in Part 1 opens at the part's first chapter (one rule for every surface) */
+const teamStepKey = (route, key, k) => { if (!k || (CAPS[key]?.part || 1) < 2 || (CAPS[k]?.part || 1) >= 2) return k; return routeChapters(route).find(c => c.part >= 2)?.key || k; };
+function teamVariants(pid, route, key, plan = null) {
+  if (TEAM_LORDS.has(pid) && LORDS[route] !== pid && CAPS[key]?.part === 1) return [];  // a lord is never on another lord's Part 1 route
+  const opts = teamOptions(pid, route, key).filter(o => o.ok), w = teamWants(pid), here = chapIdx(route, key);
+  const cards = (opts.length ? opts : [null]).map(o => {
+    const b = teamBuild(pid, route, key, o || undefined); if (!b?.target) return null;
+    const jids = [b.start, ...b.steps.map(x => x.jid)], nowC = teamClassAt(b, route, key);
+    const last = b.steps.filter(x => x.key).at(-1), goalS = last && chapIdx(route, last.key) > here ? last : null;
+    const fin = b.steps.filter(x => !x.key).at(-1) || null;
+    const mounts = teamMountPlan(pid, jids, route, key, b.mounts_pref || {}).map(m => m.rid).filter(Boolean);
+    return { id: o?.id || '', o, b, jids, mounts, nowC, goalS, final: fin ? { jid: fin.jid, divine: CLASSES[fin.jid]?.tier === 5 } : null, kinds: [], why: {} };
+  }).filter(Boolean);
+  if (!cards.length) return [];
+  // kinds come from the stage the build aims at (its «Objetivo», else «Ahora»), with that stage's gear (one pass, without the kit)
+  for (const c of cards) { const st = teamStage(pid, c.b, c.nowC, route, key, []), gl = c.goalS ? teamStage(pid, c.b, c.goalS.jid, route, c.goalS.key, []) : null, tg = gl || st;
+    Object.assign(c, { pre: st, preGoal: gl, tgt: tg, dbl: tg.dbl, dmg: tg.dmg, syn: [tg.s.w0, tg.s.w1].filter(x => x && teamSyn(pid, x)) });
+    c.synSc = (tg.s.w0 && teamSyn(pid, tg.s.w0) ? 2 : 0) + (tg.s.w1 && teamSyn(pid, tg.s.w1) ? 1 : 0); }
+  const top = (xs, f) => xs.reduce((a, x) => (f(x) > f(a) ? x : a), xs[0]);
+  const skillOf = re => gt((teamCombat(pid).personal_skills || []).find(x => re.test(x.desc || ''))?.es || '');
+  const name = x => nm(ITEMS[x]), cls = c => nm(CLASSES[c.tgt.c]);
+  const dbl = top(cards, x => x.dbl * 1000 + x.dmg);
+  if (dbl.dbl >= 0) { dbl.kinds.push('doble'); dbl.why.doble = t('como {c} dobla al enemigo típico de su capítulo, con {n} de VA de sobra (la que más)', { c: cls(dbl), n: dbl.dbl }); }
+  else { dbl.kinds.push('cerca'); dbl.why.cerca = t('ninguna dobla en su clase objetivo; como {c} es la que menos VA necesita: le faltan {n}', { c: cls(dbl), n: -dbl.dbl }); }
+  const syn = cards.some(x => x.synSc) ? top(cards, x => x.synSc * 1000 + x.dmg) : null;
+  if (syn) {
+    const own = syn.syn.find(x => itemOwner(x) === pid), why = w.throw && syn.syn.some(itemThrow) ? skillOf(/al arrojar/) : w.status && syn.syn.some(itemInflicts) ? skillOf(/estado alterado/) : '';
+    syn.kinds.push('pasivas'); const ws = list(syn.syn.map(x => (x === own ? ownWeapon(pid, name(x)) : name(x))));
+    syn.why.pasivas = why ? t('lleva {w}, que aprovecha {s}', { w: ws, s: why }) : t('lleva {w}', { w: ws });
+  }
+  const nat = cards[0];
+  nat.kinds.push('natural'); nat.why.natural = nat.o ? t('la build publicada principal para la unidad') : t('sin build publicada: la calcula la wiki con sus crecimientos y el árbol de clases');
+  const ch = plan?.choice?.[pid], eq = ch && cards.find(x => x.id === ch.rec);
+  if (eq) { eq.kinds.push('equipo'); const why = ch.opts.find(x => x.id === ch.rec)?.why || []; eq.why.equipo = why.length ? list(why) : t('la que mejor encaja con el resto de tu equipo'); }
+  const best = dbl.kinds.includes('doble') ? 'doble' : 'cerca';
+  for (const c of cards) {
+    const tr = [];
+    if (!c.kinds.includes(best) && dbl.dbl - c.dbl > 0) tr.push(t('en su clase objetivo, {n} de VA menos que la que más se acerca al ataque doble', { n: dbl.dbl - c.dbl }));
+    if (syn && !c.kinds.includes('pasivas') && !c.synSc) tr.push(t('sin arma que aproveche sus habilidades personales'));
+    if (!c.kinds.includes('natural') && nat.o) tr.push(t('se aparta de la build publicada principal'));
+    if (eq && !c.kinds.includes('equipo')) tr.push(t('no es la que mejor encaja con tu equipo'));
+    c.trade = tr.length ? list(tr) : t('no renuncia a nada frente a las otras');
+  }
+  // the stages with their kit, for the card's first goal (doble, pasivas, else its roles)
+  for (const c of cards) {
+    const goal = c.kinds.includes('doble') || c.kinds.includes('cerca') ? 'doble' : c.kinds.includes('pasivas') ? 'pasivas' : c.b.roles || [];
+    c.now = { ...c.pre, kit: teamKit(pid, c.pre.b, c.pre.s, goal, key) }; delete c.pre;
+    c.goal = c.preGoal ? { ...c.preGoal, kit: teamKit(pid, c.preGoal.b, c.preGoal.s, goal, c.preGoal.key) } : null;
+    c.tgtLab = c.goal ? 'goal' : 'now'; delete c.goalS; delete c.preGoal; delete c.tgt;
+    Object.assign(c, { s: c.now.s, kit: c.now.kit, use: c.now.use });  // c.dbl stays the target stage's: the one the label is about
+  }
+  const rank = c => { const i = VARIANT_KINDS.findIndex(k => c.kinds.includes(k)); return i < 0 ? 9 : i; };
+  return cards.sort((a, z) => rank(a) - rank(z));
 }
 /** first chapter from which a licence can be bought on `route` (index, -1 when unknown) */
 const teamLicenceIdx = (route, lic) => {
@@ -203,7 +363,11 @@ function teamChain(pid, jids, route, w, key) {
     if (CLASSES[chain[i]].tier !== t0 + 1 + i || !teamUsable(pid, chain[i], route, w, new Set([...trained, ...SUPPORT_SKILLS, ...extra]), partBlk(key))) return null;
     trained = new Set([...trained, ...supportOf(chain[i])]);
   }
-  return chain.length || jids.includes(start) ? { chain, needs: [...needs] } : null;  // joining already in the build's class: nothing left to climb
+  if (!chain.length && !jids.includes(start)) {  // joining at the build's last tier (Part 3): a sideways change to its class, nothing below
+    const last = jids.at(-1);
+    return CLASSES[last]?.tier === t0 && teamUsable(pid, last, route, w, new Set([...trained, ...SUPPORT_SKILLS]), partBlk(key)) ? { chain: [last], needs: [...needs] } : null;
+  }
+  return { chain, needs: [...needs] };  // joining already in the build's class: nothing left to climb
 }
 /** the unit's community builds (WIKI_EXT.builds.units[pid]) for `route`, in the published order; each {…, jids, target, ok, issue}.
     A build is ok when every class exists, the unit may take its target on this route and the target uses the build's weapon. */
@@ -276,6 +440,11 @@ function teamBuild(pid, route, key, pick) {
       if (found) { target = { jid: j, why: t('mejor clase alcanzable con {w} en esta ruta', { w: t(w0).toLowerCase() }) }; break; }
     }
   }
+  if (!found) {  // nothing above is reachable from where the unit arrives (a late recruit already in a tier-3 class): it stays in that class
+    const st = teamStart(pid, route, key), w0 = (CLASSES[st]?.weapons_usable || []).find(x => WEAPON_NAMES.includes(x));
+    found = w0 && teamPath(pid, st, route, w0, key);
+    if (found) target = { jid: st, why: t('la clase con la que llega') };
+  }
   const chain = found ? found.path : [], w = found?.weapon || null;
   const joinIdx = Math.max(0, chapIdx(route, r?.join_key || joinKeyFor(pid, route, key)));
   const start = teamStart(pid, route, key);
@@ -283,7 +452,7 @@ function teamBuild(pid, route, key, pick) {
   // bridge: first listed mastery not on the path, from a class the unit can take with the build's weapon and trained skills, below the target
   const trained = new Set([w, ...supportOf(start), ...chain.flatMap(supportOf)]);
   const bridge = target && BRIDGES.map(sk => [sk, Object.keys(CLASSES).find(j => masteryOf(j) === sk)])
-    .find(([, j]) => j && !chain.includes(j) && j !== start && CLASSES[j].tier < CLASSES[target.jid].tier && CLASSES[j].tier > 1 && teamUsable(pid, j, route, w, trained, partBlk(key)));
+    .find(([, j]) => j && !chain.includes(j) && j !== start && CLASSES[j].tier < CLASSES[target.jid].tier && CLASSES[j].tier >= Math.max(2, CLASSES[start]?.tier || 0) && teamUsable(pid, j, route, w, trained, partBlk(key)));
   const path = [...chain];
   if (bridge) { const at = path.findIndex(j => CLASSES[j].tier > CLASSES[bridge[1]].tier); path.splice(at < 0 ? path.length : at, 0, bridge[1]); }
   let prevKind = CLASSES[start]?.mount_kind || null, from = joinIdx;
@@ -432,7 +601,7 @@ function teamApply(a) {
 /* ---------------- whole plan ---------------- */
 /** everything the page shows, for `route` at chapter `key` with the picked `recruits` («quiero» + «tengo»); gifts only for `want`.
     `picks` (ctxPicks of that route and part): a build the player chose stays and the others are chosen around it (choice[pid].rec is
-    the recommended one); the class, weapons and equipment of each unit (slots, teamSlots) honour the hand picks, and the build's main
+    the recommended one); the class, weapons and equipment of each unit (slots, teamSlots) follow its build, and the build's main
     weapon and the gear line follow weapon 1, so Equipo, Capítulo (shopping, refining) and the character page say the same */
 function teamPlan(route, key, recruits, drop = [], want = recruits, picks = ctxPicks(route, undefined, partBlk(key))) {
   const members = teamMembers(route, key, recruits, drop), prio = teamPriority(route, members, key);
@@ -442,15 +611,16 @@ function teamPlan(route, key, recruits, drop = [], want = recruits, picks = ctxP
   const gearAll = teamGear(route, key, members, builds), slots = {};
   for (const b of builds) {
     if (!b?.start) continue;
-    const g = gearAll.find(x => x.pid === b.pid), s = slots[b.pid] = teamSlots(b, g, route, key, picks[b.pid]);
+    const g = gearAll.find(x => x.pid === b.pid), s = slots[b.pid] = teamSlots(b, g, route, key);
     if (b.weapon) b.weapons = [{ type: b.weapon, iid: s.w0 || null }];
     b.equip = s.g ? { iid: s.g, why: s.gWhy } : null;  // the character ficha shows it with its reason
+    b.dbl = s.dbl;  // double-attack margin with weapon 1 on the chapter's typical enemy (null: spells or no weapon)
     if (g) teamGearSync(g, s, route, key);
   }
   const team = new Set(members);
-  const mounts = teamAssignMounts(builds.flatMap(b => teamMountStages(b).map(st => { const auto = teamMountWants(b.pid, st.kind, b.final_growth, route, key, team), want = picks[b.pid]?.['m' + st.kind], pref = b.mounts_pref?.[st.kind];
-    const ranked = [...new Set([want, pref].filter(r => r && auto.includes(r)).concat(auto))];  // the player's pick (ctx m<Kind>) first, then the build's own mount
-    return { pid: b.pid, kind: st.kind, ranked, pick: ranked[0] === want ? want : null, score: Object.fromEntries(ranked.map(r => [r, teamMountSc(MOUNTS[r], b.final_growth) * teamMountMul(st.classes)])) }; })));
+  const mounts = teamAssignMounts(builds.flatMap(b => teamMountStages(b).map(st => { const mg = teamMountGrowth(b.final_growth, b.target), auto = teamMountWants(b.pid, st.kind, mg, route, key, team), pref = b.mounts_pref?.[st.kind];
+    const ranked = [...new Set([pref].filter(r => r && auto.includes(r)).concat(auto))];  // the build's own mount first
+    return { pid: b.pid, kind: st.kind, ranked, pick: null, score: Object.fromEntries(ranked.map(r => [r, teamMountSc(MOUNTS[r], mg) * teamMountMul(st.classes)])) }; })));
   const wantP = prio.map(x => x.pid).filter(p => want.includes(p) && GIFT_BY_PID[p]);
   const gifts = teamGifts(wantP, route, key);
   const shop = teamShopping(route, key, builds, mounts);

@@ -22,7 +22,7 @@ function searchQuests(s, d) {
     return `<li>${L('montura', a.id, a.es)} <small>${pct(a.pct)}${a.rare ? ' · ' + t('raro') : ''}</small>` +
       (f ? `<br><small>${t('Cebo favorito')}: ${esc(dx(f.type))} · ${esc(dx(f.taste))}${best.length ? ' (' + best.map(x => itemL({ id: x.iid, es: x.es })).join(', ') + ')' : ''}</small>` : '') + '</li>';
   };
-  const itemL = it => (it ? `${itemIco(it.id, 'ico')}${L('objeto', it.id, it.es)}` : '');
+  const itemL = it => (it ? `${itemIco(it.id, 'ico')}${L('objeto', it.id, it.es)}${effIcons(it.id, { size: 'inline' })}` : '');
   const spotL = (id, label) => (SPOTS[id] ? L('lugar', id, label) : esc(gt(label || '')));
   const shopRows = s => [...Object.values(s.shops || {}).flat(), ...(s.vandahl || []).flatMap(v => W.map?.vandahl_fixed?.[v]?.rows || [])];
   /** shown for a route unless every shop row it has is locked to other routes */
@@ -158,7 +158,7 @@ function searchQuests(s, d) {
     const chests = ((window.WIKI_EXT || {}).detalle?.chests?.[id] || []).filter(r => ITEMS[r[0]]).map(r => li(itemL(ITEMS[r[0]] && { id: r[0], es: ITEMS[r[0]].es }),
       r[1] && ITEMS[r[1]] ? `${t('Parte {p}', { p: 3 })}: ${itemL({ id: r[1], es: ITEMS[r[1]].es })}` : ''));
     return (drops.length ? `<h4>${t('Búsqueda')}</h4>${ul(drops)}` : '') +
-      (fm ? `<h4>${t('Cultivo')}${caiTag()}</h4>${kvRows([[t('Planta rara'), itemL(fm.rare_plant)], [t('Probabilidad de mutación'), fm.plot_mutation_pct != null ? pct(fm.plot_mutation_pct) : ''], [t('Cuándo se abre'), fm.faerghast?.note && esc(dt(fm.faerghast.note))]])}` : '') +
+      (fm ? `<h4>${t('Cultivo')}${caiTag()}</h4>${kvRows([[t('Planta rara'), itemL(fm.rare_plant)], [t('Probabilidad de mutación'), fm.plot_mutation_pct != null ? pct(fm.plot_mutation_pct) : ''], [t('Cuándo se abre'), fm.plots?.note && esc(dt(fm.plots.note))]])}` : '') +
       (lu ? `<h4>${t('Cebo')}${caiTag()}</h4>${kvRows([[t('Animales'), `<ul>${[...(lu.animals || []), ...(lu.rare ? [{ ...lu.rare, rare: 1 }] : [])].map(lureAnimal).join('')}</ul>`],
         [t('Si falla, deja'), itemL(lu.fertiliser)], [t('Misión'), lu.subquest && L('mision', lu.subquest.id, lu.subquest.es)]])}` : '') +
       (chests.length ? `<h4>${t('Cofres')}</h4><p class="mut">${t('Contenido en la Parte 1 y, debajo, en la Parte 3.')}</p>${ul(chests)}` : '') +

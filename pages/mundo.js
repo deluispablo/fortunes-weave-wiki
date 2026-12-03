@@ -6,7 +6,7 @@
   const M = W.map || {}, CH = W.chapters || {};
   /** data text: the game's English when the game has it, else the wiki's (i18n/en/data-*.json) */
   const dt = s => { const g = gt(s); return g !== s ? g : t(s); };
-  const itemL = it => (it ? `${itemIco(it.id, 'ico')}${L('objeto', it.id, it.es)}` : '');
+  const itemL = it => (it ? `${itemIco(it.id, 'ico')}${L('objeto', it.id, it.es)}${effIcons(it.id, { size: 'inline' })}` : '');
   const spotL = id => (SPOTS[id] ? L('lugar', id) : '');
   const byName = (a, b) => nm(a[1]).localeCompare(nm(b[1]), LANG);
   const dx = s => (s && isEn() && EN_DICT().ui?.[s] != null ? t(s) : gt(s));
@@ -78,7 +78,7 @@
       [t('Mutación'), t('en cada cosecha, % de la parcela + % del abono; si muta, da 1 planta rara en vez de las {q} unidades', { q: fr.harvest_qty || 10 })],
     ]);
     const farmT = `<div class="tw"><table><tr><th>${t('Lugar')}</th><th>${t('Planta rara')}</th><th>${t('Mutación')}</th></tr>${farms.map(([k, s]) =>
-      `<tr><td>${L('lugar', k)}</td><td>${itemL(s.farm.rare_plant)}</td><td>${s.farm.plot_mutation_pct != null ? pct(s.farm.plot_mutation_pct) : ''}${s.farm.faerghast?.note ? `<br><small>${esc(dt(s.farm.faerghast.note))}</small>` : ''}</td></tr>`).join('')}</table></div>`;
+      `<tr><td>${L('lugar', k)}</td><td>${itemL(s.farm.rare_plant)}</td><td>${s.farm.plot_mutation_pct != null ? pct(s.farm.plot_mutation_pct) : ''}${s.farm.plots?.note ? `<br><small>${esc(dt(s.farm.plots.note))}</small>` : ''}</td></tr>`).join('')}</table></div>`;
     const lureT = `<div class="tw"><table><tr><th>${t('Lugar')}</th><th>${t('Animales')}</th><th>${t('Si falla, deja')}</th><th>${t('Misión')}</th></tr>${lures.map(([k, s]) =>
       `<tr><td>${L('lugar', k)}</td><td><ul>${[...(s.lure.animals || []), ...(s.lure.rare ? [{ ...s.lure.rare, rare: 1 }] : [])].map(lureAnimal).join('')}</ul></td>` +
       `<td>${itemL(s.lure.fertiliser)}</td><td>${s.lure.subquest ? L('mision', s.lure.subquest.id, s.lure.subquest.es) : ''}</td></tr>`).join('')}</table></div>`;

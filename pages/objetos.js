@@ -97,7 +97,7 @@
         chips('objetos', qs, 'q', [['', 'Toda calidad'], ['1', '★'], ['2', '★★'], ['3', '★★★']], q ? String(q) : '', 'Calidad') : '') +
       resultCount(rows.length, 'objeto', 'objetos', r ? ' ' + t('en tiendas o reclutamientos de la ruta de {r}', { r: ROUTE_NAME[r] }) : '') +
       (rows.length ? `<div class="li-grid">${rows.map(([k, i], n) => `<a class="li-card" href="${href('objeto', k)}"${n >= STEP ? ' hidden' : ''}>${itemIco(k, 'li-pic') || '<span class="li-pic"></span>'}` +
-        `<span><b>${esc(nm(i) || i.jp)}</b><small>${esc(list([dx(i.section), i.food && `${dx(i.food.taste)} ${'★'.repeat(i.food.grade || 0)}`, i.price ? gold(i.price) : '']))}</small></span></a>`).join('')}</div>`
+        `<span><b>${esc(nm(i) || i.jp)}${effIcons(k, { size: 'inline' })}</b><small>${esc(list([dx(i.section), i.food && `${dx(i.food.taste)} ${'★'.repeat(i.food.grade || 0)}`, i.price ? gold(i.price) : '']))}</small></span></a>`).join('')}</div>`
         : `<p class="mut">${t('Sin resultados con estos filtros.')}</p>`) +
       (rows.length > STEP ? `<button type="button" class="fi-btn li-more" data-more="${STEP}">${t('Mostrar más')}</button>` : '');
   }
@@ -106,8 +106,9 @@
   function weaponRows(it, k) {
     const w = it.weapon;
     return w ? kvRows([
-      [t('Tipo'), w.type && `<a href="#/guia/armas">${esc(dx(w.type))}</a>`],
+      [t('Tipo'), w.type && `<a href="#/guia/armas">${esc(t((ARMAS.find(([k]) => k === armaKey(w.type)) || [, dx(w.type)])[1]))}</a>`],  // the weapon type's display name (Espada), not the data key
       [t('Poder · Golpe · Crítico'), `${w.might} · ${w.hit} · ${w.crit}`],
+      [t('Eficaz contra'), effIcons(k)],
       [t('Esquiva · Evitar crítico'), w.avoid || w.dodge ? `${w.avoid || 0} · ${w.dodge || 0}` : ''],
       [t('Peso · Alcance · Usos'), `${w.weight} · ${[...new Set(w.range || [])].join('–')} · ${w.uses ?? '∞'}`],
       [t('Rango'), list(Object.entries(w.rank || {}).map(([s, v]) => `${esc(dx(META.skill_index?.[s] || s))} ${esc(META.rank_letters?.[v] || v)}`))],
@@ -167,7 +168,7 @@
     const det = [];
     if (x.type === 'tienda' || x.type === 'ambulante' || x.type === 'barter') {
       const rr = routeRows(x, route).length ? routeRows(x, route) : x.rows || [], r0 = rr.find(r => r.stock);
-      // each shelf has its own discount: the price paid is the base price minus it (Anna's Notebook, economy)
+      // each shelf has its own discount: the price paid is the base price minus it
       const cost = r => { const p = r.price ?? x.price ?? it.price, d = r.discount; return x.pay ? '' : d ? `${gold(Math.round(p * (100 - d) / 100))} (−${pct(d)})` : p ? gold(p) : ''; };
       const one = new Set(rr.map(cost)).size <= 1, spans = [...new Set(rr.map(r => span(r, route)).filter(Boolean))];
       if (x.pay) det.push(t('a cambio de {items}', { items: list(x.pay.map(p => `${p.n}× ${L('objeto', p.id, p.es)}`)) }));
@@ -179,7 +180,7 @@
       where = t('Cofre en {where}', { where }); if (x.part) det.push(t('Parte {p}', { p: x.part }));
     } else if (x.type === 'sorteo') {
       const box = /^abrir (.+)$/.exec(x.what || '')?.[1];
-      where = box ? nlx(box) : x.what ? nlText(dx(x.what)) : t('Caja'); det.push(t('al abrirla, {pct}', { pct: pct(x.pct) }));
+      where = box ? nlx(box) : x.what ? nlText(dx(x.what)) : t('Caja'); det.push(t('{pct} de que salga al abrirla', { pct: pct(x.pct) }));
     } else if (x.type === 'mazmorra' || x.type === 'expedición a mazmorra') {
       if (unnamed(x.where)) where = t('Mazmorra sin nombre en el mapa');
       else if (x.type === 'expedición a mazmorra') where = t('Expedición a {where}', { where });
@@ -238,9 +239,9 @@
     if (ctxChosen()) {
       const open = groups.flatMap(([, rows]) => rows.filter(r => !r.off));
       return [t('Dónde conseguirlo en tu partida'), open.length ? list(open.slice(0, 3).map(r => r.w + (r.d ? ` · ${esc(plain(r.d.split(' · ')[0]).replace(/ \(−[\d.,]+ ?%\)/, ''))}` : ''))) +
-        (open.length > 3 ? ' ' + t('y {n} más', { n: open.length - 3 }) : '') : t('Ninguna fuente abierta desde tu capítulo')];
+        (open.length > 3 ? ' ' + t('y {n} más en la tabla de abajo', { n: open.length - 3 }) : '') : t('Ninguna fuente abierta desde tu capítulo')];
     }
-    return [t('Dónde conseguirlo'), groups.map(([ti, rows]) => `${esc(t(ti))}: ${list(rows.slice(0, 2).map(r => r.w))}${rows.length > 2 ? ' ' + esc(t('y {n} más', { n: rows.length - 2 })) : ''}`).join('<br>')];
+    return [t('Dónde conseguirlo'), groups.map(([ti, rows]) => `${esc(t(ti))}: ${list(rows.slice(0, 2).map(r => r.w))}${rows.length > 2 ? ' ' + esc(t('y {n} más en la tabla de abajo', { n: rows.length - 2 })) : ''}`).join('<br>')];
   }
   const recruitsHere = (it, k, route) => list((it.used_by?.recruits || []).filter(x => x.route === route).map(x => {
     const n = CHARS[x.pid]?.routes?.[route]?.cost?.items?.find(i => i.id === k)?.n;
@@ -301,7 +302,7 @@
     const head = fichaHead(itemIco(k, 'fi-pic'), `<a href="#/objetos">${t('Objetos')}</a>`, nm(it) || it.jp, dx(it.section),
       (tx(it, 'effect') ? `<p>${esc(clean(tx(it, 'effect')).replace(/\s+/g, ' '))}</p>` : '') + weaponRows(it, k) + useRules(it) + foodRows(it) + kvRows([
         [t('Tier'), (x => (x ? `<span class="cp-tag">${x.tier}</span> <a href="#/mejores-armas">${t('Mejores armas')}</a>` : ''))(it.weapon && armsTier(k, ctxChosen() ? CAPS[ctxGet().key]?.part || 1 : 1))],
-        [t('Uso'), it.use_es && esc(dx(it.use_es))],
+        [t('Uso'), it.use_es && it.use_es !== 'arma' ? esc(dx(it.use_es)).replace(/^\p{Ll}/u, m => m.toUpperCase()) : ''],  // a weapon's «arma» says nothing the section does not
         [t('Precio · venta'), it.price || it.sell ? `${it.price ? gold(it.price) : '—'} · ${it.sell ? gold(it.sell) : '—'}` : ''],
         groups.length ? mainSources(groups) : null,
         [t('Lo piden para reclutar'), ctxChosen() ? recruitsHere(it, k, route) : ''],

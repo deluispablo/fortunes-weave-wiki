@@ -64,7 +64,7 @@
     const how = (mine.length ? mine : all).map(x => (x.route && (!route || !mine.length) ? t('Ruta de {r}', { r: ROUTE_NAME[x.route] }) + ': ' : '') + x.html);
     const rn = rs && rs.map(r => ROUTE_NAME[r]).join(` ${t('o')} `);
     return kvRows([
-      [t('Disponible'), rs ? (!route ? t('En la Parte 1, solo en la ruta de {r}', { r: rn }) : rs.includes(route) ? t('Sí') : t('No en la Parte 1; solo en la ruta de {r}', { r: rn })) : (c.part3_only ? t('Solo en la Parte 3') : '')],
+      [t('Disponible'), rs ? (!route ? t('En la Parte 1, solo en la ruta de {r}', { r: rn }) : rs.includes(route) ? t('Sí') : t('En la Parte 1, no en esta ruta: solo en la de {r}', { r: rn })) : (c.part3_only ? t('Solo en la Parte 3') : '')],
       [t('Cómo se desbloquea'), how.join('<br>')],
       [t('Licencia'), c.licence && ITEMS[c.licence] ? L('objeto', c.licence, c.licence_es) : ''],
       [t('Prestigio para la licencia'), renown(tier.renown)],
@@ -94,9 +94,10 @@
     const head = fichaHead(img(ico().job?.[k], 'fi-pic'), `<a href="#/clases">${t('Clases')}</a>`, nm(c), META.tiers?.[c.tier] ? nm(META.tiers[c.tier]) : c.tier_es,
       (tx(c, 'desc') ? `<p>${esc(tx(c, 'desc'))}</p>` : '') + kvRows([
         [t('Armas'), list(weapons(c).map(w => `<a href="#/guia/armas">${esc(w)}</a>`))], [t('Movimiento'), c.mov != null ? String(c.mov) : ''],
+        [t('Tipo de unidad'), c.unit_types?.length ? unitTypeTags(c.unit_types) : ''],
         [t('Montura'), c.mount_kind && (MOUNTS[c.mount_default] ? L('montura', c.mount_default, c.mount_kind) : esc(gt(c.mount_kind))) + ` · <a href="#/monturas">${t('Monturas')}</a>`],
         [t('Monturas salvajes que puede llevar'), list((MOUNTS[c.mount_default]?.wild_same_kind || []).filter(r => MOUNTS[r]).map(r => L('montura', r)))],
-        [t('A pie (desmontada)'), c.dismounted ? list([`${statName('Mov')} ${c.dismounted.mov}`, ...Object.entries(c.dismounted.flat_modifiers || {}).filter(([, v]) => v).map(([s, v]) => `${statName(s) || esc(s)} ${v > 0 ? '+' : ''}${v}`)]) : ''],
+        [t('A pie (desmontada)'), c.dismounted ? (c.dismounted.unit_types?.length ? unitTypeTags(c.dismounted.unit_types) + '<br>' : '') + list([`${statName('Mov')} ${c.dismounted.mov}`, ...Object.entries(c.dismounted.flat_modifiers || {}).filter(([, v]) => v).map(([s, v]) => `${statName(s) || esc(s)} ${v > 0 ? '+' : ''}${v}`)]) : ''],  // types on their own line: no stray comma after the tags
         [t('Bono de montura'), c.mount_bonus_factor > 1 ? t('×{n} (dobla lo que suma la montura)', { n: c.mount_bonus_factor }) : ''],
       ]) + here(k, c, route) +
       // statTable() translates its labels: the level-gated rows are fixed keys per tier («nv 35–44», «nv 45+»)
@@ -113,7 +114,8 @@
         [t('Nivel recomendado'), c.recommended_level ? String(c.recommended_level) : ''],
         [t('Penalización por rango que falta'), c.exam_penalty_per_missing_rank > 0 ? t('−{n} % de probabilidad', { n: c.exam_penalty_per_missing_rank }) : ''],
         [t('EXP de clase para dominarla'), c.class_exp_to_master ? String(c.class_exp_to_master) : ''],
-        [t('Licencias y exámenes'), esc(sentence(fo(caiHide() ? noCaiShop(c.licence_note) : c.licence_note)))],
+        [t('Licencias y exámenes'), (rs => (rs ? esc(t('Su licencia se vende en todas las rutas, pero en la Parte 1 esta clase solo se abre en la ruta de {r}.', { r: rs.map(r => ROUTE_NAME[r]).join(` ${t('o')} `) })) + ' ' : ''))(classRoutes(k, c)) +
+          esc(sentence(fo(caiHide() ? noCaiShop(c.licence_note) : c.licence_note)))],  // the tier's licence note, scoped by the class's route lock
         [t('Clase previa'), c.tree_prev && CLASSES[c.tree_prev] ? L('clase', c.tree_prev) : ''],
         [t('Siguientes'), list((c.tree_next_all || []).filter(x => CLASSES[x]).map(x => L('clase', x)))],
         [t('No disponible para'), list((c.forbidden_persons || []).map(x => nlx(x)))],

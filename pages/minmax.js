@@ -21,6 +21,8 @@
 .bd-ctx{display:flex;flex-wrap:wrap;gap:var(--s2);margin:0 0 var(--s3)}#bd-senor h2,#bd-plantel h2,#bd-divinas h2{font-size:var(--fs-row);margin:var(--s3) 0 var(--s2)}
 .bd-u{border-top:1px solid var(--line)}.bd-u>summary,.bd-u>.fold-h .fold-t{display:flex;align-items:center;gap:var(--s2);min-height:var(--tap);cursor:pointer;white-space:nowrap;overflow:hidden}
 .bd-f{flex:none;width:32px;height:32px;border-radius:50%;background:var(--surface2);object-fit:cover}.bd-n{font-weight:600;flex:none}.bd-ch{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;color:var(--tx2);font-size:var(--fs-small)}
+@media (max-width:600px){.bd-u>summary{flex-wrap:wrap;white-space:normal;padding:6px 0}.bd-ch{flex-basis:100%;order:9;white-space:normal;overflow:visible}}
+.bd-vars:empty{min-height:var(--tap)}
 .bd-w{flex:none;font-size:var(--fs-small)}.bd-u .mm-tag{flex:none;margin-left:0}.bd-b{margin:var(--s2) 0 var(--s3) var(--s3)}.bd-b h4{margin:0 0 var(--s1)}.bd-now{color:var(--acc)}.bd-g>summary{min-height:var(--tap);font-weight:600;cursor:pointer}
 @media (max-width:480px){.bd-w{display:none}}
 .rc-cap h2{display:inline;margin:0 var(--s2) 0 0;font-size:var(--fs-row)}.rc-cap small.mut{display:block;font-weight:400}.rc-cap .mm-ol{margin-bottom:var(--s3)}.rc-go{margin:var(--s2) 0 0}
@@ -175,15 +177,18 @@
     const roles = [...new Set(all.flatMap(u => u.builds.flatMap(b => b.roles || [])))].sort();
     const bFits = b => (!papel || (b.roles || []).includes(papel)) && (!arma || armaKey(b.weapon) === arma);
     const fits = u => (!papel && !arma) || u.builds.some(bFits);
-    const build = (rt, b, pid) => buildCardHtml(rt, b, pid, buildsKey(rt, part));
+    const build = (rt, b, pid) => buildCardHtml(rt, b, pid, buildsKey(rt, part), !rt);  // with a route, mounts go in the variant cards
+    // the unit's build variants (buildVariantsHtml, as Equipo and the ficha draw them): filled when the card opens (bdVariants), a route needed
+    const vars = (rt, u, open) => (rt ? `<div class="bd-vars" data-bd-v="${esc([rt, u.pid, buildsKey(rt, part)].join('|'))}">${open ? bdVariants(rt, u.pid, buildsKey(rt, part)) : ''}</div>` : '');  // the rest fill as they scroll near or the browser is idle (builds.js)
     const card = (rt, u, open) => { const bs = u.builds.filter(bFits), b0 = bs[0];  // with a role or weapon filter, only the builds that match
       if (!b0) { const best = (MM.chars || []).find(c => c.pid === u.pid)?.best;
-        return `<details class="bd-u" id="bd-u-${esc(u.pid)}"><summary>${face(u.pid)}<span class="bd-n">${esc(nm(CHARS[u.pid]))}</span>${u.tier ? `<span class="mm-tag">${esc(u.tier)}</span>` : ''}<span class="bd-ch">${t('Sin build propuesta')}</span>${u.team ? `<span class="mm-tag">${t('En tu equipo')}</span>` : ''}</summary>` +
+        return `<details class="bd-u" id="bd-u-${esc(u.pid)}"><summary>${face(u.pid)}<span class="bd-n">${esc(nm(CHARS[u.pid]))}</span>${u.tier ? `<span class="mm-tag">${esc(u.tier)}</span>` : ''}<span class="bd-ch">${t('Sin build propuesta')}</span>${u.team ? `<span class="mm-tag">${t('En tu equipo')}</span>` : ''}</summary>` + vars(rt, u, open) +
           p([best ? t('Clase final sugerida: {c}', { c: C(best[0]) }) : '', `<a href="${href('personaje', u.pid)}?sec=build">${t('Ficha de {p}', { p: esc(nm(CHARS[u.pid])) })}</a>`].filter(Boolean).join(' · ')) + '</details>'; }
-      return `<details class="bd-u" id="bd-u-${esc(u.pid)}"${open ? ' open' : ''}><summary>${face(u.pid)}<span class="bd-n">${esc(nm(CHARS[u.pid]))}</span>` +
+      return `<details class="bd-u" id="bd-u-${esc(u.pid)}" open><summary>${face(u.pid)}<span class="bd-n">${esc(nm(CHARS[u.pid]))}</span>` +
         (u.tier ? `<span class="mm-tag">${esc(u.tier)}</span>` : '') + `<span class="bd-ch">${b0.steps.map(s => esc(nm(CLASSES[s.jid]) || '')).join(' → ')}</span>`  /* plain: a link inside <summary> would leave instead of opening the card; build() links them */ +
         `<span class="mut bd-w">${esc(t(b0.weapon || ''))}</span>${u.team ? `<span class="mm-tag">${t('En tu equipo')}</span>` : ''}</summary>` +
         bs.map(b => build(rt, b, u.pid)).join('') +
+        vars(rt, u, open) +
         p([u.team ? `<a href="#/equipo">${t('Tu plan, en Equipo')}</a>` : '', `<a href="${href('personaje', u.pid)}?sec=build">${t('Ficha de {p}', { p: esc(nm(CHARS[u.pid])) })}</a>`].filter(Boolean).join(' · ')) + '</details>'; };
     const list = (rt, us) => us.filter(fits).map(u => card(rt, u, false)).join('');
     const empty = p(`<span class="mut">${t('Ninguna build con estos filtros.')}</span>`);
@@ -199,8 +204,10 @@
     } else body += `<section id="bd-plantel"><h2>${t('Plantel')}</h2>${list('', all) || empty}</section>`;
     if (part === 3) body += `<section id="bd-divinas" class="card"><h2>${t('Clases divinas')}</h2>${p(t('Cada clase divina es para una sola unidad y pide su objeto.'))}<ul class="mm-ol">` +
       buildsDivine().map(d => `<li class="bd-d">${C(d.jid)} · ${O(d.item)}${d.cands.length ? ': ' + d.cands.map(x => `${PJ(x.pid)} <span class="mut">(${x.alt ? t('si va a otra unidad: {b}', { b: esc(tx(x.alt, 'name')) }) : t('Sin alternativa propuesta')})</span>`).join(', ') : ''}</li>`).join('') + '</ul></section>';
-    const ctl = `<div id="bd-ctx" class="bd-ctx">${routeChips('builds', qs, r)}${chips('builds', qs, 'p', [['1', 'Parte 1'], ['3', 'Partes 2 y 3']], String(part), 'Parte')}` +
-      chips('builds', qs, 'papel', [['', 'Todos'], ...roles.map(x => [x, roleName(x)])], papel, 'Papel') + chips('builds', qs, 'arma', [['', 'Todas'], ...ARMAS], arma, 'Arma') + '</div>';
+    const ctl = `<div id="bd-ctx" class="bd-ctx">${chipRow('builds', qs, 'r', [['todas', 'Todas las rutas'], ...ROUTE_IDS.map(x => [x, ROUTE_NAME[x]])], r || 'todas', 'Ruta')}` +
+      `${chips('builds', qs, 'p', [['1', 'Parte 1'], ['3', 'Partes 2 y 3']], String(part), 'Parte')}` +
+      chipRow('builds', qs, 'papel', [['', 'Todos'], ...roles.map(x => [x, (n => n.charAt(0).toUpperCase() + n.slice(1))(roleName(x))])], papel, 'Papel') + chipRow('builds', qs, 'arma', [['', 'Todas'], ...ARMAS], arma, 'Arma') + '</div>' +
+      `<p class="mut gu-leyenda"><span class="gu-com" aria-hidden="true"></span> ${t('Dato de la comunidad')}</p>`;  // the mark on each build name
     return ctl + body;
   }
 
@@ -231,7 +238,7 @@
     }
     if (!x.cost) return `${t('Se une sola')}${x.join_key && CAPS[x.join_key] ? ` (${chapLink(x.join_key)})` : ''}`;
     const deal = recruitDeal(id, r);
-    return `${recruitCost(x.cost)}${x.recruit_key && CAPS[x.recruit_key] ? ' · ' + t('desde el {c}', { c: chapLink(x.recruit_key) }) : ''}${deal ? `<br><small>${deal}.</small>` : ''}`;
+    return `${recruitCost(x.cost)}${x.recruit_key && CAPS[x.recruit_key] ? ' · ' + t('desde el {c}', { c: chapMid(x.recruit_key) }) : ''}${deal ? `<br><small>${deal}.</small>` : ''}`;
   }
 
   function reclutas(qs) {

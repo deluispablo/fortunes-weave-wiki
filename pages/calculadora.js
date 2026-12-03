@@ -23,7 +23,7 @@ const CALC = (() => {
   const sk = w => w?.equip_skills || [];
   const isMagic = w => /^magia/.test(w?.type || '') || sk(w).includes('SID_魔法攻撃効果');
   /** the weapon skill's target → unit type (core.js unitTypes). The Cleansing Blade (清めの剣効果) is no effectiveness: it cancels Underworld Boon */
-  const EFF_T = { 騎兵: 'jinete', 飛行: 'volador', 重装: 'acorazado', 獣: 'bestia', 冥魔: 'nomuerto' };
+  const EFF_T = { 騎兵: 'jinete', 飛行: 'volador', 重装: 'acorazado', 獣: 'bestia', 冥魔: 'nomuerto', 竜: 'dragon' };
   /** effectiveness of weapon w against unit types: 2 (eficaz), 3 (muy eficaz) or 1; only the highest counts */
   const eff = (w, types) => Math.max(1, ...sk(w).map(s => s.match(/^SID_(.+?)(有効|特効)$/)).filter(m => m && types.includes(EFF_T[m[1]])).map(m => (m[2] === '特効' ? 3 : 2)));
   /** a dismounted class (JID_…下馬) has no entry of its own: its mounted class (base stats, growth), with the dismount flat modifiers

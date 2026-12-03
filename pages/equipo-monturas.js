@@ -27,13 +27,16 @@ const teamRelease = rid => {
 };
 /** mounts of `kind` for `pid` that exist on `route` from `key`: own personal mount, then catchable mounts by Σ bond-5 growth × unit growth
     (rare first on ties), then the class default */
+/** growth that ranks mounts for class `jid`: in a class that attacks (any weapon but white magic) Spd weighs like its best attack stat (Str
+    or Mag), since each point of attack speed brings the double attack closer and the double is a whole second hit; healers as they are */
+const teamMountGrowth = (g, jid) => (!g || !(CLASSES[jid]?.weapons_usable || []).some(w => w !== 'Magia blanca') ? g : { ...g, Spd: Math.max(g.Spd || 0, g.Str || 0, g.Mag || 0) });  // i18n-ignore (data value)
 const teamMountSc = (m, growth) => STAT_KEYS.reduce((a, s) => a + (m?.growth_by_bond?.['5']?.[s] || 0) * (growth?.[s] || 0), 0);
 function teamMountWants(pid, kind, growth, route, key, team = null) {
   if (!kind) return [];
   const sc = m => teamMountSc(m, growth);
   const ent = Object.entries(MOUNTS).filter(([, m]) => m.kind === kind);
-  // personal mounts (Rocinán, Bucephalus) can be handed to another unit once their owner is in the team; the owner wins ties
-  const own = ent.filter(([rid, m]) => m.unique_q && !DUP_MOUNTS.has(rid) && ownerOf(m) && (ownerOf(m) === pid || team?.has(ownerOf(m))))
+  // personal mounts (Rocinán, Bucephalus) only for their owner: the data marks the owner and nothing shows one can be handed over
+  const own = ent.filter(([rid, m]) => m.unique_q && !DUP_MOUNTS.has(rid) && ownerOf(m) === pid)
     .sort((a, b) => sc(b[1]) - sc(a[1]) || (ownerOf(b[1]) === pid) - (ownerOf(a[1]) === pid)).map(([rid]) => rid);
   const wild = !route || teamCatchOpen(route, key) ? ent.filter(([rid, m]) => !m.default_class_mount && !m.unique_q && !DUP_MOUNTS.has(rid) && teamMountSpots(rid, key).length)
     .sort((a, b) => sc(b[1]) - sc(a[1]) || teamMountRare(b[0]) - teamMountRare(a[0]) || a[0].localeCompare(b[0])).map(([rid]) => rid) : [];
@@ -43,14 +46,14 @@ function teamMountWants(pid, kind, growth, route, key, team = null) {
   return [...new Set([...mine.filter(rid => !byScore.length || sc(MOUNTS[rid]) >= sc(MOUNTS[byScore[0]])), ...byScore, ...mine, ...def])];
 }
 /** the Cuadriguero doubles the mount bonus (growth and flat): ×2 for a mount stage that includes it */
-const teamMountMul = classes => ((classes || []).includes(CUADRI) ? 2 : 1);
+const teamMountMul = classes => ((classes || []).at(-1) === CUADRI ? 2 : 1);  // ×2 where the stage ends: an earlier Cuadriguero step does not double the target's bonus
 /** a mount that only one unit can have: personal mounts. Rare catches repeat (the spot's rare roll runs again on every lure; no caught flag or stable cap) */
 const teamMountScarce = rid => !!MOUNTS[rid]?.unique_q;
 /** wants: [{pid, kind, ranked: [rid]}] in priority order → {pid: {kind: {rid, first, want, lost_to}}}; common and default mounts repeat */
 function teamAssignMounts(wants) {
   const taken = {}, out = {};
   wants.filter(w => w.pick && teamMountScarce(w.pick)).forEach(w => { taken[w.pick] ??= w.pid; });  // a hand-picked rare or personal mount is that unit's
-  // a personal mount goes to whoever gains most from it (score = Σ bond-5 growth × unit growth, ×2 in Cuadriguero), its owner on ties
+  // a personal mount only ever ranks for its owner (teamMountWants)
   const uniq = [...new Set(wants.flatMap(w => w.ranked.filter(r => MOUNTS[r]?.unique_q && !taken[r])))];
   for (const rid of uniq) {
     const cand = wants.map((w, i) => ({ w, i, sc: w.score?.[rid] ?? (w.ranked[0] === rid ? 1 : 0) })).filter(x => x.w.ranked.includes(rid))
@@ -84,7 +87,7 @@ function teamMountStages(b) {
 
 /* ---------------- mounts of any class path (character ficha: recommended build and alternatives) ---------------- */
 const CLASS_BY_NAME = Object.keys(CLASSES).sort((a, b) => CLASSES[b].es.length - CLASSES[a].es.length);
-/** class ids named in a free text, in reading order («Jinete de ornius → Jin. ornius acorazado → …») */
+/** class ids named in a free text, in reading order («Jinete de ornius → Jinete de ornius acorazado → …») */
 const teamClassesIn = text => {
   const t = String(text || ''), hits = [];
   let rest = t;
@@ -95,7 +98,7 @@ const teamClassesIn = text => {
 function teamMountsFor(pid, path, route, key) {
   const seq = path.filter(j => CLASSES[j]), target = seq[seq.length - 1];
   const b = { start: seq[0], steps: seq.slice(1).map(jid => ({ jid })) };
-  const growth = target ? teamGrowth(pid, target) : {};
+  const growth = target ? teamMountGrowth(teamGrowth(pid, target), target) : {};
   return teamMountStages(b).map(st => {
     const rid = teamMountWants(pid, st.kind, growth, route, key)[0] || null, mul = teamMountMul(st.classes);
     const g5 = Object.fromEntries(Object.entries(MOUNTS[rid]?.growth_by_bond?.['5'] || {}).map(([k, v]) => [k, v * mul]));
@@ -114,7 +117,7 @@ function teamMountFeed(rid) {
     days: Math.ceil(need / meal), days_fav: Math.ceil(need / fav) };
 }
 /** mount stages of class path `jids` for `pid` on `route` from chapter `key`: per mount type, the mounts the unit can have there (best
-    first: Σ bond-5 growth × the target class's growth, ×2 in Cuadriguero; class mounts left out) with the player's pick (ctx m<Kind>) in use,
+    first: Σ bond-5 growth × the target class's growth (teamMountGrowth: Spd as the attack stat for attackers), ×2 in Cuadriguero; class mounts left out), the one the build's text names (`prefer`) in use,
     what it adds at bond 5 and how to feed it. [] when the path never rides */
 /** mounts a build's own text names, first mention per mount type ({kind: rid}); longer names win where one contains another (Magonius negro) */
 const MOUNT_BY_NAME = Object.keys(MOUNTS).filter(r => !MOUNTS[r].default_class_mount && MOUNTS[r].es).sort((a, b) => MOUNTS[b].es.length - MOUNTS[a].es.length);
@@ -125,18 +128,18 @@ function teamBuildMounts(o) {
   hits.sort((a, b) => a[0] - b[0]).forEach(([, r]) => { out[MOUNTS[r].kind] ??= r; });
   return out;
 }
-function teamMountPlan(pid, jids, route, key, pick = route ? ctxPicks(route, undefined, partBlk(key))[pid] || {} : {}, prefer = {}) {
+function teamMountPlan(pid, jids, route, key, prefer = {}) {
   const seq = (jids || []).filter(j => CLASSES[j]);
   if (!seq.length) return [];
-  const growth = teamGrowth(pid, seq.at(-1)), team = route ? teamNow(route) : null;
+  const growth = teamMountGrowth(teamGrowth(pid, seq.at(-1)), seq.at(-1)), team = route ? teamNow(route) : null;
   return teamMountStages({ start: seq[0], steps: seq.slice(1).map(jid => ({ jid })) }).map(st => {
     const mul = teamMountMul(st.classes);
     const opts = teamMountWants(pid, st.kind, growth, route, key, team).filter(rid => !MOUNTS[rid].default_class_mount).map(rid => {
       const g5 = Object.fromEntries(Object.entries(MOUNTS[rid].growth_by_bond?.['5'] || {}).map(([k, v]) => [k, v * mul]));
       return { rid, g5, total: Object.values(g5).reduce((a, v) => a + v, 0), rare: teamMountRare(rid), owner: ownerOf(MOUNTS[rid]), spot: teamMountSpots(rid, key)[0] || null };
     });
-    const want = pick['m' + st.kind], def = opts.find(o => o.rid === prefer[st.kind]) || opts[0] || null, cur = opts.find(o => o.rid === want) || def;
-    return { kind: st.kind, classes: st.classes, at: st.at, early: st.early, double: mul > 1, opts, def: def?.rid || null, rid: cur?.rid || null, picked: !!cur && cur.rid === want,
+    const cur = opts.find(o => o.rid === prefer[st.kind]) || opts[0] || null;  // the mount the build's text names, else the best
+    return { kind: st.kind, classes: st.classes, at: st.at, early: st.early, double: mul > 1, opts, rid: cur?.rid || null,
       g5: cur?.g5 || {}, total: cur?.total || 0, feed: cur ? teamMountFeed(cur.rid) : null };
   });
 }

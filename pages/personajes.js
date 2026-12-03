@@ -218,7 +218,7 @@ function recruitDeal(pid, route) {
     const mm = MM(), cb = p.combat || {};
     const fixed = list((cb.forced_skills || []).filter(s => s.es && !/^Halo/.test(s.es)).map(s => L('habilidad', s.id, s.es)));
     const best = (mm.chars || []).find(x => x.pid === c.id);
-    const cls = x => (x ? `${img(ico().job?.[x[0]], 'ico')}${L('clase', x[0], x[1])}` : '');
+    const cls = x => (x ? `${jobIco(x[0], c.id)}${L('clase', x[0], x[1])}` : '');
     const lines = (mm.lines || []).filter(l => (l.units || []).some(u => u[0] === c.id))
       .map(l => li(esc(dx(l.line)), (l.path || []).map(x => L('clase', x[0], x[1])).join(' → ') + (l.divine ? ` · ${t('divina: {c}', { c: L('clase', l.divine[0], l.divine[1]) })}` : '')));
     const arch = (mm.archetypes || []).filter(a => (a.units || []).some(u => u[0] === c.id)).map(a => li(esc(dx(a.name)), esc(dx(a.how))));
@@ -253,7 +253,7 @@ function recruitDeal(pid, route) {
       [t('Valoración'), p.why?.text && esc(dx(p.why.text)) + (p.why.community ? COM() : '')],
       [t(p1 ? 'Clases por defecto (Parte 1)' : 'Clases por defecto'), defs.map(nl).join(' → ')],
       ...(charLimits(c.id) || [[t('Clases vetadas'), list((p.class_bans || []).map(nl))]]),
-    ]) + unitBuilds(c.id) + ignition(c.id) +
+    ]) + buildVariants(c.id) + ignition(c.id) +
       (otherSites.length || alt.length || lines.length || arch.length ? `<details><summary>${t('Qué dicen otras guías')} ${COM()}</summary>` + (otherSites.length ? ul(otherSites) : '') +
         (alt.length ? `<h4>${t('Rutas alternativas')}</h4>${ul(alt)}` : '') + (lines.length ? `<h4>${t('Líneas de clase')}</h4>${ul(lines)}` : '') + (arch.length ? `<h4>${t('Arquetipos')}</h4>${ul(arch)}` : '') +
         `<p class="mut">${t('Opiniones publicadas en otras webs; las builds de arriba son las que la wiki comprueba con los datos del juego.')}</p></details>` : '') +
@@ -268,17 +268,18 @@ function recruitDeal(pid, route) {
     return [[t('Destaca en'), x.destaca.length ? list(x.destaca.map(esEn)) + `<br><small>${esEn(C.nota)}</small>` : ''], [t('Flojea en'), list(x.flojea.map(esEn))],
       [t('Rangos iniciales'), x.rango.map(([es, en, r]) => `${esEn([es, en])} ${r}`).join(' · ')]];
   }
-  /** the unit's builds as the Builds catalog draws them (buildsUnit + buildCardHtml: tier, availability, class steps with their chapter,
-      mounts): the chosen route's Part 1 and the end game, or every route with builds when none is chosen */
-  function unitBuilds(pid) {
-    const r = ctxRoute(), groups = [];
-    const none = `<p class="mut">${t('Sin build propuesta: el plan de <a href="#/equipo">Equipo</a> le calcula una con sus crecimientos.')}</p>`;
-    // a Part 1 unit of the chosen route with no build keeps its heading, «no build proposed», as in the Builds catalog
-    for (const rt of r ? [r] : ROUTE_IDS) { const u = buildsUnit(pid, rt, 1); if (u.builds.length || (r && joinsP1(pid, rt))) groups.push([t('Parte 1 con {r}', { r: esc(ROUTE_NAME[rt]) }), rt, u]); }
-    const fin = buildsUnit(pid, r || '', 3); if (fin.builds.length) groups.push([t('Partes 2 y 3'), r || '', fin]);
-    if (!groups.length) return none;
-    return `<h4>${t('Builds')}</h4>` + groups.map(([lb, rt, u], i) => `<details${i === 0 ? ' open' : ''}><summary>${lb}${u.tier ? ` · ${t('tier {t}', { t: esc(u.tier) })}` : ''} (${u.builds.length})</summary>` +
-      (u.builds.length ? u.builds.map(b => buildCardHtml(rt, b, pid, u.key)).join('') : none) + '</details>').join('');
+  /** the build variants (buildVariantsHtml: Ataque doble, Pasivas personales, Natural, Para tu equipo) where Mi partida is: its route and chapter
+      (Parts 2–3: the game's route, whose end-game builds hold on every route), else the first route the unit is on at its Part 1 chapter;
+      the other block of the game (Part 1 or Parts 2–3) folded below. «Para tu equipo» only when the unit is in your team there */
+  function buildVariants(pid) {
+    const c = ctxGet(), on = ctxChosen(), late = on && CAPS[c.key]?.part >= 2, first = ROUTE_IDS.find(x => CHARS[pid]?.routes?.[x]);
+    const r = late ? c.route : on && CHARS[pid]?.routes?.[c.route] ? c.route : first;
+    if (!r) return '';
+    const key = on && c.route === r ? c.key : buildsKey(r, 1);
+    const block = (rt, k) => buildVariantsHtml(pid, rt, k, variantPlan(rt, k, pid)) + `<p class="mut">${t('Ruta de {r}, {c}.', { r: esc(ROUTE_NAME[rt]), c: chapMid(k) })}</p>`;
+    const main = block(r, key) || `<p class="mut">${t('Sin build propuesta: el plan de <a href="#/equipo">Equipo</a> le calcula una con sus crecimientos.')}</p>`;
+    const or = late ? (CHARS[pid]?.routes?.[c.route] ? c.route : first) : r, ok = late ? buildsKey(or, 1) : buildsKey(r, 3), other = or ? block(or, ok) : '';
+    return main + (other ? `<details class="eq-more"><summary>${t(late ? 'Builds de la Parte 1' : 'Builds de las Partes 2 y 3')}</summary>${other}</details>` : '');
   }
 
   /** Burst lords: ignition type and technique chains (W.ignicion) */
@@ -365,11 +366,11 @@ function recruitDeal(pid, route) {
     // three tabs: what matters in your run first (route, requirement, team build, gifts, Percha; the profile folded), the reference build, supports (endings folded: spoilers)
     const rel = related(c, p), res = summary(c, p) + (rel ? `<h4>${t('Misiones y desvíos')}${route ? ` (${t('ruta de {r}', { r: esc(ROUTE_NAME[route]) })})` : ''}</h4>${rel}` : ''), fin = endings(c);
     const partida = (route ? recruitment(c, p, route) : '') +
-      (mine ? `<h4>${t('Build en tu equipo')}</h4>${teamPickHtml(mine, plan, route, ctxGet().key, true)}${teamBuildHtml(mine, plan.mounts[c.id], route, ctxGet().key, true)}` : '') +
+      (mine ? `<h4>${t('Build en tu equipo')}</h4>${teamBuildHtml(mine, plan.mounts[c.id], route, ctxGet().key, true)}` : '') +
       dagsion(c, route) + gifts(c, p) + perch(p) + (window.frasesBlock ? frasesBlock(c.id) : '') + (res ? `<details><summary>${t('Resumen y misiones')}</summary>${res}</details>` : '');
     return ficha(head, [
+      ['build', 'Build', build(c, p)],  // first: the builds show without a tap
       ['partida', 'En tu partida', partida],
-      ['build', 'Build', build(c, p)],
       ['apoyos', 'Apoyos', supportWindow(c) + supports(c, p) + (fin ? `<details id="fi-finales"><summary>${t('Finales')} <span class="ap-sp">spoiler</span></summary>${fin}</details>` : '')],
     ]);
   }
