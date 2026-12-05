@@ -17237,6 +17237,14 @@ window.WIKI_EXT=window.WIKI_EXT||{};WIKI_EXT["guerra"]={
   },
   {
    "topic": "Fusión",
+   "claim": "Repetir una Guerra fusiona gratis la copia nueva con la guardada de esa senda; no la sustituye."
+  },
+  {
+   "topic": "Fusión",
+   "claim": "Una senda solo se puede elegir en la Fusión causal si su copia mejora a la unidad de la Parte 3."
+  },
+  {
+   "topic": "Fusión",
    "claim": "Se queda el valor mayor de competencias (no se suman). Los señores no se fusionan en el santuario."
   },
   {

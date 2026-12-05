@@ -328,7 +328,7 @@
       !caiHide() && t('En la ruta de Cai, con el mapa desvelado, las monturas raras se capturan en cuanto se abre el Cebo, sin explorar antes.'),
       !caiHide() && t('Cai sigue sin poder ir al oeste: los fuertes de esa mitad no se abren y no hay Dátiles ni mazmorras del desierto en su Parte 1.'),
     ]) },
-    { id: 'fusion', g: 'Parte 3', t: 'Fusión causal', tag: '', h: p(t('Cuesta 300 Esquirlas cau. Si la copia de la Parte 2 no supera a la de la Parte 3 en nada (atributo, nivel, EXP, competencia o habilidad aprendida), no cambia nada y las esquirlas se gastan igual. Si la supera, conserva el mayor valor de nivel, EXP, cada atributo y cada competencia, suma habilidades y suma las clases obtenidas en las dos copias con la Exp de clase más alta de cada una. No cambia la clase puesta, ni la montura, el batallón o los objetos. Rejugar una sección de la Parte 3 deshace las fusiones sin devolver las esquirlas: rejugar primero y fusionar después.')) },
+    { id: 'fusion', g: 'Parte 3', t: 'Fusión causal', tag: '', h: p(t('Cuesta 300 Esquirlas cau. Solo se puede elegir una copia de la Parte 2 que supere a la unidad de la Parte 3 en algo; se queda con el mayor valor de cada dato y suma habilidades y clases obtenidas. Rejugar una sección de la Parte 3 deshace las fusiones sin devolver las esquirlas: rejugar primero y fusionar después. Detalle en la guía Esquirlas.')) },
   ].filter(x => !(x.cai && caiHide(true)));  // a Cai-only trick: not in Part 1 of another route
 
   function trucos(qs) {
